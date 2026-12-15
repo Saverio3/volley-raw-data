@@ -1,23 +1,16 @@
-import requests, pandas as pd, re
+import requests, pandas as pd, re, io
 base = "https://eope-web.dataproject.com"
 s = requests.Session(); s.headers["User-Agent"] = "Mozilla/5.0 (X11; Linux x86_64)"
 html = s.get(f"{base}/MatchStatistics.aspx?mID=745&ID=19", timeout=60).text
 
-# 1) any tables parseable from initial HTML?
-try:
-    tabs = pd.read_html(html)
-    print("read_html tables:", len(tabs), "shapes:", [t.shape for t in tabs][:8])
-except Exception as e:
-    print("read_html err:", str(e)[:100])
+tabs = pd.read_html(io.StringIO(html))
+print("tables:", len(tabs))
+for i, t in enumerate(tabs):
+    if t.shape[1] >= 8:
+        print(f"T{i} {t.shape} cols={[str(c)[:7] for c in list(t.columns)]}")
+        for r in range(min(2, len(t))):
+            print("   r:", [str(x)[:8] for x in t.iloc[r].tolist()])
 
-# 2) is player/stat data present at all? look for stat-ish class names
-for cls in ["PlayerName", "PlrName", "Ranking_Player", "stat", "BoxScore", "Fondamentali", "ctl00_Content_Main"]:
-    print(f"  '{cls}':", html.count(cls))
-
-# 3) sub-resources: excel export, iframes, ajax/webservice calls, aspx partials
-for pat, lbl in [(r'[^"\']*(?:xcel|\.xls|ExportTo)[^"\']*', "excel"),
-                 (r'(?:src|href)="([^"]*\.aspx[^"]*)"', "aspx"),
-                 (r'(?:PageMethods|WebService|\.asmx|/api/)[^"\' ]*', "ajax"),
-                 (r'<iframe[^>]*src="([^"]*)"', "iframe")]:
-    hits = list(dict.fromkeys(re.findall(pat, html, re.I)))[:6]
-    print(lbl, ":", [h[:90] for h in hits])
+# one PlayerName row's raw markup (compact) to map name->team->cells
+i = html.find('PlayerName')
+print("CTX:", re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "|", html[max(0, i-120):i+400])))
