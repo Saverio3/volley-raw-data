@@ -1,0 +1,136 @@
+"""Clean loader: official .xls stats (downloaded) + team mapping
+   (men from the file's Team column; women from the archived match CSV, by most-common team name).
+   Wipes prior Greek data so this is the single clean source."""
+import os, io, re, json, statistics, requests, pandas as pd
+from collections import defaultdict, Counter
+
+URL = os.environ["SUPABASE_URL"].rstrip("/"); KEY = os.environ["SUPABASE_SERVICE_ROLE_KEY"]
+H = {"apikey": KEY, "Authorization": f"Bearer {KEY}", "Content-Type": "application/json"}
+def rest(method, path, params=None, body=None, prefer=None):
+    h = dict(H); h.update({"Prefer": prefer} if prefer else {})
+    r = requests.request(method, f"{URL}/rest/v1/{path}", headers=h, params=params,
+                         data=json.dumps(body) if body is not None else None, timeout=90)
+    if r.status_code >= 300: raise SystemExit(f"{method} {path} -> {r.status_code}: {r.text[:300]}")
+    return r
+
+CANON = ["surname","name","team","matches","sets","points","bp","wp",
+ "s_err","s_ex","s_half","s_neg","s_pos","s_ace",
+ "r_err","r_ex","r_half","r_neg","r_pos","r_perf","r_pos_pct","r_exc_pct",
+ "a_err","a_ex","a_blocked","a_neg","a_pos","a_kill","a_exc_pct",
+ "b_err","b_ex","b_half","b_neg","b_pos","b_point"]
+NUM = [c for c in CANON if c not in ("surname","name","team","r_pos_pct","r_exc_pct","a_exc_pct")]
+CC = {"greece": "gr", "italy": "it", "france": "fr", "poland": "pl", "turkey": "tr"}
+MIN_ATT = 25
+def slug(s): return (re.sub(r"[^a-z0-9]+", "-", str(s).lower().strip()).strip("-")) or "x"
+def norm(s): return re.sub(r"\s+", " ", str(s).strip().lower())
+def num(v): return 0 if pd.isna(v) else float(v)
+def pct(v):
+    try: return round(float(str(v).replace("%", "").strip())/100, 3)
+    except: return None
+def inlist(vs): return "(" + ",".join('"'+str(v).replace('"', "")+'"' for v in vs) + ")"
+def fullname(r): return f"{str(r['surname']).strip().title()} {str(r['name']).strip()}".strip()
+
+def load_xls(path):
+    df = pd.read_excel(path, engine="xlrd", header=None).iloc[1:].copy()
+    df.columns = CANON[:df.shape[1]]
+    for c in NUM: df[c] = pd.to_numeric(df[c], errors="coerce")
+    df["surname"] = df["surname"].astype(str).str.strip()
+    return df[df["surname"].ne("") & df["surname"].str.lower().ne("nan")]
+
+def women_teammap(fed, cid, season):
+    p = f"data/matches/{fed}_{cid}_{season}.csv"
+    if not os.path.exists(p): return {}
+    m = pd.read_csv(p); bn = defaultdict(Counter)
+    for _, r in m.iterrows():
+        if pd.notna(r.get("tname")): bn[norm(r["name"])][str(r["tname"]).strip()] += 1
+    return {k: v.most_common(1)[0][0] for k, v in bn.items() if v}
+
+def ratings_for(rin):
+    elig = [x for x in rin if x["att"] >= MIN_ATT]
+    if len(elig) < 5: return {x["pid"]: 65 for x in elig}
+    def ms(v): m = statistics.mean(v); return m, (statistics.pstdev(v) or 1.0)
+    mh = ms([x["hit"] or 0 for x in elig]); mp = ms([x["pset"] for x in elig]); mb = ms([x["bset"] for x in elig]); ma = ms([x["aset"] for x in elig])
+    out = {}
+    for x in elig:
+        z = (0.45*(((x["hit"] or 0)-mh[0])/mh[1]) + 0.35*((x["pset"]-mp[0])/mp[1]) + 0.12*((x["bset"]-mb[0])/mb[1]) + 0.08*((x["aset"]-ma[0])/ma[1]))
+        out[x["pid"]] = max(1, min(99, round(50 + 15*z)))
+    return out
+
+cfg = {k: v for k, v in json.load(open("config.json")).items() if not k.startswith("_")}
+
+# build job list
+jobs = []
+for key, entry in cfg.items():
+    country, gender = key.rsplit("-", 1)
+    lslug = f"{CC.get(country, country[:2])}-a1-{gender}"
+    lname = f"Volley League {'Women' if gender == 'women' else 'Men'}"
+    for comp, seasons in entry["competitions"].items():
+        if comp != "league": continue  # load league into the app; cups archived only for now
+        for season, cid in seasons.items():
+            jobs.append(dict(country=country, gender=gender, fed=entry["fed"], comp=comp, season=season, cid=cid, lslug=lslug, lname=lname))
+
+# wipe existing data for the leagues we're about to load
+lslugs = list({j["lslug"] for j in jobs})
+for j in jobs[:]:
+    rest("POST", "leagues", params={"on_conflict": "slug"},
+         body=[dict(slug=j["lslug"], name=j["lname"], country=j["country"][:2].upper(), gender=j["gender"], tier=1, strength_coefficient=1.0)],
+         prefer="resolution=merge-duplicates,return=minimal")
+lids = list({rest("GET", "leagues", params={"select": "id", "slug": f"eq.{s}"}).json()[0]["id"] for s in lslugs})
+old = list({x["player_id"] for x in rest("GET", "player_seasons", params={"select": "player_id", "league_id": f"in.({','.join(lids)})"}).json()})
+for i in range(0, len(old), 100): rest("DELETE", "ratings", params={"player_id": f"in.({','.join(old[i:i+100])})"}, prefer="return=minimal")
+rest("DELETE", "player_seasons", params={"league_id": f"in.({','.join(lids)})"}, prefer="return=minimal")
+for i in range(0, len(old), 100): rest("DELETE", "players", params={"id": f"in.({','.join(old[i:i+100])})"}, prefer="return=minimal")
+print("wiped players:", len(old))
+
+for j in jobs:
+    g, season, lslug = j["gender"], j["season"], j["lslug"]
+    path = f"raw/{j['country']}/{j['country']}__{g}__{j['comp']}__{season}.xls"
+    if not os.path.exists(path):
+        print("MISSING", path); continue
+    df = load_xls(path)
+    wmap = women_teammap(j["fed"], j["cid"], season) if g == "women" else {}
+    lg = rest("GET", "leagues", params={"select": "id", "slug": f"eq.{lslug}"}).json()[0]["id"]
+
+    def team_of(r):
+        if g == "men": return None if pd.isna(r["team"]) else str(r["team"]).strip()
+        return wmap.get(norm(fullname(r)))
+    teams = sorted({team_of(r) for _, r in df.iterrows() if team_of(r)})
+    club_id = {}
+    if teams:
+        cb = {slug(t): dict(slug=f"{lslug}-{slug(t)}", name=t, country=j["country"][:2].upper(), league_id=lg) for t in teams}
+        rest("POST", "clubs", params={"on_conflict": "slug"}, body=list(cb.values()), prefer="resolution=merge-duplicates,return=minimal")
+        for c in rest("GET", "clubs", params={"select": "id,slug", "slug": f"in.{inlist(v['slug'] for v in cb.values())}"}).json():
+            club_id[c["slug"]] = c["id"]
+    def cid_of(t): return club_id.get(f"{lslug}-{slug(t)}") if t else None
+
+    players = {}
+    for _, r in df.iterrows():
+        k = slug(fullname(r)) + "-" + g
+        players[k] = dict(slug=k, full_name=fullname(r), current_club_id=cid_of(team_of(r)))
+    rest("POST", "players", params={"on_conflict": "slug"}, body=list(players.values()), prefer="resolution=merge-duplicates,return=minimal")
+    pid = {p["slug"]: p["id"] for p in rest("GET", "players", params={"select": "id,slug", "slug": f"in.{inlist(players.keys())}"}).json()}
+
+    ps, rin = {}, {}
+    for _, r in df.iterrows():
+        p = pid[slug(fullname(r)) + "-" + g]; t = team_of(r); cid = cid_of(t)
+        att = sum(num(r[c]) for c in ["a_err","a_ex","a_blocked","a_neg","a_pos","a_kill"]); sets = num(r["sets"])
+        kills = int(num(r["a_kill"])); blocks = int(num(r["b_point"])); aces = int(num(r["s_ace"]))
+        rec = sum(num(r[c]) for c in ["r_err","r_ex","r_half","r_neg","r_pos","r_perf"])
+        hit = round((kills - num(r["a_err"]) - num(r["a_blocked"]))/att, 3) if att else None
+        ps[p] = dict(player_id=p, league_id=lg, club_id=cid, season=season, competition="league",
+            matches=int(num(r["matches"])), sets_played=int(sets), attempts=int(att), kills=kills,
+            attack_errors=int(num(r["a_err"])), blocks=blocks, digs=None, aces=aces, serve_errors=int(num(r["s_err"])),
+            receptions=int(rec), reception_pos=int(num(r["r_pos"])), reception_exc=pct(r["r_exc_pct"]),
+            hit_pct=hit, points=num(r["points"]), raw=dict(atk_blocked=int(num(r["a_blocked"])), serve_total=int(sum(num(r[c]) for c in ["s_err","s_ex","s_half","s_neg","s_pos","s_ace"]))))
+        rin[p] = dict(pid=p, att=att, hit=hit, pset=(num(r["points"])/sets if sets else 0), bset=(blocks/sets if sets else 0), aset=(aces/sets if sets else 0))
+    rest("DELETE", "player_seasons", params={"league_id": f"eq.{lg}", "season": f"eq.{season}", "competition": "eq.league"}, prefer="return=minimal")
+    psl = list(ps.values())
+    for i in range(0, len(psl), 500): rest("POST", "player_seasons", body=psl[i:i+500], prefer="return=minimal")
+    pids = list(rin.keys())
+    for i in range(0, len(pids), 100): rest("DELETE", "ratings", params={"season": f"eq.{season}", "player_id": f"in.({','.join(pids[i:i+100])})"}, prefer="return=minimal")
+    rt = ratings_for(list(rin.values()))
+    rr = [dict(player_id=p, season=season, rating=v, rating_low=max(1, v-5), rating_high=min(99, v+5), method_version="clean-v1") for p, v in rt.items()]
+    for i in range(0, len(rr), 500):
+        if rr[i:i+500]: rest("POST", "ratings", body=rr[i:i+500], prefer="return=minimal")
+    print(f"{lslug} {season}: players={len(psl)} rated={len(rr)} clubs={len(teams)}")
+print("DONE")
