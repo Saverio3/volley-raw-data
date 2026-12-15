@@ -1,0 +1,3069 @@
+# DataProject discovery — all federations
+
+Senior comps listed first; youth marked `[youth]`. Pick league/cup IDs per country to load.
+
+## Albania — `fshv` (121 competitions)
+
+- 2: A1 Men Competition 2016/2017
+- 3: A1 Woman Competition 2016/2017
+- 4: KUPA FSHV MESHKUJ
+- 5: KAMPIONATI KOMBETAR I VOLEJBOLLIT A1 MESHKUJ
+- 6: KUPA FSHV FEMRA
+- 7: KAMPIONATI KOMBETAR I VOLEJBOLLIT A1 FEMRA
+- 8: KAMPIONATI KOMBETAR I VOLEJBOLLIT PER TE RINJ
+- 11: KUPA SHQIPERISE MESHKUJ
+- 12: KUPA SHQIPERISE FEMRA
+- 14: Kupa Skenderbeu (M)
+- 15: Kupa Skenderbeu (F)
+- 16: KUPA FSHV MESHKUJ 18-19
+- 17: KUPA FSHV A1 FEMRA 18-19
+- 18: KAMPIONATI A1 MESHKUJ 18-19
+- 19: KAMPIONATI A1 FEMRA 18-19
+- 20: KUPA SHQIPERISE A1 FEMRA 18-19
+- 21: KUPA SHQIPERISE MESHKUJ 18-19
+- 22: KUPA FSHV MESHKUJ 2019/20
+- 23: KUPA FSHV FEMRA 19/20
+- 24: KAMPIONATI A1 MESHKUJ 19/20
+- 25: KAMPIONATI A1 FEMRA 19/20
+- 26: KUPA SHQIPERISE FEMRA 19/20
+- 27: KUPA SHQIPERISE MESHKUJ 19/20
+- 32: KAMPIONATI A2 FEMRA 19/20
+- 33: Kampionati Kombetar A1 Meshkuj 20/21
+- 38: Kampionati Kombetar A1 Femra 20/21
+- 39: Kupa Shqiperise Femra 20/21
+- 40: KUPA SHQIPERISE MESHKUJ 20/21
+- 44: Kampionati Kombetar SUPERLIGA Meshkuj 21/22
+- 45: Kupa FSHV Meshkuj 21/22
+- 46: Kupa e Shqiperise Meshkuj 21/22
+- 47: Kampionati Kombetar SUPERLIGA Femra 21/22
+- 48: Kupa FSHV Femra 21/22
+- 49: Kupa e Shqiperise Femra 21/22
+- 50: Kampionati Kombetar KATEGORIA 1 Femra 21/22
+- 51: Kampionati Kombetar U20 Femra 21/22  `[youth]`
+- 53: Kupa Rinise U20 Femra 21/22  `[youth]`
+- 58: Kampionati Kombetar U21 Meshkuj 21/22  `[youth]`
+- 59: Kupa Rinise U21 Meshkuj 21/22  `[youth]`
+- 61: LIGA GJERGJ KASTRIOTI (M) 21/22
+- 62: LIGA GJERGJ KASTRIOTI (F) 21/22
+- 63: Kampionati Kombetar SUPERLIGA Meshkuj 22/23
+- 64: Kupa FSHV Meshkuj 22/23
+- 65: Kupa e Shqiperise Meshkuj 22/23
+- 66: Kampionati Kombetar SUPERLIGA Femra 22/23
+- 67: Kupa FSHV Femra 22/23
+- 68: Kupa e Shqiperise Femra 22/23
+- 69: Kampionati Kombetar KATEGORIA 1 Femra 22/23
+- 70: Kampionati Kombetar U20 Femra 22/23  `[youth]`
+- 71: Kupa Rinise U20 Femra 22/23  `[youth]`
+- 72: Kampionati Kombetar U21 Meshkuj 22/23  `[youth]`
+- 73: Kupa Rinise U21 Meshkuj 22/23  `[youth]`
+- 74: LIGA GJERGJ KASTRIOTI (M) 22/23
+- 75: LIGA GJERGJ KASTRIOTI (F) 22/23
+- 76: Kupa Pavarsise Meshkuj 22/23
+- 77: Kupa Pavarsise Femra 22/23
+- 78: Kupa e Shqiperise KATEGORIA 1 Femra 22/23
+- 79: Kampionati Kombetar SUPERLIGA Meshkuj 23/24
+- 80: Kupa FSHV Meshkuj 23/24
+- 81: Kupa e Shqiperise Meshkuj 23/24
+- 82: Kampionati Kombetar SUPERLIGA Femra 23/24
+- 83: Kupa FSHV Femra 23/24
+- 84: Kupa e Shqiperise Femra 23/24
+- 85: Kampionati Kombetar KATEGORIA 1 Femra 23/24
+- 86: Kampionati Kombetar U20 Femra 23/24  `[youth]`
+- 87: Kupa Rinise U20 Femra 23/24  `[youth]`
+- 88: Kampionati Kombetar U21 Meshkuj 23/24  `[youth]`
+- 89: Kupa Rinise U21 Meshkuj 23/24  `[youth]`
+- 90: LIGA GJERGJ KASTRIOTI (M) 23/24
+- 91: LIGA GJERGJ KASTRIOTI (F) 23/24
+- 92: Kupa Pavarsise Meshkuj 23/24
+- 93: Kupa Pavarsise Femra 23/24
+- 94: Kupa e Shqiperise Kategoria 1 F 23/24
+- 95: Kampionati Kombetar SUPERLIGA Meshkuj 24/25
+- 96: Kupa FSHV Meshkuj 24/25
+- 97: Kupa e Shqiperise Meshkuj 24/25
+- 98: Kampionati Kombetar SUPERLIGA Femra 24/25
+- 99: Kupa FSHV Femra 24/25
+- 100: Kupa e Shqiperise Femra 24/25
+- 101: Kampionati Kombetar KATEGORIA 1 Femra 24/25
+- 102: Kampionati Kombetar U20 Femra 24/25  `[youth]`
+- 103: Kupa Rinise U20 Femra 24/25  `[youth]`
+- 104: Kampionati Kombetar U21 Meshkuj 24/25  `[youth]`
+- 105: Kupa Rinise U21 Meshkuj 24/25  `[youth]`
+- 106: LIGA GJERGJ KASTRIOTI (M) 24/25
+- 107: LIGA GJERGJ KASTRIOTI (F) 24/25
+- 108: Kupa Pavarsise Meshkuj 24/25
+- 109: Kupa Pavarsise Femra 24/25
+- 110: Kupa e Shqiperise Kategoria 1 F 24/25
+- 111: Kampionati Kombetar SUPERLIGA Meshkuj 25/26
+- 112: Kupa FSHV Meshkuj 25/26
+- 113: Kupa e Shqiperise Meshkuj 25/26
+- 114: Kampionati Kombetar SUPERLIGA Femra 25/26
+- 115: Kupa FSHV Femra 25/26
+- 116: Kupa e Shqiperise Femra 25/26
+- 117: Kampionati Kombetar KATEGORIA 1 Femra 25/26
+- 118: Kampionati Kombetar U20 Femra 25/26  `[youth]`
+- 119: Kupa Rinise U20 Femra 25/26  `[youth]`
+- 120: Kampionati Kombetar U21 Meshkuj 25/26  `[youth]`
+- 121: Kupa Rinise U21 Meshkuj 25/26  `[youth]`
+- 122: LIGA GJERGJ KASTRIOTI (M) 25/26
+- 123: LIGA GJERGJ KASTRIOTI (F) 25/26
+- 124: Kupa Pavarsise Meshkuj 25/26
+- 125: Kupa Pavarsise Femra 25/26
+- 126: Kupa e Shqiperise Kategoria 1 F 25/26
+- 127: Kampionati Kombetar SUPERLIGA Meshkuj 26/27
+- 128: Kupa FSHV Meshkuj 26/27
+- 129: Kupa e Shqiperise Meshkuj 26/27
+- 130: Kampionati Kombetar SUPERLIGA Femra 26/27
+- 131: Kupa FSHV Femra 26/27
+- 132: Kupa e Shqiperise Femra 26/27
+- 133: Kampionati Kombetar KATEGORIA 1 Femra 26/27
+- 134: Kampionati Kombetar U20 Femra 26/27  `[youth]`
+- 135: Kupa Rinise U20 Femra 26/27  `[youth]`
+- 136: Kampionati Kombetar U21 Meshkuj 26/27  `[youth]`
+- 137: Kupa Rinise U21 Meshkuj 26/27  `[youth]`
+- 138: Liga Gjergj Kastrioti (M) 2627
+- 139: LIGA GJERGJ KASTRIOTI (F) 26/27
+- 140: Kupa Pavarsise Meshkuj 26/27
+- 141: Kupa Pavarsise Femra 26/27
+- 142: Kupa e Shqiperise Kategoria 1 F 26/27
+
+## Baltic League — `bvl` (24 competitions)
+
+- 3: Credit24 Champions League 18/19
+- 4: Baltic Women`s Volleyball League 2018-2019
+- 5: Credit24 Champions League 19/20
+- 6: Baltic Women`s Volleyball League 2019-2020
+- 7: Credit24 Champions League 20/21
+- 8: Baltic Women`s Volleyball League 2020-2021
+- 9: Credit24 Champins League 21/22
+- 10: Baltic Women`s Volleyball League 21/22
+- 11: Baltic League 22/23
+- 12: Optibet Baltic Women`s Volleyball League 22/23
+- 13: Cronimet League 23/24
+- 14: Baltic Women`s Volleyball League 23/24
+- 16: CRONIMET Baltic Men`s Volleyball League 24/25
+- 17: FRACHT Baltic Super Cup
+- 18: OPTIBET Baltic Women`s Volleyball League 24/25
+- 19: Optibet Pre-Season tournament
+- 20: Optibet Supercup 2024
+- 21: Optibet Supercup 2024
+- 23: Elme Messer Men`s Baltic League 25/26
+- 24: FRACHT Baltic Super Cup 2025
+- 25: Elme Messer Women`s Baltic League 25/26
+- 27: Baltic Super Cup 2025
+- 29: Elme Messer Men`s Baltic League 2026/2027
+- 31: Elme Messer Women`s Baltic League 2026/2027
+
+## Belgium — `bevl` (32 competitions)
+
+- 3: Men Competition
+- 4: Women Competition
+- 12: Belgian Volley League
+- 13: Men’s Belgian Volleyball League Trophy
+- 14: Belgian Volley League
+- 16: Belgian Volley League
+- 18: Belgian Volley Cup
+- 19: Belgian Volley Cup 21 -22 Female
+- 21: Belgian Volley Cup 22-23
+- 22: Belgian Volleyball League
+- 24: Belgian Volley Cup
+- 25: Belgian Volley Cup 22 -23 Female
+- 27: Belgian Volleyball League  MEN
+- 28: Belgian Cup Men
+- 30: BELGIAN VOLLEY LEAGUE WOMEN
+- 31: BELGIAN LEAGUE CUP MEN
+- 32: BELGIAN CUP WOMEN
+- 33: Belgian Volleyball League  MEN
+- 34: Belgian Cup Men
+- 35: BELGIAN VOLLEY LEAGUE WOMEN
+- 36: BELGIAN SUPER CUP MEN
+- 37: BELGIAN CUP WOMEN
+- 38: LOTTO VOLLEY LEAGUE MEN
+- 39: Belgian Cup Men
+- 40: BELGIAN VOLLEY LEAGUE WOMEN
+- 41: BELGIAN SUPER CUP MEN
+- 42: BELGIAN CUP WOMEN
+- 44: LOTTO VOLLEY LEAGUE MEN
+- 45: Belgian Cup Men
+- 46: BELGIAN VOLLEY LEAGUE WOMEN
+- 47: BELGIAN SUPER CUP MEN
+- 48: BELGIAN CUP WOMEN
+
+## Bosnia & Herzegovina — `osbih` (43 competitions)
+
+- 3: Men Competition
+- 4: Women Competition
+- 7: PLMOSBIH
+- 8: PLZOSBIH
+- 9: KUP BiH MUŠKARCI
+- 10: KUP BiH ŽENE
+- 11: Mini Liga za Plasman 1/5
+- 12: Mini Liga za Plasman 6/10
+- 13: Mini Liga za Plasman 1/5
+- 14: Mini Liga za Plasman 6/10
+- 16: Premijer Liga za Žene OSBiH
+- 17: Premijer Liga za Muškarce OSBiH
+- 18: KUP OSBiH M
+- 19: KUP OSBiH Ž
+- 20: Play Off OSBiH-M
+- 21: PlayOff OSBiH-Ž
+- 23: Premijer Liga BiH M 21/22
+- 24: Premijer Liga BiH Z 21/22
+- 25: Kup OSBiH Muškarci
+- 26: Kup OSBiH Žene
+- 27: Premijer Liga OSBiH - Muškarci
+- 28: Premijer Liga OSBiH - Žene
+- 32: KUP OSBiH M  2022/23
+- 33: KUP OSBiH Ž 2022/23
+- 34: Balkan Championship 2023
+- 35: Premijer Liga OSBiH - Muškarci
+- 36: Premijer Liga OSBiH - Žene
+- 37: KUP OSBiH M 2023-24
+- 38: KUP OSBiH Ž 2023/24
+- 39: Premijer Liga OSBiH - Muškarci
+- 41: Premijer Liga OSBiH - Žene
+- 42: KUP OSBiH - Žene
+- 43: KUP OSBiH - Muškarci
+- 44: Balkan Volleyball Championship U19M  `[youth]`
+- 45: Premijer Liga OSBiH - Muskarci
+- 46: Premijer Liga OSBiH - Žene
+- 47: KUP OSBiH - Muškarci
+- 48: KUP OSBiH - Žene
+- 49: BVA U20 Championship  `[youth]`
+- 50: Premijer Liga OSBiH - Muskarci 2026/27
+- 52: Premijer Liga OSBiH - Žene 2026/27
+- 53: KUP OSBiH - Muškarci
+- 54: KUP OSBiH - Žene
+
+## Bulgaria — `bvf` (62 competitions)
+
+- 3: Super Cup 18
+- 4: NVL Super League 18/19
+- 5: NVL Female
+- 6: Bulgaria Cup 2019
+- 7: Super Cup 2019
+- 8: NVL Superleague 2019/20
+- 9: NVL Top League 2019/20
+- 10: NVL Female 2019/20
+- 11: Bulgaria Cup 2020
+- 12: Bulgaria Cup 2020 Women
+- 13: Super Cup 2020
+- 14: NVL Super League 20/21
+- 15: NVL Top League NVL Super League 20/21
+- 16: Demax League
+- 17: Bulgaria Cup 2021
+- 19: Bulgaria Cup 2021
+- 20: Supercup 21
+- 21: efbet Super Volley 21/22
+- 22: NVL Top League 2021/22
+- 23: Demax League
+- 24: Bulgaria Cup 2022
+- 25: Bulgaria Cup 2022
+- 26: Bulgaria Top League Cup 2022
+- 27: Supercup 22
+- 28: efbet Super Volley 22/23
+- 29: Demax League
+- 32: NVL Top League 2022/23
+- 34: Bulgaria Cup 2023
+- 35: Money+ Bulgaria Cup 2023
+- 36: Money+ Bulgaria Top League Cup 2023
+- 37: Supercup 23
+- 38: efbet Super Volley 2023/24
+- 39: Demax League
+- 40: NVL Top League 2023/24
+- 41: Bulgaria Cup 2024 Women
+- 42: Money+ Bulgaria Cup 2024
+- 43: Money+ Bulgaria Top League Cup 2024
+- 46: Supercup 24
+- 47: efbet Super Volley 24/25
+- 48: Demax League
+- 49: NVL Top League 24/25
+- 50: Bulgaria Cup 2025 Women
+- 51: Bulgaria Cup 25
+- 52: Bulgaria Top League Cup 2025
+- 54: efbet Supercup 25
+- 55: efbet Super Volley 25/26
+- 56: Demax Super League
+- 57: NVL Top League 25/26
+- 58: EFBET Bulgaria Cup 2025 Women
+- 59: efbet Bulgaria Cup 26
+- 60: Bulgaria Top League Cup 2026
+- 61: Women Top League
+- 62: Women Top League Cup
+- 64: WINBET Supercup 26
+- 65: WINBET Super Volley 26/27
+- 66: Demax+ Super League
+- 67: SESAME Top League 26/27
+- 68: DEMAX+ Bulgaria Cup 2026 Women
+- 69: WINBET Bulgaria Cup 27
+- 70: SESAME Bulgaria Top League Cup 2026
+- 71: Women Top League
+- 72: Women Top League Cup
+
+## Germany — `vbl` (144 competitions)
+
+- 1: 1 Bundesliga Manner 09/10
+- 2: 1 Bundesliga Frauen 09/10
+- 4: DVV Pokal 2010 Männer
+- 5: Pokal Frauen
+- 6: Allstar Day
+- 7: Allstar Day
+- 10: 1. Bundesliga Männer
+- 11: 1. Bundesliga Frauen
+- 12: 2. BL Nord Männera
+- 13: 2. BL Süd Männer
+- 14: 2. BL Nord Frauen
+- 15: 2. BL SüdFrauen
+- 16: DVV Pokal Männer
+- 18: Pokal Frauen
+- 19: Allstar Day
+- 20: DVL Liga-Pokal
+- 21: 1.BL M
+- 22: 2.BL Nord Männer
+- 23: 2.BL Süd Männer
+- 24: DVV Pokal
+- 25: 1. BL Frauen
+- 26: 2. BL Nord Frauen
+- 27: 2. BL Süd Frauen
+- 28: DVV Pokal
+- 72: 1.BL M
+- 73: 2.BL Nord Männer
+- 74: 2.BL Süd Männer
+- 75: DVV Pokal
+- 76: 1. BL Frauen
+- 77: 2. BL Nord Frauen
+- 78: 2. BL Süd Frauen
+- 79: DVV Pokal
+- 80: 1. Bundesliga Männer
+- 81: DVV-Pokal Männer
+- 82: 1. Bundesliga Frauen
+- 83: DVV-Pokal Frauen
+- 84: Test
+- 85: 2. Bundesliga Nord Frauen
+- 86: 2. Bundesliga Süd Frauen
+- 87: 2. Bundesliga Nord Männer
+- 88: 2. Bundesliga Süd Männer
+- 89: 1. Bundesliga Männer
+- 90: DVV-Pokal Männer
+- 91: 1. Bundesliga Frauen
+- 92: DVV-Pokal Frauen
+- 93: Test
+- 94: 2. Bundesliga Nord Frauen
+- 95: 2. Bundesliga Süd Frauen
+- 96: 2. Bundesliga Nord Männer
+- 97: 2. Bundesliga Süd Männer
+- 98: 1. Bundesliga Männer
+- 99: DVV-Pokal Männer
+- 100: 1. Bundesliga Frauen
+- 101: DVV-Pokal Frauen
+- 102: Test
+- 103: 2. Bundesliga Nord Frauen
+- 104: 2. Bundesliga Süd Frauen
+- 105: 2. Bundesliga Nord Männer
+- 106: 2. Bundesliga Süd Männer
+- 107: 1. Bundesliga Männer
+- 108: DVV-Pokal Männer
+- 109: 1. Bundesliga Frauen
+- 110: DVV-Pokal Frauen
+- 111: Test
+- 112: 2. Bundesliga Nord Frauen
+- 113: 2. Bundesliga Süd Frauen
+- 114: 2. Bundesliga Nord Männer
+- 115: 2. Bundesliga Süd Männer
+- 116: VBL Supercup Männer
+- 117: VBL Supercup Frauen
+- 118: 1. Bundesliga Männer
+- 119: DVV-Pokal Männer
+- 120: 1. Bundesliga Frauen
+- 121: DVV-Pokal Frauen
+- 122: Test
+- 127: VBL Supercup Männer
+- 128: VBL Supercup Frauen
+- 129: 1. Bundesliga Männer
+- 130: DVV-Pokal Männer
+- 131: 1. Bundesliga Frauen
+- 132: DVV-Pokal Frauen
+- 133: Test
+- 134: VBL Supercup Männer
+- 135: VBL Supercup Frauen
+- 136: 1. Bundesliga Männer
+- 137: DVV-Pokal Männer
+- 138: 1. Bundesliga Frauen
+- 139: DVV-Pokal Frauen
+- 140: Test
+- 141: VBL Supercup Männer
+- 142: comdirect Supercup Frauen
+- 143: 1. Bundesliga Männer
+- 144: DVV-Pokal Männer
+- 145: 1. Bundesliga Frauen
+- 146: DVV-Pokal Frauen
+- 147: Test
+- 148: comdirect Supercup Männer
+- 149: comdirect Supercup Frauen
+- 151: 1. Bundesliga Männer
+- 152: DVV-Pokal Männer
+- 153: 1. Bundesliga Frauen
+- 154: DVV-Pokal Frauen
+- 155: Test
+- 156: Supercup Männer
+- 157: Supercup Frauen
+- 160: 1. Bundesliga Männer
+- 161: DVV-Pokal Männer
+- 162: 1. Bundesliga Frauen
+- 163: DVV-Pokal Frauen
+- 164: Test
+- 165: Bounce House Cup
+- 166: Sparda-Bank Supercup
+- 167: 1. Bundesliga Männer
+- 168: DVV-Pokal Männer
+- 169: 1. Bundesliga Frauen
+- 170: DVV-Pokal Frauen
+- 171: Test
+- 172: Bounce House Cup
+- 173: Supercup
+- 174: 2. Bundesliga Frauen Pro
+- 175: 1. Bundesliga Männer
+- 176: DVV-Pokal Männer
+- 177: 1. Bundesliga Frauen
+- 178: DVV-Pokal Frauen
+- 179: Test
+- 180: Ligacup
+- 181: Supercup
+- 182: 2. Bundesliga Frauen Pro
+- 183: 1. Bundesliga Männer
+- 184: Zoi DVV-Pokal Männer
+- 185: 1. Bundesliga Frauen
+- 186: Zoi DVV-Pokal Frauen
+- 187: Test
+- 188: Ligacup
+- 189: WT Energiesysteme Supercup
+- 190: Sparda 2. Liga Pro
+- 191: 1. Bundesliga Männer
+- 192: Zoi DVV-Pokal Männer
+- 193: DEKRA 1. Volleyball Bundesliga Frauen
+- 194: Zoi DVV-Pokal Frauen
+- 195: Test
+- 196: Ligacup
+- 197: Thüringer Wald Supercup
+- 198: Sparda 2. Liga Pro
+
+## Croatia — `hos` (110 competitions)
+
+- 10: SUPER LIGA 2018/2019 ( M )
+- 11: KUP 2018/2019 ( M )
+- 12: PRVA LIGA 2018/2019 ( M )
+- 13: SUPER LIGA 2018/2019 ( Ž )
+- 14: KUP Snježane Ušić 2018/2019 ( Ž )
+- 15: PRVA LIGA 2018/2019 ( Ž )
+- 17: SUPERLIGA (M)
+- 18: SUPERLIGA (Ž)
+- 19: PRVA HOL (Ž)
+- 20: PRVA B HOL SJEVER (Ž)
+- 21: PRVA B HOL ISTOK (Ž)
+- 22: PRVA B HOL ZAPAD (Ž)
+- 23: PRVA B HOL JUG (Ž)
+- 24: KUP RH 19/20 (M)
+- 25: KUP Snježane Ušić 19/20
+- 26: DRUGA HOL - SJEVER (M)
+- 27: DRUGA HOL - ISTOK (M)
+- 28: DRUGA HOL - ISTOK (Ž)
+- 29: DRUGA HOL - JUG (Ž)
+- 31: DRUGA HOL - ZAPAD (Ž)
+- 32: DRUGA HOL - SJEVER (Ž)
+- 33: TREĆA HOL -SJEVER (Ž)
+- 34: DRUGA HOL - JUG (M)
+- 35: DRUGA HOL - ZAPAD  (M)
+- 36: SUPER LIGA  - MUŠKI
+- 37: SUPER LIGA - ŽENE
+- 38: PRVA LIGA - žENE
+- 39: PRVA B LIGA - ŽENE
+- 40: KUP Snježane Ušić 20/21
+- 41: KUP RH 20/21
+- 62: SUPERLIGA (Z) 2021./2022.
+- 63: SUPERLIGA (M) 2021./2022.
+- 64: PRVA HRVATSKA ODBOJKAŠKA LIGA (Z) 2021./2022.
+- 66: PRVA B HRVATSKA ODBOJKAŠKA LIGA - SKUPINA - ISTOK (Z) 2021./2022.
+- 67: PRVA B HRVATSKA ODBOJKAŠKA LIGA - SKUPINA - JUG (Z) 2021./2022.
+- 69: PRVA B HRVATSKA ODBOJKAŠKA LIGA - SKUPINA - ZAPAD (Z) 2021./2022.
+- 70: HRVATSKI ODBOJKAŠKI KUP (M) 2021/2022
+- 71: HRVATSKI ODBOJKAŠKI KUP SNJEŽANE UŠIĆ 2021/2022
+- 72: SUPERLIGA (Z) 2022./2023.
+- 73: PRVA HRVATSKA ODBOJKAŠKA LIGA (Z) 2022./2023.
+- 74: PRVA B HRVATSKA ODBOJKAŠKA LIGA - SKUPINA - ISTOK (Z) 2022./2023.
+- 75: PRVA B HRVATSKA ODBOJKAŠKA LIGA - SKUPINA - JUG (Z) 2022./2023.
+- 77: PRVA B HRVATSKA ODBOJKAŠKA LIGA - SKUPINA - ZAPAD (Z) 2022./2023.
+- 78: SUPERLIGA  (M) 2022./2023.
+- 79: HRVATSKI ODBOJKAŠKI KUP VINKA DOBRIĆA 2022/2023
+- 80: HRVATSKI ODBOJKAŠKI KUP SNJEŽANE UŠIĆ 2022/2023
+- 81: PRVENSTVO HRVATSKE -2022/2023 - JUNIORI  `[youth]`
+- 82: PRVENSTVO HRVATSKE -2022/2023 - JUNIORKE  `[youth]`
+- 83: PRVENSTVO HRVATSKE - 2022/2023 -MLAĐI KADETI  `[youth]`
+- 84: PRVENSTVO HRVATSKE - 2022/2023 -MLAĐE KADETIKINJE  `[youth]`
+- 85: PRVENSTVO HRVATSKE -2022/2023 KADETI  `[youth]`
+- 86: PRVENSTVO HRVATSKE - kadetkinje  `[youth]`
+- 87: SUPERLIGA (M) 2023/2024
+- 88: SUPERLIGA (Ž) 2023/2024
+- 89: PRVA HRVATSKA ODBOJKAŠKA LIGA (Ž) 2023/2024
+- 90: PRVA B HRVATSKA LIGA - SKUPINA ISTOK 2023/2024
+- 91: PRVA B HRVATSKA LIGA - SKUPINA JUG 2023/2024
+- 92: PRVA B HRVATSKA LIGA - SKUPINA SJEVER 2023/2024
+- 93: PRVA B HRVATSKA LIGA - SKUPINA ZAPAD 2023/2024
+- 94: HRVATSKI ODBOJKAŠKI KUP VINKA DOBRIĆA 2023/24
+- 95: HRVATSKI ODBOJKAŠKI KUP SNJEŽANE UŠIĆ 2023/24
+- 96: PRVENSTVO HRVATSKE – juniori  `[youth]`
+- 97: PRVENSTVO HRVATSKE – juniorke  `[youth]`
+- 98: PRVENSTVO HRVATSKE – mlađe kadetkinje  `[youth]`
+- 99: PRVENSTVO HRVATSKE – mlađi kadeti  `[youth]`
+- 100: PRVENSTVO HRVATSKE – kadetkinje  `[youth]`
+- 101: PRVENSTVO HRVATSKE – kadeti  `[youth]`
+- 102: SUPERLIGA (Ž) 2024/2025
+- 103: PRVA HRVATSKA ODBOJKAŠKA LIGA (Ž) 2024/2025
+- 104: SUPERLIGA (M) 2024/2025
+- 105: PRVA HRVATSKA ODBOJKAŠKA LIGA (M) 2024/2025
+- 106: PRVA B HRVATSKA LIGA - SKUPINA ISTOK 2024/2025
+- 107: PRVA B HRVATSKA LIGA - SKUPINA JUG 2024/2025
+- 108: PRVA B HRVATSKA LIGA - SKUPINA SJEVER 2024/2025
+- 109: PRVA B HRVATSKA LIGA - SKUPINA ZAPAD 2024/2025
+- 110: SUPER SPORT HRVATSKI ODBOJKAŠKI KUP VINKA DOBRIĆA
+- 111: SUPER SPORT HRVATSKI ODBOJKAŠKI KUP SNJEŽANE UŠIĆ 2024/25
+- 112: PRVENSTVO HRVATSKE – juniorke  `[youth]`
+- 113: PRVENSTVO HRVATSKE – juniori  `[youth]`
+- 114: PRVENSTVO HRVATSKE – mlađi kadeti  `[youth]`
+- 115: PRVENSTVO HRVATSKE – mlađe kadetkinje  `[youth]`
+- 116: PRVENSTVO HRVATSKE – kadetkinje  `[youth]`
+- 117: PRVENSTVO HRVATSKE – kadetI  `[youth]`
+- 118: SUPERSPORT SUPERLIGA (Ž) 2025/2026
+- 119: SUPERSPORT SUPERLIGA (M) 2025/2026
+- 120: PRVA HRVATSKA ODBOJKAŠKA LIGA (M) 2025/2026
+- 121: PRVA HRVATSKA ODBOJKAŠKA LIGA (Ž) 2025/2026
+- 122: PRVA B HRVATSKA LIGA - SKUPINA ISTOK 2025/2026
+- 123: PRVA B HRVATSKA LIGA - SKUPINA JUG 2025/2026
+- 124: PRVA B HRVATSKA LIGA - SKUPINA SJEVER 2025/2026
+- 125: PRVA B HRVATSKA LIGA - SKUPINA ZAPAD 2025/2026
+- 126: SUPERSPORT - KUP RH - VINKO DOBRIĆ
+- 127: SUPERSPORT - KUP RH - SNJEŽANA UŠIĆ
+- 128: PRVENSTVO HRVATSKE – juniorke  `[youth]`
+- 129: PRVENSTVO HRVATSKE – juniori  `[youth]`
+- 131: PRVENSTVO HRVATSKE - mlađe kadetkinje  `[youth]`
+- 132: PRVENSTVO HRVATSKE – mlađi kadeti  `[youth]`
+- 133: PRVENSTVO HRVATSKE – kadetkinje  `[youth]`
+- 134: PRVENSTVO HRVATSKE – kadeti  `[youth]`
+- 135: SUPERSPORT SUPERLIGA (Ž) 2026/2027
+- 136: PRVA HRVATSKA ODBOJKAŠKA LIGA (Ž) 2026/2027
+- 137: PRVA B HRVATSKA LIGA - SKUPINA ISTOK 2026/2027
+- 138: PRVA B HRVATSKA LIGA - SKUPINA JUG 2026/2027
+- 139: PRVA B HRVATSKA LIGA - SKUPINA SJEVER 2026/2027
+- 140: PRVA B HRVATSKA LIGA - SKUPINA ZAPAD 2026/2027
+- 141: SUPERSPORT SUPERLIGA (M) 2026/2027
+- 142: PRVA HRVATSKA ODBOJKAŠKA LIGA (M) 2026/2027
+- 143: 2. LIGA - REGIJA JUG
+- 144: SUPERSPORT - KUP RH - SNJEŽANA UŠIĆ
+- 145: SUPERSPORT - KUP RH - VINKO DOBRIĆ
+
+## Czechia — `cvf` (45 competitions)
+
+- 3: UNIQA Extraliga muži 2017/2018
+- 4: Czech 1st Div. Women
+- 5: UNIQA Extraliga muži 2018/2019
+- 6: UNIQA Extraliga ženy 2018/2019
+- 8: Český pohár ženy 2018/2019
+- 9: Český pohár muži 2018/2019
+- 11: UNIQA Extraliga muži 2019/2020
+- 12: Český pohár 2019/2020 - muži
+- 13: UNIQA Extraliga ženy 2019/2020
+- 14: Český pohár 2019/2020 - ženy
+- 15: UNIQA Extraliga muži 2020/2021
+- 16: UNIQA Extraliga ženy 2020/2021
+- 17: 1. liga muži 2020/2021
+- 18: Český pohár muži 2020/2021
+- 19: Český pohár ženy 2020/2021
+- 20: UNIQA Extraliga muži 2021/2022
+- 21: UNIQA Extraliga ženy 2021/2022
+- 22: 1. liga muži 2021/2022
+- 23: Český pohár muži 2021/2022
+- 24: Český superpohár muži 2021
+- 25: Český pohár ženy 2021/2022
+- 26: Český superpohár ženy 2021
+- 27: UNIQA Extraliga muži 2022/2023
+- 28: 1. liga muži 2022/2023
+- 29: Český pohár muži 2022/2023
+- 30: Český Superpohár muži 2022
+- 31: UNIQA Extraliga ženy 2022/2023
+- 32: Český pohár ženy 2022/2023
+- 33: Český Superpohár ženy 2022
+- 34: ČEZ Extraliga muži 2023/2024
+- 35: 1. liga muži 2023/2024
+- 36: Chance Český pohár muži 2023/2024
+- 37: Extraliga ženy 2023/2024
+- 38: 1. liga ženy 2023/2024
+- 39: Chance Český pohár ženy 2023/2024
+- 40: Baráž o Extraligu ženy 2023/2024
+- 41: Baráž o Extraligu mužů 2023/24
+- 42: DATART Extraliga ženy 2024/2025
+- 44: 1. liga ženy 2024/2025
+- 45: Baráž o Extraligu ženy 2024/25
+- 46: Chance Český pohár ženy 2024/2025
+- 47: ČEZ Extraliga muži 2024/2025
+- 48: 1. liga muži 2024/2025
+- 49: Baráž o Extraligu mužů 2024/25
+- 50: Chance Český pohár muži 2024/2025
+
+## Estonia — `evf` (92 competitions)
+
+- 3: Eesti Meistrivõistlused Meestele
+- 4: Naiste Eesti meistrivõistlused
+- 5: Meeste Esiliiga
+- 6: Eesti Naiste Karikavõistlused 2018
+- 7: Eesti Meeste Karikavõistlused 2018
+- 8: EMV U-20 Noormehed  `[youth]`
+- 9: EMV U-20 Neiud  `[youth]`
+- 10: Eesti Meistrivõistlused Meestele
+- 11: Naiste Eesti meistrivõistlused
+- 12: Meeste Esiliiga
+- 13: Eesti Naiste Karikavõistlused 2019
+- 14: Aadu Luukase karikas 2019
+- 15: U-16 Noormehed  `[youth]`
+- 16: U-18 Neiud  `[youth]`
+- 17: U-18 Noormehed  `[youth]`
+- 18: U-20 Noormehed  `[youth]`
+- 19: U-20 Neiud  `[youth]`
+- 20: Friendly games
+- 21: Eesti Meistrivõistlused Meestele
+- 22: Naiste Eesti meistrivõistlused
+- 23: Meeste Esiliiga
+- 24: Eesti Naiste Karikavõistlused 2020
+- 25: Aadu Luukase karikas 2020
+- 26: U-16 Noormehed  `[youth]`
+- 27: U-18 Neiud  `[youth]`
+- 28: U-18 Noormehed  `[youth]`
+- 29: U-20 Noormehed  `[youth]`
+- 30: U-20 Neiud  `[youth]`
+- 32: Eesti Meistrivõistlused Meestele
+- 33: Naiste Eesti meistrivõistlused
+- 34: Meeste Esiliiga
+- 35: Eesti Naiste Karikavõistlused 2021
+- 36: Aadu Luukase karikas 2021
+- 38: U-18 Neiud  `[youth]`
+- 39: U-18 Noormehed  `[youth]`
+- 40: U-20 Noormehed  `[youth]`
+- 41: U-20 Neiud  `[youth]`
+- 42: Friendly games
+- 43: Eesti Meistrivõistlused Meestele
+- 44: Naiste Eesti meistrivõistlused
+- 45: Meeste Esiliiga
+- 46: Eesti Naiste Karikavõistlused 2022
+- 47: Aadu Luukase karikas 2022
+- 49: U-18 Neiud  `[youth]`
+- 50: U-18 Noormehed  `[youth]`
+- 51: U-20 Noormehed  `[youth]`
+- 52: U-20 Neiud  `[youth]`
+- 53: Naiste Esiliiga
+- 55: Friendly games
+- 56: Eesti Meistrivõistlused Meestele
+- 57: Naiste Eesti meistrivõistlused
+- 58: Meeste Esiliiga
+- 59: Eesti Naiste Karikavõistlused 2023
+- 60: Aadu Luukase karikas 2023
+- 62: U-18 Neiud  `[youth]`
+- 63: U-18 Noormehed  `[youth]`
+- 64: U-20 Noormehed  `[youth]`
+- 65: U-20 Neiud  `[youth]`
+- 66: Naiste Esiliiga
+- 68: Friendly games
+- 69: Eesti Meistrivõistlused Meestele
+- 70: Naiste Eesti meistrivõistlused
+- 71: Meeste Esiliiga
+- 72: Eesti Naiste Karikavõistlused 2024
+- 73: Aadu Luukase karikas 2024
+- 75: EMV U-18 Neiud  `[youth]`
+- 76: EMV U-18 Noormehed  `[youth]`
+- 77: U-20 Noormehed  `[youth]`
+- 78: U-20 Neiud  `[youth]`
+- 79: Naiste Esiliiga
+- 81: Friendly games
+- 82: Eesti Meistrivõistlused Meestele
+- 83: Naiste Eesti meistrivõistlused
+- 84: Meeste Esiliiga
+- 85: Eesti Naiste Karikavõistlused 2025
+- 86: Aadu Luukase karikas 2025
+- 88: U-18 Neiud  `[youth]`
+- 89: U-18 Noormehed  `[youth]`
+- 90: U-20 Noormehed  `[youth]`
+- 91: U-20 Neiud  `[youth]`
+- 92: Naiste Esiliiga
+- 95: Friendly games
+- 96: Eesti Meistrivõistlused Meestele
+- 97: Naiste Eesti meistrivõistlused
+- 98: Meeste Esiliiga
+- 99: Eesti Naiste Karikavõistlused 2026
+- 100: Aadu Luukase karikas 2026
+- 102: U-18 Neiud  `[youth]`
+- 103: U-18 Noormehed  `[youth]`
+- 104: U-20 Noormehed  `[youth]`
+- 105: U-20 Neiud  `[youth]`
+- 106: Naiste Esiliiga
+
+## Faroe Islands — `fbf` (23 competitions)
+
+- 10: FøroyaTele-deildin - Menn
+- 11: Bónus kappingin - Menn
+- 12: FøroyaTele-deildin - Kvinnur
+- 13: Bónus kappingin - Kvinnur
+- 15: Landsdystir - Menn
+- 16: Stórsteypadystur - Menn
+- 17: Stórsteypadystur - Kvinnur
+- 18: Polestar-deildin
+- 19: Hotel Djurhuus-deildin
+- 20: NEVZA U19 boys  `[youth]`
+- 21: NEVZA U19 girls  `[youth]`
+- 22: Bónus kappingin - Menn
+- 23: Bónus kappingin - Kvinnur
+- 24: Bónus steypafinalur yngri - Dreingir
+- 25: Bónus steypafinalur yngri - Gentur
+- 26: FM finalur yngri - Dreingir
+- 27: FM finalur yngri - Gentur
+- 31: Polestar-deildin
+- 32: Hotel Djurhuus-deildin
+- 35: Bónus kappingin - Menn
+- 36: Bónus kappingin - Kvinnur
+- 42: MG Wenzel - Deildin
+- 43: Hotel Djurhuus-deildin
+
+## Finland — `lml` (89 competitions)
+
+- 2: Mestaruusliiga 2015/2016 M
+- 3: Finnish Cup M2015
+- 4: Mestaruusliiga 2015/2016 N
+- 6: Finnish Cup N2015
+- 10: Mestaruusliiga Play Offs 2015/2016 N
+- 11: Play Offs 2015/2016 M
+- 12: Liigakarsinta 2016 N
+- 13: Liigakarsinta 2016 M
+- 19: Mestaruusliiga 2016/2017 M
+- 20: Suomen Cup 2016 M
+- 21: Mestaruusliiga 2016/2017 N
+- 22: Suomen Cup 2016 N
+- 23: Mestaruusliiga Play Offs 2016/2017 N
+- 24: Mestaruusliiga Play Offs 2016/2017 M
+- 25: Liigakarsinta 2017 N
+- 26: Liigakarsinta 2017 M
+- 31: Mestaruusliiga 2017/2018 M
+- 32: Suomen Cup 2017 M
+- 33: Mestaruusliiga 2017/2018 N
+- 34: Suomen Cup 2017 N
+- 35: Mestaruusliiga Play Offs 2017/2018 N
+- 36: Mestaruusliiga Play Offs 2017/2018 M
+- 37: Liigakarsinta 2018 N
+- 38: Liigakarsinta 2018 M
+- 42: Harjoituspelit 17-18 N
+- 43: Mestaruusliiga 2018/2019 M
+- 44: Suomen Cup 2018 M
+- 45: Mestaruusliiga 2018/2019 N
+- 46: Suomen Cup 2018 N
+- 47: Mestaruusliiga Play Offs 2018/2019 N
+- 48: Mestaruusliiga Play Offs 2018/2019 M
+- 49: Liigakarsinta 2019 N
+- 50: Liigakarsinta 2019 M
+- 55: Mestaruusliiga 2019/2020 M
+- 56: Suomen Cup 2019 M
+- 57: Mestaruusliiga 2019/2020 N
+- 58: Suomen Cup 2019 N
+- 59: Mestaruusliiga Play Offs 2019/2020 N
+- 60: Mestaruusliiga Play Offs 2019/2020 M
+- 61: Liigakarsinta 2020 N
+- 62: Liigakarsinta 2020 M
+- 72: Mestaruusliiga 2020/2021 Miehet
+- 73: Finnish Teknikum Cup 2020 Miehet
+- 74: Mestaruusliiga 2020/2021 Naiset
+- 75: Finnish Teknikum Cup 2020 Naiset
+- 76: Mestaruusliiga Play Offs 20/21 Naiset
+- 77: Mestaruusliiga Play Offs 2020/2021 Miehet
+- 81: Mestaruusliiga 2021/2022 Miehet
+- 82: Finnish Teknikum Cup 2021 Miehet
+- 83: Mestaruusliiga 2021/2022 Naiset
+- 84: Finnish Teknikum Cup 2021 Naiset
+- 85: Mestaruusliiga Play Offs 21/22 Naiset
+- 86: Mestaruusliiga Play Offs 2021/2022 Miehet
+- 87: Liigakarsinta 2022 Naiset
+- 102: Mestaruusliiga 2022/2023 Miehet
+- 103: Suomen Cup 2022 Miehet
+- 104: Mestaruusliiga 2022/2023 Naiset
+- 105: Suomen Cup 2022 Naiset
+- 106: Mestaruusliiga Play Offs 22/23 Naiset
+- 107: Mestaruusliiga Play Offs 2022/2023 Miehet
+- 108: Liigakarsinta 2023 Naiset
+- 109: Liigakarsinta 2023 Miehet
+- 119: Mestaruusliiga 2023/2024 Miehet
+- 120: Suomen Cup 2023 Miehet
+- 121: Mestaruusliiga 2023/2024 Naiset
+- 122: Suomen Cup 2023 Naiset
+- 123: Mestaruusliiga Play Offs 23/24 Naiset
+- 124: Mestaruusliiga Play Offs 2023/2024 Miehet
+- 125: Liigakarsinta 2024 Naiset
+- 126: Liigakarsinta 2024 Miehet
+- 128: Mestaruusliiga 2024/2025 Miehet
+- 129: Suomen Cup 2024 Miehet
+- 130: Mestaruusliiga 2024/2025 Naiset
+- 131: Suomen Cup 2024 Naiset
+- 132: Mestaruusliiga Play Offs 24/25 Naiset
+- 133: Mestaruusliiga Play Offs 2024/2025 Miehet
+- 134: Liigakarsinta 2025 Naiset
+- 140: Mestaruusliiga 25/26 Miehet
+- 141: Mestaruusliiga 25/26 Naiset
+- 145: Suomen Cup 2025 Miehet
+- 147: Suomen Cup 2025 Naiset
+- 148: Mestaruusliiga Play Offs 25/26 Naiset
+- 149: Mestaruusliiga Play Offs 25/26 Miehet
+- 150: Liigakarsinta 2026 Naiset
+- 151: Liigakarsinta 2026 Miehet
+- 156: Mestaruusliiga 26/27 Miehet
+- 157: Mestaruusliiga 26/27 Naiset
+- 158: Suomen Cup 2026 Miehet
+- 159: Suomen Cup 2026 Naiset
+
+## Greece (fed/women) — `eope` (18 competitions)
+
+- 3: Men Competition
+- 4: Women Competition
+- 5: Volley League Women
+- 6: Greek Cup Women
+- 7: Greek Cup Men
+- 8: VOLLEY LEAGUE WOMEN
+- 9: GREEK CUP WOMEN
+- 10: GREEK CUP MEN
+- 11: VOLLEY LEAGUE WOMEN
+- 12: SUPER CUP
+- 13: GREEK CUP WOMEN
+- 14: GREEK CUP MEN
+- 15: VOLLEY LEAGUE WOMEN
+- 16: SUPER CUP
+- 17: WOMEN GREEK CUP
+- 18: MEN GREEK CUP
+- 19: VOLLEY LEAGUE WOMEN 2026-27
+- 20: SUPER CUP 2026-27
+
+## Greece (men) — `hvl` (49 competitions)
+
+- 1: ΠΡΩΤΑΘΛΗΜΑ ΒΟΛΕΪ ΑΝΔΡΩΝ Α1 0ΠΑΠ
+- 3: VOLLEYLEAGUE  ΟΠΑΠ 2010-11
+- 4: Super Cup
+- 5: VOLLEYLEAGUE  ΟΠΑΠ 2011-12
+- 6: LEAGUE CUP 2011-12
+- 7: VOLLEYBALL CUP 2012
+- 8: VOLLEYLEAGUE  ΟΠΑΠ 2012-13
+- 11: LEAGUE CUP 2012-2013
+- 12: VOLLEYBALL CUP 2013
+- 13: LEAGUE CUP 2013-2014
+- 14: VOLLEYLEAGUE ΟΠΑΠ 2013-2014
+- 15: GREEK CUP 2013-14
+- 16: VOLLEYLEAGUE ΟΠΑΠ 2014-2015
+- 18: LEAGUE CUP 2014-2015
+- 20: GREEK CUP 2014-15
+- 21: Competition ΨΩΜΙΑΔΗΣ
+- 22: VOLLEYLEAGUE Πάμε Στοίχημα 2015-16
+- 23: LEAGUE CUP "Ν.Σαμαράς" 2016-2017
+- 24: VOLLEY LEAGUE "ΠΑΜΕ ΣΤΟΙΧΗΜΑ" 2016-2017
+- 25: GREEK CUP
+- 26: VOLLEY LEAGUE ΠΑΜΕ ΣΤΟΙΧΗΜΑ 2017-2018
+- 27: LEAGUE CUP "Ν.Σαμαράς" 2017-2018
+- 28: GREEK CUP
+- 30: VOLLEY LEAGUE 2018-2019
+- 31: LEAGUE CUP "Ν.Σαμαράς" 2018-2019
+- 33: GREEK CUP
+- 34: Volley League 2019-20
+- 35: LEAGUE CUP 2019-20
+- 36: LEAGUE CUP 2020-21
+- 37: VOLLEY LEAGUE 2020-21
+- 38: VOLLEY LEAGUE 2021-22
+- 39: LEAGUE CUP 2021-22
+- 40: SUPER CUP 2021
+- 41: GREEK CUP 2021-2022
+- 42: VOLLEY LEAGUE 2022-23
+- 43: LEAGUE CUP 2022-23
+- 44: SUPER CUP 2022
+- 45: VOLLEY LEAGUE 2023-24
+- 46: LEAGUE CUP 2023-24
+- 47: SUPER CUP 2023
+- 48: VOLLEY LEAGUE 2024-25
+- 49: LEAGUE CUP 2024-24
+- 50: SUPER CUP 2024
+- 51: VOLLEY LEAGUE 2025-26
+- 52: LEAGUE CUP "NIKOS SAMARAS" 2025-26
+- 53: SUPER CUP 2025-26
+- 54: NOVIBET SUPER CUP 2026
+- 55: NOVIBET VOLLEY LEAGUE 2026-27
+- 56: NOVIBET LEAGUE CUP "Nikos Samaras" 2026-27
+
+## Hungary — `hvf` (56 competitions)
+
+- 3: 2018/19 Magyar Kupa Férfi
+- 4: 2018/19 Nemzeti Bajnokság I. osztály Extraliga
+- 9: 2018/19 Magyar Kupa Női
+- 13: 2019/20 Nemzeti Bajnokság Férfi I. osztály
+- 14: 2019/20 Nemzeti Bajnokság Női I. osztály
+- 15: 2019/20 Magyar Kupa Női
+- 16: 2019/20 Magyar Kupa Férfi
+- 18: 2020/21 Nemzeti Bajnokság Férfi Extraliga
+- 19: 2020/21 Nemzeti Bajnokság Férfi NBI Liga
+- 20: 2020/21 Magyar Kupa Férfi
+- 21: 2020/21 Nemzeti Bajnokság Női Extraliga
+- 22: 2020/21 Nemzeti Bajnokság Női NBI Liga
+- 23: 2020/21 Magyar Kupa Női
+- 24: SAVARIA KUPA
+- 25: 2021/22 Nemzeti Bajnokság Női Extraliga
+- 26: 2021/22 Nemzeti Bajnokság Női NBI Liga
+- 27: 2021/22 Nemzeti Bajnokság Férfi Extraliga
+- 28: 2021/22 Nemzeti Bajnokság Férfi NBI Liga
+- 29: 2021/22 MVM Magyar Kupa Női
+- 30: 2021/22 MVM Magyar Kupa Férfi
+- 31: 2021/22 Férfi Nemzeti Válogatott Események
+- 33: 2022/23 Nemzeti bajnokság Férfi Extraliga
+- 34: 2022/23 Nemzeti bajnokság Férfi NB I Liga
+- 35: 2022/23 Férfi Magyar Kupa
+- 36: 2022/23 Nemzeti bajnokság Női Extraliga
+- 37: 2022/23 Nemzeti bajnokság Női NB I Liga
+- 38: 2022/23 Női Magyar Kupa
+- 40: 2023/24 Nemzeti bajnokság I. osztálya (NBI Extraliga)
+- 42: 2023/24 Férfi Magyar Kupa
+- 43: 2023/24 Nemzeti bajnokság Női Extraliga
+- 44: 2023/24 Nemzeti bajnokság Női NB I Liga
+- 45: 2023/24 Női Magyar Kupa
+- 47: 2023/24 U20 Női Döntő  `[youth]`
+- 48: 2023/24 U20 Férfi Döntő  `[youth]`
+- 49: 2024/2025 Nemzeti Bajnokság I. osztálya (NB I Extraliga)
+- 50: 2024/2025 Férfi Magyar Kupa
+- 51: 2024/2025 Női Extraliga
+- 52: 2024/2025 Női NB I Liga
+- 53: 2024/2025 Női Magyar Kupa
+- 54: 2024/25 U20 Férfi Döntő  `[youth]`
+- 55: 2024/25 U20 Női Döntő  `[youth]`
+- 56: TippmixPro Férfi NBI Extraliga
+- 57: TippmixPro Női Extraliga
+- 58: Női NB I Liga
+- 59: 2025/2026 Női Magyar Kupa
+- 60: 2025/2026 Férfi Magyar Kupa
+- 62: 2025/26 U20 Női Döntő  `[youth]`
+- 63: 2025/26 U20 Férfi Döntő  `[youth]`
+- 64: TippmixPro Férfi Extraliga
+- 65: Férfi NB I Liga
+- 66: Férfi Magyar Kupa
+- 67: dr. Tarnawa Ferdinánd U20 OB  `[youth]`
+- 68: TippmixPro Női Extraliga
+- 69: Női NB I Liga
+- 70: Női Magyar Kupa
+- 71: Torma Ágnes U20 OB  `[youth]`
+
+## Iceland — `bli` (146 competitions)
+
+- 1: Mizunodeild KARLA 2015-2016
+- 3: MIZUNODEILD kvenna
+- 4: Bikarkeppni kvenna
+- 5: Bikarkeppni karla
+- 6: Mizunodeild KARLA 2016-2017
+- 7: MIZUNODEILD kvenna 2016-2017
+- 8: Kjörísbikar kvenna
+- 9: Kjörísbikar karla
+- 10: Mizunodeild KARLA 2015-2016
+- 11: Mizunodeild KARLA 2017-2018
+- 12: MIZUNODEILD kvenna 2017-2018
+- 13: Kjörísbikar kvenna
+- 14: Kjörísbikar karla
+- 17: 1. deild karla
+- 18: 1. deild kvenna
+- 19: 2. deild karla
+- 20: 3. deild karla
+- 21: 2. deild kvenna
+- 22: 3. deild kvenna
+- 23: 4. deild kvenna
+- 24: 5. deild kvenna
+- 25: 6. deild kvenna
+- 27: MIZUNODEILD kvenna 2018-2019
+- 28: Kjörísbikar kvenna
+- 29: Benecta-deild kvenna 2018-2019
+- 30: 2. deild kvenna 2018-2019
+- 32: 3. deild kvenna 2018-2019
+- 33: 4. deild kvenna 2018-2019
+- 34: 5. deild kvenna 2018-2019
+- 35: 6. deild kvenna 2018-2019
+- 36: MIZUNODEILD karla 2018-2019
+- 37: Kjörísbikar karla
+- 38: Benecta-deild karla 2018-2019
+- 39: 2. deild karla
+- 40: 3. deild karla
+- 42: Annar flokkur karla
+- 43: Annar flokkur kvenna
+- 44: MIZUNODEILD kvenna
+- 45: Kjörísbikar kvenna
+- 46: 1. deild kvenna
+- 47: 2. deild kvenna
+- 48: 3. deild kvenna
+- 49: 4. deild kvenna
+- 50: 5. deild kvenna
+- 51: 6. deild kvenna
+- 52: MIZUNODEILD karla
+- 53: Kjörísbikar karla
+- 54: 1. deild karla
+- 55: 2. deild karla
+- 56: 3. deild karla
+- 59: MIZUNODEILD kvenna
+- 60: Kjörísbikar kvenna
+- 61: 1. deild kvenna
+- 62: 2. deild kvenna
+- 63: 3. deild kvenna
+- 64: 4. deild kvenna
+- 65: 5. deild kvenna
+- 66: 6. deild kvenna
+- 67: MIZUNODEILD karla
+- 68: Kjörísbikar karla
+- 70: 2. deild karla
+- 71: 3. deild karla
+- 72: Úrvalsdeild kvenna
+- 73: Kjörísbikar kvenna
+- 74: 1. deild kvenna
+- 75: 2. deild kvenna 2021-2022
+- 76: 3. deild kvenna 2021-2022
+- 77: 4. deild kvenna 2021-2022
+- 78: 5. deild kvenna 2021-2022
+- 79: 6. deild kvenna 2021-2022
+- 80: Úrvalsdeild karla
+- 81: Kjörísbikar karla
+- 82: 1. deild karla
+- 83: 2. deild karla 2021-2022
+- 84: 3. deild karla 2021-2022
+- 86: Úrvalsdeild Karla 2022/2023
+- 87: Úrvalsdeild kvenna 2022-2023
+- 88: Kjörísbikar kvenna
+- 89: 1. deild kvenna 2022-2023
+- 90: 2. deild kvenna 2022-2023
+- 91: 3. deild kvenna 2022-2023
+- 92: 4. deild kvenna 2022-2023
+- 93: 5. deild kvenna 2022-2023
+- 94: 6. deild kvenna 2022-2023
+- 95: Kjörísbikar karla 2023
+- 96: U-20 deild karla 2022-2023  `[youth]`
+- 97: 2. deild karla 2022-2023
+- 98: 3. deild karla 2022-2023
+- 99: Unbrokendeild Karla 2023/2024
+- 100: Unbrokendeild kvenna 2023-2024
+- 101: Kjörísbikar kvenna 2024
+- 102: 1.d/U20d. kvenna 2023-2024  `[youth]`
+- 103: 2. deild kvenna 2023-2024
+- 104: 3. deild kvenna 2023-2024
+- 105: 4. deild kvenna 2023-2024
+- 106: 5. deild kvenna 2023-2024
+- 107: 6. deild kvenna 2023-2024
+- 108: Kjörísbikar Karla 2024
+- 109: 1.d/U20d. karla 2023-2024  `[youth]`
+- 110: 2. deild karla 2023-2024
+- 111: 3. deild karla 2023-2024
+- 112: Unbrokendeild Karla 2024/2025
+- 113: Unbrokendeild kvenna 2024-2025
+- 114: Kjörísbikar kvenna 2025
+- 115: U20/B deild kvenna 2024-2025  `[youth]`
+- 116: 2. deild kvenna 2024-2025
+- 117: 3. deild kvenna 2024-2025
+- 118: 4. deild kvenna 2024-2025
+- 119: 5. deild kvenna 2024-2025
+- 120: 6. deild kvenna 2024-2025
+- 121: Kjörísbikar Karla 2025
+- 122: 1.d/U20d. karla 2024-2025  `[youth]`
+- 123: 2. deild karla 2024-2025
+- 124: 3. deild karla 2024-2025
+- 125: 1.deild kvenna 2024-2025
+- 126: 7. deild kvenna 2024-2025
+- 127: Unbrokendeild Karla 2025/2026
+- 128: Unbrokendeild kvenna 2025-2026
+- 129: Kjörísbikar kvenna 2025-2026
+- 130: 1. deild kvenna 2025-2026
+- 131: 2. deild kvenna 2025-2026
+- 132: 3. deild kvenna 2025-2026
+- 133: 4. deild kvenna 2025-2026
+- 134: 5. deild kvenna 2025-2026
+- 135: 6. deild kvenna 2025-2026
+- 136: Kjörísbikar Karla 2025-2026
+- 137: 1. deild karla 2025-2026
+- 138: 2. deild karla 2025-2026
+- 139: 3. deild karla 2025-2026
+- 141: 7. deild kvenna 2025-2026
+- 142: Unbrokendeild Karla 2026-2027
+- 143: Unbrokendeild kvenna 2026-2027
+- 144: Kjörísbikar kvenna 2026-2027
+- 145: 1. deild kvenna 2026-2027
+- 146: 2. deild kvenna 2026-2027
+- 147: 3. deild kvenna 2026-2027
+- 148: 4. deild kvenna 2026-2027
+- 149: 5. deild kvenna 2026-2027
+- 150: 6. deild kvenna 2026-2027
+- 151: Kjörísbikar Karla 2026-2027
+- 153: 2. deild karla 2026-2027
+- 154: 3. deild karla 2026-2027
+- 155: 8. deild kvenna 2026-2027
+- 156: 7. deild kvenna 2026-2027
+- 158: Deildarbikar Karla 2026-2027
+- 159: Deildarbikar Kvenna 2026-2027
+
+## Israel — `iva` (34 competitions)
+
+- 2: IVA League R.10/11
+- 3: IVA LEAGUE
+- 5: women league
+- 6: IVA LEAGUE
+- 7: WOMEN LEAGUE
+- 8: IVA WOMEN LEAGUE
+- 9: IVA MEN LEAGUE
+- 10: IVA MEN LEAGUE
+- 11: IVA WOMEN LEAGUE
+- 13: IVA WOMEN LEAGUE
+- 14: IVA MEN LEAGUE
+- 15: IVA MEN LEAGUE
+- 16: IVA WOMEN LEAGUE
+- 18: IVA MEN LEAGUE
+- 19: IVA WOMEN LEAGUE
+- 20: IVA MEN LEAGUE
+- 21: IVA WOMEN LEAGUE
+- 24: IVA MEN LEAGUE
+- 25: IVA WOMEN LEAGUE
+- 27: IVA MEN LEAGUE
+- 28: IVA WOMEN LEAGUE
+- 29: IVA MEN LEAGUE
+- 30: IVA WOMEN LEAGUE
+- 31: IVA Men League
+- 36: IVA Women League
+- 37: IVA Men League
+- 38: IVA Women League
+- 39: Men League - 2024/2025
+- 40: Women League - 2024/2025
+- 44: Men League - 2025/2026
+- 45: Women League - 2025/2026
+- 50: Men League - 2026/2027
+- 51: Women League - 2026/2027
+- 52: Training Matches
+
+## Italy (federation) — `fipav` (0 competitions)
+
+
+## Kazakhstan — `vfrk` (102 competitions)
+
+- 3: National League Women
+- 5: National League Men
+- 6: Women's National League
+- 7: Men's National League
+- 8: Men's Cup of RK
+- 9: Men's Final Cup
+- 10: Cup of RK Women
+- 11: Women's Final Cup
+- 12: Women's National League Junior  `[youth]`
+- 13: Women's High League
+- 14: Men's High League
+- 15: Men's National League Junior  `[youth]`
+- 17: Women's National League
+- 18: Men's National League
+- 19: Men's Cup of RK
+- 20: Men's Final Cup
+- 21: Cup of RK Women
+- 22: Women's Final Cup
+- 23: Women's National League Junior  `[youth]`
+- 24: Women's High League
+- 25: Men's High League
+- 26: Men's National League Junior  `[youth]`
+- 27: Super Cup among women's team
+- 28: Super Cup among men's team
+- 31: Women's National League
+- 32: Men's National League
+- 33: Men's Cup of RK
+- 34: Men's Final Cup
+- 35: Cup of RK Women
+- 36: Women's Final Cup
+- 37: Women's National League Junior  `[youth]`
+- 38: Women's High League
+- 39: Men's High League
+- 40: Men's National League Junior U 23  `[youth]`
+- 41: Super Cup among women's team
+- 42: Super Cup among men's team
+- 44: Women's National League
+- 45: Men's National League
+- 46: Men's Cup of RK
+- 47: Men's Final Cup
+- 48: Cup of RK Women
+- 49: Women's Final Cup
+- 50: Women's National League Junior  `[youth]`
+- 51: Women's High League
+- 52: Men's High League
+- 53: Men's National League Junior U 23  `[youth]`
+- 54: Super Cup among women's team
+- 55: Super Cup among men's team
+- 56: Women's National League
+- 57: Men's National League
+- 58: Men's Cup of RK
+- 59: Men's Final Cup
+- 60: Cup of RK Women
+- 61: Women's Final Cup
+- 62: Women's National League Junior  `[youth]`
+- 63: Women's High League
+- 64: Men's High League
+- 65: Men's National League Junior U 23  `[youth]`
+- 66: Super Cup among women's team
+- 67: Super Cup among men's team
+- 68: Women's National League
+- 69: Men's National League
+- 70: Men's Cup of RK
+- 71: Men's Final Cup
+- 72: Cup of RK Women
+- 73: Women's Final Cup
+- 74: Women's National League Junior U 21  `[youth]`
+- 75: Women's High League
+- 76: Men's High League
+- 77: Men's National League Junior U 21  `[youth]`
+- 78: Super Cup among women's team
+- 79: Super Cup among men's team
+- 81: Women's National League
+- 82: Men's National League
+- 83: Men's Cup of RK
+- 84: Men's Final Cup
+- 85: Cup of RK Women
+- 86: Women's Final Cup
+- 87: Women's National League Junior U 21  `[youth]`
+- 88: Women's High League
+- 89: Men's High League
+- 90: Men's National League Junior U 21  `[youth]`
+- 94: Women's National League
+- 95: Men's National League
+- 96: Men's Cup of RK
+- 97: Men's Final Cup
+- 98: Cup of RK Women
+- 99: Women's Final Cup
+- 100: Women's National League Junior U 21  `[youth]`
+- 101: Women's High League
+- 102: Men's High League
+- 103: Men's National League Junior U 21  `[youth]`
+- 104: Women's National League
+- 105: Men's National League
+- 106: Men's Cup of RK
+- 107: Men's Final Cup
+- 108: Cup of RK Women
+- 109: Women's Final Cup
+- 110: Women's National League Junior U 21  `[youth]`
+- 111: Women's High League
+- 112: Men's High League
+- 113: Men's National League Junior U 21  `[youth]`
+
+## Latvia — `latvf` (167 competitions)
+
+- 3: Nacionālā Volejbola līga 1 2018/2019
+- 4: Nacionālā Volejbola līga 2018/2019 (siev.)
+- 5: Latvijas čempionāts sievietēm 2018/2019
+- 6: Latvijas Kauss vīriešiem 2018
+- 7: Latvijas Kauss sievietēm 2018
+- 8: CREDIT24 Latvijas čempionāts
+- 9: Nacionālā Volejbola līga
+- 10: Latvijas čempionāts sievietēm 2019/2020
+- 11: Latvijas Kauss sievietēm 2019
+- 12: Latvijas Kauss vīriešiem 2019
+- 13: Jaunatnes čempionāts U17M 2019/2020  `[youth]`
+- 14: Jaunatnes čempionāts U17Z 2019/2020  `[youth]`
+- 15: Jaunatnes čempionāts U19M 2019/2020  `[youth]`
+- 16: Jaunatnes čempionāts U19Z 2019/2020  `[youth]`
+- 19: Latvijas čempionāts sievietēm 2020/2021
+- 20: Latvijas Kauss sievietēm 2019
+- 21: Latvijas Kauss vīriešiem 2019
+- 22: Jaunatnes čempionāts U17M 2019/2020  `[youth]`
+- 23: Jaunatnes čempionāts U17Z 2019/2020  `[youth]`
+- 24: Jaunatnes čempionāts U19M 2019/2020  `[youth]`
+- 25: LAT-LTU National volleyball league
+- 26: Nacionālā Līga sievietēm 2020/2021
+- 27: Superkauss 2021
+- 28: Superkauss 2021
+- 29: Latvijas Čempionāts vīriešiem 2021
+- 30: Optibet Superkauss 2021
+- 31: Optibet Superkauss 2021
+- 32: Optibet Latvijas Čempionāts 21/22
+- 33: Optibet Latvijas Čempionāts sievietēm 21/22
+- 34: Nacionālā Līga sievietēm 21/22
+- 36: Cewood Latvijas Kauss 2021
+- 37: Cewood Latvijas Kauss 2021
+- 38: Cewood Latvijas Kauss 2021
+- 39: Optibet Superkauss 2022
+- 40: Optibet Superkauss 2022
+- 41: Optibet Latvijas Čempionāts 22/23 vīriešiem
+- 42: Optibet Latvijas Čempionāts sievietēm 22/23
+- 43: Optibet Nacionālā Līga sievietēm 22/23
+- 44: Cewood Latvijas Kauss 2022
+- 45: Cewood Latvijas Kauss 2022 women
+- 46: Jaunatnes čempionāts U19Z 2022/2023  `[youth]`
+- 47: Jaunatnes čempionāts U19M 2022/2023  `[youth]`
+- 48: Jaunatnes čempionāts U17M 2022/2023  `[youth]`
+- 49: Jaunatnes čempionāts U17Z 2022/2023  `[youth]`
+- 50: Kausa izcīņa U16 M 2022/2023  `[youth]`
+- 51: Kausa izcīņa U19 M 2022/2023  `[youth]`
+- 52: Kausa izcīņa U16 Z 2022/2023  `[youth]`
+- 53: Kausa izcīņa U19 Z 2022/2023  `[youth]`
+- 54: Optibet Superkauss 2023
+- 55: Optibet Superkauss 2023
+- 56: Optibet Latvijas Čempionāts Nacionālā līga 23/24 vīriešiem
+- 57: Optibet Latvijas Čempionāts sievietēm 23/24
+- 58: Optibet Nacionālā Līga sievietēm 22/23
+- 59: Cewood Latvijas Kauss 2023
+- 60: Cewood Latvijas Kauss 2023 women
+- 61: Jaunatnes čempionāts U19Z 2022/2023  `[youth]`
+- 62: Jaunatnes čempionāts U19M 2022/2023  `[youth]`
+- 63: Jaunatnes čempionāts U17M 2022/2023  `[youth]`
+- 64: Jaunatnes čempionāts U17Z 2022/2023  `[youth]`
+- 65: Kausa izcīņa U16 M 2022/2023  `[youth]`
+- 66: Kausa izcīņa U19 M 2022/2023  `[youth]`
+- 67: Kausa izcīņa U16 Z 2022/2023  `[youth]`
+- 68: Kausa izcīņa U19 Z 2022/2023  `[youth]`
+- 69: Jaunatnes čempionāts U17M 2023/2024  `[youth]`
+- 70: Jaunatnes čempionāts U16M 2023/2024  `[youth]`
+- 71: Jaunatnes čempionāts U19M 2023/2024  `[youth]`
+- 72: Jaunatnes čempionāts U16Z 2023/2024  `[youth]`
+- 73: Jaunatnes čempionāts U17Z 2023/2024  `[youth]`
+- 74: Jaunatnes čempionāts U19Z 2023/2024  `[youth]`
+- 75: Kausa izcīņa U14 Z 2023/2024  `[youth]`
+- 76: Kausa izcīņa U16 Z 2023/2024  `[youth]`
+- 77: Kausa izcīņa U19 Z 2023/2024  `[youth]`
+- 78: Kausa izcīņa U14 M 2023/2024  `[youth]`
+- 79: Kausa izcīņa U16 M 2023/2024  `[youth]`
+- 80: Kausa izcīņa U19 M 2023/2024  `[youth]`
+- 81: Optibet Latvijas Čempionāts 23/24 vīriešiem
+- 82: Latvijas Jaunatnes čempionāts U19M 24/25  `[youth]`
+- 83: Optibet Superkauss 2023
+- 84: Optibet Superkauss 2024
+- 85: Optibet Latvijas Čempionāts Nacionālā līga 24/25 vīriešiem
+- 87: Optibet Latvijas čempionāts sievietēm 24/25
+- 88: Cewood Latvijas Kauss 2024
+- 89: Cewood Latvijas Kauss 2024
+- 90: Jaunatnes čempionāts U19Z 2022/2023  `[youth]`
+- 91: Jaunatnes čempionāts U19M 2022/2023  `[youth]`
+- 92: Jaunatnes čempionāts U17M 2022/2023  `[youth]`
+- 93: Jaunatnes čempionāts U17Z 2022/2023  `[youth]`
+- 94: Kausa izcīņa U16 M 2022/2023  `[youth]`
+- 95: Kausa izcīņa U19 M 2022/2023  `[youth]`
+- 96: Kausa izcīņa U16 Z 2022/2023  `[youth]`
+- 97: Kausa izcīņa U19 Z 2022/2023  `[youth]`
+- 98: Jaunatnes čempionāts U16M 2023/2024  `[youth]`
+- 99: Jaunatnes čempionāts U16Z 2023/2024  `[youth]`
+- 100: Jaunatnes čempionāts U19Z 2023/2024  `[youth]`
+- 101: Kausa izcīņa U14 Z 2023/2024  `[youth]`
+- 102: Kausa izcīņa U14 M 2023/2024  `[youth]`
+- 103: Kausa izcīņa U16 M 2023/2024  `[youth]`
+- 104: Kausa izcīņa U19 M 2023/2024  `[youth]`
+- 105: Optibet Latvijas Čempionāts 2024-2025
+- 106: Latvijas čempionāts Reģionālā līga 2024/2025 vīrieši
+- 108: Latvijas čempionāts Reģionālā līga 2024/2025 sievietes
+- 109: Latvijas Jaunatnes čempionāts U17 M 2024/2025  `[youth]`
+- 110: Latvijas Jaunatnes čempionāts U15 M 2024/2025  `[youth]`
+- 111: Latvijas Jaunatnes čempionāts U15 Z 2024/2025  `[youth]`
+- 112: Latvijas Jaunatnes čempionāts U17 Z 2024/2025  `[youth]`
+- 113: Latvijas Jaunatnes čempionāts U19 Z 2024/2025  `[youth]`
+- 114: Kausa izcīņa U16 Z 2024/2025  `[youth]`
+- 115: Kausa izcīņa U19 Z 2024/2025  `[youth]`
+- 116: Kausa izcīņa U14 Z 2024/2025  `[youth]`
+- 117: Kausa izcīņa U14 M 2024/2025  `[youth]`
+- 118: Kausa izcīņa U16 M 2024/2025  `[youth]`
+- 119: Kausa izcīņa U19 M 2024/2025  `[youth]`
+- 123: LAT-LTU NL 2025/2026 men
+- 124: LČ Nacionālā līga sievietēm 2025/2026
+- 125: Cewood Latvijas Kauss 2025
+- 126: Cewood Latvijas Kauss 2025
+- 142: Latvijas Čempionāts 2025/2026
+- 143: Latvijas čempionāts Reģionālā līga 2025/2026 vīrieši
+- 144: Latvijas čempionāts Reģionālā līga 2025/2026 sievietes
+- 155: Latvijas Jaunatnes čempionāts U19M 2025/2026  `[youth]`
+- 156: Latvijas Jaunatnes čempionāts U17M 2025/2026  `[youth]`
+- 157: Latvijas Jaunatnes čempionāts U15M 2025/2026  `[youth]`
+- 158: Latvijas Jaunatnes čempionāts U19 Z 2025/2026  `[youth]`
+- 159: Latvijas Jaunatnes čempionāts U17 Z 2025/2026  `[youth]`
+- 160: Latvijas Jaunatnes čempionāts U15 Z 2025/2026  `[youth]`
+- 161: Kausa izcīņa U16 M 2025/2026  `[youth]`
+- 162: Kausa izcīņa U19 M 2025/2026  `[youth]`
+- 164: Kausa izcīņa U16 Z 2025/2026  `[youth]`
+- 165: Kausa izcīņa U19 Z 2025/2026  `[youth]`
+- 166: Kausa izcīņa U14 Z 2025/2026  `[youth]`
+- 167: Kausa izcīņa U14 M 2025/2026  `[youth]`
+- 168: Latvijas čempionāts sievietēm 2025/2026
+- 169: Latvijas Jaunatnes čempionāts U12M 2025/2026  `[youth]`
+- 170: Latvijas Jaunatnes čempionāts U12 Z 2025/2026  `[youth]`
+- 171: Latvijas Jaunatnes čempionāts U14 Z 2025/2026  `[youth]`
+- 172: Latvijas Jaunatnes čempionāts U14M 2025/2026  `[youth]`
+- 173: X Latvijas Jaunatnes Olimpiāde 2026 Jaunieši
+- 174: X Latvijas Jaunatnes Olimpiāde 2026 Jaunietes
+- 175: Latvijas Superkauss 2026
+- 176: Latvijas Superkauss 2026
+- 177: Latvijas Čempionāts Nacionālā līga 2026/2027 vīriešiem
+- 178: LČ Nacionālā līga sievietēm 2026/2027
+- 179: Latvijas Kauss 2026
+- 180: Latvijas Kauss 2026
+- 181: Latvijas Čempionāts 2026/2027
+- 182: Latvijas čempionāts Reģionālā līga 2026/2027 vīrieši
+- 183: Latvijas čempionāts Reģionālā līga 2026/2027 sievietes
+- 184: Latvijas Jaunatnes čempionāts U19M 2026/2027  `[youth]`
+- 185: Latvijas Jaunatnes čempionāts U15M 2026/2027  `[youth]`
+- 186: Latvijas Jaunatnes čempionāts U19 Z 2026/2027  `[youth]`
+- 187: Latvijas Jaunatnes čempionāts U15 Z 2026/2027  `[youth]`
+- 188: Kausa izcīņa U16 M 2026/2027  `[youth]`
+- 189: Kausa izcīņa U19 M 2026/2027  `[youth]`
+- 190: Kausa izcīņa U16 Z 2026/2027  `[youth]`
+- 191: Kausa izcīņa U19 Z 2026/2027  `[youth]`
+- 192: Kausa izcīņa U14 Z 2026/2027  `[youth]`
+- 193: Kausa izcīņa U14 M 2026/2027  `[youth]`
+- 194: Latvijas čempionāts sievietēm 2026/2027
+- 195: Latvijas Jaunatnes čempionāts U13M 2026/2027  `[youth]`
+- 196: Latvijas Jaunatnes čempionāts U12 Z 2026/2027  `[youth]`
+- 199: Latvijas Jaunatnes čempionāts U17M 2026/2027  `[youth]`
+- 200: Latvijas Jaunatnes čempionāts U17 Z 2026/2027  `[youth]`
+- 201: Latvijas Jaunatnes čempionāts U14 Z 2026/2027  `[youth]`
+- 202: Latvijas reģionālo izlašu sabraukums
+- 203: Latvijas reģionālo izlašu sabraukums
+- 204: Latvijas Jaunatnes čempionāts U13 Z 2026/2027  `[youth]`
+- 205: Latvijas Jaunatnes čempionāts U14 M 2026/2027  `[youth]`
+
+## France — `lnv` (0 competitions)
+
+
+## Lithuania — `lvf` (120 competitions)
+
+- 1: TEST Competition
+- 3: Lithuanian 1st Div. Men
+- 4: Lithuanian 1st Div. Women
+- 5: TOP SPORT Lietuvos Vyrų Tinklinio Čempionatas
+- 6: TOP SPORT Lietuvos Moterų Tinklinio Čempionatas 2018/2019
+- 7: Lietuvos Jaunimo Vaikinų U-20 Tinklinio Čempionatas  `[youth]`
+- 8: TOP SPORT Lietuvos Vyrų Tinklinio Čempionatas 2019/2020
+- 9: TOP SPORT Lietuvos Moterų Tinklinio Čempionatas 2019/2020
+- 11: Lietuvos Jaunių Merginų  U-18 Tinklinio Čempionatas  `[youth]`
+- 12: Lietuvos Vaikų Vaikinų U-15 Tinklinio Čempionatas  `[youth]`
+- 13: Lietuvos Vaikų Merginų U-15 Tinklinio Čempionatas  `[youth]`
+- 14: Lietuvos Jaunučių Merginų U-16 Tinklinio Čempionatas  `[youth]`
+- 15: Lietuvos Jaunučių Vaikinų U-17 Tinklinio Čempionatas  `[youth]`
+- 16: Lietuvos Jaunimo Merginų U-20 Tinklinio Čempionatas  `[youth]`
+- 17: Lietuvos Jaunių Vaikinų U-19 Tinklinio Čempionatas  `[youth]`
+- 18: 2020/2021 Lietuvos Jaunimo Vaikinų U-20 Tinklinio Čempionatas  `[youth]`
+- 19: 2020/2021 Lietuvos Jaunių Merginų  U-18 Tinklinio Čempionatas  `[youth]`
+- 20: 2020/2021 Lietuvos Vaikų Vaikinų U-15 Tinklinio Čempionatas  `[youth]`
+- 21: 2020/2021 Lietuvos Vaikų Merginų U-15 Tinklinio Čempionatas  `[youth]`
+- 22: 2020/2021 Lietuvos Jaunučių Merginų U-16 Tinklinio Čempionatas  `[youth]`
+- 23: 2020/2021 Lietuvos Jaunučių Vaikinų U-17 Tinklinio Čempionatas  `[youth]`
+- 24: 2020/2021 Lietuvos Jaunimo Merginų U-20 Tinklinio Čempionatas  `[youth]`
+- 25: 2020/2021 Lietuvos Jaunių Vaikinų U-19 Tinklinio Čempionatas  `[youth]`
+- 26: 2020/2021 TOP SPORT Lietuvos Vyrų Tinklinio Čempionatas
+- 27: TOP SPORT Lietuvos Moterų Tinklinio Čempionatas 2010/2021
+- 28: 2021/2022 TOP SPORT Lietuvos Vyrų Tinklinio Čempionatas
+- 29: TOP SPORT Lietuvos Moterų Tinklinio Čempionatas 2021/2022
+- 32: 2021/2022 Lietuvos Jaunimo Vaikinų U-20 Tinklinio Čempionatas  `[youth]`
+- 33: 2021/2022 Lietuvos Jaunių Merginų  U-18 Tinklinio Čempionatas  `[youth]`
+- 34: 2021/2022 Lietuvos Vaikų Vaikinų U-15 Tinklinio Čempionatas  `[youth]`
+- 35: 2021/2022 Lietuvos Vaikų Merginų U-15 Tinklinio Čempionatas  `[youth]`
+- 36: 2021/2022 Lietuvos Jaunučių Merginų U-16 Tinklinio Čempionatas  `[youth]`
+- 37: 2021/2022 Lietuvos Jaunučių Vaikinų U-17 Tinklinio Čempionatas  `[youth]`
+- 38: 2021/2022 Lietuvos Jaunimo Merginų U-20 Tinklinio Čempionatas  `[youth]`
+- 39: 2021/2022 Lietuvos Jaunių Vaikinų U-19 Tinklinio Čempionatas  `[youth]`
+- 40: 2021 LTF Vyrų Didžioji Taurė
+- 41: 2022/2023 Lietuvos Jaunimo Vaikinų U-20 Tinklinio Čempionatas  `[youth]`
+- 42: 2022/2023 Lietuvos Jaunių Merginų  U-18 Tinklinio Čempionatas  `[youth]`
+- 43: 2022/2023 Lietuvos Vaikų Vaikinų U-15 Tinklinio Čempionatas  `[youth]`
+- 44: 2022/2023 Lietuvos Vaikų Merginų U-15 Tinklinio Čempionatas  `[youth]`
+- 45: 2022/2023 Lietuvos Jaunučių Merginų U-16 Tinklinio Čempionatas  `[youth]`
+- 46: 2022/2023 Lietuvos Jaunučių Vaikinų U-17 Tinklinio Čempionatas  `[youth]`
+- 47: 2022/2023 Lietuvos Jaunimo Merginų U-20 Tinklinio Čempionatas  `[youth]`
+- 48: 2022/2023 Lietuvos Jaunių Vaikinų U-19 Tinklinio Čempionatas  `[youth]`
+- 49: 2022/2023 TOP SPORT Lietuvos Vyrų Tinklinio Čempionatas
+- 50: TOP SPORT Lietuvos Moterų Tinklinio Čempionatas 2022/2023
+- 54: 2022 LTF Vyrų tinklinio taurės turnyras
+- 57: 2023/2024 Lietuvos Vaikų Berniukų U-12 Tinklinio Čempionatas  `[youth]`
+- 58: 2023/2024 Lietuvos Vaikų Mergaičių U-13 Tinklinio Čempionatas  `[youth]`
+- 59: 2023/2024 Lietuvos Jaunučių Berniukų U-15 Tinklinio Čempionatas  `[youth]`
+- 60: 2023/2024 Lietuvos Jaunučių Mergaičių U-15 Tinklinio Čempionatas  `[youth]`
+- 61: 2023/2024 Lietuvos Jaunių Merginų U-17 Tinklinio Čempionatas  `[youth]`
+- 62: 2023/2024 Lietuvos Jaunių Vaikinų U-17 Tinklinio Čempionatas  `[youth]`
+- 63: 2023/2024 Lietuvos Jaunimo Merginų U-19 Tinklinio Čempionatas  `[youth]`
+- 64: 2023/2024 Lietuvos Jaunimo Vaikinų U-19 Tinklinio Čempionatas  `[youth]`
+- 66: 2023/2024 Lietuvos Vaikų Mergaičių U-12 Tinklinio Čempionatas  `[youth]`
+- 67: 2022/2023 TOP SPORT Lietuvos Vyrų Tinklinio Čempionatas
+- 68: „TEIDA“ LIETUVOS MOTERŲ TINKLINIO LYGA
+- 70: 2022 LTF Vyrų tinklinio taurės turnyras
+- 73: 2023/2024 "Meistro kodas" Lietuvos Vyrų Tinklinio Čempionatas
+- 74: 2023 LTF Vyrų tinklinio taurės turnyras
+- 80: Baltic Sports Schools Championship
+- 85: 2023/2024 LMČ U-19 M  `[youth]`
+- 86: LMČ U-19 M  `[youth]`
+- 87: LMČ U-17 M  `[youth]`
+- 88: LMČ U-15 M  `[youth]`
+- 89: LMČ U-13 M  `[youth]`
+- 91: LMČ U-12 M  `[youth]`
+- 92: LMČ U-19 V  `[youth]`
+- 93: LMČ U-17 V  `[youth]`
+- 94: LMČ U-15 V  `[youth]`
+- 95: LMČ U-13 V  `[youth]`
+- 96: LMČ U-12 V  `[youth]`
+- 97: 2024/2025 "Meistro kodas" Lietuvos Vyrų Tinklinio Čempionatas
+- 98: 2024 LTF Vyrų tinklinio taurės turnyras
+- 99: 2024/2025 "Meistro kodas" Lietuvos Vyrų Tinklinio Čempionatas
+- 100: 2024 LTF Vyrų tinklinio taurės turnyras
+- 101: 2022/2023 TOP SPORT Lietuvos Vyrų Tinklinio Čempionatas
+- 102: „TEIDA“ LIETUVOS MOTERŲ TINKLINIO LYGA
+- 103: 2021 LTF Vyrų Didžioji Taurė
+- 104: 2022 LTF Vyrų tinklinio taurės turnyras
+- 107: 2023 LTF Vyrų tinklinio taurės turnyras
+- 109: 2023/2024 Lietuvos Vaikų Mergaičių U-13 Tinklinio Čempionatas  `[youth]`
+- 111: 2023/2024 Lietuvos Jaunučių Mergaičių U-15 Tinklinio Čempionatas  `[youth]`
+- 112: 2023/2024 Lietuvos Jaunių Merginų U-17 Tinklinio Čempionatas  `[youth]`
+- 114: 2023/2024 Lietuvos Jaunimo Merginų U-19 Tinklinio Čempionatas  `[youth]`
+- 116: 2023/2024 Lietuvos Vaikų Mergaičių U-12 Tinklinio Čempionatas  `[youth]`
+- 117: 2023/2024 LMČ U-19 M  `[youth]`
+- 120: LMČ U-19 M  `[youth]`
+- 121: LMČ U-17 M  `[youth]`
+- 122: LMČ U-15 M  `[youth]`
+- 123: LMČ U-13 M  `[youth]`
+- 124: LMČ U-12 M  `[youth]`
+- 125: LMČ U-19 V  `[youth]`
+- 126: LMČ U-17 V  `[youth]`
+- 127: LMČ U-15 V  `[youth]`
+- 128: LMČ U-13 V  `[youth]`
+- 129: LMČ U-12 V  `[youth]`
+- 130: 2025/2026 "TEIDA" Lietuvos vyrų tinklinio čempionatas
+- 132: 2025/2026 "TEIDA" Lietuvos moterų tinklinio čempionatas
+- 133: LMČ U14-M  `[youth]`
+- 134: LMČ U-14 V  `[youth]`
+- 135: Teida Moterys
+- 136: LTF VYRŲ TAURĖ
+- 137: 2025/2026 Nacionalinės studentų tinklinio lygos čempionatas
+- 138: 2025/2026 Nacionalinės studentų tinklinio lygos čempionatas
+- 139: 2026/2027 "TEIDA" Lietuvos vyrų tinklinio čempionatas
+- 140: 2026/2027 "TEIDA" Lietuvos moterų tinklinio čempionatas
+- 141: LTF MOTERŲ TAURĖ 2027
+- 142: LTF VYRŲ TAURĖ 2027
+- 143: 2025/2026 Nacionalinės studentų tinklinio lygos čempionatas
+- 145: LMČ U-19 M  `[youth]`
+- 146: LMČ U-17 M  `[youth]`
+- 147: LMČ U-15 M  `[youth]`
+- 148: LMČ U-14 M  `[youth]`
+- 149: LMČ U-13 M  `[youth]`
+- 150: LMČ U-12 M  `[youth]`
+- 151: LMČ U-19 V  `[youth]`
+- 153: LMČ U-17 V  `[youth]`
+- 154: LMČ U-15 V  `[youth]`
+
+## Malta — `mva` (40 competitions)
+
+- 8: CEV Small Countries Association Tournament
+- 9: National Superleague
+- 10: National Division 1 League
+- 11: National Under 19 League
+- 12: National Under 17 League
+- 13: National Under 15 League
+- 14: National Cup
+- 16: Super Cup
+- 17: CEV Small Countries Association U-18 Women Tournament  `[youth]`
+- 18: National Superleague
+- 19: National Division 1 League
+- 20: National Under 19 League
+- 21: National Under 17 League
+- 22: National Under 15 League
+- 23: National Cup
+- 24: Super Cup
+- 26: CEV Small Countries Association Under-18 Women Championship
+- 27: National Superleague
+- 28: National Division 1 League
+- 29: Super Cup
+- 30: National Under 19 League
+- 31: National Under 17 League
+- 32: National Under 15 League
+- 33: National Cup Women
+- 34: CEV Small Countries Association Under-18 Women Championship
+- 35: Super Cup
+- 36: National Cup Women
+- 37: Super League Women
+- 38: National Division 1 Women
+- 39: National Under 19 League
+- 40: National Under 17 League
+- 41: National Under 15 League
+- 43: Super Cup 2026-27
+- 44: National Cup Women 2026-27
+- 45: Super League Women 2026-27
+- 46: National Division 1 Women 2026-27
+- 47: National Under 19 League 2026-27
+- 48: National Under 17 League 2026-27
+- 49: National Under 15 League 2026-27
+- 50: Women Senior League 2026-27
+
+## Norway — `nvbf` (61 competitions)
+
+- 2: Mizunoliga menn 17/18
+- 3: Mizunoliga kvinner 17/18
+- 4: NM kvinner 17/18
+- 5: NM menn 17/18
+- 7: Nordic Club Championship
+- 11: 1. Divisjon menn 18/19
+- 12: Mizunoliga menn 18/19
+- 13: Mizunoliga kvinner 18/19
+- 14: NM kvinner 18/19
+- 15: NM menn 18/19
+- 18: 1. Divisjon kvinner 18/19
+- 19: 1. Divisjon menn 19/20
+- 21: Mizunoliga menn 19/20
+- 23: Mizunoliga kvinner 19/20
+- 26: 1. Divisjon kvinner 19/20
+- 29: NM Senior kvinner
+- 30: NM Senior Menn
+- 36: 1. Divisjon menn 20/21
+- 38: Mizunoliga menn 20/21
+- 39: Mizunoliga kvinner 20/21
+- 41: 1. Divisjon kvinner 20/21
+- 42: NM Senior kvinner
+- 43: NM Senior Menn
+- 45: 1. Divisjon menn 21/22
+- 46: Mizunoliga menn 21/22
+- 47: Mizunoliga kvinner 21/22
+- 48: 1. Divisjon kvinner 21/22
+- 49: NM Senior kvinner
+- 50: NM Senior menn
+- 52: NM Senior kvinner 2021
+- 53: NM Senior menn 21
+- 55: 1. Divisjon menn 22/23
+- 56: Mizunoliga menn 22/23
+- 57: Mizunoliga kvinner 22/23
+- 58: 1. Divisjon kvinner 22/23
+- 59: NM Senior kvinner
+- 60: NM Senior menn
+- 66: 1. Divisjon menn 23/24
+- 67: Mizunoliga menn 23/24
+- 68: Mizunoliga kvinner 23/24
+- 69: 1. Divisjon kvinner 23/24
+- 70: NM Senior kvinner
+- 71: NM Senior menn
+- 75: 1. Divisjon menn 24/25
+- 76: Mizunoliga menn 24/25
+- 77: Mizunoliga kvinner 24/25
+- 78: 1. Divisjon kvinner 24/25
+- 79: NM Senior kvinner
+- 80: NM Senior menn
+- 84: 1. Divisjon menn 25/26
+- 85: Mizunoliga menn 25/26
+- 86: Mizunoliga kvinner 25/26
+- 87: 1. Divisjon kvinner 25/26
+- 88: NM Senior kvinner
+- 89: NM Senior menn
+- 95: Mizunoligaen Menn 26/27
+- 96: 1.divisjon Menn 26/27
+- 97: Mizunoligaen Kvinner 26/27
+- 98: 1.divisjon Kvinner 26/27
+- 99: NM Senior Kvinner 2027
+- 100: NM Senior Menn 2027
+
+## Portugal — `fpv` (102 competitions)
+
+- 34: Supertaça Masc 2020
+- 35: Supertaça Fem 2020
+- 36: 1ª Divisão Masculinos 20/21
+- 37: Taça de Portugal Masculinos 20/21
+- 38: 1ª Divisão Femininos 2020/21
+- 39: Taça de Portugal Femininos 20/21
+- 42: 2ª Divisão Masculinos 20/21
+- 43: 2ª Divisão Femininos 20/21
+- 45: Juniores B1 Femininos  `[youth]`
+- 46: Juniores B1 Masculinos  `[youth]`
+- 47: Juniores B Femininos  `[youth]`
+- 48: Juniores B Masculinos  `[youth]`
+- 50: Supertaça Fem 2021
+- 51: Supertaça Masc 2021
+- 53: Liga LIDL 2021/22
+- 54: Liga UNA Seguros 2021/22
+- 56: Campeonato Nacional 2ª Divisão Feminino
+- 58: Campeonato Nacional 2ª Divisão Masculino
+- 59: Juniores B1 Masc  `[youth]`
+- 60: Juniores B1 Fem  `[youth]`
+- 62: Taça Portugal 21/22 Masc
+- 63: Juniores B Masc  `[youth]`
+- 64: Juniores B Fem  `[youth]`
+- 65: Taça Portugal 21/22 Fem
+- 67: Juniores A Masc  `[youth]`
+- 68: Juniores A Fem  `[youth]`
+- 69: Supertaça Fem 2022
+- 70: Supertaça Masc 2022
+- 71: Liga LIDL 2022/23
+- 72: Liga UNA Seguros 2022/23
+- 73: Campeonato Nacional 2ª Divisão Feminino
+- 74: Campeonato Nacional 2ª Divisão Masculino
+- 75: Juniores B1 Masc  `[youth]`
+- 76: Juniores B1 Fem  `[youth]`
+- 77: Taça Portugal Placard 23/24 Masc
+- 78: Juniores B Masc  `[youth]`
+- 79: Juniores B Fem  `[youth]`
+- 80: Taça Portugal 22/23 Fem
+- 81: Juniores A Masc  `[youth]`
+- 82: Juniores A Fem  `[youth]`
+- 83: Wevza Under 19 - 2023
+- 87: Supertaça Fem 2023
+- 88: Supertaça Masc 2023
+- 89: Liga SOLVERDE.PT 2023/24
+- 90: Liga UNA Seguros 2023/24
+- 91: Campeonato Nacional 2ª Divisão Feminino
+- 92: Campeonato Nacional 2ª Divisão Masculino
+- 93: Juniores B1 Masc  `[youth]`
+- 94: Juniores B1 Fem  `[youth]`
+- 95: Taça Portugal 23/24 Masc
+- 96: Juniores B Masc  `[youth]`
+- 97: Juniores B Fem  `[youth]`
+- 98: Taça Portugal 23/24 Fem
+- 99: Juniores A Masc  `[youth]`
+- 100: Juniores A Fem  `[youth]`
+- 104: Taça Ibérica 2023
+- 105: Supertaça Fem 2024
+- 106: Supertaça Masc 2024
+- 107: Liga SOLVERDE.PT 2024/25
+- 108: Liga UNA Seguros 2024/25
+- 109: Campeonato Nacional 2ª Divisão Feminino
+- 110: Campeonato Nacional 2ª Divisão Masculino
+- 111: Juniores B1 Masc  `[youth]`
+- 112: Juniores B1 Fem  `[youth]`
+- 113: Taça Portugal 24/25 Masc
+- 114: Juniores B Masc  `[youth]`
+- 115: Juniores B Fem  `[youth]`
+- 116: Taça Portugal 24/25 Fem
+- 117: Juniores A Masc  `[youth]`
+- 118: Juniores A Fem - Div. A  `[youth]`
+- 120: Taça Ibérica 2024
+- 121: Juniores A Feminino  `[youth]`
+- 122: WEVZA Under 17 - 2025
+- 127: Liga SOLVERDE.PT 2025/26
+- 128: Liga UNA Seguros 2025/26
+- 129: Campeonato Nacional 2ª Divisão Feminino
+- 130: Campeonato Nacional 2ª Divisão Masculino
+- 131: Juniores B1 Masc  `[youth]`
+- 132: Juniores B1 Fem  `[youth]`
+- 133: Taça Portugal 25/26 Masc
+- 134: Juniores B Masc  `[youth]`
+- 135: Juniores B Fem  `[youth]`
+- 136: Taça Portugal 25/26 Fem
+- 137: Juniores A Masc  `[youth]`
+- 138: Juniores A Fem - Div. A  `[youth]`
+- 140: Juniores A Feminino  `[youth]`
+- 143: Supertaça Feminina 2025
+- 145: Liga SOLVERDE.PT 2026/27
+- 146: Liga UNA Seguros 2026/27
+- 147: Campeonato Nacional 2ª Divisão Feminino
+- 148: Campeonato Nacional 2ª Divisão Masculino
+- 149: Sub21 Masc - 1ª Divisão
+- 150: Sub21 Fem - 1ª Divisão
+- 151: Taça Portugal 26/27 Masc
+- 152: Sub21 Masc - 2ª Divisão
+- 153: Sub21 Fem - 2ª Divisão
+- 154: Taça Portugal 26/27 Fem
+- 155: Juniores Masc  `[youth]`
+- 156: Juniores Fem - 1ª Divisão  `[youth]`
+- 157: Juniores Fem - 2ª Divisão  `[youth]`
+- 158: Supertaça Feminina 2026
+- 159: Supertaça Masculina 2026
+
+## Romania — `frv` (75 competitions)
+
+- 2: Divizia A1 masculin
+- 4: Divizia A1 Feminin
+- 5: Cupa Romaniei Feminin
+- 8: Cupa Romaniei Masculin
+- 9: Campionat National - Divizia A1 masculin 17-18
+- 10: Campionat National - Divizia A1 feminin
+- 11: Super Cupa Romaniei 17-18
+- 12: Cupa Romaniei masculin 17-18
+- 13: Cupa Romaniei feminin
+- 16: Campionatul National Divizia A1 masculin
+- 17: Campionatul National Divizia A1 feminin
+- 18: Masculin 2019/20
+- 19: Feminin 2019/20
+- 20: Masculin 2020/21
+- 21: Feminin 2020/21
+- 22: Super Cupa Romaniei 21-22 Feminin
+- 23: Campionatul National - Divizia A1 feminin 21-22
+- 24: Super Cupa Romaniei 21-22 Masculin
+- 25: Campionat National - Divizia A1 masculin 21-22
+- 26: Cupa Romaniei 21-22 Masculin
+- 29: Cupa Romaniei 21-22 Feminin
+- 30: Campionat National - Divizia A1 masculin 22-23
+- 31: Super Cupa Romaniei 22-23 Masculin
+- 32: Cupa Romaniei 22-23 Masculin
+- 33: Campionat National - Divizia A1 feminin 22-23
+- 34: Cupa Romaniei 22-23 Feminin
+- 35: Super Cupa Romaniei 22-23 Feminin
+- 36: Campionat National - Divizia A1 masculin 23-24
+- 37: Super Cupa Romaniei 23-24 Masculin
+- 38: Cupa Romaniei 23-24 Masculin
+- 39: Campionat National - Divizia A1 feminin 23-24
+- 40: Cupa Romaniei 23-24 Feminin
+- 41: Super Cupa Romaniei 23-24 Feminin
+- 42: Campionat National - Divizia A2 feminin Est 23-24
+- 43: Campionat National - Divizia A2 feminin Vest 23-24
+- 44: Campionat National - Divizia A2 masculin Est 23-24
+- 45: Campionat National - Divizia A2 masculin Vest 23-24
+- 51: Campionat National Turneu Promovare masculin 23-24
+- 52: Campionat National Turneu Promovare feminin 23-24
+- 53: Campionat National - Divizia A1 masculin 25-26
+- 54: Super Cupa Romaniei 24-25 Masculin
+- 55: Cupa Romaniei 24-25 Masculin
+- 56: Campionat National - Divizia A1 feminin 24-25
+- 57: Cupa Romaniei 24-25 Feminin
+- 58: Super Cupa Romaniei 24-25 Feminin
+- 59: Campionat National - Divizia A2 feminin Est 24-25
+- 60: Campionat National - Divizia A2 feminin Vest 24-25
+- 61: Campionat National - Divizia A2 masculin Est 24-25
+- 62: Campionat National - Divizia A2 masculin Vest 24-25
+- 63: Campionat National Turneu Promovare masculin 24-25
+- 64: Campionat National Turneu Promovare feminin 24-25
+- 65: Campionat National - Divizia A1 masculin 25-26
+- 66: Super Cupa Romaniei 25-26 Masculin
+- 67: Cupa Romaniei - Loteria Romana 25-26 Masculin
+- 68: Campionat National - Divizia A1 feminin 25-26
+- 69: Cupa Romaniei - Loteria Romana 25-26 Feminin
+- 70: Super Cupa Romaniei 25-26 Feminin
+- 71: Campionat National - Divizia A2 feminin Est 25-26
+- 72: Campionat National - Divizia A2 feminin Vest 25-26
+- 73: Campionat National - Divizia A2 masculin Est 25-26
+- 74: Campionat National - Divizia A2 masculin Vest 25-26
+- 75: Campionat National Turneu Promovare masculin 25-26  - Cluj-Napoca
+- 76: Campionat National Turneu Promovare feminin 25-26 - Bucuresti
+- 77: Campionat National - Divizia A1 masculin 26-27
+- 78: Super Cupa Romaniei 26-27 Masculin
+- 79: Cupa Romaniei - Loteria Romana 26-27 Masculin
+- 80: Campionat National - Divizia A1 feminin 26-27
+- 81: Cupa Romaniei - Loteria Romana 26-27 Feminin
+- 82: Super Cupa Romaniei 26-27 Feminin
+- 83: Campionat National - Divizia A2 feminin Est 26-27
+- 84: Campionat National - Divizia A2 feminin Vest 26-27
+- 85: Campionat National - Divizia A2 masculin Est 26-27
+- 86: Campionat National - Divizia A2 masculin Vest 26-27
+- 87: Campionat National Turneu Promovare masculin 26-27
+- 88: Campionat National Turneu Promovare feminin 26-27
+
+## Serbia — `ossrb` (98 competitions)
+
+- 1: WIENER STÄDTISCHE SUPER LIGA
+- 2: WIENER STÄDTISCHE SUPERLIGA SENIORKE
+- 4: WIENER STADTISCHE SUPER LIGA-SENIORKE
+- 5: WIENER SUPERLIGA
+- 6: KUP SRBIJE
+- 7: WIENER SUPERLIGA
+- 8: WIENER SUPERLIGA
+- 9: WIENER SUPERLIGA
+- 10: WIENER SUPERLIGA
+- 11: WIENER SUPERLIGA 2013/2014
+- 12: WIENER SUPERLIGA
+- 13: WIENER SUPERLIGA 2014/2015
+- 14: WIENER SUPERLIGA
+- 15: WIENER SUPERLIGA 2015/2016
+- 16: WIENER SUPERLIGA
+- 17: SUPERLIGA 2016/2017
+- 18: SUPERLIGA
+- 19: Kup Srbije 2016
+- 20: 2016 Kup Srbije
+- 21: SUPERLIGA 2017/2018
+- 22: SUPERLIGA SENIORKE
+- 23: Kup Srbije 2017/2018 SENIORI
+- 24: 2017/2018 Kup Srbije Seniorke
+- 25: PRVA LIGA Seniorke
+- 26: PRVA LIGA SENIORI
+- 27: SUPERLIGA 2018/2019
+- 28: SUPERLIGA SENIORKE
+- 29: Kup Srbije 2018/2019 SENIORI
+- 30: 2018/2019 Kup Srbije Seniorke
+- 31: PRVA LIGA Seniorke
+- 32: PRVA LIGA SENIORI
+- 35: SUPERLIGA 2019/2020
+- 36: SUPERLIGA SENIORKE
+- 37: Kup Srbije 2019/2020 SENIORI
+- 38: 2019/2020 Kup Srbije Seniorke
+- 39: PRVA LIGA Seniorke
+- 40: PRVA LIGA SENIORI
+- 42: SUPERLIGA 2020/2021
+- 43: SUPERLIGA SENIORKE 2020/2021
+- 44: Kup Srbije 2020/2021 SENIORI
+- 45: 20120/2021 Kup Srbije Seniorke
+- 46: PRVA LIGA Seniorke
+- 47: PRVA LIGA SENIORI
+- 52: 2021/22 BPŠ SUPERLIGA SENIORKE
+- 53: 2021/22 BPŠ PRVA LIGA SENIORKE
+- 54: 2021/22 BPŠ PRVA ,,B" SENIORKE
+- 55: 2021/22 KUP SRBIJE SENIORKE
+- 56: 2021/22 BPŠ SUPERLIGA SENIORI
+- 57: 2021/22 BPŠ PRVA LIGA SENIORI
+- 58: 2021/22 BPŠ PRVA ,,B" LIGA SENIORI
+- 59: 2021/22 KUP SRBIJE SENIORI
+- 60: 2021 SUPER KUP SRBIJE SENIORKE
+- 61: 2021 SUPER KUP SRBIJE SENIORI
+- 62: 2022/23 BPŠ SUPERLIGA SENIORI
+- 63: 2022/23 BPŠ PRVA LIGA SENIORI
+- 64: 2022/23 BPŠ SUPERLIGA SENIORKE
+- 65: 2022/23 BPŠ PRVA LIGA SENIORKE
+- 66: 2022 SUPER KUP SRBIJE SENIORKE
+- 67: 57. KUP SRBIJE ZA SENIORKE
+- 68: 58. KUP SRBIJE ZA SENIORE
+- 69: 2022/23 SUPER KUP SRBIJE ZA SENIORE
+- 71: 2023/24 BPŠ SUPERLIGA SENIORI
+- 72: 2023/24 BPŠ SUPERLIGA SENIORKE
+- 73: 2023 SUPER KUP SRBIJE SENIORKE
+- 74: 58. KUP SRBIJE ZA SENIORKE
+- 75: 59. KUP SRBIJE ZA SENIORE
+- 76: 2023/24 SUPER KUP SRBIJE ZA SENIORE
+- 77: 2023/24 BPŠ PRVA LIGA SENIORI
+- 78: 2023/24 BPŠ PRVA LIGA SENIROKE
+- 79: 2024/25 BPŠ SUPERLIGA SENIORI
+- 80: 2024/25 BPŠ SUPERLIGA SENIORKE
+- 81: 2024 SUPERKUP SRBIJE SENIORKE
+- 82: 59. KUP SRBIJE ZA SENIORKE
+- 83: 60. KUP SRBIJE ZA SENIORE
+- 84: 2024 SUPERKUP SRBIJE ZA SENIORE
+- 85: 2024/25 BPŠ PRVALIGA SENIORI
+- 86: 2024/25 BPŠ PRVA LIGA SENIORKE
+- 87: ALL STAR - DAME
+- 88: ALL STAR - MUSKI
+- 89: FIRST CHANNEL CUP 2025
+- 90: FIRST CHANNEL CUP
+- 91: 2025/26 BPŠ SUPERLIGA SENIORI
+- 92: 2025/26 BPŠ SUPERLIGA SENIORKE
+- 93: 2025 SUPERKUP SRBIJE SENIORKE
+- 94: 60. KUP SRBIJE ZA SENIORKE
+- 95: 61. KUP SRBIJE ZA SENIORE
+- 96: 2025 SUPERKUP SRBIJE ZA SENIORE
+- 97: 2025/26 BPŠ PRVALIGA SENIORI
+- 98: 2025/26 BPŠ PRVA LIGA SENIORKE
+- 103: FINALNI TURNIR ZA JUNIORKE 2026  `[youth]`
+- 104: 2026/27 BPŠ SUPERLIGA SENIORI
+- 105: 2026/27 BPŠ SUPERLIGA SENIORKE
+- 106: 2026 SUPERKUP SRBIJE SENIORKE
+- 107: 61. KUP SRBIJE ZA SENIORKE
+- 108: 62. KUP SRBIJE ZA SENIORE
+- 109: 2026 SUPERKUP SRBIJE ZA SENIORE
+- 110: 2026/27 BPŠ PRVALIGA SENIORI
+- 111: 2026/27 BPŠ PRVA LIGA SENIORKE
+
+## Slovakia — `svf` (92 competitions)
+
+- 4: Extraliga Muži 2012/2013
+- 5: Extraliga Ženy 2012/2013
+- 6: Extraliga Muži 2013/2014
+- 7: Extraliga Ženy 2013/2014
+- 8: Slovenský Pohár Ženy 2013/2014
+- 9: Slovenský Pohár Muži 2013/2014
+- 11: Extraliga Ženy 2014/2015
+- 12: Slovenský Pohár Ženy 2014/2015
+- 14: Extraliga Muži 2014/2015
+- 15: Slovenský Pohár Muži 2014/2015
+- 19: Extraliga Ženy 2015/2016
+- 20: Slovenský Pohár Ženy 2015/2016
+- 21: Extraliga Muži 2015/2016
+- 22: Slovenský Pohár Muži 2015/2016
+- 23: Extraliga Ženy 2016/2017
+- 24: Slovenský Pohár Ženy 2016/2017
+- 25: Extraliga Muži 2016/2017
+- 26: Slovenský Pohár Muži 2016/2017
+- 27: Extraliga Ženy 2017/2018
+- 28: Slovenský Pohár Ženy 2017/2018
+- 29: Extraliga Muži 2017/2018
+- 30: Slovenský Pohár Muži 2017/2018
+- 31: Extraliga Ženy 2018/2019
+- 32: Slovenský Pohár Ženy 2018/2019
+- 33: Extraliga Muži 2018/2019
+- 34: Slovenský Pohár Muži 2018/2019
+- 35: Extraliga Ženy 2019/2020
+- 36: Slovenský Pohár Ženy 2019/2020
+- 37: Extraliga Muži 2019/2020
+- 38: Slovenský Pohár Muži 2019/2020
+- 39: Extraliga Ženy 2011/2012
+- 40: Slovenský Pohár Ženy 2011/2012
+- 41: Extraliga Muži 2011/2012
+- 42: Slovenský Pohár Muži 2011/2012
+- 43: Extraliga Ženy 2010/2011
+- 44: Slovenský Pohár Ženy 2010/2011
+- 45: Extraliga Muži 2010/2011
+- 46: Slovenský Pohár Muži 2010/2011
+- 47: Extraliga Ženy 2009/2010
+- 48: Slovenský Pohár Ženy 2009/2010
+- 49: Extraliga Muži 2009/2010
+- 50: Slovenský Pohár Muži 2009/2010
+- 51: Extraliga Ženy 2020/2021
+- 52: Slovenský Pohár Ženy 2020/2021
+- 53: Extraliga Muži 2020/2021
+- 54: Slovenský Pohár Muži 2020/2021
+- 55: Niké Extraliga Ženy 2021/2022
+- 56: Niké Slovenský Pohár Ženy 2021/2022
+- 57: Niké Extraliga Muži 2021/2022
+- 58: Niké Slovenský Pohár Muži 2021/2022
+- 59: Niké Extraliga Ženy 2022/2023
+- 60: Niké Slovenský Pohár Ženy 2022/2023
+- 61: Niké Extraliga Muži 2022/2023
+- 62: Niké Slovenský Pohár Muži 2022/2023
+- 63: Niké Extraliga Ženy 2023/2024
+- 64: Niké Slovenský Pohár Ženy 2023/2024
+- 65: Niké Extraliga Muži 2023/2024
+- 66: Niké Slovenský Pohár Muži 2023/2024
+- 67: M-SR Junioriek 2023-2024  `[youth]`
+- 68: Niké Extraliga ženy 2024/2025
+- 69: Niké Slovenský pohár ženy 2024/2025
+- 70: Niké Extraliga muži 2024/2025
+- 71: Niké Slovenský pohár muži 2024/2025
+- 72: 1. liga juniorky 2024/2025  `[youth]`
+- 73: 1. liga muži 2024/2025
+- 74: 1. liga juniori 2024/2025  `[youth]`
+- 75: 1. liga ženy 2024/2025
+- 76: M-SR Kadeti 2024/2025  `[youth]`
+- 77: M-SR Starší žiaci 2024/2025
+- 78: M-SR Kadetky 2024/2025  `[youth]`
+- 79: M-SR Staršie žiačky 2024/2025
+- 80: Niké Extraliga ženy 2025/2026
+- 81: Niké Slovenský pohár ženy 2025/2026
+- 82: Niké Extraliga muži 2025/2026
+- 83: Niké Slovenský pohár muži 2025/2026
+- 84: 1. liga juniorky 2025/2026  `[youth]`
+- 85: 1. liga muži 2025/2026
+- 86: 1. liga juniori 2025/2026  `[youth]`
+- 87: 1. liga ženy 2025/2026
+- 92: Prelínacia súťaž žien 2025/2026
+- 93: M-SR staršie žiačky 2025/2026
+- 94: M-SR kadetky 2025/2026  `[youth]`
+- 95: M-SR kadeti 2025/2026  `[youth]`
+- 96: M-SR starší žiaci 2025/2026
+- 97: Niké Extraliga ženy 2026/2027
+- 98: Niké Slov. pohár ženy 2026/2027
+- 99: Niké Extraliga muži 2026/2027
+- 100: Niké Slov. pohár muži 2026/2027
+- 101: 1. liga juniorky 2026/2027  `[youth]`
+- 102: 1. liga muži 2026/2027
+- 103: 1. liga juniori 2026/2027  `[youth]`
+- 104: 1. liga ženy 2026/2027
+
+## Slovenia — `ozs` (108 competitions)
+
+- 23: 1. DOL Radenska Classic
+- 24: 1. DOL Radenska Naturelle
+- 25: Pokal SLO - moki
+- 30: 1. DOL Radenska Classic
+- 31: 1. DOL Radenska Naturelle
+- 32: Pokal SLO - moški
+- 33: 1. DOL
+- 34: 1. DOL
+- 35: 1. DOL
+- 36: 1. DOL
+- 37: 1. DOL
+- 38: 1. DOL
+- 39: člani
+- 40: članice
+- 41: člani
+- 42: članice
+- 43: člani
+- 44: članice
+- 46: 2. DOL moški
+- 47: 1B. DOL ženske
+- 50: 1. DOL moški
+- 51: 2. DOL moški
+- 52: 1A. DOL ženske
+- 53: 1B. DOL ženske
+- 55: Sportklub 1A. DOL moški
+- 67: 1B. DOL moški
+- 68: Sportklub 1A. DOL ženske
+- 69: 1B. DOL ženske
+- 70: 2. DOL moški
+- 71: 2. DOL ženske - vzhod
+- 72: 2. DOL ženske - zahod
+- 73: 3. DOL moški
+- 74: 3. DOL ženske
+- 75: Pokal
+- 76: Sportklub 1A. DOL moški
+- 77: 1B. DOL moški
+- 78: 2. DOL moški
+- 79: 3. DOL moški
+- 80: Sportklub 1A. DOL ženske
+- 81: 1B. DOL ženske
+- 82: 2. DOL ženske - vzhod
+- 83: 2. DOL ženske - zahod
+- 84: 3. DOL ženske - zahod
+- 85: 3. DOL ženske - vzhod
+- 86: Pokal M
+- 87: Pokal Ž
+- 88: Sportklub 1A. DOL moški
+- 89: 1B. DOL moški
+- 90: 2. DOL moški
+- 91: 3. DOL moški
+- 92: Sportklub 1A. DOL ženske
+- 93: 1B. DOL ženske
+- 94: 2. DOL ženske - vzhod
+- 95: 2. DOL ženske - zahod
+- 96: 3. DOL ženske - zahod
+- 97: 3. DOL ženske - vzhod
+- 98: Pokal M
+- 99: Pokal Ž
+- 100: 1B. DOL ženske / 4
+- 101: 1B. DOL moški / 4
+- 102: Sportklub 1A. DOL moški
+- 104: Sportklub 1A. DOL ženske
+- 105: 1B. DOL ženske
+- 106: 2. DOL ženske - vzhod
+- 107: 2. DOL ženske - zahod
+- 108: 3. DOL ženske - zahod
+- 109: 3. DOL ženske - vzhod
+- 110: Pokal SLO ženske
+- 111: 1B. DOL moški
+- 112: 2. DOL moški
+- 113: 3. DOL moški
+- 114: Pokal SLO moški
+- 116: Sportklub 1A. DOL moški
+- 117: Sportklub 1A. DOL ženske
+- 118: 1B. DOL ženske
+- 119: 2. DOL ženske - vzhod
+- 120: 2. DOL ženske - zahod
+- 121: 3. DOL ženske - zahod
+- 122: 3. DOL ženske - vzhod
+- 123: Pokal SLO ženske
+- 124: 1B. DOL moški
+- 125: 2. DOL moški
+- 126: 3. DOL moški
+- 127: Pokal SLO moški
+- 128: Sportklub 1A. DOL moški
+- 129: 1B. DOL moški
+- 130: 2. DOL moški
+- 131: 3. DOL moški
+- 132: Pokal SLO moški
+- 133: Sportklub 1A. DOL ženske
+- 134: 1B. DOL ženske
+- 135: 2. DOL ženske - vzhod
+- 136: 2. DOL ženske - zahod
+- 137: 3. DOL ženske - vzhod
+- 138: 3. DOL ženske - zahod
+- 139: Pokal SLO ženske
+- 141: kvalifikacije
+- 142: Sportklub Superliga moški
+- 143: 1. liga moški
+- 144: 2. liga moški vzhod
+- 145: 2. liga moški zahod
+- 146: Sportkluba Superliga ženske
+- 147: 1. liga ženske
+- 149: 2. liga ženske
+- 150: 3. liga ženske vzhod
+- 151: 3. liga ženske zahod
+- 152: Pokal SLO moški
+- 153: Pokal SLO ženske
+
+## Spain — `rfevb` (152 competitions)
+
+- 1: Superliga Masculina 09-10
+- 2: Copa el Rey 2009/2010
+- 3: Supercopa de España
+- 4: Superliga Femenina de Voleibol
+- 5: XXXV Copa de la Reina 2010
+- 7: Superliga Masculina 10-11
+- 8: Superliga Femenina de Voleibol
+- 9: Superliga Masculina 11-12
+- 10: Superliga Masculina 2
+- 11: Superliga Femenina
+- 12: Superliga Femenina 2 2011-12
+- 13: Superliga Masculina 12-13
+- 14: Superliga Masculina 2
+- 15: Superliga Femenina
+- 16: Superliga Femenina 2 2012-13
+- 17: Superliga Masculina
+- 18: Superliga Masculina 2
+- 19: Superliga Femenina
+- 20: Superliga Femenina 2
+- 21: Superliga Masculina
+- 22: Superliga Masculina 2
+- 23: Superliga Femenina
+- 24: Superliga Femenina 2
+- 26: U-19 Men WEVZA Volleyball Championship  `[youth]`
+- 27: U-16 Women WEVZA Volleyball Championship  `[youth]`
+- 29: Superliga Masculina
+- 30: Superliga Masculina 2
+- 31: Superliga Femenina
+- 32: Superliga Femenina 2
+- 33: U18W CHRISTMAS INTERNATIONAL TOURNAMENT  `[youth]`
+- 34: U19M CHRISTMAS INTERNATIONAL TOURNAMENT  `[youth]`
+- 35: Superliga Masculina
+- 36: Superliga Masculina 2
+- 37: Superliga Iberdrola
+- 38: Superliga Femenina 2
+- 39: U18W CHRISTMAS INTERNATIONAL TOURNAMENT  `[youth]`
+- 40: U18M CHRISTMAS INTERNATIONAL TOURNAMENT  `[youth]`
+- 41: WEVZA U18 Valladolid  `[youth]`
+- 42: Superliga Femenina 2 2017/18
+- 43: Liga Iberdrola 2017/18
+- 44: Superliga Masculina 2017-18
+- 45: Superliga Masculina 2 2017-18
+- 46: XLIII Copa de SM El Rey
+- 47: XLIII Copa de SM La Reina
+- 48: Superliga Femenina 2 2018/19
+- 49: Liga Iberdrola 2018/19
+- 50: Superliga Masculina 2018-19
+- 51: Superliga Masculina 2 2018-19
+- 52: XLIV Copa de SM El Rey
+- 53: XLIV Copa de SM La Reina
+- 54: Supercopa Femenina
+- 55: Supercopa Masculina
+- 56: ALL STAR IBERDROLA
+- 57: Superliga Femenina 2 2019-20
+- 58: Liga Iberdrola 2019-20
+- 59: Superliga Masculina 2019-20
+- 60: Superliga Masculina 2 2019-20
+- 61: XLV Copa de SM El Rey
+- 62: XLIV Copa de SM La Reina
+- 63: Supercopa Iberdrola
+- 64: Supercopa Masculina
+- 65: ALL STAR IBERDROLA
+- 66: All Star SVM
+- 67: Superliga Femenina 2 2020-21
+- 68: Liga Iberdrola 2020-21
+- 69: Superliga Masculina 2020-21
+- 70: Superliga Masculina 2 20-
+- 71: XLVI Copa de SM El Rey
+- 72: XLVI Copa de SM La Reina
+- 73: Supercopa Iberdrola
+- 74: Supercopa Masculina
+- 75: ALL STAR IBERDROLA
+- 76: All Star SVM
+- 77: Copa Princesa 2021
+- 78: Copa Príncipe
+- 79: WEVZA U18 Women Championship  `[youth]`
+- 80: Superliga Femenina 2 2021-22
+- 81: Liga Iberdrola 201-22
+- 82: Superliga Masculina 2021-22
+- 83: Superliga Masculina 2 21-22
+- 84: XLVII Copa de SM El Rey
+- 85: XLVII Copa de SM La Reina Iberdrola
+- 86: Supercopa Iberdrola
+- 87: Supercopa Masculina
+- 88: ALL STAR IBERDROLA
+- 89: All Star SVM
+- 90: Copa Princesa 2022
+- 91: Copa Príncipe
+- 92: WEVZA U18 Women Championship  `[youth]`
+- 109: Superliga Femenina 2 2022-23
+- 110: Liga Iberdrola 22-23
+- 111: Superliga Masculina 2022-23
+- 112: Superliga Masculina 2 22-23
+- 113: XLVIII Copa de SM El Rey
+- 114: XLVIII Copa de SM La Reina Iberdrola
+- 115: Supercopa Iberdrola
+- 116: Supercopa Masculina
+- 117: ALL STAR IBERDROLA
+- 118: All Star SVM
+- 119: Copa Princesa 2023
+- 120: Copa Príncipe
+- 121: WEVZA U19 Women Championship  `[youth]`
+- 122: Superliga Femenina 2 2023-24
+- 123: Liga Iberdrola 23-24
+- 124: Superliga Masculina 2023-24
+- 125: Superliga Masculina 2 23-24
+- 126: XLIX Copa de SM El Rey
+- 127: XLIX Copa de SM La Reina Iberdrola
+- 128: Supercopa Iberdrola
+- 129: Supercopa Masculina
+- 130: ALL STAR IBERDROLA
+- 131: All Star SVM
+- 132: Copa Princesa
+- 133: Copa Príncipe
+- 134: WEVZA U18 Men Championship  `[youth]`
+- 135: Copa Ibérica
+- 136: Superliga Femenina 2 2024-25
+- 137: Liga Iberdrola
+- 138: Superliga Masculina 2024-25
+- 139: Superliga Masculina 2 24-25
+- 140: L Copa de SM El Rey
+- 141: L Copa de SM La Reina Iberdrola
+- 142: Supercopa Iberdrola
+- 143: Supercopa Masculina
+- 144: ALL STAR IBERDROLA
+- 145: All Star SVM
+- 146: Copa Princesa
+- 147: Copa Príncipe
+- 148: WEVZA U18 Men Championship  `[youth]`
+- 149: Copa Ibérica
+- 150: Superliga Femenina 2 2025-26
+- 151: Liga Iberdrola
+- 152: Superliga Masculina 2025-26
+- 153: Superliga Masculina 2 25-26
+- 154: LI Copa de SM El Rey
+- 155: LI Copa de SM La Reina Iberdrola
+- 156: Supercopa Iberdrola
+- 157: Supercopa Masculina
+- 160: Copa Princesa
+- 161: Copa Príncipe
+- 162: Torneo Presentación SVM
+- 164: Superliga Femenina 2
+- 165: Liga Iberdrola
+- 166: Superliga Masculina 2026-27
+- 167: Superliga Masculina 2
+- 168: LI Copa de SM El Rey
+- 169: LI Copa de SM La Reina Iberdrola
+- 170: Supercopa Iberdrola
+- 171: Supercopa Masculina
+- 172: Copa Princesa
+- 173: Copa Príncipe
+- 174: Copa Ibérica 2026
+
+## Sweden — `svbf` (365 competitions)
+
+- 2: Elitserien 2010/11
+- 3: Elitserien 2010/11
+- 4: Grand Prix 2010/11
+- 6: Youth Championship Boys  `[youth]`
+- 7: Youth Championship Girls  `[youth]`
+- 8: Grand Prix 2011
+- 9: Ungdomens-GP
+- 10: Ungdomens-GP
+- 11: Elitserien 2011/12
+- 12: Elitserien 2011/12
+- 13: Svenska Cupen 2011
+- 14: Svenska Cupen 2011
+- 15: Grand Prix 2011/12
+- 17: Grand Prix 2012
+- 18: Elitserien 2012/13
+- 19: Elitserien 2012/13
+- 20: Ligacupen 2012
+- 21: Ligacupen 2012
+- 22: Grand Prix 2012/13
+- 23: Grand Prix 2013
+- 27: Elitserien 2013/14
+- 28: Grundserien 2013/14
+- 33: Ligacupen 2013
+- 34: Grand Prix 2013/14
+- 35: Ligacupen 2013
+- 36: SM-slutspel 2013/14
+- 37: SM-slutspel 2014
+- 38: Grand Prix 2014
+- 39: Elitseriekval 2013/14
+- 41: Grundserien 2014/15
+- 42: Grundserien 2014/15
+- 44: Grand Prix 2014/15
+- 46: SM-slutspel 2014/15
+- 47: SM-slutspel 2015
+- 48: Grand Prix 2015
+- 49: Elitseriekval 2014/15
+- 54: Junior-SM 2015  `[youth]`
+- 55: Junior-SM 2015 Dam  `[youth]`
+- 57: Elitserien 2015/16
+- 58: Grundserien 2015/16
+- 59: Grand Prix 2015/16
+- 60: SM-slutspel 2015/16
+- 61: SM-slutspel 2015/16
+- 62: Grand Prix 2015/16
+- 63: Kval till Elitserien 2015/16
+- 64: Junior-SM 2016  `[youth]`
+- 65: Junior-SM 2016 Dam  `[youth]`
+- 66: Grundserien 2016/17
+- 67: Grundserien 2016/17
+- 68: Grand Prix 2016/17
+- 69: SM-slutspel 2016/17
+- 70: SM-slutspel 2016/17
+- 71: Grand Prix 2016/17
+- 72: Kval till Elitserien 2016/17
+- 73: Junior-SM 2017  `[youth]`
+- 74: Junior-SM 2017 Dam  `[youth]`
+- 76: Elitserien Dam 2017/18
+- 77: Elitserien Herr 2017/18
+- 78: Div 1 Norra Dam 2017/18
+- 79: Div 1 Södra Dam 2017/18
+- 80: Div 2 Norra Dam 2017/18
+- 81: Div 1 Norra Herr 2017/18
+- 82: Div 1 Södra Herr 2017/18
+- 83: Div 2 Östra Dam 2017/18
+- 84: Div 2 Mellersta Norra Dam 2017/18
+- 85: Div 2 Mellersta Södra Dam 2017/18
+- 86: Div 2 Västra Dam 2017/18
+- 87: Div 2 Södra Dam 2017/18
+- 88: Div 2 Södra Herr 2017/18
+- 89: Div 2 Mellersta Herr 2017/18
+- 90: Div 2 Norra Herr 2017/18
+- 91: Mellersta Dam - Div 3
+- 92: Div 3 Mellersta Herr  2017/18
+- 93: Nordsvenskan Dam - Div 3
+- 95: Grand Prix Herr 2017/18
+- 96: Grand Prix Dam 2017/18
+- 98: SM-slutspel Herr 2017/18
+- 99: SM-slutspel Dam 2017/18
+- 100: Kval till Elitserien 2017/18
+- 101: Junior-SM 2017/18  `[youth]`
+- 102: Junior-SM 2017/18 Dam  `[youth]`
+- 103: Elitserien Damer 2018/19
+- 104: Elitserien Herrar 2018/19
+- 105: Play Off Damer 2018/19
+- 106: Play Off Herrar 2018/19
+- 107: Div 1 Norra Damer 2018/19
+- 108: Div 1 Södra Damer 2018/19
+- 109: Div 1 Norra Herrar 2018/19
+- 110: Div 1 Södra Herrar 2018/19
+- 111: Div 2 Norra Damer 2018/19
+- 112: Div 2 Norra Herrar 2018/19
+- 113: Div 2 Mellersta Herrar 2018/19
+- 114: Div 2 Mellersta Östra Damer  2018/19
+- 115: Div 2 Mellersta Västra Damer 2018/19
+- 116: Div 2 Östra Damer 2018/19
+- 117: Div 2 Södra Damer 2018/19
+- 118: Div 2 Södra Herrar 2018/19
+- 119: Div 2 Västra Damer 2018/19
+- 120: T1
+- 121: Div 3 Mellersta Damer 2018/19
+- 122: Play Off In Damer 2018/19
+- 123: Play Off In Herrar 2018/19
+- 124: Div 3 Norra Damer 2018/19
+- 128: Grand Prix Herrar 2018/19
+- 129: Grand Prix Damer 2018/19
+- 130: SM-slutspel Damer 2018/19
+- 131: SM-slutspel Herrar 2018/19
+- 143: Junior-SM Herrar 2018/19  `[youth]`
+- 144: Junior-SM 2018/19 Damer  `[youth]`
+- 145: Kval till Elitserien Damer 2018/19
+- 146: Elitserien Damer 2019/20
+- 147: Elitserien Herrar 2019/20
+- 148: Div 1 Norra Damer 2019/20
+- 149: Div 2 Östra Damer 2019/20
+- 150: Div 2 Mellersta Östra Damer 2019/20
+- 151: Div 1 Södra Damer 2019/20
+- 152: Div 1 Norra Herrar 2019/20
+- 153: Div 1 Södra Herrar 2019/20
+- 154: Div 2 Norra Damer 2019/20
+- 155: Div 2 Mellersta Västra Damer 2019/20
+- 156: Div 2 Västra Damer 2019/20
+- 157: Div 2 Södra Damer 2019/20
+- 158: Div 2 Norra Herrar 2019/20
+- 159: Div 2 Mellersta Herrar 2019/20
+- 160: Div 2 Södra Herrar 2019/20
+- 161: Div 3 Norra Damer 2019/20
+- 162: Div 3 Mellersta Damer 2019/20
+- 164: Div 3 Mellersta Herrar 2019/20
+- 165: U23-SM 2019 Herrar  `[youth]`
+- 166: U23-SM 2019 Damer  `[youth]`
+- 167: Grand Prix Damer 2019/20
+- 168: Ungdomens-GP Pojkar
+- 169: Grand Prix Herrar 2019/20
+- 170: Ungdomens-GP Flickor
+- 171: SM-slutspel Herrar 2019/20
+- 172: SM-slutspel Damer 2019/20
+- 174: Elitserien Herrar 2020/21
+- 175: Elitserien Damer 2020/21
+- 176: Div 1 Norra Damer 2020/21
+- 177: Div 1 Norra Herrar 2020/21
+- 178: Div 1 Södra Herrar 2020/21
+- 179: Div 2 Norra Damer 2020/21
+- 180: Div 2 Östra Damer 2020/21
+- 181: Div 2 Mellersta Västra Damer 2020/21
+- 182: Div 2 Mellersta Östra Damer 2020/21
+- 183: Div 2 Södra Damer 2020/21
+- 184: Div 2 Västra Damer 2020/21
+- 185: Div 2 Norra Herrar 2020/21
+- 186: Div 2 Östra Herrar 2020/21
+- 187: Div 2 Mellersta Herrar 2020/21
+- 188: Div 2 Södra Herrar 2020/21
+- 189: Div 3 Östra Damer2020/21
+- 190: Div 3 Södra Damer 2020/21
+- 191: Div 3 Västra Damer 2020/21
+- 192: Div 3 Södra Herrar 2020/21
+- 193: Div 3 Östra Herrar 2020/21
+- 194: Div 3 Mellersta Herrar 2020/21
+- 195: Div 3 Norra Damer 2020/21
+- 196: Div 1 Södra Damer 2020/21
+- 197: Junior-SM 2020/21 Damer  `[youth]`
+- 198: Junior-SM 2020/21 Herrar  `[youth]`
+- 199: U23-SM 2020 Damer  `[youth]`
+- 200: U23-SM 2020 Herrar  `[youth]`
+- 232: Grand Prix Herrar 2020/21
+- 233: Grand Prix Damer 2020/21
+- 234: SM-slutspel Damer 2020/21
+- 235: SM-slutspel Herrar 2020/21
+- 241: Div 3 Mellersta Damer 2021/22
+- 244: Div 3 Norra Herrar 2021/22
+- 245: Div 3 Östra Damer 2021/22
+- 246: Div 3 Östra Herrar 2021/22
+- 249: Div 1 Norra Damer 2021/22
+- 250: Div 1 Norra Herrar 2021/22
+- 251: Div 1 Södra Damer 2021/22
+- 252: Div 1 Södra Herrar 2021/22
+- 253: Div 2 Mellersta Herrar 2021/22
+- 254: Div 2 Mellersta Östra Damer 2021/22
+- 255: Div 2 Mellersta Västra Damer 2021/22
+- 256: Div 2 Norra Damer 2021/22
+- 257: Div 2 Norra Herrar 2021/22
+- 258: Div 2 Östra Damer 2021/22
+- 259: Div 2 Östra Herrar 2021/22
+- 260: Div 2 Södra Damer 2021/22
+- 261: Div 2 Södra Herrar 2021/22
+- 262: Div 2 Västra Damer 2021/22
+- 263: Elitserien Damer 2021/22
+- 264: Elitserien Herrar 2021/22
+- 265: Div 3 Södra Herrar 2021/22
+- 266: Div 3 Södra Damer 2021/22
+- 267: Div 3 Mellersta Herrar 2021/22
+- 275: Div 3 Norra Damer 2021/22
+- 276: U23-SM 2021 Herrar  `[youth]`
+- 277: U23-SM 2021 Damer  `[youth]`
+- 278: Grand Prix Damer 2021/22
+- 279: Grand Prix Herrar 2021/22
+- 280: SM-slutspel Herrar 2021/22
+- 281: SM-slutspel Damer 2021/22
+- 282: Play Down Damer
+- 283: Kval Div 1 Norra Herrar
+- 284: Kval Div 1 Norra Damer
+- 285: Kval Div 1 Södra Damer
+- 286: Kval Elitserien Damer
+- 287: Kval Div 1 Södra Herrar
+- 288: Träningslandskamp Sverige - Estland
+- 299: Elitserien Damer  2022/23
+- 300: Division 1 Damer Norra 2022/23
+- 301: Division 1 Damer Södra 2022/23
+- 302: Division 2 Damer Södra 2022/23
+- 303: Division 2 Damer Mellersta Södra 2022/23
+- 304: Division 2 Damer Mellersta Västra 2022/23
+- 305: Division 2 Damer Mellersta Östra 2022/23
+- 306: Division 2 Damer Östra 2022/23
+- 308: Division 3 Damer Södra 2022/23
+- 309: Division 3 Damer Mellersta Södra 2022/23
+- 310: Division 3 Damer Mellersta Västra 2022/23
+- 311: Division 3 Damer Mellersta Norra 2022/23
+- 312: Division 3 Damer Norra 2022/23
+- 313: Division 3 Damer Östra 2022/23
+- 314: Elitserien Herrar  2022/23
+- 315: Division 1 Herrar Norra 2022/23
+- 316: Division 1 Herrar Södra 2022/23
+- 317: Division 2 Herrar Mellersta 2022/23
+- 318: Division 2 Herrar Södra 2022/23
+- 319: Division 2 Herrar Östra 2022/23
+- 320: Division 2 Herrar Norra 2022/23
+- 321: Division 3 Herrar Södra 2022/23
+- 322: Division 3 Herrar Västra 2022/23
+- 323: Division 3 Herrar Mellersta Västra 2022/23
+- 324: Division 3 Herrar Norra 2022/23
+- 325: Division 3 Herrar Östra 2022/23
+- 326: Division 2 Damer Norra 2022/23
+- 327: U23-SM 2022 Herrar  `[youth]`
+- 328: U23-SM 2022 Damer  `[youth]`
+- 329: Grand Prix Herrar 2022/23
+- 330: Grand Prix Damer 2022/23
+- 331: Ungdomens-GP Flickor 2023
+- 332: Ungdomens-GP Pojkar 2023
+- 333: SM-slutspel Damer 2022/23
+- 334: SM-slutspel Herrar 2022/23
+- 335: Play Down Damer
+- 336: Play Down Herrar
+- 337: Kval Elitserien Damer
+- 338: Kval Elitserien Herrar
+- 339: Kval till Div 1 Södra Damer
+- 340: Kval till Div 1 Norra Damer
+- 341: Träningslandskamp Sverige-Ungern
+- 342: Elitserien Herrar 2023/24
+- 343: Division 1 Norra Damer  2023/24
+- 344: Division 1 Södra Damer  2023/24
+- 345: Division 1 Norra Herrar  2023/24
+- 346: Division 1 Södra Herrar  2023/24
+- 347: Division 2 Norra Damer  2023/24
+- 348: Division 2 Södra Damer  2023/24
+- 349: Division 2 Mellersta Södra Damer  2023/24
+- 350: Division 2 Mellersta Västra Damer  2023/24
+- 351: Division 2 Östra Damer  2023/24
+- 352: Division 2 Mellersta Östra Damer  2023/24
+- 353: Division 2 Södra Herrar  2023/24
+- 354: Division 2 Norra Herrar  2023/24
+- 355: Division 2 Mellersta Östra Herrar  2023/24
+- 356: Division 2 Mellersta Västra Herrar  2023/24
+- 357: Division 2 Östra Herrar  2023/24
+- 358: Division 3 Östra Damer   2023/24
+- 359: Division 3 Norra Damer   2023/24
+- 360: Division 3 Södra Damer  2023/24
+- 361: Division 3 Mellersta Södra Damer  2023/24
+- 362: Division 3 Västra Damer  2023/24
+- 363: Division 3 Mellersta Västra Damer  2023/24
+- 364: Division 3 Mellersta Östra Damer  2023/24
+- 365: Division 3 Östra Herrar  2023/24
+- 366: Division 3 Norra Herrar  2023/24
+- 367: Division 3 Södra Herrar  2023/24
+- 368: Division 3 Mellersta Södra Herrar  2023/24
+- 369: Division 3 Västra Herrar  2023/24
+- 370: Division 3 Mellersta Östra Herrar  2023/24
+- 371: Elitserien Damer 2023/24
+- 372: Supercupen Herrar 2023
+- 373: Supercupen Damer 2023
+- 374: U23-SM 2023 Damer  `[youth]`
+- 375: U23-SM 2023 Herrar  `[youth]`
+- 376: Grand Prix Herrar 2023/24
+- 377: Grand Prix Damer 2023/24
+- 378: Ungdomens-GP Pojkar 2024
+- 379: Ungdomens-GP Flickor 2024
+- 380: SM-slutspel Herrar 2023/24
+- 381: SM-slutspel Damer 2023/24
+- 382: Kval till Div 1 Norra Damer
+- 383: Kval till Div 1 Södra Damer
+- 384: Kval till Div 1 Herrar
+- 385: Träningslandskamp Sverige - Danmark U20  `[youth]`
+- 386: Träningslandskamp Sverige - Danmark
+- 387: Division 3 Norra Damer  2024/25
+- 388: Division 3 Mellersta Östra  2024/25
+- 389: Division 3 Östra Damer  2024/25
+- 390: Div 3 Mellersta Damer  2024/25
+- 391: Division 3 Mellersta Västra Damer  2024/25
+- 392: Division 3 Nordvästra Damer  2024/25
+- 393: Division 3 Sydvästra Damer  2024/25
+- 394: Division 3 Mellersta Södra Damer  2024/25
+- 395: Division 3 Södra Damer  2024/25
+- 396: Division 3 Södra Herrar  2024/25
+- 397: Division 3 Norra Herrar  2024/25
+- 398: Division 3 Mellersta Herrar  2024/25
+- 399: Division 3 Östra Herrar  2024/25
+- 400: Division 3 Västra Herrar  2024/25
+- 401: Division 3 Mellersta Östra Herrar  2024/25
+- 402: Elitserien Damer  2024/25
+- 403: Elitserien Herrar  2024/25
+- 404: Division 1 Södra Damer  2024/25
+- 405: Division 1 Norra Damer  2024/25
+- 406: Division 1 Södra Herrar  2024/25
+- 407: Division 1 Norra Herrar  2024/25
+- 408: Division 2 Södra Damer 2024/25
+- 409: Division 2 Mellersta Södra Damer 2024/25
+- 410: Division 2 Mellersta Östra Damer 2024/25
+- 411: Division 2 Östra Damer  2024/25
+- 412: Division 2 Mellersta Västra Damer 2024/25
+- 413: Division 2 Norra Damer  2024/25
+- 414: Division 2 Södra Herrar  2024/25
+- 415: Division 2 Mellersta Östra Herrar  2024/25
+- 416: Division 2 Östra Herrar  2024/25
+- 417: Division 2 Mellersta Västra Herrar  2024/25
+- 418: Division 2 Mellersta Södra Herrar  2024/25
+- 419: Division 2 Norra Herrar  2024/25
+- 420: Svenska Supercupen Damer 2024/25
+- 421: Svenska Supercupen Herrar 2024/25
+- 423: U23-SM 2024 Herrar  `[youth]`
+- 424: U23-SM 2024 Damer  `[youth]`
+- 427: Grand Prix Damer  2024/25
+- 428: Grand Prix Herrar  2024/25
+- 429: Ungdomens-GP Flickor 2025
+- 430: Ungdomens-GP Pojkar 2025
+- 431: SM-slutspel Herrar 2024/25
+- 432: SM-slutspel Damer 2024/25
+- 433: Kval till Div 1 Norra Damer
+- 434: Kval till Div 1 Södra Damer
+- 435: Kval till Div 1 Norra Herrar
+- 436: Kval till Div 1 Södra Herrar
+- 437: Division 1 Södra Herrar  2025/26
+- 438: Divsion 1 Norra Herrar  2025/26
+- 439: Elitserien Damer  2025/26
+- 440: Svenska Supercupen 2025 Damer
+- 441: Elitserien Herrar  2025/26
+- 442: Svenska Supercupen 2025 Herrar
+- 443: Division 1 Norra Damer  2025/26
+- 444: Division 1 Södra Damer  2025/26
+- 445: Grand Prix Damer  2025/26
+- 446: Grand Prix Herrar  2025/26
+- 447: SM-Slutspel Herrar 2025/26
+- 448: Playdown Herrar 2025/26
+- 449: SM-slutspel Damer 2025/26
+- 450: Kval Elitserien Herrar 2025/26
+- 451: Ligacupen Herrar  2026/27
+- 452: test
+- 453: Elitserien Herrar  2026/27
+- 454: Div1 Södra Herrar  2026/27
+- 455: Div 1 Norra Herrar  2026/27
+- 456: Ligacupen Damer 2026/27
+- 457: test
+- 458: Elitserien Damer  2026/27
+- 459: Division 1 Södra Damer  2026/27
+- 460: Division 1 Norra Damer  2026/27
+- 461: Swe - Est
+- 462: Grand Prix Herrar  2026/27
+- 463: Grand Prix Damer  2026/27
+
+## Switzerland — `swi` (91 competitions)
+
+- 2: Volleyball League Men 2013/2014
+- 4: Volleyball League Women 2013/2014
+- 5: Volleyball League Men 2014/2015
+- 6: Volleyball League Women 2014/2015
+- 9: Cornèrcard Volley Cup
+- 10: Volleyball League Men 2015/2016
+- 11: Volleyball League Women 2015/2016
+- 12: Cornèrcard Volley Cup
+- 13: Cornèrcard Volley Cup
+- 14: Volleyball League Men 2016/2017
+- 15: Volleyball League Women 2016/2017
+- 16: Cornèrcard Volley Cup
+- 17: Cornèrcard Volley Cup
+- 18: NLA Volleyball League Men 2017/2018
+- 19: Volleyball League Women 2017/2018
+- 20: Mobiliar Volley Cup
+- 21: Mobiliar Volley Cup
+- 22: NLA Volleyball League Men 2018/2019
+- 23: Volleyball NLA Women 2018/2019
+- 24: Mobiliar Volley Cup
+- 25: Mobiliar Volley Cup
+- 26: Volleyball NLB Women 2018/2019
+- 27: NLB Volleyball League Men 2018/2019
+- 28: NLA Volleyball League Men 2019/2020
+- 29: Volleyball NLA Women 2019/2020
+- 30: Mobiliar Volley Cup
+- 31: Mobiliar Volley Cup
+- 32: Volleyball NLB Women 2019/2020
+- 33: NLB Volleyball League Men 2019/2020
+- 34: NLA Volleyball League Men 2020/2021
+- 35: Volleyball NLA Women 2020/2021
+- 36: Mobiliar Volley Cup
+- 37: Mobiliar Volley Cup
+- 38: Volleyball NLB Women 2020/2021
+- 39: NLB Volleyball League Men 2020/2021
+- 40: Supercup 2020
+- 41: Supercup 2020
+- 42: NLA Volleyball League Men 2021/2022
+- 43: Volleyball NLA Women 2021/2022
+- 44: Mobiliar Volley Cup
+- 45: Mobiliar Volley Cup
+- 46: Volleyball NLB Women 2021/2022
+- 47: NLB Volleyball League Men 2021/2022
+- 48: Supercup 2021
+- 49: Supercup 2021
+- 50: NLA Volleyball League Men 2022/2023
+- 51: NLA Volleyball League Men 2021/2022
+- 52: Volleyball NLA Women 2022/2023
+- 53: Mobiliar Volley Cup
+- 54: Mobiliar Volley Cup
+- 55: Volleyball NLB Women 2022/2023
+- 56: NLB Volleyball League Men 2022/2023
+- 57: Supercup 2022
+- 58: Supercup 2022
+- 60: TEST NLA MEN
+- 61: NLA Volleyball League Men 2023/2024
+- 63: Volleyball NLA Women 2023/2024
+- 64: Mobiliar Volley Cup
+- 65: Mobiliar Volley Cup
+- 66: Volleyball NLB Women 2023/2024
+- 67: NLB Volleyball League Men 2023/2024
+- 68: Supercup 2023
+- 69: Supercup 2023
+- 70: TEST NLA MEN
+- 71: NLA Volleyball League Men 2024/2025
+- 72: Volleyball NLA Women 2024/2025
+- 73: Mobiliar Volley Cup
+- 74: Mobiliar Volley Cup
+- 75: Volleyball NLB Women 2024/2025
+- 76: NLB Volleyball League Men 2024/2025
+- 77: Supercup 2024
+- 78: Supercup 2024
+- 79: TEST NLA MEN
+- 80: NLA Volleyball League Men 2025/2026
+- 81: Volleyball NLA Women 2025/2026
+- 82: Mobiliar Volley Cup
+- 83: Mobiliar Volley Cup
+- 84: Volleyball NLB Women 2025/2026
+- 85: NLB Volleyball League Men 2025/2026
+- 86: Supercup 2025
+- 87: Supercup 2025
+- 88: TEST NLA MEN 25/26
+- 89: NLA Volleyball League Men 2026/2027
+- 90: Volleyball NLA Women 2026/2027
+- 91: Mobiliar Volley Cup
+- 92: Mobiliar Volley Cup
+- 93: Volleyball NLB Women 2026/2027
+- 94: NLB Volleyball League Men 2026/2027
+- 95: Supercup 2026
+- 96: Supercup 2026
+- 97: TEST NLA MEN 26/27
+
+## Turkey — `tvf` (76 competitions)
+
+- 4: 2013-2014 Acıbadem Erkekler Ligi
+- 5: 2013-2014 Acıbadem Bayanlar Ligi
+- 6: 2013-2014 Teledünya Süper Kupa Erkekler
+- 7: 2013-2014 Teledünya Süper Kupa Bayanlar
+- 8: 2014-2015 Erkekler Ligi
+- 9: 2013-2014 Erkekler Spor Toto Şampiyonlar Kupası
+- 10: 2014-2015 Bayanlar Ligi
+- 11: 2013-2014 Bayanlar Spor Toto Şampiyonlar Kupası
+- 12: 2014-2015 Bayanlar Süper Kupa
+- 13: 2014-2015 Erkekler Süper Kupa
+- 15: 2015-2016 Erkekler Ligi
+- 16: 2014-2015 Erkekler Spor Toto Şampiyonlar Kupası
+- 17: 2015-2016 Bayanlar Ligi
+- 18: 2014-2015 Bayanlar Spor Toto Şampiyonlar Kupası
+- 19: 2016-2017 Vestel Venus Sultanlar Ligi
+- 20: 2016-2017 Efeler Ligi
+- 21: 2016-2017 Erkekler Kupa Voley
+- 22: 2016-2017 Bayanlar Kupa Voley
+- 23: 2017-2018 Efeler Ligi
+- 24: 2017-2018 Spor Toto Şampiyonlar Kupası
+- 25: 2017-2018 Vestel Venus Sultanlar Ligi
+- 26: 2017-2018 Spor Toto Şampiyonlar Kupası
+- 27: 2017-2018 Erkekler Kupa Voley
+- 28: 2017-2018 Bayanlar Kupa Voley
+- 29: 2018-2019 Efeler Ligi
+- 30: 2018-2019 1.Erkekler Ligi
+- 31: 2018-2019 Vestel Venus Sultanlar Ligi
+- 32: 2018-2019 1.Bayanlar Ligi
+- 33: 2018-2019 Spor Toto Şampiyonlar Kupası
+- 34: 2018-2019 Spor Toto Şampiyonlar Kupası
+- 35: 2018-2019 Erkekler AXA Sigorta Kupa Voley
+- 36: 2018-2019 Bayanlar AXA Sigorta Kupa Voley
+- 37: TEST PLATFORMU
+- 38: 2019-2020 AXA Sigorta Efeler Ligi
+- 40: 2019-2020 Erkekler 1. Ligi
+- 42: 2019-2020 Vestel Venus Sultanlar Ligi
+- 43: 2019-2020 Kadınlar 1. Ligi
+- 45: 2019-2020 Kadınlar Spor Toto Şampiyonlar Kupası
+- 46: 2019-2020 Erkekler Spor Toto Şampiyonlar Kupası
+- 47: 2019-2020 Kadınlar  AXA Sigorta Kupa Voley
+- 48: 2019-2020 Erkekler AXA Sigorta Kupa Voley
+- 50: 2020-2021 Misli.com Sultanlar Ligi
+- 52: 2020-2021 Sigorta Shop Kadınlar 1. Ligi
+- 53: 2020-2021 Kadınlar AXA Sigorta Şampiyonlar Kupası
+- 56: 2020-2021 Kadınlar  AXA Sigorta Kupa Voley
+- 57: 2020-2021 AXA Sigorta Efeler Ligi
+- 58: 2020-2021 Erkekler 1. Ligi
+- 59: 2020-2021 Erkekler AXA Sigorta Şampiyonlar Kupası
+- 60: 2020-2021 Erkekler AXA Sigorta Kupa Voley
+- 62: 2021-2022 Misli.com Sultanlar Ligi
+- 63: 2021-2022 Sigorta Shop Kadınlar 1. Ligi
+- 64: 2021-2022 Spor Toto Kadınlar  Şampiyonlar Kupası
+- 65: 2021-2022 Kadınlar  AXA Sigorta Kupa Voley
+- 66: 2021-2022 AXA Sigorta Efeler Ligi
+- 67: 2021-2022 Alpaslan Endüstri Erkekler 1. Ligi
+- 68: 2021-2022 Spor Toto Erkekler Şampiyonlar Kupası
+- 69: 2021-2022 Erkekler AXA Sigorta Kupa Voley
+- 74: 2022-2023 Misli.com Sultanlar Ligi
+- 75: 2022-2023 Kadınlar 1. Ligi
+- 76: 2022-2023 Spor Toto Kadınlar  Şampiyonlar Kupası
+- 78: 2022-2023 AXA Sigorta Efeler Ligi Metin Görgün Sezonu
+- 79: 2022-2023 Alpaslan Endüstri Erkekler 1. Ligi
+- 80: 2022-2023 Spor Toto Erkekler Şampiyonlar Kupası
+- 84: 5th ISLAMIC SOLIDARITY GAMES MEN
+- 85: 5th ISLAMIC SOLIDARITY GAMES WOMEN
+- 87: 2023-2024 Vodafone Sultanlar Ligi
+- 88: 2023-2024 KFC Kadınlar 1. Ligi
+- 89: 2023-2024 AXA Sigorta Kadınlar  Şampiyonlar Kupası
+- 90: 2023-2024 AXA Sigorta Kadınlar Kupa Voley
+- 91: 2023-2024 AXA Sigorta Efeler Ligi
+- 92: 2023-2024 Alpaslan Endüstri Erkekler 1. Ligi
+- 93: 2023-2024 AXA Sigorta Erkekler Şampiyonlar Kupası
+- 94: 2023-2024 AXA Sigorta Erkekler Kupa Voley
+- 97: 2023-2024 2. Lig Erkekler Finalleri
+- 98: 2023-2024 2. Lig Kadınlar Finalleri
+- 99: 2023-2024 Oturarak Voleybol Süper Ligi
+
+## Ukraine — `uvf` (94 competitions)
+
+- 7: Ukrainian Cup 2018/19 Volleyball Wom
+- 8: Ukrainian Cup 2018/19 Volleyball Men
+- 9: XXVIII Ukrainian Volleyball Championship. Superliga Men
+- 10: XXVIII Ukrainian Volleyball Championship. Superliga Woman
+- 13: Ukrainian Volleyball Super Сup-Men 2018
+- 14: Ukrainian Volleyball Super Сup Women
+- 20: Кубок України серед чоловічих команд сезону 2019/2020 років
+- 21: Суперкубок України серед чоловічих команд 2019 року
+- 25: Кубок України серед жіночих команд сезону 2019/2020 років
+- 26: Суперкубок України серед жіночих команд 2019 року
+- 31: Кубок України серед чоловічих команд сезону 2020/2021 років
+- 32: Суперкубок України серед чоловічих команд 2020 року
+- 36: Кубок України серед жіночих команд сезону 2020/2021 років
+- 37: Суперкубок України серед жіночих команд 2020 року
+- 44: "КУБОК УКРАЇНИ-Дмарт". (чоловіки) сезон 2021/2022 років.
+- 45: "СУПЕРКУБОК УКРАЇНИ-Епіцентр". (чоловіки) сезон 2021 року.
+- 54: "КУБОК УКРАЇНИ-Дмарт". (жінки) сезон 2021/2022 років.
+- 61: "СУПЕРКУБОК УКРАЇНИ-Дмарт". (жінки) сезон 2021 року.
+- 62: "Prometey-open-2021"
+- 70: ДИТЯЧА ЛІГА-2007(дівчата)
+- 71: ДИТЯЧА ЛІГА -2010 (дівчата)
+- 72: ДИТЯЧА ЛІГА -2008 (дівчата)
+- 73: ДИТЯЧА ЛІГА -2009 (юнаки)
+- 74: XVIII Універсіада України(чоловіки)
+- 75: XVIII Універсіада України(жінки)
+- 76: ДИТЯЧА ЛІГА -2006 (дівчата)
+- 77: ДИТЯЧА ЛІГА -2006 (юнаки)
+- 78: ДИТЯЧА ЛІГА -2009 (дівчата)
+- 80: ДИТЯЧА ЛІГА -2007 (юнаки)
+- 81: ДИТЯЧА ЛІГА -2008 (юнаки)
+- 82: ДИТЯЧА ЛІГА -2010 (юнаки)
+- 92: XIX Універсіада України(чоловіки)
+- 93: XIX Універсіада України(жінки)
+- 100: "КУБОК УКРАЇНИ" серед жіночих команд 2023/2024
+- 101: "КУБОК УКРАЇНИ" серед чоловічих команд 2023/2024
+- 102: Дитяча ліга 2009 (дівчата)
+- 103: Дитяча ліга 2007 (дівчата)
+- 104: Дитяча ліга 2008 (дівчата)
+- 105: Дитяча ліга 2010 (дівчата)
+- 106: Дитяча ліга 2011 (дівчата)
+- 107: Дитяча ліга 2007 (Юнаки)
+- 108: Дитяча ліга 2008 (Юнаки)
+- 109: Дитяча ліга 2009 (Юнаки)
+- 110: Дитяча ліга 2010 (Юнаки)
+- 111: Дитяча ліга 2011 (Юнаки)
+- 113: І етап Чемпіонату України (обласний)
+- 131: XIX Універсіада України(чоловіки)
+- 139: "КУБОК УКРАЇНИ" серед жіночих команд 2024/2025
+- 140: "КУБОК УКРАЇНИ" серед чоловічих команд 2024/2025
+- 150: СУПЕРКУБОК УКРАЇНИ 2024 серед чоловічих команд
+- 151: СУПЕРКУБОК УКРАЇНИ 2024 серед жіночих команд
+- 152: Дитяча ліга 2008 р.н. (дівчата)
+- 153: Дитяча ліга 2009 р.н. (дівчата)
+- 154: Дитяча ліга 2010 р.н. (дівчата)
+- 155: Дитяча ліга 2011 р.н. (дівчата)
+- 156: Дитяча ліга 2012 р.н. (дівчата)
+- 157: Дитяча ліга 2008 р.н. (Юнаки)
+- 158: Дитяча ліга 2009 р.н. (Юнаки)
+- 159: Дитяча ліга 2010 р.н. (Юнаки)
+- 160: Дитяча ліга 2011 р.н. (Юнаки)
+- 161: Дитяча ліга 2012 р.н. (Юнаки)
+- 162: XXXV чемпіонат України серед жіночих команд вищої ліги(2025/26)
+- 163: XXXV чемпіонат України серед чоловічих команд вищої ліги(2025/26)
+- 164: XXXV чемпіонат України серед жіночих команд суперліги(2025/26)
+- 165: XXXV чемпіонат України серед жіночих команд першої ліги(2025/26)
+- 166: КУБОК УКРАЇНИ серед жіочих команд 2025/26
+- 167: КУБОК УКРАЇНИ серед чоловічих команд 2025/26
+- 168: XXXV чемпіонат України серед чоловічих команд Суперліги(2025/26)
+- 171: Дитяча ліга 2009 р.н. (дівчата)
+- 172: Дитяча ліга 2010 р.н. (дівчата)
+- 173: Дитяча ліга 2011 р.н. (дівчата)
+- 174: Дитяча ліга 2012 р.н. (дівчата)
+- 175: Дитяча ліга 2013 р.н. (дівчата)
+- 176: Дитяча ліга 2009 р.н. (Юнаки)
+- 177: Дитяча ліга 2010 р.н. (Юнаки)
+- 178: Дитяча ліга 2011 р.н. (Юнаки)
+- 179: Дитяча ліга 2012 р.н. (Юнаки)
+- 180: Дитяча ліга 2013 р.н. (Юнаки)
+- 181: СУПЕРКУБОК УКРАЇНИ 2025 серед жіночих команд
+- 182: СУПЕРКУБОК УКРАЇНИ 2025 серед чоловічих команд
+- 187: Кубок України серед чоловічих команд (2026/2027)
+- 188: Суперкубок України серед чоловічих команд 2026
+- 193: Кубок України серед жіночих команд (2026/2027)
+- 194: Суперкубок України серед жіночих команд 2026
+- 195: Дитяча ліга 2010 р.н. (Юнаки)
+- 196: Дитяча ліга 2011 р.н. (Юнаки)
+- 197: Дитяча ліга 2012 р.н. (Юнаки)
+- 198: Дитяча ліга 2013 р.н. (Юнаки)
+- 199: Дитяча ліга 2014 р.н. (Юнаки)
+- 200: Дитяча ліга 2010 р.н. (Дівчата)
+- 201: Дитяча ліга 2011 р.н. (Дівчата)
+- 202: Дитяча ліга 2012 р.н. (Дівчата)
+- 203: Дитяча ліга 2013 р.н. (Дівчата)
+- 204: Дитяча ліга 2014 р.н. (Дівчата)
+
+## Ukraine (Pro) — `pvlu` (11 competitions)
+
+- 3: Men Competition
+- 4: Women Competition
+- 6: "КУБОК ЛІГИ" серед чоловічих команд 2022
+- 8: "Прометей Опен-2022" серед чоловічих команд
+- 9: "Прометей Опен-2022" серед жіночих команд
+- 10: "КУБОК ЛІГИ" серед жіночих команд 2022
+- 16: "КУБОК УКРАЇНИ" серед чоловічих команд 2023/2024
+- 17: "КУБОК УКРАЇНИ" серед жіночих команд 2023/2024
+- 18: "СУПЕРКУБОК УКРАЇНИ" серед чоловічих команд 2023
+- 19: "СУПЕРКУБОК УКРАЇНИ" серед жіночих команд 2023
+- 20: "Прометей Опен-2023" серед чоловічих команд
+
+## Argentina — `feva` (46 competitions)
+
+- 3: Men Competition
+- 4: Liga Argentina Femenina
+- 5: Liga Argentina Femenina
+- 7: Liga Nacional de Voleibol Masculino
+- 8: Liga Argentina Femenina
+- 9: Liga Nacional de Voleibol Masculina
+- 10: Liga Federal Masculina
+- 11: Liga Federal Femenina
+- 12: Liga Nacional de Voleibol masculina
+- 13: Liga Federal Masculina 2023
+- 14: Liga Argentina Femenina 2023
+- 15: Liga Federal Femenina 2023
+- 16: Campeonato Nacional Femenino SUB 18
+- 17: Campeonato Nacional Masculino SUB 18
+- 18: Campeonato Nacional Femenino SUB 16
+- 19: Campeonato Nacional Masculino SUB 16
+- 20: Campeonato Nacional Femenino SUB 16
+- 21: Campeonato Nacional Masculino SUB 16
+- 22: Campeonato Nacional Femenino Sub 14
+- 23: Campeonato Nacional Femenino Sub 18
+- 24: Campeonato Nacional Masculino Sub 14
+- 25: Campeonato Nacional Masculino Sub 18
+- 26: Amistosos Internacionales
+- 27: Liga Argentina Femenina
+- 28: Liga Nacional de Voleibol Femenina
+- 29: Liga Federal Femenina
+- 30: Liga Nacional Masculina de Voley
+- 31: Liga Federal Masculina
+- 32: Campeonato Nacional Femenino Sub 18
+- 33: Campeonato Nacional Masculino SUB 18
+- 34: Amistosos Internacionales Femeninos
+- 35: Campeonato Nacional Femenino Sub 14
+- 36: Campeonato Nacional Masculino SUB 14
+- 38: Campeonato Nacional Femenino Sub 16
+- 39: Campeonato Nacional Masculino SUB 16
+- 40: CA.PA.PRO.V. Rama Femenina
+- 41: CA.PA.PRO.V. Rama Masculina
+- 42: JADAR Rama Femenina
+- 43: JADAR Rama Masculina
+- 45: Liga Nacional de Voleibol Masculina " Copa Lüsqtoff "
+- 46: Liga Nacional de Voleibol Femenina
+- 47: Liga Argentina Femenina
+- 48: Liga Federal Femenina
+- 49: Liga Federal Masculina
+- 50: Amistosos Internacionales
+- 51: Amistosos Internacionales Masculinos
+
+## Brazil — `cbv` (42 competitions)
+
+- 2: Superliga Masculina
+- 3: Superliga Feminina
+- 4: Teste SP
+- 5: Superliga Cimed Masculina
+- 6: Superliga Cimed Feminina
+- 8: Superliga Masculina
+- 9: Superliga Feminina
+- 11: Superliga Masculina
+- 12: Superliga Feminina
+- 13: Superliga Masculina 1XBET 2021/2022
+- 14: Superliga Feminina 1XBET 2021/2022
+- 15: Supercopa Masculina 2022
+- 16: Supercopa Feminina 2022
+- 17: Superliga Masculina 1XBET 2022/2023
+- 18: Superliga Feminina 1XBET 2022/2023
+- 21: COPA BRASIL MASCULINA 2023
+- 22: COPA BRASIL FEMININA 2023
+- 25: Sul-americano FEM 2023
+- 26: Sul-americano MASC 2023
+- 27: Superliga Masculina BET7K 2023/2024
+- 28: Superliga Feminina BET7K 2023/2024
+- 29: Supercopa BET7K 2023
+- 30: Supercopa Masculina 2023
+- 31: Supercopa BET7K 2023
+- 32: COPA BRASIL FEMININA 2024
+- 33: COPA BRASIL MASCULINA 2024
+- 34: CBS24 SUB18 DIV ESP - CDV
+- 36: CBS24 SUB18 PRIM DIV CDV
+- 37: CBS24 1A ESPECIAL SUB18F
+- 38: CBS24 1º SUB18M
+- 39: CBS24 SUB 16 MARINGA
+- 40: CBS24 SUB 16 - 1 DV
+- 41: CBS24 1 DIV MARINGA SUB 16
+- 42: CBS24 1º DIVISAO SUB16F
+- 43: CBI SUB 21 F - MARINGA
+- 44: CBI SUB 21 M - CAMPINAS
+- 45: Superliga Masculina 2024/2025
+- 46: Superliga Feminina 2024/2025
+- 47: Supercopa 2024
+- 48: Supercopa Masculina 2024
+- 49: COPA BRASIL FEMININA 2025
+- 50: COPA BRASIL MASCULINA 2025
+
+## Cordoba (ARG) — `fcv` (22 competitions)
+
+- 3: Competencia Masculina
+- 4: Competencia Femenina
+- 6: Competencia Masculina 2023
+- 7: Competencia Femenina F.C.V. 2023
+- 8: Liga Morterense 2023
+- 12: Amistosos Internacionales
+- 13: Competencia Femenina 2024
+- 14: Competencia Masculina 2024
+- 21: Liga Provincial de Desarrollo Femenina
+- 22: Liga Provincial Cordobesa Femenina
+- 23: Amistosos Internacionales Femeninos
+- 24: Liga Provincial de Desarrollo Masculina
+- 25: Liga Provincial Cordobesa Masculina
+- 26: Amistosos Internacionales Masculinos
+- 31: Competencia Masculina
+- 32: Competencia Femenina
+- 33: Partidos Amistosos Masculinos
+- 34: Partidos Amistosos Femeninos
+- 35: Copa Provincial de Mayores
+- 36: Competencia Masculina 2026
+- 37: Competencia Femenina
+- 39: Amistosos Internacionales
+
+## Peru — `fpdv` (0 competitions)
+
