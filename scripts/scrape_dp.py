@@ -90,14 +90,14 @@ for e in REGISTRY:
     nmatches, rows = scrape(e["fed"], e["comp_id"])
     # archive raw per-player-match rows
     pd.DataFrame(rows).to_csv(f"data/matches/{e['fed']}_{e['comp_id']}_{e['season']}.csv", index=False)
-    # aggregate to season per player (+ dominant team)
-    agg = defaultdict(lambda: defaultdict(float)); tc = defaultdict(Counter)
+    # aggregate to season per player, keyed by slug so name variants merge into one identity
+    agg = defaultdict(lambda: defaultdict(float)); tc = defaultdict(Counter); nc = defaultdict(Counter)
     for r in rows:
-        a = agg[r["name"]]
+        key = slug(r["name"]); a = agg[key]
         for f in ("pts", "aces", "kills", "blocks", "atk_tot", "atk_err", "atk_blk", "serve_tot", "serve_err", "rec_tot", "sets"):
             a[f] += r[f]
-        a["m"] += 1
-        if r["team"]: tc[r["name"]][r["team"]] += 1
+        a["m"] += 1; nc[key][r["name"]] += 1
+        if r["team"]: tc[key][r["team"]] += 1
     g, season, lslug = e["gender"], e["season"], e["league_slug"]
     lg = rest("GET", "leagues", params={"select": "id", "slug": f"eq.{lslug}"}).json()[0]["id"]
     # clubs
@@ -111,10 +111,10 @@ for e in REGISTRY:
             club_id[c["slug"]] = c["id"]
     # players (team-independent identity so transfers show as club changes across seasons)
     players = {}
-    for n in agg:
-        team = tc[n].most_common(1)[0][0] if tc[n] else None
-        psl = slug(n) + "-" + g
-        players.setdefault(psl, dict(slug=psl, full_name=n, current_club_id=club_id.get(slug(team)) if team else None))
+    for key in agg:
+        team = tc[key].most_common(1)[0][0] if tc[key] else None
+        psl = key + "-" + g
+        players[psl] = dict(slug=psl, full_name=nc[key].most_common(1)[0][0], current_club_id=club_id.get(slug(team)) if team else None)
     rest("POST", "players", params={"on_conflict": "slug"}, body=list(players.values()),
          prefer="resolution=merge-duplicates,return=minimal")
     pid = {}
@@ -122,9 +122,9 @@ for e in REGISTRY:
         pid[p["slug"]] = p["id"]
     # season rows + rating inputs
     ps_rows, rin = [], []
-    for n, a in agg.items():
-        team = tc[n].most_common(1)[0][0] if tc[n] else None
-        p = pid[slug(n) + "-" + g]; cid = club_id.get(slug(team)) if team else None
+    for key, a in agg.items():
+        team = tc[key].most_common(1)[0][0] if tc[key] else None
+        p = pid[key + "-" + g]; cid = club_id.get(slug(team)) if team else None
         att = a["atk_tot"]; sets = a["sets"] or 1
         hit = round((a["kills"] - a["atk_err"] - a["atk_blk"]) / att, 3) if att else None
         ps_rows.append(dict(player_id=p, league_id=lg, club_id=cid, season=season, competition="league",
