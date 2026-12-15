@@ -1,0 +1,14 @@
+name: load
+on: { workflow_dispatch: {} }
+jobs:
+  load:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q requests pandas xlrd
+      - run: python scripts/load.py
+        env:
+          SUPABASE_URL: "https://vrosepjopwqgfnpefkki.supabase.co"
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
