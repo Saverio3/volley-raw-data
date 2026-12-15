@@ -1,0 +1,15 @@
+{
+  "_comment": "Add leagues here. Key = <country>-<gender>. fed = DataProject federation code (subdomain before -web.dataproject.com). competitions map a label to {season: competitionID}. Find IDs from the site's SEASONS menu.",
+  "greece-women": {
+    "fed": "eope",
+    "competitions": {
+      "league": {"2026-27": 19, "2025-26": 15, "2024-25": 11, "2023-24": 8, "2022-23": 5}
+    }
+  },
+  "greece-men": {
+    "fed": "hvl",
+    "competitions": {
+      "league": {"2026-27": 55}
+    }
+  }
+}
