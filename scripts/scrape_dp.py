@@ -40,7 +40,9 @@ def scrape(fed, comp_id):
         try:
             html = s.get(f"{base}/MatchStatistics.aspx?mID={mid}&ID={comp_id}", timeout=60).text
             names = [t for t in dict.fromkeys(t.strip() for t in re.findall(r'(?:TeamName|Team_Name)[^>]*>\s*([^<]+?)\s*<', html)) if t and t != "&nbsp;"][:2]
-            tids = re.findall(r"TeamLogo_(\d+)", html)[:2]
+            alltid = re.findall(r"TeamLogo_(\d+)", html)
+            tids = [t for t, _ in Counter(alltid).most_common(2)]
+            tids.sort(key=lambda t: alltid.index(t))
             tabs = [t for t in pd.read_html(io.StringIO(html)) if t.shape[1] == 28][:2]
             for ti, tab in enumerate(tabs):
                 tid = tids[ti] if ti < len(tids) else None
@@ -135,6 +137,9 @@ for e in REGISTRY:
     rest("DELETE", "player_seasons", params={"league_id": f"eq.{lg}", "season": f"eq.{season}", "competition": "eq.league"}, prefer="return=minimal")
     for i in range(0, len(ps_rows), 500):
         rest("POST", "player_seasons", body=ps_rows[i:i+500], prefer="return=minimal")
+    pids_now = [x["pid"] for x in rin]
+    for i in range(0, len(pids_now), 100):
+        rest("DELETE", "ratings", params={"season": f"eq.{season}", "player_id": f"in.({','.join(pids_now[i:i+100])})"}, prefer="return=minimal")
     rt = ratings_for(rin)
     rrows = [dict(player_id=p, season=season, rating=v, rating_low=max(1, v-5), rating_high=min(99, v+5), method_version="dp-match-v1") for p, v in rt.items()]
     for i in range(0, len(rrows), 500):
