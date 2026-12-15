@@ -94,20 +94,21 @@ for meta, df, _ in [x for x in parsed if x[0]["comp"] == "league"]:
                    ({meta["team_token"]} if meta["team_token"] else set()))
     club_id = {}
     if teams:
-        rest("POST", "clubs", params={"on_conflict":"slug"},
-             body=[dict(slug=slug(t), name=t, country="GR", league_id=lg) for t in teams],
+        cbody = {slug(t): dict(slug=slug(t), name=t, country="GR", league_id=lg) for t in teams}
+        rest("POST", "clubs", params={"on_conflict":"slug"}, body=list(cbody.values()),
              prefer="resolution=merge-duplicates,return=minimal")
-        for c in rest("GET","clubs",params={"select":"id,slug","slug":f"in.{inlist(slug(t) for t in teams)}"}).json():
+        for c in rest("GET","clubs",params={"select":"id,slug","slug":f"in.{inlist(cbody.keys())}"}).json():
             club_id[c["slug"]] = c["id"]
 
-    # new players -> upsert, then fetch ids by slug
-    new_players = []
+    # new players -> upsert (deduped by slug), then fetch ids by slug
+    npd = {}
     for _, r in rows:
-        nn = norm(fullname(r))
-        if nn in byname: continue
+        if norm(fullname(r)) in byname: continue
         t = meta["team_token"] or (None if pd.isna(r["team"]) else str(r["team"]).strip())
         cid = club_id.get(slug(t)) if t else None
-        new_players.append(dict(slug=slug(fullname(r))+"-"+g, full_name=fullname(r), current_club_id=cid))
+        psl = slug(fullname(r)) + "-" + (slug(t) if t else g)
+        npd.setdefault(psl, dict(slug=psl, full_name=fullname(r), current_club_id=cid))
+    new_players = list(npd.values())
     if new_players:
         rest("POST", "players", params={"on_conflict":"slug"}, body=new_players,
              prefer="resolution=merge-duplicates,return=minimal")
@@ -132,6 +133,8 @@ for meta, df, _ in [x for x in parsed if x[0]["comp"] == "league"]:
         rin.append(dict(pid=pid, att=att, hit=hit, pset=(num(r["points"])/sets if sets else 0),
             bset=(blocks/sets if sets else 0), aset=(aces/sets if sets else 0)))
 
+    ps_rows = list({x["player_id"]: x for x in ps_rows}.values())
+    rin = list({x["pid"]: x for x in rin}.values())
     rest("DELETE","player_seasons",params={"league_id":f"eq.{lg}","season":f"eq.{season}","competition":"eq.league"},prefer="return=minimal")
     for i in range(0,len(ps_rows),500):
         rest("POST","player_seasons",body=ps_rows[i:i+500],prefer="return=minimal")
