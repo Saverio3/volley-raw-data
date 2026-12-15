@@ -39,6 +39,9 @@ def scrape(fed, comp_id):
             html = s.get(f"{base}/MatchStatistics.aspx?mID={mid}&ID={comp_id}", timeout=60).text
             teams = [t.strip() for t in re.findall(r'(?:TeamName|Team_Name)[^>]*>\s*([^<]+?)\s*<', html)]
             teams = [t for t in dict.fromkeys(teams) if t and t != "&nbsp;"][:2]
+            if mid == mids[0]:
+                print("TEAMID_CANDS:", list(dict.fromkeys(re.findall(r'(TeamLogo[_/]?\d+|T?ID(?:Team)?=\d+|teamid["\'=]\d+)', html, re.I)))[:10])
+                print("TEAMNAME_CANDS:", teams)
             tabs = [t for t in pd.read_html(io.StringIO(html)) if t.shape[1] == 28][:2]
             for ti, tab in enumerate(tabs):
                 team = teams[ti] if ti < len(teams) else None
@@ -104,10 +107,10 @@ for e in REGISTRY:
     teamnames = {tc[n].most_common(1)[0][0] for n in tc if tc[n]}
     club_id = {}
     if teamnames:
-        rest("POST", "clubs", params={"on_conflict": "slug"},
-             body=[dict(slug=slug(t), name=t, country=e["country"], league_id=lg) for t in teamnames],
+        cbody = {slug(t): dict(slug=slug(t), name=t, country=e["country"], league_id=lg) for t in teamnames}
+        rest("POST", "clubs", params={"on_conflict": "slug"}, body=list(cbody.values()),
              prefer="resolution=merge-duplicates,return=minimal")
-        for c in rest("GET", "clubs", params={"select": "id,slug", "slug": f"in.{inlist(slug(t) for t in teamnames)}"}).json():
+        for c in rest("GET", "clubs", params={"select": "id,slug", "slug": f"in.{inlist(cbody.keys())}"}).json():
             club_id[c["slug"]] = c["id"]
     # players (team-independent identity so transfers show as club changes across seasons)
     players = {}
