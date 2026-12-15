@@ -1,29 +1,19 @@
-import requests, re, io
-base = "https://eope-web.dataproject.com"
-s = requests.Session(); s.headers["User-Agent"] = "Mozilla/5.0 (X11; Linux x86_64)"
-u = f"{base}/Statistics_AllPlayers.aspx?ID=19&PID=70"
-html = s.get(u, timeout=60).text
-
-data = {}
-for m in re.finditer(r'<input\b[^>]*?>', html):
-    tag = m.group(0)
-    nm = re.search(r'name="([^"]+)"', tag); vl = re.search(r'value="([^"]*)"', tag)
-    if nm: data.setdefault(nm.group(1), vl.group(1) if vl else "")
-# simulate the Export-to-Excel image click
-data.pop("ctl00$Content_Main$ImageButton1", None)
-data["ctl00$Content_Main$ImageButton1.x"] = "12"
-data["ctl00$Content_Main$ImageButton1.y"] = "12"
-print("post fields:", len(data))
-
-r = s.post(u, data=data, timeout=120)
-print("status", r.status_code, "| ctype", r.headers.get("Content-Type"), "| disp", r.headers.get("Content-Disposition"))
-print("bytes", len(r.content), "| magic", r.content[:8].hex())
-try:
-    import pandas as pd
-    df = pd.read_excel(io.BytesIO(r.content), engine="xlrd", header=None)
-    print("PARSED xls shape:", df.shape)
-    # Elitsa present?
-    hit = df.apply(lambda row: row.astype(str).str.contains("VASILEVA", case=False).any(), axis=1)
-    print("Elitsa row found:", bool(hit.any()))
-except Exception as e:
-    print("parse err:", str(e)[:100])
+from playwright.sync_api import sync_playwright
+import pandas as pd
+url = "https://eope-web.dataproject.com/Statistics_AllPlayers.aspx?ID=19"
+with sync_playwright() as p:
+    b = p.chromium.launch()
+    pg = b.new_page()
+    pg.goto(url, wait_until="networkidle", timeout=90000)
+    pg.wait_for_timeout(4000)
+    try:
+        with pg.expect_download(timeout=90000) as di:
+            pg.click('input[title="Export to Excel"]')
+        path = di.value.path()
+        df = pd.read_excel(path, engine="xlrd", header=None)
+        print("DOWNLOADED shape:", df.shape)
+        found = df.apply(lambda r: r.astype(str).str.contains("VASILEVA", case=False).any(), axis=1).any()
+        print("Elitsa present:", bool(found))
+    except Exception as e:
+        print("ERR:", str(e)[:150])
+    b.close()
