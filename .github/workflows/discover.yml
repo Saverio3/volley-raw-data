@@ -1,0 +1,33 @@
+name: discover
+on:
+  workflow_dispatch:
+    inputs:
+      fed:
+        description: "Federation code (subdomain before -web.dataproject.com), e.g. eope, hvl, legavolley"
+        required: true
+        default: "eope"
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q requests
+      - run: |
+          cat > /tmp/d.py <<'EOF'
+          import sys, re, requests
+          fed = "${{ inputs.fed }}".strip()
+          base = f"https://{fed}-web.dataproject.com"
+          s = requests.Session(); s.headers["User-Agent"] = "Mozilla/5.0"
+          try:
+              html = s.get(f"{base}/MainHome.aspx", timeout=60).text
+          except Exception as e:
+              print("Could not reach", base, "-", str(e)[:60]); sys.exit(0)
+          pairs = re.findall(r'(?:CompetitionHome|CompetitionMatches)\.aspx\?ID=(\d+)[^>]*>\s*([^<]{2,55}?)\s*<', html)
+          seen = {}
+          for cid, lbl in pairs: seen.setdefault(cid, lbl.strip())
+          print(f"Competitions for fed '{fed}' ({len(seen)} found):")
+          for cid, lbl in sorted(seen.items(), key=lambda x: int(x[0])):
+              print(f"  ID={cid}\t{lbl}")
+          EOF
+          python -I /tmp/d.py
