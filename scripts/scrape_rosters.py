@@ -98,6 +98,21 @@ TEAMS_JS = """() => {
   return {out, dbg};
 }"""
 
+# Fallback for federations (e.g. Brazil) whose team list is logo images, not links:
+# TeamLogo_<teamid>.jpg carries the id; the name is the logo's alt/title or nearby text.
+TEAMLOGO_JS = """() => {
+  const out = {};
+  document.querySelectorAll('img[src*="TeamLogo_"]').forEach(img => {
+    const m = (img.getAttribute('src')||'').match(/TeamLogo_(\\d+)/); if (!m) return;
+    const id = m[1];
+    let name = (img.getAttribute('alt')||img.getAttribute('title')||'').trim();
+    if (!name) { const a = img.closest('a,td,div'); if (a) name = (a.innerText||'').replace(/\\s+/g,' ').trim(); }
+    if (name.length > 1 && name.length < 60 && (!(id in out) || name.length > out[id].length)) out[id] = name;
+    else if (!(id in out)) out[id] = name || '';
+  });
+  return out;
+}"""
+
 # Players carry an image named TeamPlayer_<teamid>_<playerid>.jpg inside their card or table row.
 # The row text reads "<#> <NAME> <ROLE> <height> <year> ...". We climb to the row, strip the jersey
 # number, and cut the name off at the first role word (any language) OR the first digit — so the name
@@ -208,6 +223,12 @@ with sync_playwright() as p:
             pg.wait_for_timeout(3000)
             tj = pg.evaluate(TEAMS_JS)
             teams = tj.get("out", {})
+            if not teams:  # fallback: teams are logo images on the team-search page (e.g. Brazil)
+                pg.goto(f"https://{fed}-web.dataproject.com/CompetitionTeamSearch.aspx?ID={cid}",
+                        wait_until="networkidle", timeout=90000)
+                pg.wait_for_timeout(2500)
+                teams = pg.evaluate(TEAMLOGO_JS)
+                print(f"  TEAMLOGO fallback {fed}/{cid}: {len(teams)} teams")
             print(f"  TEAMDBG {fed}/{cid}: {tj.get('dbg')}")
             rows = []; first = True
             for tid, tname in teams.items():
