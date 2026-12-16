@@ -1,0 +1,92 @@
+cid,season,teamid,team,player,nkey,pos,role_raw
+139,2026-27,1479,"Alytaus TK ""Ultra""",DANULEVIČIUS Nedas,danulevicius nedas,OPP,Opposite
+139,2026-27,1479,"Alytaus TK ""Ultra""",MINCĖ Justas,justas mince,MB,Middle-blocker
+139,2026-27,1479,"Alytaus TK ""Ultra""",KUNDROTAS Martynas,kundrotas martynas,MB,Middle-blocker
+139,2026-27,1479,"Alytaus TK ""Ultra""",MAZURAS Ignas,ignas mazuras,S,Setter
+139,2026-27,1479,"Alytaus TK ""Ultra""",KNAŠAS Audrius,audrius knasas,OH,Wing-spiker
+139,2026-27,1479,"Alytaus TK ""Ultra""",KASPARAVIČIUS Audrius,audrius kasparavicius,OH,Wing-spiker
+139,2026-27,1479,"Alytaus TK ""Ultra""",MASTEBROCKIS Redas,mastebrockis redas,OH,Wing-spiker
+139,2026-27,1479,"Alytaus TK ""Ultra""",MARGANAVIČIUS Ugnius,marganavicius ugnius,OH,Wing-spiker
+139,2026-27,1479,"Alytaus TK ""Ultra""",GURTAJUS Martynas,gurtajus martynas,MB,Middle-blocker
+139,2026-27,1479,"Alytaus TK ""Ultra""",MACIUS Liutauras,liutauras macius,MB,Middle-blocker
+139,2026-27,1479,"Alytaus TK ""Ultra""",BORISOVAS Justas,borisovas justas,OPP,Opposite
+139,2026-27,1479,"Alytaus TK ""Ultra""",BRAZIONIS Simas,brazionis simas,OH,Wing-spiker
+139,2026-27,1479,"Alytaus TK ""Ultra""",DIRŽINAUSKAS Rapolas,dirzinauskas rapolas,L,Libero
+139,2026-27,1479,"Alytaus TK ""Ultra""",ALAUNIS Marius,alaunis marius,L,Libero
+139,2026-27,1479,"Alytaus TK ""Ultra""",LIORINCAS Ąžuolas,azuolas liorincas,MB,Middle-blocker
+139,2026-27,1479,"Alytaus TK ""Ultra""",JEKIMOVAS Dovydas,dovydas jekimovas,S,Setter
+139,2026-27,1479,"Alytaus TK ""Ultra""",PETRUTIS Edmundas,edmundas petrutis,OPP,Opposite
+139,2026-27,1480,"Gargždų ""Amber Volley""",GRIKŠAS Jonas,griksas jonas,OH,Wing-spiker
+139,2026-27,1480,"Gargždų ""Amber Volley""",ŠUKLYS Mantvydas,mantvydas suklys,L,Libero
+139,2026-27,1480,"Gargždų ""Amber Volley""",BIELSKUS Armandas,armandas bielskus,OH,Wing-spiker
+139,2026-27,1480,"Gargždų ""Amber Volley""",JUCHNEVIČ Robert,juchnevic robert,OH,Wing-spiker
+139,2026-27,1480,"Gargždų ""Amber Volley""",MEŠLETYS Edanas,edanas mesletys,OH,Wing-spiker
+139,2026-27,1480,"Gargždų ""Amber Volley""",PAKALNIŠKIS Arnas,arnas pakalniskis,MB,Middle-blocker
+139,2026-27,1480,"Gargždų ""Amber Volley""",LANEVSKI Karolis,karolis lanevski,S,Setter
+139,2026-27,1480,"Gargždų ""Amber Volley""",ŽALTAUSKAS Edvinas,edvinas zaltauskas,MB,Middle-blocker
+139,2026-27,1480,"Gargždų ""Amber Volley""",BEVZIUK Oleksandr,bevziuk oleksandr,OPP,Opposite
+139,2026-27,1480,"Gargždų ""Amber Volley""",JANKEVIČIUS Džiugas,dziugas jankevicius,L,Libero
+139,2026-27,1480,"Gargždų ""Amber Volley""",STARKUTIS Linas,linas starkutis,MB,Middle-blocker
+139,2026-27,1480,"Gargždų ""Amber Volley""",ČUMAKAS Danielius,cumakas danielius,L,Libero
+139,2026-27,1480,"Gargždų ""Amber Volley""",ŽEIMYS Nojus,nojus zeimys,OH,Wing-spiker
+139,2026-27,1480,"Gargždų ""Amber Volley""",MIEŽETIS Aistis,aistis miezetis,MB,Middle-blocker
+139,2026-27,1480,"Gargždų ""Amber Volley""",KATINAS Daumantas,daumantas katinas,OPP,Opposite
+139,2026-27,1480,"Gargždų ""Amber Volley""",CHMIROV Andrii,andrii chmirov,OH,Wing-spiker
+139,2026-27,1480,"Gargždų ""Amber Volley""",MESLETYS Eironas,eironas mesletys,S,Setter
+139,2026-27,1480,"Gargždų ""Amber Volley""",SHCHEGOL Sergii,sergii shchegol,L,Libero
+139,2026-27,1481,"Marijampolės ""Sūduva""",KOCHANSKAS Paulius,kochanskas paulius,L,Libero
+139,2026-27,1481,"Marijampolės ""Sūduva""",JUOČYS Martynas,juocys martynas,MB,Middle-blocker
+139,2026-27,1481,"Marijampolės ""Sūduva""",ŽELVYS Augustinas,augustinas zelvys,OH,Wing-spiker
+139,2026-27,1481,"Marijampolės ""Sūduva""",PLIORAITIS Saulius,plioraitis saulius,MB,Middle-blocker
+139,2026-27,1481,"Marijampolės ""Sūduva""",NAUČIUS Algirdas,algirdas naucius,OPP,Opposite
+139,2026-27,1481,"Marijampolės ""Sūduva""",MIKLINEVIČIUS Armandas,armandas miklinevicius,OH,Wing-spiker
+139,2026-27,1481,"Marijampolės ""Sūduva""",DUCHNEVIČ Ernestas,duchnevic ernestas,S,Setter
+139,2026-27,1481,"Marijampolės ""Sūduva""",VASILJEV Artūr,artur vasiljev,OH,Wing-spiker
+139,2026-27,1481,"Marijampolės ""Sūduva""",KUČINSKAS Vytaras,kucinskas vytaras,OH,Wing-spiker
+139,2026-27,1481,"Marijampolės ""Sūduva""",GRUODIS Augustinas,augustinas gruodis,OH,Wing-spiker
+139,2026-27,1481,"Marijampolės ""Sūduva""",SHTOKAILO Maksim,maksim shtokailo,S,Setter
+139,2026-27,1481,"Marijampolės ""Sūduva""",PETRAVIČIUS Linas,linas petravicius,OPP,Opposite
+139,2026-27,1481,"Marijampolės ""Sūduva""",ULECKAS Airidas,airidas uleckas,MB,Middle-blocker
+139,2026-27,1481,"Marijampolės ""Sūduva""",RUMŠEVIČIUS Arnas,arnas rumsevicius,OH,Wing-spiker
+139,2026-27,1481,"Marijampolės ""Sūduva""",ANDRIUŠAITIS Joris,andriusaitis joris,OH,Wing-spiker
+139,2026-27,1481,"Marijampolės ""Sūduva""",NAVICKAS Mindaugas,mindaugas navickas,L,Libero
+139,2026-27,1481,"Marijampolės ""Sūduva""",AMBRAZIEJUS Dovydas,ambraziejus dovydas,S,Setter
+139,2026-27,1481,"Marijampolės ""Sūduva""",PAŽEMECKAS Gvidas,gvidas pazemeckas,L,Libero
+139,2026-27,1482,"Šiaulių ""Elga - Grafaitė - S-Sportas""",SHLOMIN Dmytro,dmytro shlomin,S,Setter
+139,2026-27,1482,"Šiaulių ""Elga - Grafaitė - S-Sportas""",SITNIKAS Artūras,arturas sitnikas,L,Libero
+139,2026-27,1482,"Šiaulių ""Elga - Grafaitė - S-Sportas""",VARPIOTAS Povilas,povilas varpiotas,S,Setter
+139,2026-27,1482,"Šiaulių ""Elga - Grafaitė - S-Sportas""",VINCĖLOVIČ Artūr,artur vincelovic,OPP,Opposite
+139,2026-27,1482,"Šiaulių ""Elga - Grafaitė - S-Sportas""",ROGAL Tomas,rogal tomas,MB,Middle-blocker
+139,2026-27,1482,"Šiaulių ""Elga - Grafaitė - S-Sportas""",MAKARAS Erikas,erikas makaras,OH,Wing-spiker
+139,2026-27,1482,"Šiaulių ""Elga - Grafaitė - S-Sportas""",CEBERS Modestas,cebers modestas,L,Libero
+139,2026-27,1482,"Šiaulių ""Elga - Grafaitė - S-Sportas""",PREIKŠAITIS Arnas,arnas preiksaitis,OH,Wing-spiker
+139,2026-27,1482,"Šiaulių ""Elga - Grafaitė - S-Sportas""",SUCHANEKAS Mykolas,mykolas suchanekas,MB,Middle-blocker
+139,2026-27,1482,"Šiaulių ""Elga - Grafaitė - S-Sportas""",GULBINAS Matas,gulbinas matas,MB,Middle-blocker
+139,2026-27,1482,"Šiaulių ""Elga - Grafaitė - S-Sportas""",BARTKUS Emilis,bartkus emilis,OPP,Opposite
+139,2026-27,1482,"Šiaulių ""Elga - Grafaitė - S-Sportas""",RIMKUS Karolis,karolis rimkus,OH,Wing-spiker
+139,2026-27,1482,"Šiaulių ""Elga - Grafaitė - S-Sportas""",UTAKIS Aretas,aretas utakis,MB,Middle-blocker
+139,2026-27,1482,"Šiaulių ""Elga - Grafaitė - S-Sportas""",LISTANSKIS Valdas,listanskis valdas,OH,Wing-spiker
+139,2026-27,1482,"Šiaulių ""Elga - Grafaitė - S-Sportas""",MACK SCHNITKER Garret,garret mack schnitker,OPP,Opposite
+139,2026-27,1482,"Šiaulių ""Elga - Grafaitė - S-Sportas""",MIŠEIKIS Arvydas,arvydas miseikis,OH,Wing-spiker
+139,2026-27,1482,"Šiaulių ""Elga - Grafaitė - S-Sportas""",PENKAUSKAS Jonas,jonas penkauskas,OH,Wing-spiker
+139,2026-27,1482,"Šiaulių ""Elga - Grafaitė - S-Sportas""",VAŠKELIS Edvinas,edvinas vaskelis,OH,Wing-spiker
+139,2026-27,1484,Vilniaus universitetas,ŠLAUSTAS Ignas,ignas slaustas,MB,Middle-blocker
+139,2026-27,1484,Vilniaus universitetas,AURUŠKEVIČIUS Tadas,auruskevicius tadas,OH,Wing-spiker
+139,2026-27,1484,Vilniaus universitetas,DONĖLA Mantas,donela mantas,S,Setter
+139,2026-27,1484,Vilniaus universitetas,DONĖLA Lukas,donela lukas,OH,Wing-spiker
+139,2026-27,1484,Vilniaus universitetas,GAVRILOVAS Tomas,gavrilovas tomas,L,Libero
+139,2026-27,1484,Vilniaus universitetas,GILYS Rapolas,gilys rapolas,MB,Middle-blocker
+139,2026-27,1484,Vilniaus universitetas,GRAUSLYS TIJUS,grauslys tijus,S,Setter
+139,2026-27,1484,Vilniaus universitetas,GUSTAS Martynas,gustas martynas,L,Libero
+139,2026-27,1484,Vilniaus universitetas,KRIVELIS Vilius,krivelis vilius,OH,Wing-spiker
+139,2026-27,1484,Vilniaus universitetas,LAURENČIKAS Antanas Joris,antanas joris laurencikas,L,Libero
+139,2026-27,1484,Vilniaus universitetas,MINIUS Linas,linas minius,OH,Wing-spiker
+139,2026-27,1484,Vilniaus universitetas,MOISIEJUS Arnas,arnas moisiejus,OPP,Opposite
+139,2026-27,1484,Vilniaus universitetas,NACEVIČIUS Rytis,nacevicius rytis,MB,Middle-blocker
+139,2026-27,1484,Vilniaus universitetas,PALUBINSKAS Karolis,karolis palubinskas,OH,Wing-spiker
+139,2026-27,1484,Vilniaus universitetas,SAVOSTENOK Andžej,andzej savostenok,OPP,Opposite
+139,2026-27,1484,Vilniaus universitetas,ŠOBLINSKAS Kostas,kostas soblinskas,MB,Middle-blocker
+139,2026-27,1484,Vilniaus universitetas,STANKEVIČIUS Jovydas,jovydas stankevicius,OH,Wing-spiker
+139,2026-27,1484,Vilniaus universitetas,ŠUKAITIS Gabijus Arūnas,arunas gabijus sukaitis,MB,Middle-blocker
+139,2026-27,1484,Vilniaus universitetas,TOMAŠEVIČ Albert,albert tomasevic,OH,Wing-spiker
+139,2026-27,1484,Vilniaus universitetas,VARANECKAS Pijus,pijus varaneckas,OH,Wing-spiker

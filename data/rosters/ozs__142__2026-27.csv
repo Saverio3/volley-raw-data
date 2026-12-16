@@ -1,0 +1,143 @@
+cid,season,teamid,team,player,nkey,pos,role_raw
+142,2026-27,846,Krka,Travnik Mohor,mohor travnik,L,Libero
+142,2026-27,846,Krka,Medved Gal,gal medved,MB,Middle-blocker
+142,2026-27,846,Krka,Erpič Grega,erpic grega,MB,Middle-blocker
+142,2026-27,846,Krka,Kosmina Martin,kosmina martin,OH,Wing-spiker
+142,2026-27,846,Krka,Pirnar Matija,matija pirnar,S,Setter
+142,2026-27,846,Krka,Bregar Miha,bregar miha,OPP,Opposite
+142,2026-27,846,Krka,Travnik Toni,toni travnik,OH,Wing-spiker
+142,2026-27,846,Krka,Drobnič Rok,drobnic rok,S,Setter
+142,2026-27,846,Krka,Koncilja Danijel,danijel koncilja,MB,Middle-blocker
+142,2026-27,846,Krka,Mejal Primož,mejal primoz,S,Setter
+142,2026-27,846,Krka,Rojnik Matic,matic rojnik,OH,Wing-spiker
+142,2026-27,846,Krka,Bregar Peter,bregar peter,OH,Wing-spiker
+142,2026-27,846,Krka,Musizza Jošt,jost musizza,OH,Wing-spiker
+142,2026-27,846,Krka,Brulec Jan,brulec jan,S,Setter
+142,2026-27,846,Krka,Barakhoiev Umat-Hiriei,barakhoiev hiriei umat,L,Libero
+142,2026-27,846,Krka,Štefanič Martin,martin stefanic,OPP,Opposite
+142,2026-27,847,Team 847,Štern Tonček,stern toncek,OPP,Opposite
+142,2026-27,847,Team 847,Pajenk Alen,alen pajenk,MB,Middle-blocker
+142,2026-27,847,Team 847,Planinšič Uroš,planinsic uros,S,Setter
+142,2026-27,847,Team 847,Šket Alen,alen sket,OPP,Opposite
+142,2026-27,847,Team 847,Jerončič Rok,jeroncic rok,MB,Middle-blocker
+142,2026-27,847,Team 847,Ivović Marko,ivovic marko,OH,Wing-spiker
+142,2026-27,847,Team 847,Marovt Luka,luka marovt,OH,Wing-spiker
+142,2026-27,847,Team 847,Sablatnig Sebastian,sablatnig sebastian,MB,Middle-blocker
+142,2026-27,847,Team 847,Kržič Jošt,jost krzic,MB,Middle-blocker
+142,2026-27,847,Team 847,Okroglič Grega,grega okroglic,L,Libero
+142,2026-27,847,Team 847,Kovačič Jani,jani kovacic,L,Libero
+142,2026-27,847,Team 847,Prevorčnik Jaka,jaka prevorcnik,OH,Wing-spiker
+142,2026-27,847,Team 847,Ropret Gregor,gregor ropret,S,Setter
+142,2026-27,847,Team 847,Urnaut Tine,tine urnaut,OH,Wing-spiker
+142,2026-27,847,Team 847,Bračko Rok,bracko rok,OH,Wing-spiker
+142,2026-27,848,Alpacem Kanal,Mugerli Aleks,aleks mugerli,OH,Wing-spiker
+142,2026-27,848,Alpacem Kanal,Herrmann Philipp Jan,herrmann jan philipp,MB,Middle-blocker
+142,2026-27,848,Alpacem Kanal,Fink Miha,fink miha,MB,Middle-blocker
+142,2026-27,848,Alpacem Kanal,Radovanović Stefan,radovanovic stefan,OH,Wing-spiker
+142,2026-27,848,Alpacem Kanal,Vinčič Dejan,dejan vincic,S,Setter
+142,2026-27,848,Alpacem Kanal,Legen Nik,legen nik,MB,Middle-blocker
+142,2026-27,848,Alpacem Kanal,Stojanovič Aleksandar,aleksandar stojanovic,OPP,Opposite
+142,2026-27,848,Alpacem Kanal,Nanut Maj,maj nanut,OH,Wing-spiker
+142,2026-27,848,Alpacem Kanal,Fužir Urban,fuzir urban,OH,Wing-spiker
+142,2026-27,848,Alpacem Kanal,Zmagaj Jaka,jaka zmagaj,S,Setter
+142,2026-27,848,Alpacem Kanal,Verdinek Jožef,jozef verdinek,L,Libero
+142,2026-27,848,Alpacem Kanal,Ostrouška Leon,leon ostrouska,MB,Middle-blocker
+142,2026-27,848,Alpacem Kanal,Jakopič Kitek Jan,jakopic jan kitek,MB,Middle-blocker
+142,2026-27,848,Alpacem Kanal,Ranc Vid,ranc vid,OPP,Opposite
+142,2026-27,849,OK Fužinar Ravne,Slatinšek Tevž,slatinsek tevz,OH,Wing-spiker
+142,2026-27,849,OK Fužinar Ravne,Slatinšek Ožbi,ozbi slatinsek,OH,Wing-spiker
+142,2026-27,849,OK Fužinar Ravne,Robida Denis,denis robida,OPP,Opposite
+142,2026-27,849,OK Fužinar Ravne,Maček Klemen,klemen macek,MB,Middle-blocker
+142,2026-27,849,OK Fužinar Ravne,Ranc David,david ranc,OH,Wing-spiker
+142,2026-27,849,OK Fužinar Ravne,Lavrič Nik,lavric nik,MB,Middle-blocker
+142,2026-27,849,OK Fužinar Ravne,Piskáček Ondŕej,ondrej piskacek,S,Setter
+142,2026-27,849,OK Fužinar Ravne,Merkač Vid,merkac vid,MB,Middle-blocker
+142,2026-27,849,OK Fužinar Ravne,Janko Tine,janko tine,S,Setter
+142,2026-27,849,OK Fužinar Ravne,Kimperk Gaj,gaj kimperk,L,Libero
+142,2026-27,849,OK Fužinar Ravne,Skudnik Lenart,lenart skudnik,OH,Wing-spiker
+142,2026-27,849,OK Fužinar Ravne,Abraham Aljaž,abraham aljaz,L,Libero
+142,2026-27,849,OK Fužinar Ravne,Zmagaj Nace,nace zmagaj,MB,Middle-blocker
+142,2026-27,849,OK Fužinar Ravne,Križovnik Bine,bine krizovnik,OPP,Opposite
+142,2026-27,850,Calcit Volley,Karadža Pevc Matevž,karadza matevz pevc,L,Libero
+142,2026-27,850,Calcit Volley,Adžović Sani,adzovic sani,OPP,Opposite
+142,2026-27,850,Calcit Volley,Kosanc Miha,kosanc miha,OH,Wing-spiker
+142,2026-27,850,Calcit Volley,Lazar Luka,lazar luka,MB,Middle-blocker
+142,2026-27,850,Calcit Volley,Valenčič Martin,martin valencic,OH,Wing-spiker
+142,2026-27,850,Calcit Volley,Šoštar Erazem,erazem sostar,OH,Wing-spiker
+142,2026-27,850,Calcit Volley,Okroglič Jure,jure okroglic,OH,Wing-spiker
+142,2026-27,850,Calcit Volley,Drnovšek Nik,drnovsek nik,S,Setter
+142,2026-27,850,Calcit Volley,Oman Jurij,jurij oman,OPP,Opposite
+142,2026-27,850,Calcit Volley,Blaževič Urban,blazevic urban,S,Setter
+142,2026-27,850,Calcit Volley,Sprogar Bor,bor sprogar,OH,Wing-spiker
+142,2026-27,850,Calcit Volley,Rozoničnik Žan,rozonicnik zan,OPP,Opposite
+142,2026-27,850,Calcit Volley,Jensterle Jon,jensterle jon,MB,Middle-blocker
+142,2026-27,850,Calcit Volley,Pavlovič Uroš,pavlovic uros,MB,Middle-blocker
+142,2026-27,851,OK i-Vent Maribor,Predan Valentin,predan valentin,S,Setter
+142,2026-27,851,OK i-Vent Maribor,Vodušek Timotej,timotej vodusek,MB,Middle-blocker
+142,2026-27,851,OK i-Vent Maribor,Križanič Bor,bor krizanic,MB,Middle-blocker
+142,2026-27,851,OK i-Vent Maribor,Dežman Tai,dezman tai,MB,Middle-blocker
+142,2026-27,851,OK i-Vent Maribor,Breznik Jakob,breznik jakob,MB,Middle-blocker
+142,2026-27,851,OK i-Vent Maribor,Špes Podbregar Jakob,jakob podbregar spes,OH,Wing-spiker
+142,2026-27,851,OK i-Vent Maribor,Madsen Hjalmer Elbaek,elbaek hjalmer madsen,OH,Wing-spiker
+142,2026-27,851,OK i-Vent Maribor,Donik Žiga,donik ziga,OH,Wing-spiker
+142,2026-27,851,OK i-Vent Maribor,Šmidl Matej,matej smidl,OPP,Opposite
+142,2026-27,851,OK i-Vent Maribor,Ručigaj Jan,jan rucigaj,OPP,Opposite
+142,2026-27,851,OK i-Vent Maribor,Hribernik Jan,hribernik jan,L,Libero
+142,2026-27,851,OK i-Vent Maribor,Škorc Maj,maj skorc,L,Libero
+142,2026-27,851,OK i-Vent Maribor,Lačen Mark,lacen mark,S,Setter
+142,2026-27,851,OK i-Vent Maribor,Klinger Liam,klinger liam,OH,Wing-spiker
+142,2026-27,852,Triglav Kranj,Sokol Lovro,lovro sokol,S,Setter
+142,2026-27,852,Triglav Kranj,Radosavljević Alex,alex radosavljevic,OH,Wing-spiker
+142,2026-27,852,Triglav Kranj,Vinkovič Dino,dino vinkovic,OH,Wing-spiker
+142,2026-27,852,Triglav Kranj,Tučen Uroš,tucen uros,MB,Middle-blocker
+142,2026-27,852,Triglav Kranj,Filovski David,david filovski,MB,Middle-blocker
+142,2026-27,852,Triglav Kranj,Bukovnik Žiga,bukovnik ziga,OPP,Opposite
+142,2026-27,852,Triglav Kranj,Šikanič Aljoša,aljosa sikanic,S,Setter
+142,2026-27,852,Triglav Kranj,Zalokar Nejc,nejc zalokar,L,Libero
+142,2026-27,852,Triglav Kranj,Bregar Žiga,bregar ziga,MB,Middle-blocker
+142,2026-27,852,Triglav Kranj,Zalokar Gal,gal zalokar,L,Libero
+142,2026-27,852,Triglav Kranj,Nograšek Nejc,nejc nograsek,OH,Wing-spiker
+142,2026-27,852,Triglav Kranj,Todorović Ognjen,ognjen todorovic,OH,Wing-spiker
+142,2026-27,852,Triglav Kranj,Grabec Jaka,grabec jaka,OH,Wing-spiker
+142,2026-27,853,Špan Brezovica,Glamočanin Jure,glamocanin jure,OPP,Opposite
+142,2026-27,853,Špan Brezovica,Željeznov Vasja,vasja zeljeznov,S,Setter
+142,2026-27,853,Špan Brezovica,Marič Nik,maric nik,OH,Wing-spiker
+142,2026-27,853,Špan Brezovica,Pucelj Hugo,hugo pucelj,MB,Middle-blocker
+142,2026-27,853,Špan Brezovica,Suhadolnik Vid,suhadolnik vid,MB,Middle-blocker
+142,2026-27,853,Špan Brezovica,Jakomin Filip,filip jakomin,OPP,Opposite
+142,2026-27,853,Špan Brezovica,Založnik Tilen,tilen zaloznik,OH,Wing-spiker
+142,2026-27,853,Špan Brezovica,Kralj Luka,kralj luka,MB,Middle-blocker
+142,2026-27,853,Špan Brezovica,Juvan Lan,juvan lan,L,Libero
+142,2026-27,853,Špan Brezovica,Šip Domen,domen sip,MB,Middle-blocker
+142,2026-27,853,Špan Brezovica,Filiputti Matija,filiputti matija,L,Libero
+142,2026-27,853,Špan Brezovica,Gregorc Planinc Kyan,gregorc kyan planinc,OH,Wing-spiker
+142,2026-27,853,Špan Brezovica,Purgar Jošt,jost purgar,S,Setter
+142,2026-27,853,Špan Brezovica,Drevenšek Matic,drevensek matic,OH,Wing-spiker
+142,2026-27,854,Črnuče,Kožar Nejc,kozar nejc,OH,Wing-spiker
+142,2026-27,854,Črnuče,Mivšek Luka,luka mivsek,OPP,Opposite
+142,2026-27,854,Črnuče,Pavlič Matic,matic pavlic,MB,Middle-blocker
+142,2026-27,854,Črnuče,Šišakovič Aleksander,aleksander sisakovic,OPP,Opposite
+142,2026-27,854,Črnuče,Fajfar Matic,fajfar matic,L,Libero
+142,2026-27,854,Črnuče,Kodrič Erik,erik kodric,MB,Middle-blocker
+142,2026-27,854,Črnuče,Pleško Matija,matija plesko,OH,Wing-spiker
+142,2026-27,854,Črnuče,Verbič Val,val verbic,S,Setter
+142,2026-27,854,Črnuče,Efremov Toše,efremov tose,OH,Wing-spiker
+142,2026-27,854,Črnuče,Drobež Jurij,drobez jurij,MB,Middle-blocker
+142,2026-27,854,Črnuče,Rojc Bor,bor rojc,OH,Wing-spiker
+142,2026-27,854,Črnuče,Niazi Nima,niazi nima,OPP,Opposite
+142,2026-27,854,Črnuče,Antonijević Lian,antonijevic lian,S,Setter
+142,2026-27,854,Črnuče,Hozjan Erik,erik hozjan,L,Libero
+142,2026-27,854,Črnuče,Sadar Jože Žiga,joze sadar ziga,MB,Middle-blocker
+142,2026-27,855,Panvita Pomgrad,Rajnar Urban,rajnar urban,MB,Middle-blocker
+142,2026-27,855,Panvita Pomgrad,Založnik Teo,teo zaloznik,S,Setter
+142,2026-27,855,Panvita Pomgrad,Koren Jernej,jernej koren,OH,Wing-spiker
+142,2026-27,855,Panvita Pomgrad,Frazier Mark Kenyon,frazier kenyon mark,OPP,Opposite
+142,2026-27,855,Panvita Pomgrad,Drvarič Urban,drvaric urban,S,Setter
+142,2026-27,855,Panvita Pomgrad,Bridges-Hunter Chase,bridges chase hunter,,Ends
+142,2026-27,855,Panvita Pomgrad,Časar Fabio,casar fabio,MB,Middle-blocker
+142,2026-27,855,Panvita Pomgrad,Žerdin Tim,tim zerdin,L,Libero
+142,2026-27,855,Panvita Pomgrad,Spadaro Shay Matthew,matthew shay spadaro,OH,Wing-spiker
+142,2026-27,855,Panvita Pomgrad,Cestnik Jaka,cestnik jaka,OH,Wing-spiker
+142,2026-27,855,Panvita Pomgrad,Hadzhiev Vladimir Boyanov,boyanov hadzhiev vladimir,,Ends
+142,2026-27,855,Panvita Pomgrad,Neudauer Jure,jure neudauer,MB,Middle-blocker
+142,2026-27,855,Panvita Pomgrad,Hribernik Nejc,hribernik nejc,L,Libero

@@ -1,0 +1,82 @@
+cid,season,teamid,team,player,nkey,pos,role_raw
+89,2026-27,654,Team 654,Durdos Valentin,durdos valentin,,Wing
+89,2026-27,654,Team 654,Clement Olivier,clement olivier,MB,Middle
+89,2026-27,654,Team 654,Norris James Ryan,james norris ryan,OPP,Opposite
+89,2026-27,654,Team 654,Johansson Patrik,johansson patrik,MB,Middle
+89,2026-27,654,Team 654,Steimann Yannick,steimann yannick,S,Setter
+89,2026-27,654,Team 654,Monteagudo Del Pueblo Joaquín,del joaquin monteagudo pueblo,MB,Middle
+89,2026-27,654,Team 654,Roffler Pascal Andri,andri pascal roffler,,Wing
+89,2026-27,654,Team 654,Schmid Jonas,jonas schmid,L,Libero
+89,2026-27,654,Team 654,Stevanovic Adrian,adrian stevanovic,,
+89,2026-27,655,Chênois Genève Volleyball I,Favre Anthony,anthony favre,L,Libero
+89,2026-27,655,Chênois Genève Volleyball I,Piwowarczyk Piotr,piotr piwowarczyk,,Wing
+89,2026-27,655,Chênois Genève Volleyball I,Mora Hugo,hugo mora,S,Setter
+89,2026-27,655,Chênois Genève Volleyball I,Castelnau Clément,castelnau clement,MB,Middle
+89,2026-27,655,Chênois Genève Volleyball I,Tesi Leonardo,leonardo tesi,,Wing
+89,2026-27,655,Chênois Genève Volleyball I,Nasibullin Georgiy,georgiy nasibullin,OPP,Opposite
+89,2026-27,655,Chênois Genève Volleyball I,Cardona Luca,cardona luca,OPP,Opposite
+89,2026-27,657,Lausanne UC I,Ventura Sacha,sacha ventura,OPP,Opposite
+89,2026-27,657,Lausanne UC I,Guntern Benoit,benoit guntern,MB,Middle
+89,2026-27,657,Lausanne UC I,Musolino Nicolas,musolino nicolas,MB,Middle
+89,2026-27,657,Lausanne UC I,Brendle Tiago,brendle tiago,L,Libero
+89,2026-27,657,Lausanne UC I,Manushev Aleksandar,aleksandar manushev,,
+89,2026-27,657,Lausanne UC I,Deecke Flynn,deecke flynn,,Wing
+89,2026-27,657,Lausanne UC I,Muller Thomas,muller thomas,S,Setter
+89,2026-27,657,Lausanne UC I,Ozgur Ervin,ervin ozgur,,Wing
+89,2026-27,657,Lausanne UC I,Martin Noé,martin noe,L,Libero
+89,2026-27,657,Lausanne UC I,Aravena Noe,aravena noe,,Wing
+89,2026-27,659,Team 659,Bopst Pascal,bopst pascal,,
+89,2026-27,659,Team 659,Baumann Manuel,baumann manuel,L,Libero
+89,2026-27,659,Team 659,Aru Marx,aru marx,MB,Middle
+89,2026-27,659,Team 659,Pozo Hernandez Sebastian,hernandez pozo sebastian,,Wing
+89,2026-27,659,Team 659,Hofer Noe,hofer noe,OPP,Opposite
+89,2026-27,659,Team 659,Blum David,blum david,MB,Middle
+89,2026-27,659,Team 659,Taboada Díaz Lyvan,diaz lyvan taboada,S,Setter
+89,2026-27,659,Team 659,Nikolov Aleks Nikolaev,aleks nikolaev nikolov,OPP,Opposite
+89,2026-27,659,Team 659,Zeller Quentin,quentin zeller,,Wing
+89,2026-27,659,Team 659,Odermatt Martin,martin odermatt,,Wing
+89,2026-27,662,Team 662,Büsser Nico,busser nico,S,Setter
+89,2026-27,662,Team 662,Panzo Benit,benit panzo,OPP,Opposite
+89,2026-27,662,Team 662,Lauener Dominic,dominic lauener,MB,Middle
+89,2026-27,662,Team 662,Balagué Manuel,balague manuel,OPP,Opposite
+89,2026-27,662,Team 662,Egger Fabrice,egger fabrice,S,Setter
+89,2026-27,662,Team 662,Lengweiler Alexander,alexander lengweiler,MB,Middle
+89,2026-27,674,TSV Jona Volleyball,Ezeonu Tobenna Derek,derek ezeonu tobenna,MB,Middle
+89,2026-27,674,TSV Jona Volleyball,Schilke Alexander,alexander schilke,S,Setter
+89,2026-27,674,TSV Jona Volleyball,Wermelinger Fynn,fynn wermelinger,,Wing
+89,2026-27,674,TSV Jona Volleyball,Warren Sam,sam warren,OPP,Opposite
+89,2026-27,674,TSV Jona Volleyball,Hammer Max,hammer max,OPP,Opposite
+89,2026-27,680,Colombier Volley,Chancy Gabriel,chancy gabriel,S,Setter
+89,2026-27,680,Colombier Volley,Luong Louis,louis luong,L,Libero
+89,2026-27,680,Colombier Volley,Boon David,boon david,OPP,Opposite
+89,2026-27,680,Colombier Volley,Montavon Mathias,mathias montavon,,Wing
+89,2026-27,680,Colombier Volley,Schnidrig Florian,florian schnidrig,S,Setter
+89,2026-27,680,Colombier Volley,Minchev Valentin,minchev valentin,,Wing
+89,2026-27,680,Colombier Volley,Broch Nathan,broch nathan,,Wing
+89,2026-27,680,Colombier Volley,Foltz--Pawelka Marius,foltz marius pawelka,L,Libero
+89,2026-27,680,Colombier Volley,Rawyler Thomas,rawyler thomas,OPP,Opposite
+89,2026-27,680,Colombier Volley,Zerika Karim,karim zerika,MB,Middle
+89,2026-27,706,STV St. Gallen 1,Schneider Tim,schneider tim,,Wing
+89,2026-27,706,STV St. Gallen 1,Kennel Lian,kennel lian,L,Libero
+89,2026-27,706,STV St. Gallen 1,Toma Glen,glen toma,S,Setter
+89,2026-27,706,STV St. Gallen 1,Kunz Benjamin,benjamin kunz,MB,Middle
+89,2026-27,706,STV St. Gallen 1,Habermaas Daniel,daniel habermaas,S,Setter
+89,2026-27,706,STV St. Gallen 1,Zakatnyi Mykola,mykola zakatnyi,MB,Middle
+89,2026-27,706,STV St. Gallen 1,Verhamme Jasper,jasper verhamme,MB,Middle
+89,2026-27,706,STV St. Gallen 1,Amrein Tim Pirmin,amrein pirmin tim,,Wing
+89,2026-27,706,STV St. Gallen 1,Möhring Moritz,mohring moritz,OPP,Opposite
+89,2026-27,706,STV St. Gallen 1,Schwotzer Emile,emile schwotzer,,Wing
+89,2026-27,706,STV St. Gallen 1,Weber Collin,collin weber,MB,Middle
+89,2026-27,706,STV St. Gallen 1,Fuchs Nico,fuchs nico,OPP,Opposite
+89,2026-27,706,STV St. Gallen 1,Giovanoli Nando Livio,giovanoli livio nando,L,Libero
+89,2026-27,706,STV St. Gallen 1,Lara Archibaldo,archibaldo lara,,Wing
+89,2026-27,712,VBC Sursee,Künzli Finn,finn kunzli,,Wing
+89,2026-27,712,VBC Sursee,Bürgi Jan,burgi jan,L,Libero
+89,2026-27,712,VBC Sursee,Magloire Benjamin,benjamin magloire,MB,Middle
+89,2026-27,712,VBC Sursee,Muhl Leandro Maurice,leandro maurice muhl,S,Setter
+89,2026-27,712,VBC Sursee,Widmer Tizian Alexander,alexander tizian widmer,,Wing
+89,2026-27,712,VBC Sursee,Zamora Mael,mael zamora,S,Setter
+89,2026-27,712,VBC Sursee,Hill Azpeitia Oscar,azpeitia hill oscar,,Wing
+89,2026-27,712,VBC Sursee,Rötheli Patrick,patrick rotheli,,Wing
+89,2026-27,712,VBC Sursee,Walder Jordan,jordan walder,,Wing
+89,2026-27,712,VBC Sursee,Legierski Mateusz,legierski mateusz,OPP,Opposite

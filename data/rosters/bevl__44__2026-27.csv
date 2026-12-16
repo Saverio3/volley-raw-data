@@ -1,0 +1,132 @@
+cid,season,teamid,team,player,nkey,pos,role_raw
+44,2026-27,210,Team 210,GARBEN Coene,coene garben,MB,Middle-blocker
+44,2026-27,210,Team 210,BREMS Kobe,brems kobe,S,Setter
+44,2026-27,210,Team 210,STUER Lowie,lowie stuer,L,Libero
+44,2026-27,210,Team 210,VANNESTE Mathieu,mathieu vanneste,OH,Wing-spiker
+44,2026-27,210,Team 210,OGINK Chris,chris ogink,MB,Middle-blocker
+44,2026-27,210,Team 210,VAN YSACKER Seppe,seppe van ysacker,L,Libero
+44,2026-27,210,Team 210,WITVROUWEN Christophe,christophe witvrouwen,OPP,Opposite
+44,2026-27,210,Team 210,WILLEMS Casper,casper willems,OH,Wing-spiker
+44,2026-27,210,Team 210,LOOVERIE Arjen,arjen looverie,MB,Middle-blocker
+44,2026-27,210,Team 210,PARIDAENS Akos,akos paridaens,OPP,Opposite
+44,2026-27,210,Team 210,TIELEMANS Milan,milan tielemans,S,Setter
+44,2026-27,210,Team 210,VANDE VELDE Gertjan,gertjan vande velde,OH,Wing-spiker
+44,2026-27,210,Team 210,SOPHIE Raül,raul sophie,OH,Wing-spiker
+44,2026-27,210,Team 210,LIEVENS Daan,daan lievens,OH,Wing-spiker
+44,2026-27,210,Team 210,DE RECHTER Kyan,de kyan rechter,MB,Middle-blocker
+44,2026-27,210,Team 210,AERTS Gauthier,aerts gauthier,OH,Wing-spiker
+44,2026-27,211,Team 211,CANNESSANT Tom,cannessant tom,L,Libero
+44,2026-27,211,Team 211,VILLALBA José,jose villalba,OH,Wing-spiker
+44,2026-27,211,Team 211,COUSSENS Jules,coussens jules,MB,Middle-blocker
+44,2026-27,211,Team 211,BILLE Yentl,bille yentl,L,Libero
+44,2026-27,211,Team 211,COPPIETERS Niels,coppieters niels,OH,Wing-spiker
+44,2026-27,211,Team 211,BAK Yannick,bak yannick,OH,Wing-spiker
+44,2026-27,211,Team 211,SCHALCH Etienne,etienne schalch,OPP,Opposite
+44,2026-27,211,Team 211,LANKINEN Akseli,akseli lankinen,S,Setter
+44,2026-27,211,Team 211,OCKET Thiemen,ocket thiemen,S,Setter
+44,2026-27,211,Team 211,LERNOUT Bert,bert lernout,MB,Middle-blocker
+44,2026-27,211,Team 211,BUKACEK Tomàs,bukacek tomas,MB,Middle-blocker
+44,2026-27,211,Team 211,VERWEIJ Dion,dion verweij,MB,Middle-blocker
+44,2026-27,211,Team 211,LAENEN Louis,laenen louis,OH,Wing-spiker
+44,2026-27,212,GOLAZO HAASRODE LEUVEN,WORTELBOER Beau,beau wortelboer,MB,Middle-blocker
+44,2026-27,212,GOLAZO HAASRODE LEUVEN,PONSEELE Robbe,ponseele robbe,S,Setter
+44,2026-27,212,GOLAZO HAASRODE LEUVEN,TIJHUIS Sjors,sjors tijhuis,OPP,Opposite
+44,2026-27,212,GOLAZO HAASRODE LEUVEN,MARQUES Nuno,marques nuno,OH,Wing-spiker
+44,2026-27,212,GOLAZO HAASRODE LEUVEN,FRANSEN Michiel,fransen michiel,OPP,Opposite
+44,2026-27,212,GOLAZO HAASRODE LEUVEN,VERWIMP Kobe,kobe verwimp,L,Libero
+44,2026-27,212,GOLAZO HAASRODE LEUVEN,PEETERS Simon,peeters simon,OH,Wing-spiker
+44,2026-27,212,GOLAZO HAASRODE LEUVEN,DE SAEDELEER Daan,daan de saedeleer,MB,Middle-blocker
+44,2026-27,212,GOLAZO HAASRODE LEUVEN,PREVERT Gildas,gildas prevert,MB,Middle-blocker
+44,2026-27,212,GOLAZO HAASRODE LEUVEN,VALKIERS Matthias,matthias valkiers,S,Setter
+44,2026-27,212,GOLAZO HAASRODE LEUVEN,LAMBEIN Yorik,lambein yorik,OPP,Opposite
+44,2026-27,212,GOLAZO HAASRODE LEUVEN,PARMENTIER MARTIN,martin parmentier,L,Libero
+44,2026-27,212,GOLAZO HAASRODE LEUVEN,RODRIGUEZ PEREZ Victor,perez rodriguez victor,OH,Wing-spiker
+44,2026-27,213,VC Greenyard MAASEIK,RONKAINEN Antti,antti ronkainen,OH,Wing-spiker
+44,2026-27,213,VC Greenyard MAASEIK,FAFCHAMPS Samuel,fafchamps samuel,MB,Middle-blocker
+44,2026-27,213,VC Greenyard MAASEIK,BOGAERTS Rens,bogaerts rens,OPP,Opposite
+44,2026-27,213,VC Greenyard MAASEIK,LANTSOGHT Gorik,gorik lantsoght,L,Libero
+44,2026-27,213,VC Greenyard MAASEIK,WOLTERS Joppe,joppe wolters,MB,Middle-blocker
+44,2026-27,213,VC Greenyard MAASEIK,FINOLI Juan ignacio,finoli ignacio juan,S,Setter
+44,2026-27,213,VC Greenyard MAASEIK,TAHT Tristan,taht tristan,OH,Wing-spiker
+44,2026-27,213,VC Greenyard MAASEIK,DE JONG Tieme,de jong tieme,S,Setter
+44,2026-27,213,VC Greenyard MAASEIK,BUS Tijmen,bus tijmen,OH,Wing-spiker
+44,2026-27,213,VC Greenyard MAASEIK,VAN LAAR Jordi,jordi laar van,OH,Wing-spiker
+44,2026-27,213,VC Greenyard MAASEIK,CVANCIGER Gabrijel,cvanciger gabrijel,OH,Wing-spiker
+44,2026-27,213,VC Greenyard MAASEIK,FREIMANIS Gustavs,freimanis gustavs,MB,Middle-blocker
+44,2026-27,214,Team 214,DEROEY Dennis,dennis deroey,L,Libero
+44,2026-27,214,Team 214,D'HULST Stijn,d hulst stijn,S,Setter
+44,2026-27,214,Team 214,TALLONE Alessio,alessio tallone,OH,Wing-spiker
+44,2026-27,214,Team 214,BLOEM Jochem,bloem jochem,MB,Middle-blocker
+44,2026-27,214,Team 214,VAN ELSEN Lennert,elsen lennert van,MB,Middle-blocker
+44,2026-27,214,Team 214,STEFANI Tommaso,stefani tommaso,OPP,Opposite
+44,2026-27,214,Team 214,VANDECAVEYE Gilles,gilles vandecaveye,OH,Wing-spiker
+44,2026-27,214,Team 214,STOLIAR André,andre stoliar,S,Setter
+44,2026-27,214,Team 214,LIPS Mauro,lips mauro,MB,Middle-blocker
+44,2026-27,214,Team 214,HAGE Saimen,hage saimen,OH,Wing-spiker
+44,2026-27,214,Team 214,GROFFIER William,groffier william,OH,Wing-spiker
+44,2026-27,214,Team 214,ANGILLIS Bjarne,angillis bjarne,L,Libero
+44,2026-27,214,Team 214,COLSON Martijn,colson martijn,MB,Middle-blocker
+44,2026-27,215,WAREMME Volley,HUBERT Guilhem,guilhem hubert,OPP,Opposite
+44,2026-27,215,WAREMME Volley,ANZEMPAMBER Jelle,anzempamber jelle,OH,Wing-spiker
+44,2026-27,215,WAREMME Volley,LECHIEN Martin,lechien martin,L,Libero
+44,2026-27,215,WAREMME Volley,LALLEMAND Martin,lallemand martin,OH,Wing-spiker
+44,2026-27,215,WAREMME Volley,DUBRU Evan,dubru evan,OH,Wing-spiker
+44,2026-27,215,WAREMME Volley,DE VLEESCHAUWER Eliot,de eliot vleeschauwer,OPP,Opposite
+44,2026-27,215,WAREMME Volley,VON SYDOW Oskar,oskar sydow von,S,Setter
+44,2026-27,215,WAREMME Volley,PINKA Patrics,patrics pinka,OH,Wing-spiker
+44,2026-27,215,WAREMME Volley,THYS Elias,elias thys,MB,Middle-blocker
+44,2026-27,215,WAREMME Volley,VANDOOREN Vianney,vandooren vianney,MB,Middle-blocker
+44,2026-27,215,WAREMME Volley,PERIN Nathan,nathan perin,L,Libero
+44,2026-27,215,WAREMME Volley,YERNAUX Louis,louis yernaux,S,Setter
+44,2026-27,215,WAREMME Volley,FRERART Gilles,frerart gilles,MB,Middle-blocker
+44,2026-27,215,WAREMME Volley,ABSIL Hugo,absil hugo,S,Setter
+44,2026-27,215,WAREMME Volley,YERNAUX Romain,romain yernaux,OH,Wing-spiker
+44,2026-27,216,Lindemans AALST,MICHEL Axel,axel michel,MB,Middle-blocker
+44,2026-27,216,Lindemans AALST,SPELTINCKX Viktor,speltinckx viktor,OH,Wing-spiker
+44,2026-27,216,Lindemans AALST,VAN DE VELDE Robbe,de robbe van velde,OH,Wing-spiker
+44,2026-27,216,Lindemans AALST,VAN KERCKHOVE Arwen,arwen kerckhove van,L,Libero
+44,2026-27,216,Lindemans AALST,EKSTRAND Hampus,ekstrand hampus,OH,Wing-spiker
+44,2026-27,216,Lindemans AALST,VAN HOYWEGHEN Seppe,hoyweghen seppe van,S,Setter
+44,2026-27,216,Lindemans AALST,RAUWOENS Joppe,joppe rauwoens,MB,Middle-blocker
+44,2026-27,216,Lindemans AALST,FERRANDEZ Emilio,emilio ferrandez,OH,Wing-spiker
+44,2026-27,216,Lindemans AALST,DEVOGHEL Ward,devoghel ward,S,Setter
+44,2026-27,216,Lindemans AALST,SABLATNIG Benedikt,benedikt sablatnig,OPP,Opposite
+44,2026-27,216,Lindemans AALST,VLAHOVIC SimonLuka,simonluka vlahovic,MB,Middle-blocker
+44,2026-27,216,Lindemans AALST,VERWIMP Matis,matis verwimp,L,Libero
+44,2026-27,216,Lindemans AALST,MERTENS Warre,mertens warre,OPP,Opposite
+44,2026-27,217,Tectum ACHEL,ALEKSOV Alek,alek aleksov,L,Libero
+44,2026-27,217,Tectum ACHEL,MOGA Antony,antony moga,S,Setter
+44,2026-27,217,Tectum ACHEL,DALLI CARDILLO Milan,cardillo dalli milan,MB,Middle-blocker
+44,2026-27,217,Tectum ACHEL,VAN DYCK Ward,dyck van ward,OH,Wing-spiker
+44,2026-27,217,Tectum ACHEL,PETERS Berre,berre peters,OH,Wing-spiker
+44,2026-27,217,Tectum ACHEL,VANBROEKHOVEN Tuur,tuur vanbroekhoven,OH,Wing-spiker
+44,2026-27,217,Tectum ACHEL,KAVLI Eirik,eirik kavli,OPP,Opposite
+44,2026-27,217,Tectum ACHEL,SCHMIDGALL Mario,mario schmidgall,S,Setter
+44,2026-27,217,Tectum ACHEL,PETERS Sibren,peters sibren,L,Libero
+44,2026-27,217,Tectum ACHEL,VAN LOON Robbe,loon robbe van,MB,Middle-blocker
+44,2026-27,217,Tectum ACHEL,LOPEZ ALACIO David,alacio david lopez,MB,Middle-blocker
+44,2026-27,217,Tectum ACHEL,SCHROEVEN Jippe,jippe schroeven,OPP,Opposite
+44,2026-27,220,Team 220,MANNAERT Tristan,mannaert tristan,OH,Wing-spiker
+44,2026-27,220,Team 220,DE SMET Rémy,de remy smet,S,Setter
+44,2026-27,220,Team 220,HOFMANS Gil,gil hofmans,OPP,Opposite
+44,2026-27,220,Team 220,DI MARTINO Diego,di diego martino,OH,Wing-spiker
+44,2026-27,220,Team 220,GODART Guilaume,godart guilaume,S,Setter
+44,2026-27,220,Team 220,VANHELMONT Romain,romain vanhelmont,MB,Middle-blocker
+44,2026-27,220,Team 220,DE BRUYN Sietse,bruyn de sietse,OH,Wing-spiker
+44,2026-27,220,Team 220,VANDER VORST Mathieu,mathieu vander vorst,L,Libero
+44,2026-27,220,Team 220,STERCKX Ilian,ilian sterckx,OH,Wing-spiker
+44,2026-27,220,Team 220,ROATTA Mxime,mxime roatta,MB,Middle-blocker
+44,2026-27,220,Team 220,ABINET Roman,abinet roman,OH,Wing-spiker
+44,2026-27,220,Team 220,COCCHINI Fabio,cocchini fabio,L,Libero
+44,2026-27,221,SAB Diving Brabo Antwerpen Volley,VANDECRUYS Warre,vandecruys warre,OPP,Opposite
+44,2026-27,221,SAB Diving Brabo Antwerpen Volley,VANOOTEGHEM Daan,daan vanooteghem,MB,Middle-blocker
+44,2026-27,221,SAB Diving Brabo Antwerpen Volley,STENMANN Marius,marius stenmann,OH,Wing-spiker
+44,2026-27,221,SAB Diving Brabo Antwerpen Volley,REITZ Rasmus,rasmus reitz,S,Setter
+44,2026-27,221,SAB Diving Brabo Antwerpen Volley,PENNINCKX Siebe,penninckx siebe,OH,Wing-spiker
+44,2026-27,221,SAB Diving Brabo Antwerpen Volley,DE LEEUW Yarno,de leeuw yarno,OH,Wing-spiker
+44,2026-27,221,SAB Diving Brabo Antwerpen Volley,OPRINS Jeroen,jeroen oprins,OPP,Opposite
+44,2026-27,221,SAB Diving Brabo Antwerpen Volley,VERBUYST Thibo,thibo verbuyst,MB,Middle-blocker
+44,2026-27,221,SAB Diving Brabo Antwerpen Volley,VAN GENECHTEN Lasse,genechten lasse van,MB,Middle-blocker
+44,2026-27,221,SAB Diving Brabo Antwerpen Volley,COENS Yoppe,coens yoppe,S,Setter
+44,2026-27,221,SAB Diving Brabo Antwerpen Volley,VAN LOOVEREN Berre,berre looveren van,OH,Wing-spiker
+44,2026-27,221,SAB Diving Brabo Antwerpen Volley,FRANS Jarne,frans jarne,L,Libero

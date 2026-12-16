@@ -1,0 +1,167 @@
+cid,season,teamid,team,player,nkey,pos,role_raw
+141,2026-27,1210,HAOK Mladost (M),Zhukouski Tsimafei,tsimafei zhukouski,S,Setter
+141,2026-27,1210,HAOK Mladost (M),Perić Stipe,peric stipe,MB,Middle-blocker
+141,2026-27,1210,HAOK Mladost (M),Medvidović Mateo,mateo medvidovic,OPP,Opposite
+141,2026-27,1210,HAOK Mladost (M),Kumagai Amane,amane kumagai,L,Libero
+141,2026-27,1210,HAOK Mladost (M),Jakopec Sven,jakopec sven,MB,Middle-blocker
+141,2026-27,1210,HAOK Mladost (M),Pokeršnik Jan,jan pokersnik,OH,Wing-spiker
+141,2026-27,1210,HAOK Mladost (M),Rosandić Jakov,jakov rosandic,OH,Wing-spiker
+141,2026-27,1210,HAOK Mladost (M),Marelić Marino,marelic marino,OH,Wing-spiker
+141,2026-27,1210,HAOK Mladost (M),Šitum Jakov,jakov situm,L,Libero
+141,2026-27,1210,HAOK Mladost (M),Željković Roko,roko zeljkovic,MB,Middle-blocker
+141,2026-27,1210,HAOK Mladost (M),Andrić Leo,andric leo,OPP,Opposite
+141,2026-27,1210,HAOK Mladost (M),Đurović Nikola,nikola urovic,MB,Middle-blocker
+141,2026-27,1210,HAOK Mladost (M),Mičetić Teo,micetic teo,OPP,Opposite
+141,2026-27,1210,HAOK Mladost (M),Zeljković Ivan,ivan zeljkovic,OH,Wing-spiker
+141,2026-27,1210,HAOK Mladost (M),Smajlović Arman,arman smajlovic,S,Setter
+141,2026-27,1211,MOK Dinamo Zagreb,Menićanin Filip,filip menicanin,,
+141,2026-27,1211,MOK Dinamo Zagreb,Vuger Karlo,karlo vuger,,
+141,2026-27,1211,MOK Dinamo Zagreb,Mačković Fran,fran mackovic,,
+141,2026-27,1211,MOK Dinamo Zagreb,Rugle Mirko,mirko rugle,,
+141,2026-27,1211,MOK Dinamo Zagreb,Raič Ivan,ivan raic,,
+141,2026-27,1211,MOK Dinamo Zagreb,Oršolić Marko,marko orsolic,,
+141,2026-27,1211,MOK Dinamo Zagreb,Novalić Adam,adam novalic,,
+141,2026-27,1211,MOK Dinamo Zagreb,Mezak Rene,mezak rene,,
+141,2026-27,1211,MOK Dinamo Zagreb,Mesarić Leon,leon mesaric,,
+141,2026-27,1211,MOK Dinamo Zagreb,Martinko Matej,martinko matej,,
+141,2026-27,1211,MOK Dinamo Zagreb,Marković Jakov,jakov markovic,,
+141,2026-27,1211,MOK Dinamo Zagreb,Majerić Borna,borna majeric,,
+141,2026-27,1211,MOK Dinamo Zagreb,Maglić Vid,maglic vid,,
+141,2026-27,1211,MOK Dinamo Zagreb,Kupsjak Leon,kupsjak leon,,
+141,2026-27,1211,MOK Dinamo Zagreb,Kolarec Josip,josip kolarec,,
+141,2026-27,1211,MOK Dinamo Zagreb,Kljajić Borna,borna kljajic,,
+141,2026-27,1211,MOK Dinamo Zagreb,Jakoliš Matko,jakolis matko,,
+141,2026-27,1211,MOK Dinamo Zagreb,Čvorak Krsto,cvorak krsto,,
+141,2026-27,1211,MOK Dinamo Zagreb,Butković Fran,butkovic fran,,
+141,2026-27,1211,MOK Dinamo Zagreb,Busak-Vidaković Maro,busak maro vidakovic,,
+141,2026-27,1211,MOK Dinamo Zagreb,Brčić Dominik,brcic dominik,,
+141,2026-27,1212,MOK Marsonia,Pejanović Ivan,ivan pejanovic,OH,Wing-spiker
+141,2026-27,1212,MOK Marsonia,Gudelj Ivan,gudelj ivan,S,Setter
+141,2026-27,1212,MOK Marsonia,Đorđević Ivan,ivan orevic,,Universal
+141,2026-27,1212,MOK Marsonia,Dugandžić Ivan,dugandzic ivan,OH,Wing-spiker
+141,2026-27,1212,MOK Marsonia,Bakonji Bernard,bakonji bernard,S,Setter
+141,2026-27,1212,MOK Marsonia,Budim Josip,budim josip,OPP,Opposite
+141,2026-27,1212,MOK Marsonia,Jurković Mario,jurkovic mario,L,Libero
+141,2026-27,1212,MOK Marsonia,Vrhovac Filip,filip vrhovac,L,Libero
+141,2026-27,1212,MOK Marsonia,Šustek Roko,roko sustek,MB,Middle-blocker
+141,2026-27,1212,MOK Marsonia,Strugar Bojan,bojan strugar,OPP,Opposite
+141,2026-27,1212,MOK Marsonia,Dautefendić Amel,amel dautefendic,MB,Middle-blocker
+141,2026-27,1212,MOK Marsonia,Mihalj Ivan,ivan mihalj,MB,Middle-blocker
+141,2026-27,1212,MOK Marsonia,Orešković Bruno,bruno oreskovic,MB,Middle-blocker
+141,2026-27,1212,MOK Marsonia,Bjelobabić Igor,bjelobabic igor,,Universal
+141,2026-27,1212,MOK Marsonia,Kalanj Andrej,andrej kalanj,L,Libero
+141,2026-27,1212,MOK Marsonia,Hukičević Asmir,asmir hukicevic,OH,Wing-spiker
+141,2026-27,1212,MOK Marsonia,Vukašinović Marko,marko vukasinovic,,
+141,2026-27,1213,MOK Mursa - Osijek,Vieira da Vinha Hugo,da hugo vieira vinha,,Filipe
+141,2026-27,1213,MOK Mursa - Osijek,Šokčević Josip,josip sokcevic,,
+141,2026-27,1213,MOK Mursa - Osijek,Sulić Tomo,sulic tomo,,
+141,2026-27,1213,MOK Mursa - Osijek,Stojković Petar,petar stojkovic,,
+141,2026-27,1213,MOK Mursa - Osijek,Marinić Leonardo,leonardo marinic,,
+141,2026-27,1213,MOK Mursa - Osijek,Karačić Mislav,karacic mislav,,
+141,2026-27,1213,MOK Mursa - Osijek,Jakovac Karlo,jakovac karlo,,
+141,2026-27,1213,MOK Mursa - Osijek,Grgić Matko,grgic matko,,
+141,2026-27,1213,MOK Mursa - Osijek,Dubravčić Borna,borna dubravcic,,
+141,2026-27,1213,MOK Mursa - Osijek,Dakić Marelja,dakic marelja,,Leo
+141,2026-27,1213,MOK Mursa - Osijek,Ćibić Aleksa,aleksa cibic,,
+141,2026-27,1213,MOK Mursa - Osijek,Cvijović Duje,cvijovic duje,,
+141,2026-27,1213,MOK Mursa - Osijek,Busak Vidaković,busak vidakovic,,Tino
+141,2026-27,1213,MOK Mursa - Osijek,Bogdanović Davor,bogdanovic davor,,
+141,2026-27,1213,MOK Mursa - Osijek,Beljić Relja,beljic relja,,
+141,2026-27,1214,MOK Rijeka,Lozić Ivan,ivan lozic,,
+141,2026-27,1214,MOK Rijeka,Hadžić Hasan,hadzic hasan,,
+141,2026-27,1214,MOK Rijeka,Žeželić Franko,franko zezelic,,
+141,2026-27,1214,MOK Rijeka,Vuk Ivan,ivan vuk,,
+141,2026-27,1214,MOK Rijeka,Stipanović Dragan,dragan stipanovic,,
+141,2026-27,1214,MOK Rijeka,Smiljanić Kristian,kristian smiljanic,,
+141,2026-27,1214,MOK Rijeka,Sabalić Sebastian,sabalic sebastian,,
+141,2026-27,1214,MOK Rijeka,Pulić Filip,filip pulic,,
+141,2026-27,1214,MOK Rijeka,Pejčinović Ivano,ivano pejcinovic,,
+141,2026-27,1214,MOK Rijeka,Miklaušić Valentino,miklausic valentino,,
+141,2026-27,1214,MOK Rijeka,Maglica Lovro,lovro maglica,,
+141,2026-27,1214,MOK Rijeka,Heigl Karlo,heigl karlo,,
+141,2026-27,1214,MOK Rijeka,Hatežić Filip,filip hatezic,,
+141,2026-27,1214,MOK Rijeka,Dukić Sandro,dukic sandro,,
+141,2026-27,1214,MOK Rijeka,Colnar Dino,colnar dino,,
+141,2026-27,1214,MOK Rijeka,Banko Maurizio,banko maurizio,,
+141,2026-27,1214,MOK Rijeka,Baić Bojan,baic bojan,,
+141,2026-27,1215,OK Cratis Varaždin (M),Vuković Danilo,danilo vukovic,,
+141,2026-27,1215,OK Cratis Varaždin (M),Ivić Matej,ivic matej,,
+141,2026-27,1215,OK Cratis Varaždin (M),Dautbašić Derviš,dautbasic dervis,,
+141,2026-27,1215,OK Cratis Varaždin (M),Stanković Stanko,stanko stankovic,,
+141,2026-27,1215,OK Cratis Varaždin (M),Somođi Luka,luka somoi,,
+141,2026-27,1215,OK Cratis Varaždin (M),Senčar Fran,fran sencar,,
+141,2026-27,1215,OK Cratis Varaždin (M),Mandura Ivan,ivan mandura,,
+141,2026-27,1215,OK Cratis Varaždin (M),Kosijer Dani,dani kosijer,,
+141,2026-27,1215,OK Cratis Varaždin (M),Kolarec Petar,kolarec petar,,
+141,2026-27,1215,OK Cratis Varaždin (M),Jerec Roko,jerec roko,,
+141,2026-27,1215,OK Cratis Varaždin (M),Ivančić Gabrijel,gabrijel ivancic,,
+141,2026-27,1215,OK Cratis Varaždin (M),Horvat Vito,horvat vito,,
+141,2026-27,1215,OK Cratis Varaždin (M),Horvat Ivan,horvat ivan,,
+141,2026-27,1215,OK Cratis Varaždin (M),Čorko Jura,corko jura,,
+141,2026-27,1215,OK Cratis Varaždin (M),Čilaš Marin,cilas marin,,
+141,2026-27,1216,OK Gorica,Škorić Budimir,budimir skoric,,Oliver
+141,2026-27,1216,OK Gorica,Šakota Tadej,sakota tadej,,
+141,2026-27,1216,OK Gorica,Slavica Bruno,bruno slavica,,
+141,2026-27,1216,OK Gorica,Kompes Matija,kompes matija,,
+141,2026-27,1216,OK Gorica,Vidaković Patrik,patrik vidakovic,,
+141,2026-27,1216,OK Gorica,Troje Jakov,jakov troje,,
+141,2026-27,1216,OK Gorica,Šakota Matej,matej sakota,,
+141,2026-27,1216,OK Gorica,Stojić Toma,stojic toma,,
+141,2026-27,1216,OK Gorica,Petrović Luka,luka petrovic,,
+141,2026-27,1216,OK Gorica,Pejić Karlo,karlo pejic,,
+141,2026-27,1216,OK Gorica,Mišura Toni,misura toni,,
+141,2026-27,1216,OK Gorica,Martić Matej,martic matej,,
+141,2026-27,1216,OK Gorica,Mandić Baranović,baranovic mandic,,Bartol
+141,2026-27,1216,OK Gorica,Mačvanin Luka,luka macvanin,,
+141,2026-27,1216,OK Gorica,Kucljak Dominik,dominik kucljak,,
+141,2026-27,1216,OK Gorica,Klasnić Matija,klasnic matija,,
+141,2026-27,1216,OK Gorica,Horvat Noa,horvat noa,,
+141,2026-27,1216,OK Gorica,Devald Tin,devald tin,,
+141,2026-27,1216,OK Gorica,Čičak Ivan,cicak ivan,,
+141,2026-27,1216,OK Gorica,Cindrić Gabrijel,cindric gabrijel,,
+141,2026-27,1217,OK Ribola Kaštela,Sešek Jaka,jaka sesek,,
+141,2026-27,1217,OK Ribola Kaštela,Riazanov Artem,artem riazanov,,
+141,2026-27,1217,OK Ribola Kaštela,Mata Hector,hector mata,,
+141,2026-27,1217,OK Ribola Kaštela,Vidović Mate,mate vidovic,,
+141,2026-27,1217,OK Ribola Kaštela,Šunjo Gabriel,gabriel sunjo,,
+141,2026-27,1217,OK Ribola Kaštela,Poljak Dominik,dominik poljak,,
+141,2026-27,1217,OK Ribola Kaštela,Parčina Andrija,andrija parcina,,
+141,2026-27,1217,OK Ribola Kaštela,Mustapić Ivo,ivo mustapic,,
+141,2026-27,1217,OK Ribola Kaštela,Mamić Jure,jure mamic,,
+141,2026-27,1217,OK Ribola Kaštela,Kulušić Ante,ante kulusic,,
+141,2026-27,1217,OK Ribola Kaštela,Jureta Marko,jureta marko,,
+141,2026-27,1217,OK Ribola Kaštela,Giljanović Ante,ante giljanovic,,
+141,2026-27,1217,OK Ribola Kaštela,Filipović Mateo,filipovic mateo,,
+141,2026-27,1217,OK Ribola Kaštela,Cvitanović Damjan,cvitanovic damjan,,
+141,2026-27,1217,OK Ribola Kaštela,Aganović Koraj,aganovic koraj,,
+141,2026-27,1218,OK Rovinj,Hassanikhah Mohammadarian,hassanikhah mohammadarian,,
+141,2026-27,1218,OK Rovinj,Milović Miljan,miljan milovic,,
+141,2026-27,1218,OK Rovinj,Lopatić Stefan,lopatic stefan,,
+141,2026-27,1218,OK Rovinj,Parsa Jan,jan parsa,,
+141,2026-27,1218,OK Rovinj,Vojvodić Andrej,andrej vojvodic,,
+141,2026-27,1218,OK Rovinj,Krelja Gianluca,gianluca krelja,,
+141,2026-27,1218,OK Rovinj,Hinić Robert,hinic robert,,
+141,2026-27,1218,OK Rovinj,Verasto Tibor,tibor verasto,,
+141,2026-27,1218,OK Rovinj,Šetić Toni,setic toni,,
+141,2026-27,1218,OK Rovinj,Šćepanović Matija,matija scepanovic,,
+141,2026-27,1218,OK Rovinj,Stjepić Martin,martin stjepic,,
+141,2026-27,1218,OK Rovinj,Sponza Gianluca,gianluca sponza,,
+141,2026-27,1218,OK Rovinj,Preden Sergio,preden sergio,,Riccardo
+141,2026-27,1218,OK Rovinj,Ličina Marko,licina marko,,
+141,2026-27,1218,OK Rovinj,Janko Daniel,daniel janko,,
+141,2026-27,1218,OK Rovinj,Fatorić Aleksandar,aleksandar fatoric,,
+141,2026-27,1218,OK Rovinj,Fatorić Andrea,andrea fatoric,,
+141,2026-27,1219,OKM Centrometal,Zelenika Hrvoje,hrvoje zelenika,,
+141,2026-27,1219,OKM Centrometal,Vuletić Antić,antic vuletic,,Filip
+141,2026-27,1219,OKM Centrometal,Vuk Deni,deni vuk,,
+141,2026-27,1219,OKM Centrometal,Vidović Niko,niko vidovic,,
+141,2026-27,1219,OKM Centrometal,Škvorc Leon,leon skvorc,,
+141,2026-27,1219,OKM Centrometal,Srnec Vito,srnec vito,,
+141,2026-27,1219,OKM Centrometal,Sabljak Matija,matija sabljak,,
+141,2026-27,1219,OKM Centrometal,Radoš Marijan,marijan rados,,
+141,2026-27,1219,OKM Centrometal,Peterlin Fran,fran peterlin,,
+141,2026-27,1219,OKM Centrometal,Peterlin Andrej,andrej peterlin,,
+141,2026-27,1219,OKM Centrometal,Pervan Hrvoje,hrvoje pervan,,
+141,2026-27,1219,OKM Centrometal,Marciuš Leo,leo marcius,,
+141,2026-27,1219,OKM Centrometal,Juras Antonio,antonio juras,,
+141,2026-27,1219,OKM Centrometal,Jengić Filip,filip jengic,,

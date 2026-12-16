@@ -1,0 +1,163 @@
+cid,season,teamid,team,player,nkey,pos,role_raw
+50,2026-27,309,Hapoel Yoav Kfar Saba,TABIB Guy,guy tabib,MB,Middle-blocker
+50,2026-27,309,Hapoel Yoav Kfar Saba,KERSHENBAUM Eliya,eliya kershenbaum,OH,Wing-spiker
+50,2026-27,309,Hapoel Yoav Kfar Saba,PELEG Itamar,itamar peleg,S,Setter
+50,2026-27,309,Hapoel Yoav Kfar Saba,GARTI Alon,alon garti,L,Libero
+50,2026-27,309,Hapoel Yoav Kfar Saba,SHLOMO Roei,roei shlomo,MB,Middle-blocker
+50,2026-27,309,Hapoel Yoav Kfar Saba,HAR-NOY Maor,har maor noy,S,Setter
+50,2026-27,309,Hapoel Yoav Kfar Saba,GARDI Yoav,gardi yoav,OPP,Opposite
+50,2026-27,309,Hapoel Yoav Kfar Saba,WAINSZTOK Lior,lior wainsztok,L,Libero
+50,2026-27,309,Hapoel Yoav Kfar Saba,GOLDSHMIDT Netanel,goldshmidt netanel,L,Libero
+50,2026-27,309,Hapoel Yoav Kfar Saba,YUDITSKI Ilay,ilay yuditski,MB,Middle-blocker
+50,2026-27,309,Hapoel Yoav Kfar Saba,LOPES SANCHES Victor Isaias,isaias lopes sanches victor,OPP,Opposite
+50,2026-27,309,Hapoel Yoav Kfar Saba,BORSHTEIN Shahar,borshtein shahar,OH,Wing-spiker
+50,2026-27,309,Hapoel Yoav Kfar Saba,SESSLER Yoav,sessler yoav,OH,Wing-spiker
+50,2026-27,309,Hapoel Yoav Kfar Saba,AQUINO SOUZA Kayon Max,aquino kayon max souza,MB,Middle-blocker
+50,2026-27,310,Hapoel Galil Mate-Asher,CHANSKY Yuval,chansky yuval,S,Setter
+50,2026-27,310,Hapoel Galil Mate-Asher,KRUH Koren,koren kruh,MB,Middle-blocker
+50,2026-27,310,Hapoel Galil Mate-Asher,SHTIFT Enosh,enosh shtift,MB,Middle-blocker
+50,2026-27,310,Hapoel Galil Mate-Asher,GRYBAUSKAS Dovydas,dovydas grybauskas,MB,Middle-blocker
+50,2026-27,310,Hapoel Galil Mate-Asher,HAVER Ilay,haver ilay,OH,Wing-spiker
+50,2026-27,310,Hapoel Galil Mate-Asher,RODRIGUES Robson,robson rodrigues,OH,Wing-spiker
+50,2026-27,310,Hapoel Galil Mate-Asher,ARIEL Noam,ariel noam,S,Setter
+50,2026-27,310,Hapoel Galil Mate-Asher,DE MORAES Gian Felipe,de felipe gian moraes,L,Libero
+50,2026-27,310,Hapoel Galil Mate-Asher,FORMULA Konard,formula konard,OH,Wing-spiker
+50,2026-27,310,Hapoel Galil Mate-Asher,BANDERO Felipe,bandero felipe,OPP,Opposite
+50,2026-27,310,Hapoel Galil Mate-Asher,SHAFRAN Itay,itay shafran,OH,Wing-spiker
+50,2026-27,310,Hapoel Galil Mate-Asher,SHAFRAN Eyal,eyal shafran,MB,Middle-blocker
+50,2026-27,310,Hapoel Galil Mate-Asher,MIKHAILOV Egor,egor mikhailov,OH,Wing-spiker
+50,2026-27,311,HaMaapil-Menashe-Emek Hefer,ASHKENAZI Or,ashkenazi or,OH,Wing-spiker
+50,2026-27,311,HaMaapil-Menashe-Emek Hefer,SHARAKIA Ahmad,ahmad sharakia,OH,Wing-spiker
+50,2026-27,311,HaMaapil-Menashe-Emek Hefer,MONTOYA FONNEGRA Juan Pablo,fonnegra juan montoya pablo,OH,Wing-spiker
+50,2026-27,311,HaMaapil-Menashe-Emek Hefer,MIRONOV Fiodor,fiodor mironov,OPP,Opposite
+50,2026-27,311,HaMaapil-Menashe-Emek Hefer,YAGODA Roi,roi yagoda,L,Libero
+50,2026-27,311,HaMaapil-Menashe-Emek Hefer,OLEVIERA DOS SANTOS Cristiano,cristiano dos oleviera santos,OH,Wing-spiker
+50,2026-27,311,HaMaapil-Menashe-Emek Hefer,PINHEIRO Leonard,leonard pinheiro,OPP,Opposite
+50,2026-27,311,HaMaapil-Menashe-Emek Hefer,GRANADIR Kfir,granadir kfir,S,Setter
+50,2026-27,311,HaMaapil-Menashe-Emek Hefer,SEMIONOV Artemii,artemii semionov,MB,Middle-blocker
+50,2026-27,311,HaMaapil-Menashe-Emek Hefer,HALACHMI Eyal,eyal halachmi,L,Libero
+50,2026-27,311,HaMaapil-Menashe-Emek Hefer,MAOR Yarin,maor yarin,L,Libero
+50,2026-27,311,HaMaapil-Menashe-Emek Hefer,YAZDI Yotam,yazdi yotam,OH,Wing-spiker
+50,2026-27,311,HaMaapil-Menashe-Emek Hefer,HAVER Ido,haver ido,S,Setter
+50,2026-27,311,HaMaapil-Menashe-Emek Hefer,STEINER Alon,alon steiner,OH,Wing-spiker
+50,2026-27,311,HaMaapil-Menashe-Emek Hefer,GONEN Ayal,ayal gonen,MB,Middle-blocker
+50,2026-27,311,HaMaapil-Menashe-Emek Hefer,ZAHER William,william zaher,MB,Middle-blocker
+50,2026-27,311,HaMaapil-Menashe-Emek Hefer,KRONTAL Ohad,krontal ohad,MB,Middle-blocker
+50,2026-27,312,Maccabi Mosenzon Hod HaSharon,ZAC Eldad,eldad zac,S,Setter
+50,2026-27,312,Maccabi Mosenzon Hod HaSharon,KATZENELSON Ariel,ariel katzenelson,S,Setter
+50,2026-27,312,Maccabi Mosenzon Hod HaSharon,NEVIADOMSKYI Stanislav,neviadomskyi stanislav,OH,Wing-spiker
+50,2026-27,312,Maccabi Mosenzon Hod HaSharon,MOTORNY Yegor,motorny yegor,MB,Middle-blocker
+50,2026-27,312,Maccabi Mosenzon Hod HaSharon,PARTOUCHE Dan,dan partouche,MB,Middle-blocker
+50,2026-27,312,Maccabi Mosenzon Hod HaSharon,FIGUEIREDO DOS SANTOS David,david dos figueiredo santos,MB,Middle-blocker
+50,2026-27,312,Maccabi Mosenzon Hod HaSharon,ZIM Dima,dima zim,OPP,Opposite
+50,2026-27,312,Maccabi Mosenzon Hod HaSharon,ZABENOVICH Yuval,yuval zabenovich,OPP,Opposite
+50,2026-27,312,Maccabi Mosenzon Hod HaSharon,TAKCHENKO Anton,anton takchenko,OH,Wing-spiker
+50,2026-27,312,Maccabi Mosenzon Hod HaSharon,GOMES Juarez,gomes juarez,OH,Wing-spiker
+50,2026-27,312,Maccabi Mosenzon Hod HaSharon,PORAT Omer,omer porat,L,Libero
+50,2026-27,312,Maccabi Mosenzon Hod HaSharon,FONSECA Raphael,fonseca raphael,L,Libero
+50,2026-27,312,Maccabi Mosenzon Hod HaSharon,SURIN Nikita,nikita surin,OH,Wing-spiker
+50,2026-27,312,Maccabi Mosenzon Hod HaSharon,KATZENELSON Eitan,eitan katzenelson,S,Setter
+50,2026-27,313,Maccabi Yeadim Tel Aviv,BEHAR Daniel,behar daniel,OPP,Opposite
+50,2026-27,313,Maccabi Yeadim Tel Aviv,FERREIRA DO NASCIMENTO Leonardo,do ferreira leonardo nascimento,OH,Wing-spiker
+50,2026-27,313,Maccabi Yeadim Tel Aviv,STEINBERG Or,or steinberg,OH,Wing-spiker
+50,2026-27,313,Maccabi Yeadim Tel Aviv,BACHKALA Slava,bachkala slava,MB,Middle-blocker
+50,2026-27,313,Maccabi Yeadim Tel Aviv,LIVNAT Noam,livnat noam,S,Setter
+50,2026-27,313,Maccabi Yeadim Tel Aviv,GELINSKI Danilo,danilo gelinski,S,Setter
+50,2026-27,313,Maccabi Yeadim Tel Aviv,COHEN Shani,cohen shani,OH,Wing-spiker
+50,2026-27,313,Maccabi Yeadim Tel Aviv,COHEN Leo,cohen leo,MB,Middle-blocker
+50,2026-27,313,Maccabi Yeadim Tel Aviv,OHEB SION Gabriel,gabriel oheb sion,OH,Wing-spiker
+50,2026-27,313,Maccabi Yeadim Tel Aviv,LIFSHITZ Lior,lifshitz lior,OH,Wing-spiker
+50,2026-27,313,Maccabi Yeadim Tel Aviv,YAMIN Reef,reef yamin,S,Setter
+50,2026-27,313,Maccabi Yeadim Tel Aviv,ROITMAN Omri,omri roitman,L,Libero
+50,2026-27,313,Maccabi Yeadim Tel Aviv,AFRIAT Liam,afriat liam,L,Libero
+50,2026-27,313,Maccabi Yeadim Tel Aviv,NUNIEZ Ramiro,nuniez ramiro,OH,Wing-spiker
+50,2026-27,313,Maccabi Yeadim Tel Aviv,SANTOS Renato Oliveira,oliveira renato santos,OPP,Opposite
+50,2026-27,313,Maccabi Yeadim Tel Aviv,SOKOLOV Genadi,genadi sokolov,MB,Middle-blocker
+50,2026-27,314,V.C. Eilaboun,AGAM Maayan,agam maayan,OH,Wing-spiker
+50,2026-27,314,V.C. Eilaboun,AUKBA Abd Al-Kareem,abd al aukba kareem,MB,Middle-blocker
+50,2026-27,314,V.C. Eilaboun,MUALLEM Jeries,jeries muallem,MB,Middle-blocker
+50,2026-27,314,V.C. Eilaboun,SIMAAN Jon,jon simaan,S,Setter
+50,2026-27,314,V.C. Eilaboun,DAHER Habeeb,daher habeeb,L,Libero
+50,2026-27,314,V.C. Eilaboun,SHOFANE Michael,michael shofane,OH,Wing-spiker
+50,2026-27,314,V.C. Eilaboun,SIMAAN Julyan,julyan simaan,S,Setter
+50,2026-27,314,V.C. Eilaboun,HAYEK Micheal,hayek micheal,OH,Wing-spiker
+50,2026-27,314,V.C. Eilaboun,SULISTA Petr,petr sulista,OH,Wing-spiker
+50,2026-27,314,V.C. Eilaboun,ABO ROKON Sary,abo rokon sary,MB,Middle-blocker
+50,2026-27,314,V.C. Eilaboun,KHOURY Abdallah,abdallah khoury,OH,Wing-spiker
+50,2026-27,314,V.C. Eilaboun,ABO ROKON Ali,abo ali rokon,S,Setter
+50,2026-27,314,V.C. Eilaboun,COSTA Gregore,costa gregore,OPP,Opposite
+50,2026-27,314,V.C. Eilaboun,SILVA Thalyson,silva thalyson,MB,Middle-blocker
+50,2026-27,314,V.C. Eilaboun,ABU RIA Osama,abu osama ria,MB,Middle-blocker
+50,2026-27,321,Hapoel Ironi Kiryat Ata,PINTO Eldar,eldar pinto,S,Setter
+50,2026-27,321,Hapoel Ironi Kiryat Ata,SHMUELI Matan,matan shmueli,L,Libero
+50,2026-27,321,Hapoel Ironi Kiryat Ata,RUFINO DA COSTA Ian,costa da ian rufino,OH,Wing-spiker
+50,2026-27,321,Hapoel Ironi Kiryat Ata,GONZALEZ Nicolas,gonzalez nicolas,OPP,Opposite
+50,2026-27,321,Hapoel Ironi Kiryat Ata,KOYFMAN Antony,antony koyfman,MB,Middle-blocker
+50,2026-27,321,Hapoel Ironi Kiryat Ata,BEN HAROSH Ilay,ben harosh ilay,MB,Middle-blocker
+50,2026-27,321,Hapoel Ironi Kiryat Ata,HOLZMAN Yahli,holzman yahli,OH,Wing-spiker
+50,2026-27,321,Hapoel Ironi Kiryat Ata,FERREIRA SILVA Pedro,ferreira pedro silva,OH,Wing-spiker
+50,2026-27,321,Hapoel Ironi Kiryat Ata,TALMOR Liron,liron talmor,L,Libero
+50,2026-27,321,Hapoel Ironi Kiryat Ata,ANTEBI Liran,antebi liran,OH,Wing-spiker
+50,2026-27,321,Hapoel Ironi Kiryat Ata,KAPLAN Segev,kaplan segev,L,Libero
+50,2026-27,321,Hapoel Ironi Kiryat Ata,HEPBURN Shonari,hepburn shonari,MB,Middle-blocker
+50,2026-27,321,Hapoel Ironi Kiryat Ata,GADO Andrei,andrei gado,OPP,Opposite
+50,2026-27,321,Hapoel Ironi Kiryat Ata,TALMOR Yuval,talmor yuval,S,Setter
+50,2026-27,321,Hapoel Ironi Kiryat Ata,ASHKENAZI Yonatan,ashkenazi yonatan,MB,Middle-blocker
+50,2026-27,322,Maccabi Ashdod,OSOKIN Alex,alex osokin,MB,Middle-blocker
+50,2026-27,322,Maccabi Ashdod,HAIMOVIC Daniel,daniel haimovic,L,Libero
+50,2026-27,322,Maccabi Ashdod,HEUMANN Doron,doron heumann,L,Libero
+50,2026-27,322,Maccabi Ashdod,CONSTABLE Donovan Mac,constable donovan mac,S,Setter
+50,2026-27,322,Maccabi Ashdod,ALON Omri,alon omri,OH,Wing-spiker
+50,2026-27,322,Maccabi Ashdod,DENISOV Vasily,denisov vasily,MB,Middle-blocker
+50,2026-27,322,Maccabi Ashdod,LEVNI Omer,levni omer,S,Setter
+50,2026-27,322,Maccabi Ashdod,DE CARVALHO Gabriel,carvalho de gabriel,OH,Wing-spiker
+50,2026-27,322,Maccabi Ashdod,MAGEN Ilay,ilay magen,L,Libero
+50,2026-27,322,Maccabi Ashdod,KOPILEVICH Lior,kopilevich lior,MB,Middle-blocker
+50,2026-27,322,Maccabi Ashdod,SHRIKER Nir,nir shriker,S,Setter
+50,2026-27,322,Maccabi Ashdod,PODGORNI Or,or podgorni,MB,Middle-blocker
+50,2026-27,322,Maccabi Ashdod,MARTHEN Mor,marthen mor,OH,Wing-spiker
+50,2026-27,322,Maccabi Ashdod,SIKUKU Igobe,igobe sikuku,OPP,Opposite
+50,2026-27,324,Maccabi SVA Rehovot,FIRST Yahli,first yahli,OH,Wing-spiker
+50,2026-27,324,Maccabi SVA Rehovot,FRANÇA Gabriel,franca gabriel,OH,Wing-spiker
+50,2026-27,324,Maccabi SVA Rehovot,HOLZMAN Roee,holzman roee,L,Libero
+50,2026-27,324,Maccabi SVA Rehovot,SHAPIRO Liran,liran shapiro,S,Setter
+50,2026-27,324,Maccabi SVA Rehovot,GRABOV Micha,grabov micha,L,Libero
+50,2026-27,324,Maccabi SVA Rehovot,TAVOR Omer,omer tavor,OH,Wing-spiker
+50,2026-27,324,Maccabi SVA Rehovot,MEIRI Alon,alon meiri,S,Setter
+50,2026-27,324,Maccabi SVA Rehovot,KOTAS Roi,kotas roi,OPP,Opposite
+50,2026-27,324,Maccabi SVA Rehovot,KRENTZMAN Noam,krentzman noam,OH,Wing-spiker
+50,2026-27,324,Maccabi SVA Rehovot,ASHRAM Itamar,ashram itamar,MB,Middle-blocker
+50,2026-27,324,Maccabi SVA Rehovot,OLIVIERA Caio,caio oliviera,OPP,Opposite
+50,2026-27,324,Maccabi SVA Rehovot,TIMBÓ Kaio,kaio timbo,MB,Middle-blocker
+50,2026-27,324,Maccabi SVA Rehovot,STIRIN Asaf,asaf stirin,OH,Wing-spiker
+50,2026-27,324,Maccabi SVA Rehovot,LESHNER Lotan,leshner lotan,S,Setter
+50,2026-27,328,Hapoel Ariot Jerusalem,LUKIANETS Oleksandr,lukianets oleksandr,OH,Wing-spiker
+50,2026-27,328,Hapoel Ariot Jerusalem,EDEN Chaim,chaim eden,L,Libero
+50,2026-27,328,Hapoel Ariot Jerusalem,ASAAD Adham,adham asaad,MB,Middle-blocker
+50,2026-27,328,Hapoel Ariot Jerusalem,GDANSKY Alon,alon gdansky,S,Setter
+50,2026-27,328,Hapoel Ariot Jerusalem,ILIN Amit,amit ilin,MB,Middle-blocker
+50,2026-27,328,Hapoel Ariot Jerusalem,BEN-IZHAK Lavi,ben izhak lavi,MB,Middle-blocker
+50,2026-27,328,Hapoel Ariot Jerusalem,JOSE Lima,jose lima,MB,Middle-blocker
+50,2026-27,328,Hapoel Ariot Jerusalem,GOSHCHIN Dima,dima goshchin,OH,Wing-spiker
+50,2026-27,328,Hapoel Ariot Jerusalem,BRAUNER Raz,brauner raz,L,Libero
+50,2026-27,328,Hapoel Ariot Jerusalem,MORA Lorenzo,lorenzo mora,OH,Wing-spiker
+50,2026-27,328,Hapoel Ariot Jerusalem,YITZHAK Amit,amit yitzhak,OPP,Opposite
+50,2026-27,328,Hapoel Ariot Jerusalem,BLIGH Yoav,bligh yoav,OH,Wing-spiker
+50,2026-27,328,Hapoel Ariot Jerusalem,LEMBERG Gal,gal lemberg,S,Setter
+50,2026-27,328,Hapoel Ariot Jerusalem,ZLOBIN Alexander,alexander zlobin,OPP,Opposite
+50,2026-27,328,Hapoel Ariot Jerusalem,MALKA Amit,amit malka,OH,Wing-spiker
+50,2026-27,330,Hapoel Hussam Nazareth,DE ROCHA CAMARGO Pablo,camargo de pablo rocha,MB,Middle-blocker
+50,2026-27,330,Hapoel Hussam Nazareth,TANNOUS Saeed,saeed tannous,L,Libero
+50,2026-27,330,Hapoel Hussam Nazareth,DANIAL Fadi,danial fadi,OH,Wing-spiker
+50,2026-27,330,Hapoel Hussam Nazareth,KATZ Guy,guy katz,OH,Wing-spiker
+50,2026-27,330,Hapoel Hussam Nazareth,SAFIEH Jan,jan safieh,S,Setter
+50,2026-27,330,Hapoel Hussam Nazareth,SOIKA Shay,shay soika,OH,Wing-spiker
+50,2026-27,330,Hapoel Hussam Nazareth,ODEH Moataz,moataz odeh,MB,Middle-blocker
+50,2026-27,330,Hapoel Hussam Nazareth,DAI Botrus,botrus dai,OH,Wing-spiker
+50,2026-27,330,Hapoel Hussam Nazareth,BORJA VALENCIA Juan Camilo,borja camilo juan valencia,S,Setter
+50,2026-27,330,Hapoel Hussam Nazareth,COHEN Hoshen Arnaldo,arnaldo cohen hoshen,L,Libero
+50,2026-27,330,Hapoel Hussam Nazareth,RIBEIRO Renan,renan ribeiro,OH,Wing-spiker
+50,2026-27,330,Hapoel Hussam Nazareth,NSEIR George,george nseir,OPP,Opposite
+50,2026-27,330,Hapoel Hussam Nazareth,ODEH Ayham,ayham odeh,MB,Middle-blocker
+50,2026-27,330,Hapoel Hussam Nazareth,BLOSHKORSKY David,bloshkorsky david,MB,Middle-blocker
+50,2026-27,330,Hapoel Hussam Nazareth,ZAHER Ward,ward zaher,MB,Middle-blocker

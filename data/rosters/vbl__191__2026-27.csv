@@ -1,0 +1,203 @@
+cid,season,teamid,team,player,nkey,pos,role_raw
+191,2026-27,6976,BERLIN RECYCLING Volleys,Treiter Maximilian,maximilian treiter,L,Libero
+191,2026-27,6976,BERLIN RECYCLING Volleys,Goralik Yannick,goralik yannick,MB,Middle-blocker
+191,2026-27,6976,BERLIN RECYCLING Volleys,Kunstmann Louis,kunstmann louis,MB,Middle-blocker
+191,2026-27,6976,BERLIN RECYCLING Volleys,Malescha Daniel,daniel malescha,OPP,Opposite
+191,2026-27,6976,BERLIN RECYCLING Volleys,Krage-Brewitz Florian,brewitz florian krage,MB,Middle-blocker
+191,2026-27,6976,BERLIN RECYCLING Volleys,Schott Ruben,ruben schott,OH,Wing-spiker
+191,2026-27,6976,BERLIN RECYCLING Volleys,Koops Tom,koops tom,OH,Wing-spiker
+191,2026-27,6976,BERLIN RECYCLING Volleys,Wehner Arthur,arthur wehner,S,Setter
+191,2026-27,6976,BERLIN RECYCLING Volleys,Rata Alexandru,alexandru rata,OPP,Opposite
+191,2026-27,6976,BERLIN RECYCLING Volleys,Shoji Erik,erik shoji,L,Libero
+191,2026-27,6976,BERLIN RECYCLING Volleys,Flexen Nolan,flexen nolan,OH,Wing-spiker
+191,2026-27,6976,BERLIN RECYCLING Volleys,Barnett Ryan,barnett ryan,OH,Wing-spiker
+191,2026-27,6976,BERLIN RECYCLING Volleys,Zerba Nicolas,nicolas zerba,MB,Middle-blocker
+191,2026-27,6976,BERLIN RECYCLING Volleys,Tuaniga Joshua,joshua tuaniga,S,Setter
+191,2026-27,6978,SWD powervolleys DÜREN,Paulson Kyle,kyle paulson,OH,Wing-spiker
+191,2026-27,6978,SWD powervolleys DÜREN,Kosyak Mykhaylo,kosyak mykhaylo,L,Libero
+191,2026-27,6978,SWD powervolleys DÜREN,Petkov Preslav,petkov preslav,MB,Middle-blocker
+191,2026-27,6978,SWD powervolleys DÜREN,Gooch Troy Arthur,arthur gooch troy,L,Libero
+191,2026-27,6978,SWD powervolleys DÜREN,Canham Jordan Alexander,alexander canham jordan,OPP,Opposite
+191,2026-27,6978,SWD powervolleys DÜREN,Baghdady Robin,baghdady robin,OH,Wing-spiker
+191,2026-27,6978,SWD powervolleys DÜREN,Ernastowicz Marcin,ernastowicz marcin,OH,Wing-spiker
+191,2026-27,6978,SWD powervolleys DÜREN,Wetter Daniel Joseph,daniel joseph wetter,MB,Middle-blocker
+191,2026-27,6978,SWD powervolleys DÜREN,Hoyos-Mejias Omar David,david hoyos mejias omar,OH,Wing-spiker
+191,2026-27,6978,SWD powervolleys DÜREN,Hosch Tobias Johannes,hosch johannes tobias,S,Setter
+191,2026-27,6978,SWD powervolleys DÜREN,Viiber Robert,robert viiber,S,Setter
+191,2026-27,6978,SWD powervolleys DÜREN,Lauter Philipp,lauter philipp,MB,Middle-blocker
+191,2026-27,6978,SWD powervolleys DÜREN,Nusterer Paul,nusterer paul,OH,Wing-spiker
+191,2026-27,6978,SWD powervolleys DÜREN,Jefanov Andres,andres jefanov,OPP,Opposite
+191,2026-27,6983,TV Rottenburg,Marjanovic Dominik,dominik marjanovic,MB,Middle-blocker
+191,2026-27,6983,TV Rottenburg,Robinson-Dunning Kieran,dunning kieran robinson,MB,Middle-blocker
+191,2026-27,6983,TV Rottenburg,Välimaa Anton,anton valimaa,S,Setter
+191,2026-27,6983,TV Rottenburg,Dornauf David,david dornauf,OH,Wing-spiker
+191,2026-27,6983,TV Rottenburg,Kvrzic Milan,kvrzic milan,S,Setter
+191,2026-27,6983,TV Rottenburg,Lichtenauer Niklas,lichtenauer niklas,OPP,Opposite
+191,2026-27,6983,TV Rottenburg,Brand Erik,brand erik,OPP,Opposite
+191,2026-27,6983,TV Rottenburg,Enemark Jonas,enemark jonas,OH,Wing-spiker
+191,2026-27,6983,TV Rottenburg,Leber Robin,leber robin,L,Libero
+191,2026-27,6983,TV Rottenburg,Menke Yannick,menke yannick,MB,Middle-blocker
+191,2026-27,6983,TV Rottenburg,Wahrlich Luca,luca wahrlich,OH,Wing-spiker
+191,2026-27,6983,TV Rottenburg,Friedrich Philipp,friedrich philipp,MB,Middle-blocker
+191,2026-27,6983,TV Rottenburg,Sulista Daniel,daniel sulista,OH,Wing-spiker
+191,2026-27,6983,TV Rottenburg,Sprenger Aurel,aurel sprenger,S,Setter
+191,2026-27,6983,TV Rottenburg,Ahmann Mika Vicent,ahmann mika vicent,L,Libero
+191,2026-27,6985,VfB Friedrichshafen,Lorente Camacho Ruben,camacho lorente ruben,S,Setter
+191,2026-27,6985,VfB Friedrichshafen,Maciel Gustavo Antonio,antonio gustavo maciel,MB,Middle-blocker
+191,2026-27,6985,VfB Friedrichshafen,Berkhout Joris,berkhout joris,S,Setter
+191,2026-27,6985,VfB Friedrichshafen,Flowerday Sam,flowerday sam,OH,Wing-spiker
+191,2026-27,6985,VfB Friedrichshafen,Gomez German,german gomez,OH,Wing-spiker
+191,2026-27,6985,VfB Friedrichshafen,Czunkiewicz Mateusz,czunkiewicz mateusz,L,Libero
+191,2026-27,6985,VfB Friedrichshafen,Toledo Pierre,pierre toledo,OPP,Opposite
+191,2026-27,6985,VfB Friedrichshafen,Huckle Lucas,huckle lucas,L,Libero
+191,2026-27,6985,VfB Friedrichshafen,Van Buren Parker,buren parker van,OPP,Opposite
+191,2026-27,6985,VfB Friedrichshafen,Mikkelsen Oskar,mikkelsen oskar,MB,Middle-blocker
+191,2026-27,6985,VfB Friedrichshafen,Kohn Simon,kohn simon,OH,Wing-spiker
+191,2026-27,6985,VfB Friedrichshafen,Van Huizen Jonas,huizen jonas van,OH,Wing-spiker
+191,2026-27,6985,VfB Friedrichshafen,Kokeza Stefan,kokeza stefan,MB,Middle-blocker
+191,2026-27,6985,VfB Friedrichshafen,Wilson Velazquez Alexis,alexis velazquez wilson,MB,Middle-blocker
+191,2026-27,6990,Energiequelle Netzhoppers KW,Hüttig Sean,huttig sean,S,Setter
+191,2026-27,6990,Energiequelle Netzhoppers KW,Janke Jaden,jaden janke,L,Libero
+191,2026-27,6990,Energiequelle Netzhoppers KW,König Maximilian,konig maximilian,MB,Middle-blocker
+191,2026-27,6990,Energiequelle Netzhoppers KW,Breiter Ben,ben breiter,MB,Middle-blocker
+191,2026-27,6990,Energiequelle Netzhoppers KW,Kaliberda Denis,denis kaliberda,OH,Wing-spiker
+191,2026-27,6990,Energiequelle Netzhoppers KW,Bisgaard Kristoffer,bisgaard kristoffer,OPP,Opposite
+191,2026-27,6990,Energiequelle Netzhoppers KW,Türpe Tim,tim turpe,L,Libero
+191,2026-27,6990,Energiequelle Netzhoppers KW,Gerken Hannes,gerken hannes,S,Setter
+191,2026-27,6990,Energiequelle Netzhoppers KW,Schmidt Tim,schmidt tim,OPP,Opposite
+191,2026-27,6990,Energiequelle Netzhoppers KW,Timmermann Theo,theo timmermann,OH,Wing-spiker
+191,2026-27,6990,Energiequelle Netzhoppers KW,Balz Richard,balz richard,MB,Middle-blocker
+191,2026-27,6990,Energiequelle Netzhoppers KW,Friesen Thomas,friesen thomas,OH,Wing-spiker
+191,2026-27,6990,Energiequelle Netzhoppers KW,Lenz Julian,julian lenz,OH,Wing-spiker
+191,2026-27,6990,Energiequelle Netzhoppers KW,Dueck Jonah Keith,dueck jonah keith,MB,Middle-blocker
+191,2026-27,6990,Energiequelle Netzhoppers KW,Schulz Max,max schulz,OH,Wing-spiker
+191,2026-27,6993,SVG Lüneburg,Holdaway Shane,holdaway shane,MB,Middle-blocker
+191,2026-27,6993,SVG Lüneburg,Gruvaeus Daniel,daniel gruvaeus,OH,Wing-spiker
+191,2026-27,6993,SVG Lüneburg,Homberger Lovis,homberger lovis,OPP,Opposite
+191,2026-27,6993,SVG Lüneburg,Young Cole Matthew,cole matthew young,MB,Middle-blocker
+191,2026-27,6993,SVG Lüneburg,Backhaus Joris,backhaus joris,L,Libero
+191,2026-27,6993,SVG Lüneburg,Välimaa Santeri,santeri valimaa,S,Setter
+191,2026-27,6993,SVG Lüneburg,Schoenherr Cory Edward,cory edward schoenherr,MB,Middle-blocker
+191,2026-27,6993,SVG Lüneburg,Enlund Axel Valentin,axel enlund valentin,OPP,Opposite
+191,2026-27,6993,SVG Lüneburg,Rein Anselm,anselm rein,S,Setter
+191,2026-27,6993,SVG Lüneburg,Rogers Patrick Kyle,kyle patrick rogers,OH,Wing-spiker
+191,2026-27,6993,SVG Lüneburg,Sani Sebastiano,sani sebastiano,OH,Wing-spiker
+191,2026-27,6993,SVG Lüneburg,Goto Kandai,goto kandai,L,Libero
+191,2026-27,6993,SVG Lüneburg,Gingera Reeve Easton Arpad,arpad easton gingera reeve,OH,Wing-spiker
+191,2026-27,6995,HELIOS GRIZZLYS Giesen,Möller Carl,carl moller,MB,Middle-blocker
+191,2026-27,6995,HELIOS GRIZZLYS Giesen,Wehry Jannis,jannis wehry,MB,Middle-blocker
+191,2026-27,6995,HELIOS GRIZZLYS Giesen,Hatch John,hatch john,OH,Wing-spiker
+191,2026-27,6995,HELIOS GRIZZLYS Giesen,Röling Jan,jan roling,S,Setter
+191,2026-27,6995,HELIOS GRIZZLYS Giesen,Kessel Cody,cody kessel,OH,Wing-spiker
+191,2026-27,6995,HELIOS GRIZZLYS Giesen,Günthör Jakob,gunthor jakob,MB,Middle-blocker
+191,2026-27,6995,HELIOS GRIZZLYS Giesen,Ramos Inaki,inaki ramos,OPP,Opposite
+191,2026-27,6995,HELIOS GRIZZLYS Giesen,Hobus Kyle,hobus kyle,OPP,Opposite
+191,2026-27,6995,HELIOS GRIZZLYS Giesen,Zenger Julian,julian zenger,L,Libero
+191,2026-27,6995,HELIOS GRIZZLYS Giesen,Migge Lars,lars migge,OH,Wing-spiker
+191,2026-27,6995,HELIOS GRIZZLYS Giesen,Méndez Victor,mendez victor,MB,Middle-blocker
+191,2026-27,6995,HELIOS GRIZZLYS Giesen,Ivanov Ilja,ilja ivanov,S,Setter
+191,2026-27,6995,HELIOS GRIZZLYS Giesen,Bajrami Erion,bajrami erion,OH,Wing-spiker
+191,2026-27,6997,Team 6997,Druta Andrei,andrei druta,OPP,Opposite
+191,2026-27,6997,Team 6997,Collard Elliot,collard elliot,MB,Middle-blocker
+191,2026-27,6997,Team 6997,Borchert Tom,borchert tom,OH,Wing-spiker
+191,2026-27,6997,Team 6997,McKee Jordan,jordan mckee,OH,Wing-spiker
+191,2026-27,6997,Team 6997,Reilly Jacob,jacob reilly,L,Libero
+191,2026-27,6997,Team 6997,Harris Jacob,harris jacob,OPP,Opposite
+191,2026-27,6997,Team 6997,Pockrandt Lukas,lukas pockrandt,,
+191,2026-27,6997,Team 6997,Rösler Sebastian Lucas,lucas rosler sebastian,MB,Middle-blocker
+191,2026-27,6997,Team 6997,Breitenbach Nick,breitenbach nick,MB,Middle-blocker
+191,2026-27,6997,Team 6997,Laumann Neo,laumann neo,S,Setter
+191,2026-27,6997,Team 6997,Ketrzynski Cole,cole ketrzynski,OH,Wing-spiker
+191,2026-27,6997,Team 6997,Stommel Paul,paul stommel,S,Setter
+191,2026-27,6997,Team 6997,Delancy Jesse,delancy jesse,OH,Wing-spiker
+191,2026-27,6997,Team 6997,Wardlow Rico,rico wardlow,MB,Middle-blocker
+191,2026-27,6997,Team 6997,Doty Island Grey,doty grey island,S,Setter
+191,2026-27,6998,VCO Berlin,Förster Malte,forster malte,L,Libero
+191,2026-27,6998,VCO Berlin,Roscher Julius,julius roscher,S,Setter
+191,2026-27,6998,VCO Berlin,Rahe Henri Laurenz,henri laurenz rahe,MB,Middle-blocker
+191,2026-27,6998,VCO Berlin,Backhaus Joris,backhaus joris,L,Libero
+191,2026-27,6998,VCO Berlin,Röhrs Hannes Ulrich,hannes rohrs ulrich,OH,Wing-spiker
+191,2026-27,6998,VCO Berlin,Schlenstedt Laurenz,laurenz schlenstedt,MB,Middle-blocker
+191,2026-27,6998,VCO Berlin,Kleiner Kajus,kajus kleiner,OPP,Opposite
+191,2026-27,6998,VCO Berlin,Wilde Henry,henry wilde,MB,Middle-blocker
+191,2026-27,6998,VCO Berlin,Oberglock Christopher,christopher oberglock,OPP,Opposite
+191,2026-27,6998,VCO Berlin,Schmiedeke Kilian,kilian schmiedeke,OPP,Opposite
+191,2026-27,6998,VCO Berlin,Lukath Dominik,dominik lukath,MB,Middle-blocker
+191,2026-27,6998,VCO Berlin,Müller Anton,anton muller,OH,Wing-spiker
+191,2026-27,6998,VCO Berlin,Fritsche Leonas,fritsche leonas,MB,Middle-blocker
+191,2026-27,6998,VCO Berlin,Kosyak Mykhaylo,kosyak mykhaylo,L,Libero
+191,2026-27,6998,VCO Berlin,Mohr Tristan Hans Bleicke,bleicke hans mohr tristan,OH,Wing-spiker
+191,2026-27,6998,VCO Berlin,Stähle Felix,felix stahle,MB,Middle-blocker
+191,2026-27,6998,VCO Berlin,Skreba Arne,arne skreba,OH,Wing-spiker
+191,2026-27,6998,VCO Berlin,Straube Julius,julius straube,S,Setter
+191,2026-27,7002,Team 7002,Hartmann Luc,hartmann luc,OH,Wing-spiker
+191,2026-27,7002,Team 7002,Seils Phillip,phillip seils,S,Setter
+191,2026-27,7002,Team 7002,Harms Yannick,harms yannick,OH,Wing-spiker
+191,2026-27,7002,Team 7002,Lunsing Yvo,lunsing yvo,OPP,Opposite
+191,2026-27,7002,Team 7002,Jung Anton,anton jung,OH,Wing-spiker
+191,2026-27,7002,Team 7002,Hosch Fabian,fabian hosch,S,Setter
+191,2026-27,7002,Team 7002,Frohberg Marco,frohberg marco,OPP,Opposite
+191,2026-27,7002,Team 7002,Klehm Karl-Lennart,karl klehm lennart,MB,Middle-blocker
+191,2026-27,7002,Team 7002,Brentel Jannik,brentel jannik,OH,Wing-spiker
+191,2026-27,7002,Team 7002,Figy Charles,charles figy,MB,Middle-blocker
+191,2026-27,7002,Team 7002,Schönhagen Jonathan,jonathan schonhagen,L,Libero
+191,2026-27,7002,Team 7002,Kameyama Takumi,kameyama takumi,OH,Wing-spiker
+191,2026-27,7002,Team 7002,Rose Owen,owen rose,MB,Middle-blocker
+191,2026-27,7002,Team 7002,Peter Jonas,jonas peter,L,Libero
+191,2026-27,7002,Team 7002,Lindemann Peer,lindemann peer,MB,Middle-blocker
+191,2026-27,7127,Baden Volleys SSC Karlsruhe,Cebotar Damir,cebotar damir,L,Libero
+191,2026-27,7127,Baden Volleys SSC Karlsruhe,Hadzic Denir,denir hadzic,S,Setter
+191,2026-27,7127,Baden Volleys SSC Karlsruhe,Holland Jackson,holland jackson,L,Libero
+191,2026-27,7127,Baden Volleys SSC Karlsruhe,van der Ent Thom,der ent thom van,MB,Middle-blocker
+191,2026-27,7127,Baden Volleys SSC Karlsruhe,Ahr Yannik,ahr yannik,OH,Wing-spiker
+191,2026-27,7127,Baden Volleys SSC Karlsruhe,Dunajski Olaf,dunajski olaf,MB,Middle-blocker
+191,2026-27,7127,Baden Volleys SSC Karlsruhe,Sternecker Karl,karl sternecker,MB,Middle-blocker
+191,2026-27,7127,Baden Volleys SSC Karlsruhe,Klimm Paul,klimm paul,S,Setter
+191,2026-27,7127,Baden Volleys SSC Karlsruhe,Uhl Niklas,niklas uhl,OPP,Opposite
+191,2026-27,7127,Baden Volleys SSC Karlsruhe,Schwarz Jakob,jakob schwarz,OH,Wing-spiker
+191,2026-27,7127,Baden Volleys SSC Karlsruhe,Benz Alexander,alexander benz,,
+191,2026-27,7127,Baden Volleys SSC Karlsruhe,Peters Samuel,peters samuel,MB,Middle-blocker
+191,2026-27,7127,Baden Volleys SSC Karlsruhe,Günther Henry,gunther henry,OPP,Opposite
+191,2026-27,7127,Baden Volleys SSC Karlsruhe,Mayotte Corey,corey mayotte,OH,Wing-spiker
+191,2026-27,7127,Baden Volleys SSC Karlsruhe,Diefenbach Darius,darius diefenbach,MB,Middle-blocker
+191,2026-27,7133,WWK Volleys München,Ilic Djordje,djordje ilic,MB,Middle-blocker
+191,2026-27,7133,WWK Volleys München,Korreck Bastian,bastian korreck,MB,Middle-blocker
+191,2026-27,7133,WWK Volleys München,Eckardt Moritz,eckardt moritz,L,Libero
+191,2026-27,7133,WWK Volleys München,Gärtner Moritz,gartner moritz,S,Setter
+191,2026-27,7133,WWK Volleys München,Huber Joshua,huber joshua,MB,Middle-blocker
+191,2026-27,7133,WWK Volleys München,Schellinger Joshua,joshua schellinger,OH,Wing-spiker
+191,2026-27,7133,WWK Volleys München,Takano Mika Kenji,kenji mika takano,L,Libero
+191,2026-27,7133,WWK Volleys München,Sambale Janik,janik sambale,OH,Wing-spiker
+191,2026-27,7133,WWK Volleys München,Zhbankov Alexej,alexej zhbankov,MB,Middle-blocker
+191,2026-27,7133,WWK Volleys München,Wachtel Oliver,oliver wachtel,S,Setter
+191,2026-27,7133,WWK Volleys München,Milovanovic Marko,marko milovanovic,OPP,Opposite
+191,2026-27,7133,WWK Volleys München,Welsch Laurenz,laurenz welsch,OH,Wing-spiker
+191,2026-27,7133,WWK Volleys München,van Schie Stijn,schie stijn van,OPP,Opposite
+191,2026-27,7133,WWK Volleys München,Wiesner Jannes,jannes wiesner,OH,Wing-spiker
+191,2026-27,7133,WWK Volleys München,Paduretu Eric,eric paduretu,S,Setter
+191,2026-27,7189,Barock Volleys MTV Ludwigsburg,Schiegl Laurin,laurin schiegl,L,Libero
+191,2026-27,7189,Barock Volleys MTV Ludwigsburg,Dornheim Jonah,dornheim jonah,S,Setter
+191,2026-27,7189,Barock Volleys MTV Ludwigsburg,Huber Jan,huber jan,MB,Middle-blocker
+191,2026-27,7189,Barock Volleys MTV Ludwigsburg,Bonin Ben-Simon,ben bonin simon,OH,Wing-spiker
+191,2026-27,7189,Barock Volleys MTV Ludwigsburg,Köpfli Tim,kopfli tim,OH,Wing-spiker
+191,2026-27,7189,Barock Volleys MTV Ludwigsburg,Brink Alfred,alfred brink,S,Setter
+191,2026-27,7189,Barock Volleys MTV Ludwigsburg,Migge Gregor,gregor migge,OPP,Opposite
+191,2026-27,7189,Barock Volleys MTV Ludwigsburg,Günther Maxim,gunther maxim,MB,Middle-blocker
+191,2026-27,7189,Barock Volleys MTV Ludwigsburg,Mol Adrian,adrian mol,OH,Wing-spiker
+191,2026-27,7189,Barock Volleys MTV Ludwigsburg,Büchi Marius,buchi marius,OPP,Opposite
+191,2026-27,7189,Barock Volleys MTV Ludwigsburg,Kreuzer Kalle Matti,kalle kreuzer matti,MB,Middle-blocker
+191,2026-27,7189,Barock Volleys MTV Ludwigsburg,Kolev Damyan,damyan kolev,L,Libero
+191,2026-27,7189,Barock Volleys MTV Ludwigsburg,Lipscomb Caleb,caleb lipscomb,MB,Middle-blocker
+191,2026-27,7190,SV Warnemünde,Schröder Sören,schroder soren,OH,Wing-spiker
+191,2026-27,7190,SV Warnemünde,Pelinski Maksymilian,maksymilian pelinski,L,Libero
+191,2026-27,7190,SV Warnemünde,Krogh Jonathan,jonathan krogh,S,Setter
+191,2026-27,7190,SV Warnemünde,McIntyre Shae Alex,alex mcintyre shae,OH,Wing-spiker
+191,2026-27,7190,SV Warnemünde,Merryweather Bradley,bradley merryweather,S,Setter
+191,2026-27,7190,SV Warnemünde,Pohl Leon,leon pohl,L,Libero
+191,2026-27,7190,SV Warnemünde,Tyws Gabriel,gabriel tyws,OH,Wing-spiker
+191,2026-27,7190,SV Warnemünde,Mehlberg Tommy,mehlberg tommy,OH,Wing-spiker
+191,2026-27,7190,SV Warnemünde,Vähning Fritz,fritz vahning,,
+191,2026-27,7190,SV Warnemünde,Taponen Antti Oskari,antti oskari taponen,MB,Middle-blocker
+191,2026-27,7190,SV Warnemünde,Krabel Jan-Philipp,jan krabel philipp,OPP,Opposite
+191,2026-27,7190,SV Warnemünde,Zander Tobias,tobias zander,MB,Middle-blocker
+191,2026-27,7190,SV Warnemünde,Slawatycki Mateusz,mateusz slawatycki,MB,Middle-blocker
