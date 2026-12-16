@@ -1,147 +1,178 @@
 cid,season,teamid,team,player,nkey,pos,role_raw
-40,2025-26,189,Asterix AVO Beveren,NEUFKENS Romane,neufkens romane,S,Setter
-40,2025-26,189,Asterix AVO Beveren,VAN SAS Elise,elise sas van,S,Setter
-40,2025-26,189,Asterix AVO Beveren,OVERWATER Laura,laura overwater,MB,Middle-blocker
-40,2025-26,189,Asterix AVO Beveren,KOREVAAR Demi,demi korevaar,MB,Middle-blocker
-40,2025-26,189,Asterix AVO Beveren,COS Kaat,cos kaat,OH,Wing-spiker
-40,2025-26,189,Asterix AVO Beveren,STRAGIER Manon,manon stragier,OH,Wing-spiker
-40,2025-26,189,Asterix AVO Beveren,GILSON Helena,gilson helena,OH,Wing-spiker
-40,2025-26,189,Asterix AVO Beveren,FRANSEN Britt,britt fransen,MB,Middle-blocker
-40,2025-26,189,Asterix AVO Beveren,DEBOUT Jasmine,debout jasmine,L,Libero
-40,2025-26,189,Asterix AVO Beveren,BERTELS Saar,bertels saar,OH,Wing-spiker
-40,2025-26,189,Asterix AVO Beveren,DEBOUCK Noor,debouck noor,L,Libero
-40,2025-26,189,Asterix AVO Beveren,MEIJERS Annick,annick meijers,OPP,Opposite
-40,2025-26,190,Team 190,DE WAEL Liselotte,de liselotte wael,S,Setter
-40,2025-26,190,Team 190,JARJU Harriet,harriet jarju,MB,Middle-blocker
-40,2025-26,190,Team 190,DE PAU Yentle,de pau yentle,L,Libero
-40,2025-26,190,Team 190,LOENDERS Lien,lien loenders,MB,Middle-blocker
-40,2025-26,190,Team 190,ROELS Seija,roels seija,MB,Middle-blocker
-40,2025-26,190,Team 190,WIELANDT Mila,mila wielandt,OH,Wing-spiker
-40,2025-26,190,Team 190,DE CLERCQ Lotte,clercq de lotte,OH,Wing-spiker
-40,2025-26,190,Team 190,DEVOS Janne,devos janne,OH,Wing-spiker
-40,2025-26,190,Team 190,VANDENABEELE Lea,lea vandenabeele,L,Libero
-40,2025-26,190,Team 190,TIMMERMAN Mirte,mirte timmerman,S,Setter
-40,2025-26,190,Team 190,EVERAERT Annelotte,annelotte everaert,OH,Wing-spiker
-40,2025-26,190,Team 190,COENE Bjarte,bjarte coene,S,Setter
-40,2025-26,190,Team 190,BOUTTEN Flore,boutten flore,L,Libero
-40,2025-26,190,Team 190,DE BELEYR Fiebe,beleyr de fiebe,OH,Wing-spiker
-40,2025-26,191,Darta Bevo  Roeselare,LUYTEN Pauline,luyten pauline,OH,Wing-spiker
-40,2025-26,191,Darta Bevo  Roeselare,FLAMENT Laure,flament laure,OH,Wing-spiker
-40,2025-26,191,Darta Bevo  Roeselare,DELEU Janne,deleu janne,OH,Wing-spiker
-40,2025-26,191,Darta Bevo  Roeselare,BLENCKERS Lynn,blenckers lynn,MB,Middle-blocker
-40,2025-26,191,Darta Bevo  Roeselare,DE LEEUW Yana,de leeuw yana,S,Setter
-40,2025-26,191,Darta Bevo  Roeselare,WALLAEYS Saar,saar wallaeys,S,Setter
-40,2025-26,191,Darta Bevo  Roeselare,VANHOECKE Jasmijn,jasmijn vanhoecke,MB,Middle-blocker
-40,2025-26,191,Darta Bevo  Roeselare,DE PAEPE Nikita,de nikita paepe,OPP,Opposite
-40,2025-26,191,Darta Bevo  Roeselare,HOSTE Lune,hoste lune,OH,Wing-spiker
-40,2025-26,191,Darta Bevo  Roeselare,VANROBAEYS Henrieke,henrieke vanrobaeys,MB,Middle-blocker
-40,2025-26,191,Darta Bevo  Roeselare,WOUTERS Yana,wouters yana,MB,Middle-blocker
-40,2025-26,191,Darta Bevo  Roeselare,VANDERSCHOMMEN Emma,emma vanderschommen,L,Libero
-40,2025-26,192,VC Oudegem,KUSTERMANS SARAH,kustermans sarah,MB,Middle-blocker
-40,2025-26,192,VC Oudegem,MAES Julie,julie maes,S,Setter
-40,2025-26,192,VC Oudegem,JANSSENS Marlies,janssens marlies,MB,Middle-blocker
-40,2025-26,192,VC Oudegem,VAN ELSEN Eline,eline elsen van,OH,Wing-spiker
-40,2025-26,192,VC Oudegem,DEMEYER Nel,demeyer nel,OH,Wing-spiker
-40,2025-26,192,VC Oudegem,COPPIN Charlotte,charlotte coppin,S,Setter
-40,2025-26,192,VC Oudegem,DECKERS Bente,bente deckers,OH,Wing-spiker
-40,2025-26,192,VC Oudegem,COEMAN Mette,coeman mette,S,Setter
-40,2025-26,192,VC Oudegem,ALKHALDI Nura,alkhaldi nura,OH,Wing-spiker
-40,2025-26,192,VC Oudegem,VERHELST Liese,liese verhelst,OPP,Opposite
-40,2025-26,192,VC Oudegem,HAUBEN Sarah,hauben sarah,MB,Middle-blocker
-40,2025-26,192,VC Oudegem,DELANOTE Justine,delanote justine,L,Libero
-40,2025-26,192,VC Oudegem,LONGEVAL Axelle,axelle longeval,L,Libero
-40,2025-26,193,Team 193,JOOSEN Michelle,joosen michelle,OH,Wing-spiker
-40,2025-26,193,Team 193,VAN GERWEN Janneke,gerwen janneke van,OPP,Opposite
-40,2025-26,193,Team 193,VANASSCHE Auke,auke vanassche,S,Setter
-40,2025-26,193,Team 193,MAERTENS Louka,louka maertens,OPP,Opposite
-40,2025-26,193,Team 193,GOOSSENS Sofie,goossens sofie,OH,Wing-spiker
-40,2025-26,193,Team 193,WEYERS Janne,janne weyers,MB,Middle-blocker
-40,2025-26,193,Team 193,FOLLA Nikky,folla nikky,MB,Middle-blocker
-40,2025-26,193,Team 193,VREYS Dauke,dauke vreys,OH,Wing-spiker
-40,2025-26,193,Team 193,VERMEIREN Elise,elise vermeiren,S,Setter
-40,2025-26,193,Team 193,VAN BOUWEL Anouck,anouck bouwel van,OH,Wing-spiker
-40,2025-26,193,Team 193,SOMMEN Janne,janne sommen,MB,Middle-blocker
-40,2025-26,193,Team 193,COOLS Gitte,cools gitte,S,Setter
-40,2025-26,193,Team 193,DANIELS Bente,bente daniels,MB,Middle-blocker
-40,2025-26,193,Team 193,STYNEN Kaat,kaat stynen,L,Libero
-40,2025-26,193,Team 193,DRIESEN Sarah,driesen sarah,L,Libero
-40,2025-26,194,E.S. Charleroi Volley,YLIVAINIO jenna,jenna ylivainio,S,Setter
-40,2025-26,194,E.S. Charleroi Volley,ZECEVIC Sara,sara zecevic,OH,Wing-spiker
-40,2025-26,194,E.S. Charleroi Volley,LAUKKANEN Laura,laukkanen laura,MB,Middle-blocker
-40,2025-26,194,E.S. Charleroi Volley,DE VALKENEER Lise,de lise valkeneer,OH,Wing-spiker
-40,2025-26,194,E.S. Charleroi Volley,MOULIN Oriane,moulin oriane,S,Setter
-40,2025-26,194,E.S. Charleroi Volley,DAROWSKI Lara,darowski lara,OH,Wing-spiker
-40,2025-26,194,E.S. Charleroi Volley,CALANDE Maurine,calande maurine,L,Libero
-40,2025-26,194,E.S. Charleroi Volley,HANNAERT Camille,camille hannaert,OH,Wing-spiker
-40,2025-26,194,E.S. Charleroi Volley,KONE Kendiaba,kendiaba kone,MB,Middle-blocker
-40,2025-26,194,E.S. Charleroi Volley,REUL Océane,oceane reul,L,Libero
-40,2025-26,194,E.S. Charleroi Volley,NILSSON Julia,julia nilsson,MB,Middle-blocker
-40,2025-26,194,E.S. Charleroi Volley,KRULJ Ana,ana krulj,OPP,Opposite
-40,2025-26,195,Thuismakers Brabo Antwerp VT,COENS Youna,coens youna,OH,Wing-spiker
-40,2025-26,195,Thuismakers Brabo Antwerp VT,MEYNCKENS Laura,laura meynckens,OH,Wing-spiker
-40,2025-26,195,Thuismakers Brabo Antwerp VT,VAN DE PERRE Caitlin,caitlin de perre van,OPP,Opposite
-40,2025-26,195,Thuismakers Brabo Antwerp VT,VERSTEYNEN Lena,lena versteynen,OPP,Opposite
-40,2025-26,195,Thuismakers Brabo Antwerp VT,ENGELS Annelore,annelore engels,S,Setter
-40,2025-26,195,Thuismakers Brabo Antwerp VT,VANDRIESSCHE Lynne,lynne vandriessche,MB,Middle-blocker
-40,2025-26,195,Thuismakers Brabo Antwerp VT,STANDAERT Emilie,emilie standaert,OH,Wing-spiker
-40,2025-26,195,Thuismakers Brabo Antwerp VT,RUYSSCHAERT Britt,britt ruysschaert,OH,Wing-spiker
-40,2025-26,195,Thuismakers Brabo Antwerp VT,DE DONDER Sara,de donder sara,S,Setter
-40,2025-26,195,Thuismakers Brabo Antwerp VT,EYER Enna,enna eyer,MB,Middle-blocker
-40,2025-26,195,Thuismakers Brabo Antwerp VT,MERTENS Hélène,helene mertens,MB,Middle-blocker
-40,2025-26,195,Thuismakers Brabo Antwerp VT,WOLTERS Fien,fien wolters,OH,Wing-spiker
-40,2025-26,195,Thuismakers Brabo Antwerp VT,VAN PEER Luna,luna peer van,L,Libero
-40,2025-26,195,Thuismakers Brabo Antwerp VT,HILLEN Kato,hillen kato,L,Libero
-40,2025-26,196,CapitalatWork BAO Tchalou Volley,HUMBLET Charline,charline humblet,MB,Middle-blocker
-40,2025-26,196,CapitalatWork BAO Tchalou Volley,HUBEAU Manon,hubeau manon,L,Libero
-40,2025-26,196,CapitalatWork BAO Tchalou Volley,GORIS Stien,goris stien,OH,Wing-spiker
-40,2025-26,196,CapitalatWork BAO Tchalou Volley,RADOVIC Tea,radovic tea,OH,Wing-spiker
-40,2025-26,196,CapitalatWork BAO Tchalou Volley,LELONG Léa,lea lelong,MB,Middle-blocker
-40,2025-26,196,CapitalatWork BAO Tchalou Volley,NATICCHI Clara,clara naticchi,OH,Wing-spiker
-40,2025-26,196,CapitalatWork BAO Tchalou Volley,ILIEVA Mila,ilieva mila,MB,Middle-blocker
-40,2025-26,196,CapitalatWork BAO Tchalou Volley,DIGRINOVA Daniela,daniela digrinova,L,Libero
-40,2025-26,196,CapitalatWork BAO Tchalou Volley,D'HONDT Justine,d hondt justine,OPP,Opposite
-40,2025-26,196,CapitalatWork BAO Tchalou Volley,REKNERE Elza,elza reknere,S,Setter
-40,2025-26,196,CapitalatWork BAO Tchalou Volley,IRIGARAY Louise,irigaray louise,L,Libero
-40,2025-26,196,CapitalatWork BAO Tchalou Volley,VAN GEERTRUYDEN Lien,geertruyden lien van,S,Setter
-40,2025-26,196,CapitalatWork BAO Tchalou Volley,KUNIKOVA Katerina,katerina kunikova,OPP,Opposite
-40,2025-26,196,CapitalatWork BAO Tchalou Volley,MUSCETTI Eleonora,eleonora muscetti,S,Setter
-40,2025-26,196,CapitalatWork BAO Tchalou Volley,BLAIRON Agata,agata blairon,S,Setter
-40,2025-26,196,CapitalatWork BAO Tchalou Volley,JOSEVSKI Léa,josevski lea,S,Setter
-40,2025-26,196,CapitalatWork BAO Tchalou Volley,DELHELLE Léa,delhelle lea,L,Libero
-40,2025-26,197,VC Geel,PASS Hannelore,hannelore pass,S,Setter
-40,2025-26,197,VC Geel,DIELTIENS Lauren,dieltiens lauren,MB,Middle-blocker
-40,2025-26,197,VC Geel,DEROO Maxine,deroo maxine,OH,Wing-spiker
-40,2025-26,197,VC Geel,VRIENS Lara,lara vriens,OH,Wing-spiker
-40,2025-26,197,VC Geel,GIELIS Stien,gielis stien,MB,Middle-blocker
-40,2025-26,197,VC Geel,FREDERICKX Lien,frederickx lien,OH,Wing-spiker
-40,2025-26,197,VC Geel,BAENS Fleur,baens fleur,L,Libero
-40,2025-26,197,VC Geel,LAMBRECHTS Ayline,ayline lambrechts,S,Setter
-40,2025-26,197,VC Geel,CHARLIER Marine,charlier marine,S,Setter
-40,2025-26,197,VC Geel,VERBINNEN Jitse,jitse verbinnen,OH,Wing-spiker
-40,2025-26,197,VC Geel,VANHOREBEEK Laure,laure vanhorebeek,MB,Middle-blocker
-40,2025-26,197,VC Geel,TUTELEERS Rani,rani tuteleers,OH,Wing-spiker
-40,2025-26,198,VLAVO Saturnus Michelbeke,VAN SNICK Xien,snick van xien,OH,Wing-spiker
-40,2025-26,198,VLAVO Saturnus Michelbeke,BIEBAUW Jasmien,biebauw jasmien,S,Setter
-40,2025-26,198,VLAVO Saturnus Michelbeke,DE QUICK Tine,de quick tine,L,Libero
-40,2025-26,198,VLAVO Saturnus Michelbeke,VINCK Lore,lore vinck,L,Libero
-40,2025-26,198,VLAVO Saturnus Michelbeke,REMORY Marie,marie remory,OH,Wing-spiker
-40,2025-26,198,VLAVO Saturnus Michelbeke,DECLAT DorIne,declat dorine,MB,Middle-blocker
-40,2025-26,198,VLAVO Saturnus Michelbeke,VAN Den ABEELE Lotte,abeele den lotte van,OH,Wing-spiker
-40,2025-26,198,VLAVO Saturnus Michelbeke,VERLEYEN Astrid,astrid verleyen,S,Setter
-40,2025-26,198,VLAVO Saturnus Michelbeke,BLAASER Jora,blaaser jora,OH,Wing-spiker
-40,2025-26,198,VLAVO Saturnus Michelbeke,MISOJCIC Milica,milica misojcic,MB,Middle-blocker
-40,2025-26,198,VLAVO Saturnus Michelbeke,LIERMAN Marthe,lierman marthe,OH,Wing-spiker
-40,2025-26,198,VLAVO Saturnus Michelbeke,CAMI Charlotte,cami charlotte,MB,Middle-blocker
-40,2025-26,198,VLAVO Saturnus Michelbeke,GIOURDA Styliani,giourda styliani,OH,Wing-spiker
-40,2025-26,203,KwadrO Amigos Sint-Antonius Zoersel,VERRETH Nina,nina verreth,S,Setter
-40,2025-26,203,KwadrO Amigos Sint-Antonius Zoersel,FIEREMANS Eline,eline fieremans,S,Setter
-40,2025-26,203,KwadrO Amigos Sint-Antonius Zoersel,RAATS Julie,julie raats,MB,Middle-blocker
-40,2025-26,203,KwadrO Amigos Sint-Antonius Zoersel,COS Lien,cos lien,OH,Wing-spiker
-40,2025-26,203,KwadrO Amigos Sint-Antonius Zoersel,SOMERS Nette,nette somers,OH,Wing-spiker
-40,2025-26,203,KwadrO Amigos Sint-Antonius Zoersel,VAN DYCK Lotte,dyck lotte van,OH,Wing-spiker
-40,2025-26,203,KwadrO Amigos Sint-Antonius Zoersel,WITTOCK Birthe,birthe wittock,OH,Wing-spiker
-40,2025-26,203,KwadrO Amigos Sint-Antonius Zoersel,DE MOOR Maité,de maite moor,MB,Middle-blocker
-40,2025-26,203,KwadrO Amigos Sint-Antonius Zoersel,DE WINTER Cathy,cathy de winter,MB,Middle-blocker
-40,2025-26,203,KwadrO Amigos Sint-Antonius Zoersel,VAN DEUN Jade,deun jade van,OH,Wing-spiker
-40,2025-26,203,KwadrO Amigos Sint-Antonius Zoersel,DEVOS Saar,devos saar,L,Libero
-40,2025-26,203,KwadrO Amigos Sint-Antonius Zoersel,DE CLERCQ Eline,clercq de eline,L,Libero
+40,2025-26,189,Asterix AVO Beveren,NEUFKENS Romane Ends,ends neufkens romane,,at
+40,2025-26,189,Asterix AVO Beveren,VAN SAS Elise Ends,elise ends sas van,,at
+40,2025-26,189,Asterix AVO Beveren,OVERWATER Laura Ends,ends laura overwater,,at
+40,2025-26,189,Asterix AVO Beveren,KOREVAAR Demi Ends,demi ends korevaar,,at
+40,2025-26,189,Asterix AVO Beveren,COS Kaat Ends,cos ends kaat,,at
+40,2025-26,189,Asterix AVO Beveren,STRAGIER Manon Ends,ends manon stragier,,at
+40,2025-26,189,Asterix AVO Beveren,GILSON Helena Ends,ends gilson helena,,at
+40,2025-26,189,Asterix AVO Beveren,FRANSEN Britt Ends,britt ends fransen,,at
+40,2025-26,189,Asterix AVO Beveren,DEBOUT Jasmine Ends,debout ends jasmine,,at
+40,2025-26,189,Asterix AVO Beveren,BERTELS Saar Ends,bertels ends saar,,at
+40,2025-26,189,Asterix AVO Beveren,DEBOUCK Noor Ends,debouck ends noor,,at
+40,2025-26,189,Asterix AVO Beveren,MEIJERS Annick Ends,annick ends meijers,,at
+40,2025-26,190,Team 190,DE WAEL Liselotte Ends,de ends liselotte wael,,at
+40,2025-26,190,Team 190,JARJU Harriet Ends,ends harriet jarju,,at
+40,2025-26,190,Team 190,DE PAU Yentle Ends,de ends pau yentle,,at
+40,2025-26,190,Team 190,LOENDERS Lien Ends,ends lien loenders,,at
+40,2025-26,190,Team 190,ROELS Seija Ends,ends roels seija,,at
+40,2025-26,190,Team 190,WIELANDT Mila Ends,ends mila wielandt,,at
+40,2025-26,190,Team 190,DE CLERCQ Lotte Ends,clercq de ends lotte,,at
+40,2025-26,190,Team 190,DEVOS Janne Ends,devos ends janne,,at
+40,2025-26,190,Team 190,VANDENABEELE Lea Ends,ends lea vandenabeele,,at
+40,2025-26,190,Team 190,TIMMERMAN Mirte Ends,ends mirte timmerman,,at
+40,2025-26,190,Team 190,EVERAERT Annelotte Ends,annelotte ends everaert,,at
+40,2025-26,190,Team 190,COENE Bjarte Ends,bjarte coene ends,,at
+40,2025-26,190,Team 190,BOUTTEN Flore Ends,boutten ends flore,,at
+40,2025-26,190,Team 190,DE BELEYR Fiebe Ends,beleyr de ends fiebe,,at
+40,2025-26,191,Darta Bevo  Roeselare,LUYTEN Pauline Ends,ends luyten pauline,,at
+40,2025-26,191,Darta Bevo  Roeselare,FLAMENT Laure Ends,ends flament laure,,at
+40,2025-26,191,Darta Bevo  Roeselare,DELEU Janne Ends,deleu ends janne,,at
+40,2025-26,191,Darta Bevo  Roeselare,BLENCKERS Lynn Ends,blenckers ends lynn,,at
+40,2025-26,191,Darta Bevo  Roeselare,DE LEEUW Yana Ends,de ends leeuw yana,,at
+40,2025-26,191,Darta Bevo  Roeselare,WALLAEYS Saar Ends,ends saar wallaeys,,at
+40,2025-26,191,Darta Bevo  Roeselare,VANHOECKE Jasmijn Ends,ends jasmijn vanhoecke,,at
+40,2025-26,191,Darta Bevo  Roeselare,DE PAEPE Nikita Ends,de ends nikita paepe,,at
+40,2025-26,191,Darta Bevo  Roeselare,HOSTE Lune Ends,ends hoste lune,,at
+40,2025-26,191,Darta Bevo  Roeselare,VANROBAEYS Henrieke Ends,ends henrieke vanrobaeys,,at
+40,2025-26,191,Darta Bevo  Roeselare,WOUTERS Yana Ends,ends wouters yana,,at
+40,2025-26,191,Darta Bevo  Roeselare,VANDERSCHOMMEN Emma Ends,emma ends vanderschommen,,at
+40,2025-26,192,VC Oudegem,KUSTERMANS SARAH Ends,ends kustermans sarah,,at
+40,2025-26,192,VC Oudegem,MAES Julie Ends,ends julie maes,,at
+40,2025-26,192,VC Oudegem,JANSSENS Marlies Ends,ends janssens marlies,,at
+40,2025-26,192,VC Oudegem,VAN ELSEN Eline Ends,eline elsen ends van,,at
+40,2025-26,192,VC Oudegem,DEMEYER Nel Ends,demeyer ends nel,,at
+40,2025-26,192,VC Oudegem,COPPIN Charlotte Ends,charlotte coppin ends,,at
+40,2025-26,192,VC Oudegem,DECKERS Bente Ends,bente deckers ends,,at
+40,2025-26,192,VC Oudegem,COEMAN Mette Ends,coeman ends mette,,at
+40,2025-26,192,VC Oudegem,ALKHALDI Nura Ends,alkhaldi ends nura,,at
+40,2025-26,192,VC Oudegem,VERHELST Liese Ends,ends liese verhelst,,at
+40,2025-26,192,VC Oudegem,HAUBEN Sarah Ends,ends hauben sarah,,at
+40,2025-26,192,VC Oudegem,DELANOTE Justine Ends,delanote ends justine,,at
+40,2025-26,192,VC Oudegem,LONGEVAL Axelle Ends,axelle ends longeval,,at
+40,2025-26,193,Team 193,JOOSEN Michelle Ends,ends joosen michelle,,at
+40,2025-26,193,Team 193,VAN GERWEN Janneke Ends,ends gerwen janneke van,,at
+40,2025-26,193,Team 193,VANASSCHE Auke Ends,auke ends vanassche,,at
+40,2025-26,193,Team 193,MAERTENS Louka Ends,ends louka maertens,,at
+40,2025-26,193,Team 193,GOOSSENS Sofie Ends,ends goossens sofie,,at
+40,2025-26,193,Team 193,WEYERS Janne Ends,ends janne weyers,,at
+40,2025-26,193,Team 193,FOLLA Nikky Ends,ends folla nikky,,at
+40,2025-26,193,Team 193,VREYS Dauke Ends,dauke ends vreys,,at
+40,2025-26,193,Team 193,VERMEIREN Elise Ends,elise ends vermeiren,,at
+40,2025-26,193,Team 193,VAN BOUWEL Anouck Ends,anouck bouwel ends van,,at
+40,2025-26,193,Team 193,SOMMEN Janne Ends,ends janne sommen,,at
+40,2025-26,193,Team 193,COOLS Gitte Ends,cools ends gitte,,at
+40,2025-26,193,Team 193,DANIELS Bente Ends,bente daniels ends,,at
+40,2025-26,193,Team 193,STYNEN Kaat Ends,ends kaat stynen,,at
+40,2025-26,193,Team 193,DRIESEN Sarah Ends,driesen ends sarah,,at
+40,2025-26,194,E.S. Charleroi Volley,YLIVAINIO jenna Ends,ends jenna ylivainio,,at
+40,2025-26,194,E.S. Charleroi Volley,ZECEVIC Sara Ends,ends sara zecevic,,at
+40,2025-26,194,E.S. Charleroi Volley,LAUKKANEN Laura Ends,ends laukkanen laura,,at
+40,2025-26,194,E.S. Charleroi Volley,DE VALKENEER Lise Ends,de ends lise valkeneer,,at
+40,2025-26,194,E.S. Charleroi Volley,MOULIN Oriane Ends,ends moulin oriane,,at
+40,2025-26,194,E.S. Charleroi Volley,DAROWSKI Lara Ends,darowski ends lara,,at
+40,2025-26,194,E.S. Charleroi Volley,CALANDE Maurine Ends,calande ends maurine,,at
+40,2025-26,194,E.S. Charleroi Volley,HANNAERT Camille Ends,camille ends hannaert,,at
+40,2025-26,194,E.S. Charleroi Volley,KONE Kendiaba Ends,ends kendiaba kone,,at
+40,2025-26,194,E.S. Charleroi Volley,REUL Océane Ends,ends oceane reul,,at
+40,2025-26,194,E.S. Charleroi Volley,NILSSON Julia Ends,ends julia nilsson,,at
+40,2025-26,194,E.S. Charleroi Volley,KRULJ Ana Ends,ana ends krulj,,at
+40,2025-26,195,Thuismakers Brabo Antwerp VT,COENS Youna Ends,coens ends youna,,at
+40,2025-26,195,Thuismakers Brabo Antwerp VT,MEYNCKENS Laura Ends,ends laura meynckens,,at
+40,2025-26,195,Thuismakers Brabo Antwerp VT,VAN DE PERRE Caitlin,caitlin de perre van,,at
+40,2025-26,195,Thuismakers Brabo Antwerp VT,VERSTEYNEN Lena Ends,ends lena versteynen,,at
+40,2025-26,195,Thuismakers Brabo Antwerp VT,ENGELS Annelore Ends,annelore ends engels,,at
+40,2025-26,195,Thuismakers Brabo Antwerp VT,VANDRIESSCHE Lynne Ends,ends lynne vandriessche,,at
+40,2025-26,195,Thuismakers Brabo Antwerp VT,STANDAERT Emilie Ends,emilie ends standaert,,at
+40,2025-26,195,Thuismakers Brabo Antwerp VT,RUYSSCHAERT Britt Ends,britt ends ruysschaert,,at
+40,2025-26,195,Thuismakers Brabo Antwerp VT,DE DONDER Sara Ends,de donder ends sara,,at
+40,2025-26,195,Thuismakers Brabo Antwerp VT,EYER Enna Ends,ends enna eyer,,at
+40,2025-26,195,Thuismakers Brabo Antwerp VT,MERTENS Hélène Ends,ends helene mertens,,at
+40,2025-26,195,Thuismakers Brabo Antwerp VT,WOLTERS Fien Ends,ends fien wolters,,at
+40,2025-26,195,Thuismakers Brabo Antwerp VT,VAN PEER Luna Ends,ends luna peer van,,at
+40,2025-26,195,Thuismakers Brabo Antwerp VT,HILLEN Kato Ends,ends hillen kato,,at
+40,2025-26,196,CapitalatWork BAO Tchalou Volley,HUMBLET Charline Ends,charline ends humblet,,at
+40,2025-26,196,CapitalatWork BAO Tchalou Volley,HUBEAU Manon Ends,ends hubeau manon,,at
+40,2025-26,196,CapitalatWork BAO Tchalou Volley,GORIS Stien Ends,ends goris stien,,at
+40,2025-26,196,CapitalatWork BAO Tchalou Volley,RADOVIC Tea Ends,ends radovic tea,,at
+40,2025-26,196,CapitalatWork BAO Tchalou Volley,LELONG Léa Ends,ends lea lelong,,at
+40,2025-26,196,CapitalatWork BAO Tchalou Volley,NATICCHI Clara Ends,clara ends naticchi,,at
+40,2025-26,196,CapitalatWork BAO Tchalou Volley,ILIEVA Mila Ends,ends ilieva mila,,at
+40,2025-26,196,CapitalatWork BAO Tchalou Volley,DIGRINOVA Daniela Ends,daniela digrinova ends,,at
+40,2025-26,196,CapitalatWork BAO Tchalou Volley,D'HONDT Justine Ends,d ends hondt justine,,at
+40,2025-26,196,CapitalatWork BAO Tchalou Volley,REKNERE Elza Ends,elza ends reknere,,at
+40,2025-26,196,CapitalatWork BAO Tchalou Volley,IRIGARAY Louise Ends,ends irigaray louise,,at
+40,2025-26,196,CapitalatWork BAO Tchalou Volley,VAN GEERTRUYDEN Lien Ends,ends geertruyden lien van,,at
+40,2025-26,196,CapitalatWork BAO Tchalou Volley,KUNIKOVA Katerina Ends,ends katerina kunikova,,at
+40,2025-26,196,CapitalatWork BAO Tchalou Volley,MUSCETTI Eleonora Ends,eleonora ends muscetti,,at
+40,2025-26,196,CapitalatWork BAO Tchalou Volley,BLAIRON Agata Ends,agata blairon ends,,at
+40,2025-26,196,CapitalatWork BAO Tchalou Volley,JOSEVSKI Léa Ends,ends josevski lea,,at
+40,2025-26,196,CapitalatWork BAO Tchalou Volley,DELHELLE Léa Ends,delhelle ends lea,,at
+40,2025-26,197,VC Geel,PASS Hannelore Ends,ends hannelore pass,,at
+40,2025-26,197,VC Geel,DIELTIENS Lauren Ends,dieltiens ends lauren,,at
+40,2025-26,197,VC Geel,DEROO Maxine Ends,deroo ends maxine,,at
+40,2025-26,197,VC Geel,VRIENS Lara Ends,ends lara vriens,,at
+40,2025-26,197,VC Geel,GIELIS Stien Ends,ends gielis stien,,at
+40,2025-26,197,VC Geel,FREDERICKX Lien Ends,ends frederickx lien,,at
+40,2025-26,197,VC Geel,BAENS Fleur Ends,baens ends fleur,,at
+40,2025-26,197,VC Geel,LAMBRECHTS Ayline Ends,ayline ends lambrechts,,at
+40,2025-26,197,VC Geel,CHARLIER Marine Ends,charlier ends marine,,at
+40,2025-26,197,VC Geel,VERBINNEN Jitse Ends,ends jitse verbinnen,,at
+40,2025-26,197,VC Geel,VANHOREBEEK Laure Ends,ends laure vanhorebeek,,at
+40,2025-26,197,VC Geel,TUTELEERS Rani Ends,ends rani tuteleers,,at
+40,2025-26,198,VLAVO Saturnus Michelbeke,VAN SNICK Xien Ends,ends snick van xien,,at
+40,2025-26,198,VLAVO Saturnus Michelbeke,BIEBAUW Jasmien Ends,biebauw ends jasmien,,at
+40,2025-26,198,VLAVO Saturnus Michelbeke,DE QUICK Tine Ends,de ends quick tine,,at
+40,2025-26,198,VLAVO Saturnus Michelbeke,VINCK Lore Ends,ends lore vinck,,at
+40,2025-26,198,VLAVO Saturnus Michelbeke,REMORY Marie Ends,ends marie remory,,at
+40,2025-26,198,VLAVO Saturnus Michelbeke,DECLAT DorIne Ends,declat dorine ends,,at
+40,2025-26,198,VLAVO Saturnus Michelbeke,VAN Den ABEELE Lotte,abeele den lotte van,,at
+40,2025-26,198,VLAVO Saturnus Michelbeke,VERLEYEN Astrid Ends,astrid ends verleyen,,at
+40,2025-26,198,VLAVO Saturnus Michelbeke,BLAASER Jora Ends,blaaser ends jora,,at
+40,2025-26,198,VLAVO Saturnus Michelbeke,MISOJCIC Milica Ends,ends milica misojcic,,at
+40,2025-26,198,VLAVO Saturnus Michelbeke,LIERMAN Marthe Ends,ends lierman marthe,,at
+40,2025-26,198,VLAVO Saturnus Michelbeke,CAMI Charlotte Ends,cami charlotte ends,,at
+40,2025-26,198,VLAVO Saturnus Michelbeke,GIOURDA Styliani Ends,ends giourda styliani,,at
+40,2025-26,203,KwadrO Amigos Sint-Antonius Zoersel,VERRETH Nina Ends,ends nina verreth,,at
+40,2025-26,203,KwadrO Amigos Sint-Antonius Zoersel,FIEREMANS Eline Ends,eline ends fieremans,,at
+40,2025-26,203,KwadrO Amigos Sint-Antonius Zoersel,RAATS Julie Ends,ends julie raats,,at
+40,2025-26,203,KwadrO Amigos Sint-Antonius Zoersel,COS Lien Ends,cos ends lien,,at
+40,2025-26,203,KwadrO Amigos Sint-Antonius Zoersel,SOMERS Nette Ends,ends nette somers,,at
+40,2025-26,203,KwadrO Amigos Sint-Antonius Zoersel,VAN DYCK Lotte Ends,dyck ends lotte van,,at
+40,2025-26,203,KwadrO Amigos Sint-Antonius Zoersel,WITTOCK Birthe Ends,birthe ends wittock,,at
+40,2025-26,203,KwadrO Amigos Sint-Antonius Zoersel,DE MOOR Maité Ends,de ends maite moor,,at
+40,2025-26,203,KwadrO Amigos Sint-Antonius Zoersel,DE WINTER Cathy Ends,cathy de ends winter,,at
+40,2025-26,203,KwadrO Amigos Sint-Antonius Zoersel,VAN DEUN Jade Ends,deun ends jade van,,at
+40,2025-26,203,KwadrO Amigos Sint-Antonius Zoersel,DEVOS Saar Ends,devos ends saar,,at
+40,2025-26,203,KwadrO Amigos Sint-Antonius Zoersel,DE CLERCQ Eline Ends,clercq de eline ends,,at
+40,2025-26,208,YELLOW TIGERS,VAN SAS Elise Ends,elise ends sas van,,at
+40,2025-26,208,YELLOW TIGERS,HERBOTS Britt Ends,britt ends herbots,,at
+40,2025-26,208,YELLOW TIGERS,LEMMENS Nathalie Ends,ends lemmens nathalie,,at
+40,2025-26,208,YELLOW TIGERS,MARTIN Charlotte Ends,charlotte ends martin,,at
+40,2025-26,208,YELLOW TIGERS,RADOVIC Tea Ends,ends radovic tea,,at
+40,2025-26,208,YELLOW TIGERS,KOULBERG Anna Ends,anna ends koulberg,,at
+40,2025-26,208,YELLOW TIGERS,NAGELS Lara Ends,ends lara nagels,,at
+40,2025-26,208,YELLOW TIGERS,DEMEYER Nel Ends,demeyer ends nel,,at
+40,2025-26,208,YELLOW TIGERS,KRENICKY Charlotte Ends,charlotte ends krenicky,,at
+40,2025-26,208,YELLOW TIGERS,DEBOUCK Noor Ends,debouck ends noor,,at
+40,2025-26,208,YELLOW TIGERS,RAMPELBERG bRITT Ends,britt ends rampelberg,,at
+40,2025-26,208,YELLOW TIGERS,FRANSEN Britt Ends,britt ends fransen,,at
+40,2025-26,208,YELLOW TIGERS,DELEU Janne Ends,deleu ends janne,,at
+40,2025-26,208,YELLOW TIGERS,VERHELST Liese Ends,ends liese verhelst,,at
+40,2025-26,209,SWEDEN,MUHIZI Erica Ends,ends erica muhizi,,at
+40,2025-26,209,SWEDEN,TABRON Maya Ends,ends maya tabron,,at
+40,2025-26,209,SWEDEN,ANDERSSON Linda Ends,andersson ends linda,,at
+40,2025-26,209,SWEDEN,VARTIAINEN Emilia Ends,emilia ends vartiainen,,at
+40,2025-26,209,SWEDEN,MALM Cecilia Ends,cecilia ends malm,,at
+40,2025-26,209,SWEDEN,WELANDER Ebba Ends,ebba ends welander,,at
+40,2025-26,209,SWEDEN,OLOFSSON Elma Ends,elma ends olofsson,,at
+40,2025-26,209,SWEDEN,HINDGREN Gun Ends,ends gun hindgren,,at
+40,2025-26,209,SWEDEN,HAAK Isabelle Ends,ends haak isabelle,,at
+40,2025-26,209,SWEDEN,GUSTAFSSON Hilda Ends,ends gustafsson hilda,,at
+40,2025-26,209,SWEDEN,BRINK Fiilippa Ends,brink ends fiilippa,,at
+40,2025-26,209,SWEDEN,HELLVIG Agnes Ends,agnes ends hellvig,,at
+40,2025-26,209,SWEDEN,JULEVIK Wilma Ends,ends julevik wilma,,at
+40,2025-26,209,SWEDEN,HAAK Anna Ends,anna ends haak,,at
+40,2025-26,209,SWEDEN,EDLUND Martha Ends,edlund ends martha,,at
+40,2025-26,209,SWEDEN,HALLIN Malin Ends,ends hallin malin,,at
+40,2025-26,209,SWEDEN,NORDIN OTTOSSON Elsa Ends,elsa ends nordin ottosson,,at

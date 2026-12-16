@@ -1,6 +1,6 @@
 cid,season,teamid,team,player,nkey,pos,role_raw
 47,2021-22,176,TIF Viking,Morken Tilde Helvik,helvik morken tilde,,Slutter
-47,2021-22,176,TIF Viking,Roland de Novaes Yedda,de novaes roland yedda,,
+47,2021-22,176,TIF Viking,Roland de Novaes Yedda,de novaes roland yedda,,Slutter
 47,2021-22,176,TIF Viking,Morken Birte Helvik,birte helvik morken,,Slutter
 47,2021-22,176,TIF Viking,Solberg Anja,anja solberg,,Slutter
 47,2021-22,176,TIF Viking,Skeie Malin Hrannardottir,hrannardottir malin skeie,,Slutter
@@ -43,7 +43,7 @@ cid,season,teamid,team,player,nkey,pos,role_raw
 47,2021-22,178,Randaberg IL,Kvammen Ingrid,ingrid kvammen,,Slutter
 47,2021-22,178,Randaberg IL,Lavickyte Rugile,lavickyte rugile,,Slutter
 47,2021-22,179,NTNUI Volleyball,Hornnæs Anette,anette hornns,,Slutter
-47,2021-22,179,NTNUI Volleyball,Hasund Anne Marie Skaar,anne hasund marie skaar,,
+47,2021-22,179,NTNUI Volleyball,Hasund Anne Marie Skaar,anne hasund marie skaar,,Slutter
 47,2021-22,179,NTNUI Volleyball,Buset Marte Gjerde,buset gjerde marte,,Slutter
 47,2021-22,179,NTNUI Volleyball,Levy Mathilde Øhra,hra levy mathilde,,Slutter
 47,2021-22,179,NTNUI Volleyball,Pavlova Nina,nina pavlova,,Slutter
@@ -100,7 +100,7 @@ cid,season,teamid,team,player,nkey,pos,role_raw
 47,2021-22,182,Oslo Volley,Aastebøl Ane Therese,aastebl ane therese,,Slutter
 47,2021-22,182,Oslo Volley,Jellestad Demmene Victoria,demmene jellestad victoria,,Slutter
 47,2021-22,182,Oslo Volley,Tveit Ella Skipevåg,ella skipevag tveit,,Slutter
-47,2021-22,182,Oslo Volley,Silang Guen Angela Garcia,angela garcia guen silang,,
+47,2021-22,182,Oslo Volley,Silang Guen Angela Garcia,angela garcia guen silang,,Slutter
 47,2021-22,182,Oslo Volley,Eikeri Cornelia,cornelia eikeri,,Slutter
 47,2021-22,182,Oslo Volley,Krahn Katinka Muri,katinka krahn muri,,Slutter
 47,2021-22,182,Oslo Volley,Brænde Marie,brnde marie,,Slutter
@@ -132,7 +132,7 @@ cid,season,teamid,team,player,nkey,pos,role_raw
 47,2021-22,196,BK Tromsø,Nilsen Leni Berg,berg leni nilsen,,Slutter
 47,2021-22,196,BK Tromsø,Solheim Madeleine Eriksen,eriksen madeleine solheim,,Slutter
 47,2021-22,196,BK Tromsø,Woie Lisbeth Steffensen,lisbeth steffensen woie,,Slutter
-47,2021-22,196,BK Tromsø,Ødegaard Hanne Lovise Johansen,degaard hanne johansen lovise,,
+47,2021-22,196,BK Tromsø,Ødegaard Hanne Lovise Johansen,degaard hanne johansen lovise,,Slutter
 47,2021-22,196,BK Tromsø,Nilsen Aleksandra,aleksandra nilsen,,Slutter
 47,2021-22,196,BK Tromsø,Håkstad Aurora,aurora hakstad,,Slutter
 47,2021-22,196,BK Tromsø,Zachariassen Sigri Lunde,lunde sigri zachariassen,,Slutter
@@ -158,7 +158,7 @@ cid,season,teamid,team,player,nkey,pos,role_raw
 47,2021-22,199,KFUM Volda,Granlund Pernille,granlund pernille,,Slutter
 47,2021-22,199,KFUM Volda,Øvereng Nora Jenny,jenny nora vereng,,Slutter
 47,2021-22,199,KFUM Volda,Øvereng Hedda Jonette,hedda jonette vereng,,Slutter
-47,2021-22,199,KFUM Volda,Aarseth Anna Maria Maalø,aarseth anna maal maria,,
+47,2021-22,199,KFUM Volda,Aarseth Anna Maria Maalø,aarseth anna maal maria,,Slutter
 47,2021-22,199,KFUM Volda,Todorova Edna Vladislavova,edna todorova vladislavova,,Slutter
 47,2021-22,199,KFUM Volda,Simonsen Ingrid,ingrid simonsen,,Slutter
 47,2021-22,199,KFUM Volda,Klaus Katharina,katharina klaus,,Slutter
@@ -167,7 +167,7 @@ cid,season,teamid,team,player,nkey,pos,role_raw
 47,2021-22,199,KFUM Volda,Brænde Marie,brnde marie,,Slutter
 47,2021-22,199,KFUM Volda,Janbu Michelle Ann,ann janbu michelle,,Slutter
 47,2021-22,199,KFUM Volda,Todorova Maria,maria todorova,,Slutter
-47,2021-22,199,KFUM Volda,Sleire Vilde Sofie Haveland,haveland sleire sofie vilde,,
+47,2021-22,199,KFUM Volda,Sleire Vilde Sofie Haveland,haveland sleire sofie vilde,,Slutter
 47,2021-22,199,KFUM Volda,Hellum Ingrid Gladsøy,gladsy hellum ingrid,,Slutter
 47,2021-22,202,Skjetten,Våg Ingeborg,ingeborg vag,,Slutter
 47,2021-22,202,Skjetten,Lauveng Mette Lahaug,lahaug lauveng mette,,Slutter

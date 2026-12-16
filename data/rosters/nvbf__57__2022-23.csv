@@ -1,6 +1,6 @@
 cid,season,teamid,team,player,nkey,pos,role_raw
 57,2022-23,229,TIF Viking,Morken Tilde Helvik,helvik morken tilde,,Slutter
-57,2022-23,229,TIF Viking,Roland de Novaes Yedda,de novaes roland yedda,,
+57,2022-23,229,TIF Viking,Roland de Novaes Yedda,de novaes roland yedda,,Slutter
 57,2022-23,229,TIF Viking,Morken Birte Helvik,birte helvik morken,,Slutter
 57,2022-23,229,TIF Viking,Øines Josefine,ines josefine,,Slutter
 57,2022-23,229,TIF Viking,Skeie Malin Hrannardottir,hrannardottir malin skeie,,Slutter
@@ -29,7 +29,7 @@ cid,season,teamid,team,player,nkey,pos,role_raw
 57,2022-23,230,Førde Volleyballklubb,Bø Johanna Vikan,b johanna vikan,,Slutter
 57,2022-23,230,Førde Volleyballklubb,Midtbø Sanna,midtb sanna,,Slutter
 57,2022-23,230,Førde Volleyballklubb,Austevoll Katrine,austevoll katrine,,Slutter
-57,2022-23,230,Førde Volleyballklubb,van Hall Ellen Catharina,catharina ellen hall van,,
+57,2022-23,230,Førde Volleyballklubb,van Hall Ellen Catharina,catharina ellen hall van,,Slutter
 57,2022-23,230,Førde Volleyballklubb,Tuft Otelie,otelie tuft,,Slutter
 57,2022-23,230,Førde Volleyballklubb,Vassdal Selma,selma vassdal,,Slutter
 57,2022-23,230,Førde Volleyballklubb,Lid Astrid,astrid lid,,Slutter
@@ -86,7 +86,7 @@ cid,season,teamid,team,player,nkey,pos,role_raw
 57,2022-23,233,Team 233,Solberg Mariell,mariell solberg,,Slutter
 57,2022-23,233,Team 233,Markhus Flatekvål Kaia,flatekval kaia markhus,,Slutter
 57,2022-23,233,Team 233,Munkejord Pedersen Elise,elise munkejord pedersen,,Slutter
-57,2022-23,233,Team 233,Visnes Selma Andrine Moum,andrine moum selma visnes,,
+57,2022-23,233,Team 233,Visnes Selma Andrine Moum,andrine moum selma visnes,,Slutter
 57,2022-23,233,Team 233,Aasgard Siri,aasgard siri,,Slutter
 57,2022-23,233,Team 233,Hoem Førde Ella,ella frde hoem,,Slutter
 57,2022-23,233,Team 233,Hellegaard Live,hellegaard live,,Slutter
@@ -97,7 +97,7 @@ cid,season,teamid,team,player,nkey,pos,role_raw
 57,2022-23,233,Team 233,Mol Sofia Melina,melina mol sofia,,Slutter
 57,2022-23,233,Team 233,Berg Nordhaug Embla,berg embla nordhaug,,Slutter
 57,2022-23,233,Team 233,Nådland Benedicte,benedicte nadland,,Slutter
-57,2022-23,233,Team 233,Vårvik Staknes Ida Sofie,ida sofie staknes varvik,,
+57,2022-23,233,Team 233,Vårvik Staknes Ida Sofie,ida sofie staknes varvik,,Slutter
 57,2022-23,233,Team 233,Sunde Solveig,solveig sunde,,Slutter
 57,2022-23,233,Team 233,Skipevåg Tveit Bertine,bertine skipevag tveit,,Slutter
 57,2022-23,233,Team 233,Vaigafa Ariel Iva,ariel iva vaigafa,,Slutter
@@ -179,7 +179,7 @@ cid,season,teamid,team,player,nkey,pos,role_raw
 57,2022-23,249,BK Tromsø,Nilsen Leni Berg,berg leni nilsen,,Slutter
 57,2022-23,249,BK Tromsø,Buktenes Jane,buktenes jane,,Slutter
 57,2022-23,249,BK Tromsø,Røksund Mona,mona rksund,,Slutter
-57,2022-23,249,BK Tromsø,Ødegaard Hanne Lovise Johansen,degaard hanne johansen lovise,,
+57,2022-23,249,BK Tromsø,Ødegaard Hanne Lovise Johansen,degaard hanne johansen lovise,,Slutter
 57,2022-23,249,BK Tromsø,Arset Runa Redse,arset redse runa,,Slutter
 57,2022-23,249,BK Tromsø,Krumsvik Sara,krumsvik sara,,Slutter
 57,2022-23,249,BK Tromsø,Håkstad Aurora,aurora hakstad,,Slutter
@@ -192,7 +192,7 @@ cid,season,teamid,team,player,nkey,pos,role_raw
 57,2022-23,252,KFUM Volda,Hjeltnes Cathrine Eikeland,cathrine eikeland hjeltnes,,Slutter
 57,2022-23,252,KFUM Volda,Øvereng Nora Jenny,jenny nora vereng,,Slutter
 57,2022-23,252,KFUM Volda,Øvereng Hedda Jonette,hedda jonette vereng,,Slutter
-57,2022-23,252,KFUM Volda,Aarseth Anna Maria Maalø,aarseth anna maal maria,,
+57,2022-23,252,KFUM Volda,Aarseth Anna Maria Maalø,aarseth anna maal maria,,Slutter
 57,2022-23,252,KFUM Volda,Todorova Edna Vladislavova,edna todorova vladislavova,,Slutter
 57,2022-23,252,KFUM Volda,Simonsen Ingrid,ingrid simonsen,,Slutter
 57,2022-23,252,KFUM Volda,Humberset Ingrid,humberset ingrid,,Slutter

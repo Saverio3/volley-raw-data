@@ -1,217 +1,217 @@
 cid,season,teamid,team,player,nkey,pos,role_raw
-5,2022-23,17,A.E.K.,NOTI Pinelopi,noti pinelopi,OH,Wing-spiker
-5,2022-23,17,A.E.K.,ARTAKIANOU Marialena,artakianou marialena,L,Libero
-5,2022-23,17,A.E.K.,NIZETICH Yamila,nizetich yamila,OH,Wing-spiker
-5,2022-23,17,A.E.K.,SAKARELOU Christina,christina sakarelou,OH,Wing-spiker
-5,2022-23,17,A.E.K.,DIALLA Vasiliki,dialla vasiliki,MB,Middle-blocker
-5,2022-23,17,A.E.K.,MELETI Sofia,meleti sofia,MB,Middle-blocker
-5,2022-23,17,A.E.K.,KALADATZE Anna,anna kaladatze,MB,Middle-blocker
-5,2022-23,17,A.E.K.,XINTARA Evita,evita xintara,L,Libero
-5,2022-23,17,A.E.K.,VLACHAKI Konstantina,konstantina vlachaki,OH,Wing-spiker
-5,2022-23,17,A.E.K.,KONSTANTINIDOU Labrini,konstantinidou labrini,S,Setter
-5,2022-23,17,A.E.K.,KALDERON Rosir,kalderon rosir,OH,Wing-spiker
-5,2022-23,17,A.E.K.,ANAGNOSTOU Eirini,anagnostou eirini,S,Setter
-5,2022-23,17,A.E.K.,XANTHOPOULOU Panagiota,panagiota xanthopoulou,S,Setter
-5,2022-23,17,A.E.K.,SILVA Gyselle,gyselle silva,OPP,Opposite
-5,2022-23,17,A.E.K.,KYLIKOVA Tatiana,kylikova tatiana,MB,Middle-blocker
-5,2022-23,18,A.O. AIGALEO,ANDREOLA Kalliopi,andreola kalliopi,S,Setter
-5,2022-23,18,A.O. AIGALEO,KASTANOU Lida,kastanou lida,OPP,Opposite
-5,2022-23,18,A.O. AIGALEO,MELETIADI Olga,meletiadi olga,MB,Middle-blocker
-5,2022-23,18,A.O. AIGALEO,PATERAKI Marifenia,marifenia pateraki,MB,Middle-blocker
-5,2022-23,18,A.O. AIGALEO,VLACHOU Katerina,katerina vlachou,S,Setter
-5,2022-23,18,A.O. AIGALEO,ŠANDRK Maja,maja sandrk,MB,Middle-blocker
-5,2022-23,18,A.O. AIGALEO,MARKOU Giannoula,giannoula markou,L,Libero
-5,2022-23,18,A.O. AIGALEO,DIOTI Panagiota,dioti panagiota,OH,Wing-spiker
-5,2022-23,18,A.O. AIGALEO,KELESIDI Ilioni,ilioni kelesidi,MB,Middle-blocker
-5,2022-23,18,A.O. AIGALEO,BAXIVANAKI Stamatia-Sofia,baxivanaki sofia stamatia,OH,Wing-spiker
-5,2022-23,18,A.O. AIGALEO,GKEKOVITS Ermina,ermina gkekovits,OH,Wing-spiker
-5,2022-23,18,A.O. AIGALEO,DEKANY Bernadett,bernadett dekany,OH,Wing-spiker
-5,2022-23,18,A.O. AIGALEO,CHATZIANTONI Kallina,chatziantoni kallina,L,Libero
-5,2022-23,18,A.O. AIGALEO,LIRA Marialena,lira marialena,L,Libero
-5,2022-23,18,A.O. AIGALEO,DREBELA Olga,drebela olga,S,Setter
-5,2022-23,18,A.O. AIGALEO,PIRV Ariana,ariana pirv,OH,Wing-spiker
-5,2022-23,18,A.O. AIGALEO,SIMANICOVA Jana,jana simanicova,OH,Wing-spiker
-5,2022-23,18,A.O. AIGALEO,PETOVARY Panni,panni petovary,OPP,Opposite
-5,2022-23,18,A.O. AIGALEO,KIKRILI Maria,kikrili maria,OPP,Opposite
-5,2022-23,18,A.O. AIGALEO,TSOUKALA Manuella,manuella tsoukala,MB,Middle-blocker
-5,2022-23,18,A.O. AIGALEO,SKALITSOU Maria,maria skalitsou,S,Setter
-5,2022-23,19,Team 19,BROUSIAKI Theodora,brousiaki theodora,S,Setter
-5,2022-23,19,Team 19,LACERDA-PEREIRA Heloiza,heloiza lacerda pereira,OPP,Opposite
-5,2022-23,19,Team 19,ROSSIADOU Ilia,ilia rossiadou,MB,Middle-blocker
-5,2022-23,19,Team 19,GEORGIADOU Evdoxia,evdoxia georgiadou,L,Libero
-5,2022-23,19,Team 19,MEBUS Anna,anna mebus,S,Setter
-5,2022-23,19,Team 19,ROSE WEG Madison,madison rose weg,OPP,Opposite
-5,2022-23,19,Team 19,SPYROPOULOU Persefoni,persefoni spyropoulou,OH,Wing-spiker
-5,2022-23,19,Team 19,KOUTROUBI Eirini,eirini koutroubi,MB,Middle-blocker
-5,2022-23,19,Team 19,VARBANOVA Vanya,vanya varbanova,OH,Wing-spiker
-5,2022-23,19,Team 19,LIVINGSTON Caroline,caroline livingston,OH,Wing-spiker
-5,2022-23,19,Team 19,TSIOGKA Andromachi,andromachi tsiogka,MB,Middle-blocker
-5,2022-23,19,Team 19,KTISTAKI Katerina,katerina ktistaki,OH,Wing-spiker
-5,2022-23,19,Team 19,MITAKIDOU Georgia,georgia mitakidou,MB,Middle-blocker
-5,2022-23,19,Team 19,ANASTASIOY Athanasia-Antonia,anastasioy antonia athanasia,MB,Middle-blocker
-5,2022-23,19,Team 19,SOULIOTI Dimitra,dimitra soulioti,S,Setter
-5,2022-23,19,Team 19,GKOLTSIOU Georgia,georgia gkoltsiou,OPP,Opposite
-5,2022-23,19,Team 19,TSIRIMOKOU Angeliki,angeliki tsirimokou,L,Libero
-5,2022-23,19,Team 19,NIKOLITSA Maria,maria nikolitsa,MB,Middle-blocker
-5,2022-23,19,Team 19,KARAGIANNI Spyridoula,karagianni spyridoula,OH,Wing-spiker
-5,2022-23,19,Team 19,NTALLI Eleftheria,eleftheria ntalli,MB,Middle-blocker
-5,2022-23,20,A.O. MARKOPOULOU REVOIL,SMITH Madison,madison smith,OH,Wing-spiker
-5,2022-23,20,A.O. MARKOPOULOU REVOIL,DIKAIOULIA Virginia,dikaioulia virginia,MB,Middle-blocker
-5,2022-23,20,A.O. MARKOPOULOU REVOIL,FITZMORRIS Audriana,audriana fitzmorris,OPP,Opposite
-5,2022-23,20,A.O. MARKOPOULOU REVOIL,NAGELS Lara,lara nagels,S,Setter
-5,2022-23,20,A.O. MARKOPOULOU REVOIL,KOTSARA Niki,kotsara niki,OH,Wing-spiker
-5,2022-23,20,A.O. MARKOPOULOU REVOIL,FITTERER Allyssah,allyssah fitterer,MB,Middle-blocker
-5,2022-23,20,A.O. MARKOPOULOU REVOIL,ALLAGIANNI Katerina,allagianni katerina,MB,Middle-blocker
-5,2022-23,20,A.O. MARKOPOULOU REVOIL,GRAVARI Erika,erika gravari,MB,Middle-blocker
-5,2022-23,20,A.O. MARKOPOULOU REVOIL,DIMOU Anastasia,anastasia dimou,L,Libero
-5,2022-23,20,A.O. MARKOPOULOU REVOIL,KORRE Katerina,katerina korre,OPP,Opposite
-5,2022-23,20,A.O. MARKOPOULOU REVOIL,LATHAM Rebecca Kay,kay latham rebecca,OPP,Opposite
-5,2022-23,20,A.O. MARKOPOULOU REVOIL,EVANGELIOU Valia,evangeliou valia,OH,Wing-spiker
-5,2022-23,20,A.O. MARKOPOULOU REVOIL,SPANAKI Ioanna,ioanna spanaki,OPP,Opposite
-5,2022-23,20,A.O. MARKOPOULOU REVOIL,KALADARIDOU Alexia,alexia kaladaridou,OH,Wing-spiker
-5,2022-23,20,A.O. MARKOPOULOU REVOIL,KARAGIANNI Panagiota,karagianni panagiota,OH,Wing-spiker
-5,2022-23,20,A.O. MARKOPOULOU REVOIL,GOULA Isidora,goula isidora,L,Libero
-5,2022-23,20,A.O. MARKOPOULOU REVOIL,VAIOPOULOU Mariza,mariza vaiopoulou,S,Setter
-5,2022-23,21,A.O. THIRAS,KONSTANTELLOU Aimilia,aimilia konstantellou,MB,Middle-blocker
-5,2022-23,21,A.O. THIRAS,BELIA Marianna,belia marianna,L,Libero
-5,2022-23,21,A.O. THIRAS,BOZIC Milana,bozic milana,S,Setter
-5,2022-23,21,A.O. THIRAS,LANGEGGER Melissa,langegger melissa,OH,Wing-spiker
-5,2022-23,21,A.O. THIRAS,ZIOGA Feroniki,feroniki zioga,OPP,Opposite
-5,2022-23,21,A.O. THIRAS,MERCADO Erica,erica mercado,OPP,Opposite
-5,2022-23,21,A.O. THIRAS,KALAPODA Maria Ioanna,ioanna kalapoda maria,MB,Middle-blocker
-5,2022-23,21,A.O. THIRAS,ADAMOPOULOU Christina,adamopoulou christina,OH,Wing-spiker
-5,2022-23,21,A.O. THIRAS,TSOCHATZI Marina,marina tsochatzi,S,Setter
-5,2022-23,21,A.O. THIRAS,FAKI Zoi,faki zoi,OH,Wing-spiker
-5,2022-23,21,A.O. THIRAS,KARAMPASI Maria,karampasi maria,L,Libero
-5,2022-23,21,A.O. THIRAS,KECMAN Ljubica,kecman ljubica,OH,Wing-spiker
-5,2022-23,21,A.O. THIRAS,KIOUTSIOUKI Soultana,kioutsiouki soultana,MB,Middle-blocker
-5,2022-23,22,A.S. ARIS,ROBINSON Nia,nia robinson,OH,Wing-spiker
-5,2022-23,22,A.S. ARIS,STRUMILO Dominika,dominika strumilo,OH,Wing-spiker
-5,2022-23,22,A.S. ARIS,TANI Evangelia,evangelia tani,S,Setter
-5,2022-23,22,A.S. ARIS,APLADA Niki,aplada niki,MB,Middle-blocker
-5,2022-23,22,A.S. ARIS,PITSIGKONI Elpida,elpida pitsigkoni,OH,Wing-spiker
-5,2022-23,22,A.S. ARIS,KERAMITSOPOULOU Anastasia,anastasia keramitsopoulou,OPP,Opposite
-5,2022-23,22,A.S. ARIS,CHEPCHUMBA Sharon,chepchumba sharon,OPP,Opposite
-5,2022-23,22,A.S. ARIS,SILVA Vanessa,silva vanessa,MB,Middle-blocker
-5,2022-23,22,A.S. ARIS,KAKOURATOU Xenia,kakouratou xenia,L,Libero
-5,2022-23,22,A.S. ARIS,APOSTOLIDOU Anastasia,anastasia apostolidou,OH,Wing-spiker
-5,2022-23,22,A.S. ARIS,THEODOSIOU Paschalina,paschalina theodosiou,L,Libero
-5,2022-23,22,A.S. ARIS,MONTANO Madelaynne,madelaynne montano,OPP,Opposite
-5,2022-23,22,A.S. ARIS,DAFOPOULOU Chariklia,chariklia dafopoulou,MB,Middle-blocker
-5,2022-23,22,A.S. ARIS,CAICEDO Vanessa,caicedo vanessa,OH,Wing-spiker
-5,2022-23,22,A.S. ARIS,LABRIANIDOU Despina,despina labrianidou,MB,Middle-blocker
-5,2022-23,22,A.S. ARIS,KABOURI Katerina,kabouri katerina,L,Libero
-5,2022-23,22,A.S. ARIS,ALEXAKOU Effrosyni,alexakou effrosyni,OH,Wing-spiker
-5,2022-23,22,A.S. ARIS,BECHEVA Elena,becheva elena,OH,Wing-spiker
-5,2022-23,22,A.S. ARIS,SALAGKOUDI Maria,maria salagkoudi,S,Setter
-5,2022-23,23,A.S.P. THETIS,FLIAKOU Evelina,evelina fliakou,S,Setter
-5,2022-23,23,A.S.P. THETIS,LATHAM Rebecca Kay,kay latham rebecca,OPP,Opposite
-5,2022-23,23,A.S.P. THETIS,OIKONOMIDOU Maria,maria oikonomidou,OPP,Opposite
-5,2022-23,23,A.S.P. THETIS,MANAI Samuela,manai samuela,OH,Wing-spiker
-5,2022-23,23,A.S.P. THETIS,HAYDEN Mariena Jean,hayden jean mariena,OH,Wing-spiker
-5,2022-23,23,A.S.P. THETIS,POLITANSKA Alla,alla politanska,S,Setter
-5,2022-23,23,A.S.P. THETIS,SIRISTATIDI Angelina,angelina siristatidi,MB,Middle-blocker
-5,2022-23,23,A.S.P. THETIS,SIRININA Anastasia,anastasia sirinina,MB,Middle-blocker
-5,2022-23,23,A.S.P. THETIS,GAROFALAKI Evangelia,evangelia garofalaki,S,Setter
-5,2022-23,23,A.S.P. THETIS,KONTONI Fani,fani kontoni,L,Libero
-5,2022-23,23,A.S.P. THETIS,HARDEMAN Leah Andrea,andrea hardeman leah,OH,Wing-spiker
-5,2022-23,23,A.S.P. THETIS,PAVLOPOULOU Loukia,loukia pavlopoulou,OH,Wing-spiker
-5,2022-23,23,A.S.P. THETIS,PAPADERAKI Themis Anastasia,anastasia papaderaki themis,MB,Middle-blocker
-5,2022-23,23,A.S.P. THETIS,MANIATOGIANNI Eleftheria,eleftheria maniatogianni,L,Libero
-5,2022-23,23,A.S.P. THETIS,PAPAGEORGIOU Markela,markela papageorgiou,MB,Middle-blocker
-5,2022-23,23,A.S.P. THETIS,LOUKA Christina Anna,anna christina louka,OPP,Opposite
-5,2022-23,23,A.S.P. THETIS,IOANNIDI Georgia,georgia ioannidi,OPP,Opposite
-5,2022-23,24,ILISIAKOS A.O.,BAXIVANAKI Stamatia-Sofia,baxivanaki sofia stamatia,OH,Wing-spiker
-5,2022-23,24,ILISIAKOS A.O.,GAROFALAKI Evangelia,evangelia garofalaki,S,Setter
-5,2022-23,24,ILISIAKOS A.O.,GIOTA Afroditi,afroditi giota,MB,Middle-blocker
-5,2022-23,24,ILISIAKOS A.O.,SAMPATI Ifigeneia,ifigeneia sampati,L,Libero
-5,2022-23,24,ILISIAKOS A.O.,APOSTOLAKI Sofia,apostolaki sofia,OH,Wing-spiker
-5,2022-23,24,ILISIAKOS A.O.,KASDOVASILI Ioanna,ioanna kasdovasili,MB,Middle-blocker
-5,2022-23,24,ILISIAKOS A.O.,PENE Mojca,mojca pene,OH,Wing-spiker
-5,2022-23,24,ILISIAKOS A.O.,ZIGKA Maria-Melina,maria melina zigka,MB,Middle-blocker
-5,2022-23,24,ILISIAKOS A.O.,BENDA Gabrielle,benda gabrielle,S,Setter
-5,2022-23,24,ILISIAKOS A.O.,BORHANI-ESFAHANI Maedeh,borhani esfahani maedeh,OPP,Opposite
-5,2022-23,24,ILISIAKOS A.O.,VOULGARAKI Foteini,foteini voulgaraki,L,Libero
-5,2022-23,24,ILISIAKOS A.O.,FOKIANOU Anastasia,anastasia fokianou,OH,Wing-spiker
-5,2022-23,24,ILISIAKOS A.O.,RADOVIC Milica,milica radovic,OH,Wing-spiker
-5,2022-23,24,ILISIAKOS A.O.,FLIAKOU Evelina,evelina fliakou,S,Setter
-5,2022-23,24,ILISIAKOS A.O.,BROOKS Agapi,agapi brooks,OH,Wing-spiker
-5,2022-23,24,ILISIAKOS A.O.,FILIPPAKI Myrto,filippaki myrto,OH,Wing-spiker
-5,2022-23,24,ILISIAKOS A.O.,ARGYRIOU Georgia,argyriou georgia,MB,Middle-blocker
-5,2022-23,24,ILISIAKOS A.O.,VENETI Theokliteia,theokliteia veneti,S,Setter
-5,2022-23,24,ILISIAKOS A.O.,NATSI Konstantina,konstantina natsi,S,Setter
-5,2022-23,25,OLYMPIACOS S.F.P.,AELBRECHT Freya,aelbrecht freya,MB,Middle-blocker
-5,2022-23,25,OLYMPIACOS S.F.P.,CHATZIGRIGORIOU Nefeli,chatzigrigoriou nefeli,S,Setter
-5,2022-23,25,OLYMPIACOS S.F.P.,SIRISTATIDI Angelina,angelina siristatidi,MB,Middle-blocker
-5,2022-23,25,OLYMPIACOS S.F.P.,GIOTA Katerina,giota katerina,MB,Middle-blocker
-5,2022-23,25,OLYMPIACOS S.F.P.,EMMANOUILIDOU Melina,emmanouilidou melina,MB,Middle-blocker
-5,2022-23,25,OLYMPIACOS S.F.P.,KOSMA Sofia,kosma sofia,L,Libero
-5,2022-23,25,OLYMPIACOS S.F.P.,WINTERS Jaali,jaali winters,OH,Wing-spiker
-5,2022-23,25,OLYMPIACOS S.F.P.,LAMPROUSI Georgia,georgia lamprousi,MB,Middle-blocker
-5,2022-23,25,OLYMPIACOS S.F.P.,ANTONAKAKI Georgina,antonakaki georgina,L,Libero
-5,2022-23,25,OLYMPIACOS S.F.P.,TONTAI Aristea,aristea tontai,MB,Middle-blocker
-5,2022-23,25,OLYMPIACOS S.F.P.,SALAS Wilma,salas wilma,OH,Wing-spiker
-5,2022-23,25,OLYMPIACOS S.F.P.,TSITSIGIANNI Maria,maria tsitsigianni,OPP,Opposite
-5,2022-23,25,OLYMPIACOS S.F.P.,KUBURA Milica,kubura milica,OPP,Opposite
-5,2022-23,25,OLYMPIACOS S.F.P.,CHRISTODOULOU Styliani,christodoulou styliani,S,Setter
-5,2022-23,25,OLYMPIACOS S.F.P.,CARRARO Giulia,carraro giulia,S,Setter
-5,2022-23,25,OLYMPIACOS S.F.P.,GENITSARIDI Maria,genitsaridi maria,OH,Wing-spiker
-5,2022-23,25,OLYMPIACOS S.F.P.,ZAFIRIOU Paraskevi,paraskevi zafiriou,OH,Wing-spiker
-5,2022-23,26,PANATHINAIKOS A.O.,IVKOVIC Anastasija,anastasija ivkovic,OPP,Opposite
-5,2022-23,26,PANATHINAIKOS A.O.,CHATZIEFSTRATIADOU Eirini,chatziefstratiadou eirini,MB,Middle-blocker
-5,2022-23,26,PANATHINAIKOS A.O.,VASILANTONAKI Sofia,sofia vasilantonaki,OPP,Opposite
-5,2022-23,26,PANATHINAIKOS A.O.,TZAGKARAKI Georgia,georgia tzagkaraki,L,Libero
-5,2022-23,26,PANATHINAIKOS A.O.,ANAE Adora,adora anae,OH,Wing-spiker
-5,2022-23,26,PANATHINAIKOS A.O.,NIKOLOGIANNI Asimina,asimina nikologianni,OH,Wing-spiker
-5,2022-23,26,PANATHINAIKOS A.O.,GROTHUES Maret,grothues maret,OH,Wing-spiker
-5,2022-23,26,PANATHINAIKOS A.O.,PALACIOS Yoana,palacios yoana,OPP,Opposite
-5,2022-23,26,PANATHINAIKOS A.O.,PAPAFOTIOU Athina,athina papafotiou,S,Setter
-5,2022-23,26,PANATHINAIKOS A.O.,ANTHOULI Martha,anthouli martha,OPP,Opposite
-5,2022-23,26,PANATHINAIKOS A.O.,POLITI Eleni-Anna,anna eleni politi,L,Libero
-5,2022-23,26,PANATHINAIKOS A.O.,ROGKA Panagiota,panagiota rogka,L,Libero
-5,2022-23,26,PANATHINAIKOS A.O.,METAXA Natalia,metaxa natalia,MB,Middle-blocker
-5,2022-23,26,PANATHINAIKOS A.O.,CROSS Jennifer,cross jennifer,MB,Middle-blocker
-5,2022-23,26,PANATHINAIKOS A.O.,ARVANITOPOULOU Vassiliki,arvanitopoulou vassiliki,MB,Middle-blocker
-5,2022-23,26,PANATHINAIKOS A.O.,MERKOURI Lidia,lidia merkouri,S,Setter
-5,2022-23,26,PANATHINAIKOS A.O.,MEDIC Sofija,medic sofija,MB,Middle-blocker
-5,2022-23,27,P.A.O.K.,XANTHOPOULOU Martina,martina xanthopoulou,L,Libero
-5,2022-23,27,P.A.O.K.,BITSAKTSI Eirini,bitsaktsi eirini,L,Libero
-5,2022-23,27,P.A.O.K.,POLINOPOULOU Ioanna,ioanna polinopoulou,MB,Middle-blocker
-5,2022-23,27,P.A.O.K.,PAPADOPOULOU Eleni,eleni papadopoulou,L,Libero
-5,2022-23,27,P.A.O.K.,ILIOPOULOU Elisavet,elisavet iliopoulou,S,Setter
-5,2022-23,27,P.A.O.K.,ZAROSLINSKA-KROL Katarzyna,katarzyna krol zaroslinska,OPP,Opposite
-5,2022-23,27,P.A.O.K.,MERTEKI Evangelia,evangelia merteki,OH,Wing-spiker
-5,2022-23,27,P.A.O.K.,KLEPKOU Maria,klepkou maria,OH,Wing-spiker
-5,2022-23,27,P.A.O.K.,STRANTZALI Olga,olga strantzali,OH,Wing-spiker
-5,2022-23,27,P.A.O.K.,VERGIDOU Olga,olga vergidou,S,Setter
-5,2022-23,27,P.A.O.K.,GARGALA Eleftheria,eleftheria gargala,OH,Wing-spiker
-5,2022-23,27,P.A.O.K.,TERZOGLOU Kiriaki,kiriaki terzoglou,MB,Middle-blocker
-5,2022-23,27,P.A.O.K.,CAFFREY Payton,caffrey payton,OH,Wing-spiker
-5,2022-23,27,P.A.O.K.,BLANCO Liset,blanco liset,MB,Middle-blocker
-5,2022-23,27,P.A.O.K.,TSIOGKA Andromachi,andromachi tsiogka,MB,Middle-blocker
-5,2022-23,27,P.A.O.K.,LIAGKI Athanasia,athanasia liagki,OPP,Opposite
-5,2022-23,27,P.A.O.K.,ARMOUTSI Tatiana,armoutsi tatiana,MB,Middle-blocker
-5,2022-23,28,Z.A.O.N.,ARVANITOPOULOU Vassiliki,arvanitopoulou vassiliki,MB,Middle-blocker
-5,2022-23,28,Z.A.O.N.,GIOTA Afroditi,afroditi giota,MB,Middle-blocker
-5,2022-23,28,Z.A.O.N.,GIOVANI Marvi,giovani marvi,OPP,Opposite
-5,2022-23,28,Z.A.O.N.,KAKOURATOU Xenia,kakouratou xenia,L,Libero
-5,2022-23,28,Z.A.O.N.,KOUSI Stavroula,kousi stavroula,MB,Middle-blocker
-5,2022-23,28,Z.A.O.N.,LE THUC Lucile,le lucile thuc,S,Setter
-5,2022-23,28,Z.A.O.N.,MERAKLI Marieta,marieta merakli,OPP,Opposite
-5,2022-23,28,Z.A.O.N.,MIKROUDAKI Anastasia,anastasia mikroudaki,OH,Wing-spiker
-5,2022-23,28,Z.A.O.N.,PAPADEDE Elisavet,elisavet papadede,OH,Wing-spiker
-5,2022-23,28,Z.A.O.N.,PATELI Konstantina,konstantina pateli,S,Setter
-5,2022-23,28,Z.A.O.N.,KALIAKOUDA Nena,kaliakouda nena,OPP,Opposite
-5,2022-23,28,Z.A.O.N.,GEORGOULIA Chrisanthi,chrisanthi georgoulia,OPP,Opposite
-5,2022-23,28,Z.A.O.N.,PAPADAKI Loukiani,loukiani papadaki,OH,Wing-spiker
-5,2022-23,28,Z.A.O.N.,TSIAKOU Mariana,mariana tsiakou,OH,Wing-spiker
-5,2022-23,28,Z.A.O.N.,PIKOULI Evita,evita pikouli,L,Libero
-5,2022-23,28,Z.A.O.N.,KOUMPOUNI Maria-Eirini,eirini koumpouni maria,MB,Middle-blocker
-5,2022-23,28,Z.A.O.N.,GRILAKI Georgiana,georgiana grilaki,L,Libero
-5,2022-23,28,Z.A.O.N.,ALYSANDRATOU Thomais,alysandratou thomais,OH,Wing-spiker
-5,2022-23,28,Z.A.O.N.,KONSOLAKI Eleftheria,eleftheria konsolaki,MB,Middle-blocker
-5,2022-23,28,Z.A.O.N.,KROMMIDA Vaia,krommida vaia,MB,Middle-blocker
-5,2022-23,28,Z.A.O.N.,EVANGELOU Marina,evangelou marina,S,Setter
-5,2022-23,28,Z.A.O.N.,RENTOUMI Katerina,katerina rentoumi,OH,Wing-spiker
-5,2022-23,28,Z.A.O.N.,RAFTOPOULOU Fotoula,fotoula raftopoulou,MB,Middle-blocker
-5,2022-23,28,Z.A.O.N.,SPETSERI Valia,spetseri valia,S,Setter
+5,2022-23,17,A.E.K.,NOTI Pinelopi Ends,ends noti pinelopi,,at
+5,2022-23,17,A.E.K.,ARTAKIANOU Marialena Ends,artakianou ends marialena,,at
+5,2022-23,17,A.E.K.,NIZETICH Yamila Ends,ends nizetich yamila,,at
+5,2022-23,17,A.E.K.,SAKARELOU Christina Ends,christina ends sakarelou,,at
+5,2022-23,17,A.E.K.,DIALLA Vasiliki Ends,dialla ends vasiliki,,at
+5,2022-23,17,A.E.K.,MELETI Sofia Ends,ends meleti sofia,,at
+5,2022-23,17,A.E.K.,KALADATZE Anna Ends,anna ends kaladatze,,at
+5,2022-23,17,A.E.K.,XINTARA Evita Ends,ends evita xintara,,at
+5,2022-23,17,A.E.K.,VLACHAKI Konstantina Ends,ends konstantina vlachaki,,at
+5,2022-23,17,A.E.K.,KONSTANTINIDOU Labrini Ends,ends konstantinidou labrini,,at
+5,2022-23,17,A.E.K.,KALDERON Rosir Ends,ends kalderon rosir,,at
+5,2022-23,17,A.E.K.,ANAGNOSTOU Eirini Ends,anagnostou eirini ends,,at
+5,2022-23,17,A.E.K.,XANTHOPOULOU Panagiota Ends,ends panagiota xanthopoulou,,at
+5,2022-23,17,A.E.K.,SILVA Gyselle Ends,ends gyselle silva,,at
+5,2022-23,17,A.E.K.,KYLIKOVA Tatiana Ends,ends kylikova tatiana,,at
+5,2022-23,18,A.O. AIGALEO,ANDREOLA Kalliopi Ends,andreola ends kalliopi,,at
+5,2022-23,18,A.O. AIGALEO,KASTANOU Lida Ends,ends kastanou lida,,at
+5,2022-23,18,A.O. AIGALEO,MELETIADI Olga Ends,ends meletiadi olga,,at
+5,2022-23,18,A.O. AIGALEO,PATERAKI Marifenia Ends,ends marifenia pateraki,,at
+5,2022-23,18,A.O. AIGALEO,VLACHOU Katerina Ends,ends katerina vlachou,,at
+5,2022-23,18,A.O. AIGALEO,ŠANDRK Maja Ends,ends maja sandrk,,at
+5,2022-23,18,A.O. AIGALEO,MARKOU Giannoula Ends,ends giannoula markou,,at
+5,2022-23,18,A.O. AIGALEO,DIOTI Panagiota Ends,dioti ends panagiota,,at
+5,2022-23,18,A.O. AIGALEO,KELESIDI Ilioni Ends,ends ilioni kelesidi,,at
+5,2022-23,18,A.O. AIGALEO,BAXIVANAKI Stamatia-Sofia Ends,baxivanaki ends sofia stamatia,,at
+5,2022-23,18,A.O. AIGALEO,GKEKOVITS Ermina Ends,ends ermina gkekovits,,at
+5,2022-23,18,A.O. AIGALEO,DEKANY Bernadett Ends,bernadett dekany ends,,at
+5,2022-23,18,A.O. AIGALEO,CHATZIANTONI Kallina Ends,chatziantoni ends kallina,,at
+5,2022-23,18,A.O. AIGALEO,LIRA Marialena Ends,ends lira marialena,,at
+5,2022-23,18,A.O. AIGALEO,DREBELA Olga Ends,drebela ends olga,,at
+5,2022-23,18,A.O. AIGALEO,PIRV Ariana Ends,ariana ends pirv,,at
+5,2022-23,18,A.O. AIGALEO,SIMANICOVA Jana Ends,ends jana simanicova,,at
+5,2022-23,18,A.O. AIGALEO,PETOVARY Panni Ends,ends panni petovary,,at
+5,2022-23,18,A.O. AIGALEO,KIKRILI Maria Ends,ends kikrili maria,,at
+5,2022-23,18,A.O. AIGALEO,TSOUKALA Manuella Ends,ends manuella tsoukala,,at
+5,2022-23,18,A.O. AIGALEO,SKALITSOU Maria Ends,ends maria skalitsou,,at
+5,2022-23,19,Team 19,BROUSIAKI Theodora Ends,brousiaki ends theodora,,at
+5,2022-23,19,Team 19,LACERDA-PEREIRA Heloiza Ends,ends heloiza lacerda pereira,,at
+5,2022-23,19,Team 19,ROSSIADOU Ilia Ends,ends ilia rossiadou,,at
+5,2022-23,19,Team 19,GEORGIADOU Evdoxia Ends,ends evdoxia georgiadou,,at
+5,2022-23,19,Team 19,MEBUS Anna Ends,anna ends mebus,,at
+5,2022-23,19,Team 19,ROSE WEG Madison Ends,ends madison rose weg,,at
+5,2022-23,19,Team 19,SPYROPOULOU Persefoni Ends,ends persefoni spyropoulou,,at
+5,2022-23,19,Team 19,KOUTROUBI Eirini Ends,eirini ends koutroubi,,at
+5,2022-23,19,Team 19,VARBANOVA Vanya Ends,ends vanya varbanova,,at
+5,2022-23,19,Team 19,LIVINGSTON Caroline Ends,caroline ends livingston,,at
+5,2022-23,19,Team 19,TSIOGKA Andromachi Ends,andromachi ends tsiogka,,at
+5,2022-23,19,Team 19,KTISTAKI Katerina Ends,ends katerina ktistaki,,at
+5,2022-23,19,Team 19,MITAKIDOU Georgia Ends,ends georgia mitakidou,,at
+5,2022-23,19,Team 19,ANASTASIOY Athanasia-Antonia Ends,anastasioy antonia athanasia ends,,at
+5,2022-23,19,Team 19,SOULIOTI Dimitra Ends,dimitra ends soulioti,,at
+5,2022-23,19,Team 19,GKOLTSIOU Georgia Ends,ends georgia gkoltsiou,,at
+5,2022-23,19,Team 19,TSIRIMOKOU Angeliki Ends,angeliki ends tsirimokou,,at
+5,2022-23,19,Team 19,NIKOLITSA Maria Ends,ends maria nikolitsa,,at
+5,2022-23,19,Team 19,KARAGIANNI Spyridoula Ends,ends karagianni spyridoula,,at
+5,2022-23,19,Team 19,NTALLI Eleftheria Ends,eleftheria ends ntalli,,at
+5,2022-23,20,A.O. MARKOPOULOU REVOIL,SMITH Madison Ends,ends madison smith,,at
+5,2022-23,20,A.O. MARKOPOULOU REVOIL,DIKAIOULIA Virginia Ends,dikaioulia ends virginia,,at
+5,2022-23,20,A.O. MARKOPOULOU REVOIL,FITZMORRIS Audriana Ends,audriana ends fitzmorris,,at
+5,2022-23,20,A.O. MARKOPOULOU REVOIL,NAGELS Lara Ends,ends lara nagels,,at
+5,2022-23,20,A.O. MARKOPOULOU REVOIL,KOTSARA Niki Ends,ends kotsara niki,,at
+5,2022-23,20,A.O. MARKOPOULOU REVOIL,FITTERER Allyssah Ends,allyssah ends fitterer,,at
+5,2022-23,20,A.O. MARKOPOULOU REVOIL,ALLAGIANNI Katerina Ends,allagianni ends katerina,,at
+5,2022-23,20,A.O. MARKOPOULOU REVOIL,GRAVARI Erika Ends,ends erika gravari,,at
+5,2022-23,20,A.O. MARKOPOULOU REVOIL,DIMOU Anastasia Ends,anastasia dimou ends,,at
+5,2022-23,20,A.O. MARKOPOULOU REVOIL,KORRE Katerina Ends,ends katerina korre,,at
+5,2022-23,20,A.O. MARKOPOULOU REVOIL,LATHAM Rebecca Kay Ends,ends kay latham rebecca,,at
+5,2022-23,20,A.O. MARKOPOULOU REVOIL,EVANGELIOU Valia Ends,ends evangeliou valia,,at
+5,2022-23,20,A.O. MARKOPOULOU REVOIL,SPANAKI Ioanna Ends,ends ioanna spanaki,,at
+5,2022-23,20,A.O. MARKOPOULOU REVOIL,KALADARIDOU Alexia Ends,alexia ends kaladaridou,,at
+5,2022-23,20,A.O. MARKOPOULOU REVOIL,KARAGIANNI Panagiota Ends,ends karagianni panagiota,,at
+5,2022-23,20,A.O. MARKOPOULOU REVOIL,GOULA Isidora Ends,ends goula isidora,,at
+5,2022-23,20,A.O. MARKOPOULOU REVOIL,VAIOPOULOU Mariza Ends,ends mariza vaiopoulou,,at
+5,2022-23,21,A.O. THIRAS,KONSTANTELLOU Aimilia Ends,aimilia ends konstantellou,,at
+5,2022-23,21,A.O. THIRAS,BELIA Marianna Ends,belia ends marianna,,at
+5,2022-23,21,A.O. THIRAS,BOZIC Milana Ends,bozic ends milana,,at
+5,2022-23,21,A.O. THIRAS,LANGEGGER Melissa Ends,ends langegger melissa,,at
+5,2022-23,21,A.O. THIRAS,ZIOGA Feroniki Ends,ends feroniki zioga,,at
+5,2022-23,21,A.O. THIRAS,MERCADO Erica Ends,ends erica mercado,,at
+5,2022-23,21,A.O. THIRAS,KALAPODA Maria Ioanna Ends,ends ioanna kalapoda maria,,at
+5,2022-23,21,A.O. THIRAS,ADAMOPOULOU Christina Ends,adamopoulou christina ends,,at
+5,2022-23,21,A.O. THIRAS,TSOCHATZI Marina Ends,ends marina tsochatzi,,at
+5,2022-23,21,A.O. THIRAS,FAKI Zoi Ends,ends faki zoi,,at
+5,2022-23,21,A.O. THIRAS,KARAMPASI Maria Ends,ends karampasi maria,,at
+5,2022-23,21,A.O. THIRAS,KECMAN Ljubica Ends,ends kecman ljubica,,at
+5,2022-23,21,A.O. THIRAS,KIOUTSIOUKI Soultana Ends,ends kioutsiouki soultana,,at
+5,2022-23,22,A.S. ARIS,ROBINSON Nia Ends,ends nia robinson,,at
+5,2022-23,22,A.S. ARIS,STRUMILO Dominika Ends,dominika ends strumilo,,at
+5,2022-23,22,A.S. ARIS,TANI Evangelia Ends,ends evangelia tani,,at
+5,2022-23,22,A.S. ARIS,APLADA Niki Ends,aplada ends niki,,at
+5,2022-23,22,A.S. ARIS,PITSIGKONI Elpida Ends,elpida ends pitsigkoni,,at
+5,2022-23,22,A.S. ARIS,KERAMITSOPOULOU Anastasia Ends,anastasia ends keramitsopoulou,,at
+5,2022-23,22,A.S. ARIS,CHEPCHUMBA Sharon Ends,chepchumba ends sharon,,at
+5,2022-23,22,A.S. ARIS,SILVA Vanessa Ends,ends silva vanessa,,at
+5,2022-23,22,A.S. ARIS,KAKOURATOU Xenia Ends,ends kakouratou xenia,,at
+5,2022-23,22,A.S. ARIS,APOSTOLIDOU Anastasia Ends,anastasia apostolidou ends,,at
+5,2022-23,22,A.S. ARIS,THEODOSIOU Paschalina Ends,ends paschalina theodosiou,,at
+5,2022-23,22,A.S. ARIS,MONTANO Madelaynne Ends,ends madelaynne montano,,at
+5,2022-23,22,A.S. ARIS,DAFOPOULOU Chariklia Ends,chariklia dafopoulou ends,,at
+5,2022-23,22,A.S. ARIS,CAICEDO Vanessa Ends,caicedo ends vanessa,,at
+5,2022-23,22,A.S. ARIS,LABRIANIDOU Despina Ends,despina ends labrianidou,,at
+5,2022-23,22,A.S. ARIS,KABOURI Katerina Ends,ends kabouri katerina,,at
+5,2022-23,22,A.S. ARIS,ALEXAKOU Effrosyni Ends,alexakou effrosyni ends,,at
+5,2022-23,22,A.S. ARIS,BECHEVA Elena Ends,becheva elena ends,,at
+5,2022-23,22,A.S. ARIS,SALAGKOUDI Maria Ends,ends maria salagkoudi,,at
+5,2022-23,23,A.S.P. THETIS,FLIAKOU Evelina Ends,ends evelina fliakou,,at
+5,2022-23,23,A.S.P. THETIS,LATHAM Rebecca Kay Ends,ends kay latham rebecca,,at
+5,2022-23,23,A.S.P. THETIS,OIKONOMIDOU Maria Ends,ends maria oikonomidou,,at
+5,2022-23,23,A.S.P. THETIS,MANAI Samuela Ends,ends manai samuela,,at
+5,2022-23,23,A.S.P. THETIS,HAYDEN Mariena Jean Ends,ends hayden jean mariena,,at
+5,2022-23,23,A.S.P. THETIS,POLITANSKA Alla Ends,alla ends politanska,,at
+5,2022-23,23,A.S.P. THETIS,SIRISTATIDI Angelina Ends,angelina ends siristatidi,,at
+5,2022-23,23,A.S.P. THETIS,SIRININA Anastasia Ends,anastasia ends sirinina,,at
+5,2022-23,23,A.S.P. THETIS,GAROFALAKI Evangelia Ends,ends evangelia garofalaki,,at
+5,2022-23,23,A.S.P. THETIS,KONTONI Fani Ends,ends fani kontoni,,at
+5,2022-23,23,A.S.P. THETIS,HARDEMAN Leah Andrea Ends,andrea ends hardeman leah,,at
+5,2022-23,23,A.S.P. THETIS,PAVLOPOULOU Loukia Ends,ends loukia pavlopoulou,,at
+5,2022-23,23,A.S.P. THETIS,PAPADERAKI Themis Anastasia Ends,anastasia ends papaderaki themis,,at
+5,2022-23,23,A.S.P. THETIS,MANIATOGIANNI Eleftheria Ends,eleftheria ends maniatogianni,,at
+5,2022-23,23,A.S.P. THETIS,PAPAGEORGIOU Markela Ends,ends markela papageorgiou,,at
+5,2022-23,23,A.S.P. THETIS,LOUKA Christina Anna Ends,anna christina ends louka,,at
+5,2022-23,23,A.S.P. THETIS,IOANNIDI Georgia Ends,ends georgia ioannidi,,at
+5,2022-23,24,ILISIAKOS A.O.,BAXIVANAKI Stamatia-Sofia Ends,baxivanaki ends sofia stamatia,,at
+5,2022-23,24,ILISIAKOS A.O.,GAROFALAKI Evangelia Ends,ends evangelia garofalaki,,at
+5,2022-23,24,ILISIAKOS A.O.,GIOTA Afroditi Ends,afroditi ends giota,,at
+5,2022-23,24,ILISIAKOS A.O.,SAMPATI Ifigeneia Ends,ends ifigeneia sampati,,at
+5,2022-23,24,ILISIAKOS A.O.,APOSTOLAKI Sofia Ends,apostolaki ends sofia,,at
+5,2022-23,24,ILISIAKOS A.O.,KASDOVASILI Ioanna Ends,ends ioanna kasdovasili,,at
+5,2022-23,24,ILISIAKOS A.O.,PENE Mojca Ends,ends mojca pene,,at
+5,2022-23,24,ILISIAKOS A.O.,ZIGKA Maria-Melina Ends,ends maria melina zigka,,at
+5,2022-23,24,ILISIAKOS A.O.,BENDA Gabrielle Ends,benda ends gabrielle,,at
+5,2022-23,24,ILISIAKOS A.O.,BORHANI-ESFAHANI Maedeh Ends,borhani ends esfahani maedeh,,at
+5,2022-23,24,ILISIAKOS A.O.,VOULGARAKI Foteini Ends,ends foteini voulgaraki,,at
+5,2022-23,24,ILISIAKOS A.O.,FOKIANOU Anastasia Ends,anastasia ends fokianou,,at
+5,2022-23,24,ILISIAKOS A.O.,RADOVIC Milica Ends,ends milica radovic,,at
+5,2022-23,24,ILISIAKOS A.O.,FLIAKOU Evelina Ends,ends evelina fliakou,,at
+5,2022-23,24,ILISIAKOS A.O.,BROOKS Agapi Ends,agapi brooks ends,,at
+5,2022-23,24,ILISIAKOS A.O.,FILIPPAKI Myrto Ends,ends filippaki myrto,,at
+5,2022-23,24,ILISIAKOS A.O.,ARGYRIOU Georgia Ends,argyriou ends georgia,,at
+5,2022-23,24,ILISIAKOS A.O.,VENETI Theokliteia Ends,ends theokliteia veneti,,at
+5,2022-23,24,ILISIAKOS A.O.,NATSI Konstantina Ends,ends konstantina natsi,,at
+5,2022-23,25,OLYMPIACOS S.F.P.,AELBRECHT Freya Ends,aelbrecht ends freya,,at
+5,2022-23,25,OLYMPIACOS S.F.P.,CHATZIGRIGORIOU Nefeli Ends,chatzigrigoriou ends nefeli,,at
+5,2022-23,25,OLYMPIACOS S.F.P.,SIRISTATIDI Angelina Ends,angelina ends siristatidi,,at
+5,2022-23,25,OLYMPIACOS S.F.P.,GIOTA Katerina Ends,ends giota katerina,,at
+5,2022-23,25,OLYMPIACOS S.F.P.,EMMANOUILIDOU Melina Ends,emmanouilidou ends melina,,at
+5,2022-23,25,OLYMPIACOS S.F.P.,KOSMA Sofia Ends,ends kosma sofia,,at
+5,2022-23,25,OLYMPIACOS S.F.P.,WINTERS Jaali Ends,ends jaali winters,,at
+5,2022-23,25,OLYMPIACOS S.F.P.,LAMPROUSI Georgia Ends,ends georgia lamprousi,,at
+5,2022-23,25,OLYMPIACOS S.F.P.,ANTONAKAKI Georgina Ends,antonakaki ends georgina,,at
+5,2022-23,25,OLYMPIACOS S.F.P.,TONTAI Aristea Ends,aristea ends tontai,,at
+5,2022-23,25,OLYMPIACOS S.F.P.,SALAS Wilma Ends,ends salas wilma,,at
+5,2022-23,25,OLYMPIACOS S.F.P.,TSITSIGIANNI Maria Ends,ends maria tsitsigianni,,at
+5,2022-23,25,OLYMPIACOS S.F.P.,KUBURA Milica Ends,ends kubura milica,,at
+5,2022-23,25,OLYMPIACOS S.F.P.,CHRISTODOULOU Styliani Ends,christodoulou ends styliani,,at
+5,2022-23,25,OLYMPIACOS S.F.P.,CARRARO Giulia Ends,carraro ends giulia,,at
+5,2022-23,25,OLYMPIACOS S.F.P.,GENITSARIDI Maria Ends,ends genitsaridi maria,,at
+5,2022-23,25,OLYMPIACOS S.F.P.,ZAFIRIOU Paraskevi Ends,ends paraskevi zafiriou,,at
+5,2022-23,26,PANATHINAIKOS A.O.,IVKOVIC Anastasija Ends,anastasija ends ivkovic,,at
+5,2022-23,26,PANATHINAIKOS A.O.,CHATZIEFSTRATIADOU Eirini Ends,chatziefstratiadou eirini ends,,at
+5,2022-23,26,PANATHINAIKOS A.O.,VASILANTONAKI Sofia Ends,ends sofia vasilantonaki,,at
+5,2022-23,26,PANATHINAIKOS A.O.,TZAGKARAKI Georgia Ends,ends georgia tzagkaraki,,at
+5,2022-23,26,PANATHINAIKOS A.O.,ANAE Adora Ends,adora anae ends,,at
+5,2022-23,26,PANATHINAIKOS A.O.,NIKOLOGIANNI Asimina Ends,asimina ends nikologianni,,at
+5,2022-23,26,PANATHINAIKOS A.O.,GROTHUES Maret Ends,ends grothues maret,,at
+5,2022-23,26,PANATHINAIKOS A.O.,PALACIOS Yoana Ends,ends palacios yoana,,at
+5,2022-23,26,PANATHINAIKOS A.O.,PAPAFOTIOU Athina Ends,athina ends papafotiou,,at
+5,2022-23,26,PANATHINAIKOS A.O.,ANTHOULI Martha Ends,anthouli ends martha,,at
+5,2022-23,26,PANATHINAIKOS A.O.,POLITI Eleni-Anna Ends,anna eleni ends politi,,at
+5,2022-23,26,PANATHINAIKOS A.O.,ROGKA Panagiota Ends,ends panagiota rogka,,at
+5,2022-23,26,PANATHINAIKOS A.O.,METAXA Natalia Ends,ends metaxa natalia,,at
+5,2022-23,26,PANATHINAIKOS A.O.,CROSS Jennifer Ends,cross ends jennifer,,at
+5,2022-23,26,PANATHINAIKOS A.O.,ARVANITOPOULOU Vassiliki Ends,arvanitopoulou ends vassiliki,,at
+5,2022-23,26,PANATHINAIKOS A.O.,MERKOURI Lidia Ends,ends lidia merkouri,,at
+5,2022-23,26,PANATHINAIKOS A.O.,MEDIC Sofija Ends,ends medic sofija,,at
+5,2022-23,27,P.A.O.K.,XANTHOPOULOU Martina Ends,ends martina xanthopoulou,,at
+5,2022-23,27,P.A.O.K.,BITSAKTSI Eirini Ends,bitsaktsi eirini ends,,at
+5,2022-23,27,P.A.O.K.,POLINOPOULOU Ioanna Ends,ends ioanna polinopoulou,,at
+5,2022-23,27,P.A.O.K.,PAPADOPOULOU Eleni Ends,eleni ends papadopoulou,,at
+5,2022-23,27,P.A.O.K.,ILIOPOULOU Elisavet Ends,elisavet ends iliopoulou,,at
+5,2022-23,27,P.A.O.K.,ZAROSLINSKA-KROL Katarzyna Ends,ends katarzyna krol zaroslinska,,at
+5,2022-23,27,P.A.O.K.,MERTEKI Evangelia Ends,ends evangelia merteki,,at
+5,2022-23,27,P.A.O.K.,KLEPKOU Maria Ends,ends klepkou maria,,at
+5,2022-23,27,P.A.O.K.,STRANTZALI Olga Ends,ends olga strantzali,,at
+5,2022-23,27,P.A.O.K.,VERGIDOU Olga Ends,ends olga vergidou,,at
+5,2022-23,27,P.A.O.K.,GARGALA Eleftheria Ends,eleftheria ends gargala,,at
+5,2022-23,27,P.A.O.K.,TERZOGLOU Kiriaki Ends,ends kiriaki terzoglou,,at
+5,2022-23,27,P.A.O.K.,CAFFREY Payton Ends,caffrey ends payton,,at
+5,2022-23,27,P.A.O.K.,BLANCO Liset Ends,blanco ends liset,,at
+5,2022-23,27,P.A.O.K.,TSIOGKA Andromachi Ends,andromachi ends tsiogka,,at
+5,2022-23,27,P.A.O.K.,LIAGKI Athanasia Ends,athanasia ends liagki,,at
+5,2022-23,27,P.A.O.K.,ARMOUTSI Tatiana Ends,armoutsi ends tatiana,,at
+5,2022-23,28,Z.A.O.N.,ARVANITOPOULOU Vassiliki Ends,arvanitopoulou ends vassiliki,,at
+5,2022-23,28,Z.A.O.N.,GIOTA Afroditi Ends,afroditi ends giota,,at
+5,2022-23,28,Z.A.O.N.,GIOVANI Marvi Ends,ends giovani marvi,,at
+5,2022-23,28,Z.A.O.N.,KAKOURATOU Xenia Ends,ends kakouratou xenia,,at
+5,2022-23,28,Z.A.O.N.,KOUSI Stavroula Ends,ends kousi stavroula,,at
+5,2022-23,28,Z.A.O.N.,LE THUC Lucile Ends,ends le lucile thuc,,at
+5,2022-23,28,Z.A.O.N.,MERAKLI Marieta Ends,ends marieta merakli,,at
+5,2022-23,28,Z.A.O.N.,MIKROUDAKI Anastasia Ends,anastasia ends mikroudaki,,at
+5,2022-23,28,Z.A.O.N.,PAPADEDE Elisavet Ends,elisavet ends papadede,,at
+5,2022-23,28,Z.A.O.N.,PATELI Konstantina Ends,ends konstantina pateli,,at
+5,2022-23,28,Z.A.O.N.,KALIAKOUDA Nena Ends,ends kaliakouda nena,,at
+5,2022-23,28,Z.A.O.N.,GEORGOULIA Chrisanthi Ends,chrisanthi ends georgoulia,,at
+5,2022-23,28,Z.A.O.N.,PAPADAKI Loukiani Ends,ends loukiani papadaki,,at
+5,2022-23,28,Z.A.O.N.,TSIAKOU Mariana Ends,ends mariana tsiakou,,at
+5,2022-23,28,Z.A.O.N.,PIKOULI Evita Ends,ends evita pikouli,,at
+5,2022-23,28,Z.A.O.N.,KOUMPOUNI Maria-Eirini Ends,eirini ends koumpouni maria,,at
+5,2022-23,28,Z.A.O.N.,GRILAKI Georgiana Ends,ends georgiana grilaki,,at
+5,2022-23,28,Z.A.O.N.,ALYSANDRATOU Thomais Ends,alysandratou ends thomais,,at
+5,2022-23,28,Z.A.O.N.,KONSOLAKI Eleftheria Ends,eleftheria ends konsolaki,,at
+5,2022-23,28,Z.A.O.N.,KROMMIDA Vaia Ends,ends krommida vaia,,at
+5,2022-23,28,Z.A.O.N.,EVANGELOU Marina Ends,ends evangelou marina,,at
+5,2022-23,28,Z.A.O.N.,RENTOUMI Katerina Ends,ends katerina rentoumi,,at
+5,2022-23,28,Z.A.O.N.,RAFTOPOULOU Fotoula Ends,ends fotoula raftopoulou,,at
+5,2022-23,28,Z.A.O.N.,SPETSERI Valia Ends,ends spetseri valia,,at

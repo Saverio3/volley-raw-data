@@ -11,7 +11,7 @@ cid,season,teamid,team,player,nkey,pos,role_raw
 46,2026-27,222,Asterix AVO Beveren,GILSON Helena,gilson helena,OH,Wing-spiker
 46,2026-27,222,Asterix AVO Beveren,HAUBEN Sarah,hauben sarah,MB,Middle-blocker
 46,2026-27,222,Asterix AVO Beveren,DEBOUT Jasmine,debout jasmine,L,Libero
-46,2026-27,222,Asterix AVO Beveren,SCHOLTEN Iris,iris scholten,OH,Wing-spiker
+46,2026-27,222,Asterix AVO Beveren,SCHOLTEN Iris Ends,ends iris scholten,,at
 46,2026-27,223,Team 223,JARJU Victoria,jarju victoria,MB,Middle-blocker
 46,2026-27,223,Team 223,BIEBAUW Jasmien,biebauw jasmien,S,Setter
 46,2026-27,223,Team 223,JARJU Harriet,harriet jarju,MB,Middle-blocker
@@ -50,6 +50,7 @@ cid,season,teamid,team,player,nkey,pos,role_raw
 46,2026-27,225,VC Oudegem,VAN ELSLANDE Emma,elslande emma van,OH,Wing-spiker
 46,2026-27,225,VC Oudegem,NOENS Liv,liv noens,L,Libero
 46,2026-27,225,VC Oudegem,DELANOTE Justine,delanote justine,L,Libero
+46,2026-27,225,VC Oudegem,SMEETS Julie,julie smeets,MB,Middle-blocker
 46,2026-27,225,VC Oudegem,HALL Aylana,aylana hall,OPP,Opposite
 46,2026-27,226,Team 226,JOOSEN Michelle,joosen michelle,OH,Wing-spiker
 46,2026-27,226,Team 226,VAN GERWEN Janneke,gerwen janneke van,OPP,Opposite
