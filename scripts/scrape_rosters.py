@@ -228,6 +228,21 @@ with sync_playwright() as p:
                     print(f"    text='{td['textSample']}'")
                 else:
                     print(f"=== {fed} TEAM: no teams found on home page")
+                # probe all-players page (source when team pages have no roster)
+                try:
+                    pg.goto(f"https://{fed}-web.dataproject.com/Statistics_AllPlayers.aspx?ID={cid}", wait_until="networkidle", timeout=90000)
+                    pg.wait_for_timeout(2500)
+                    ap = pg.evaluate("""() => {
+                      const rows=[...document.querySelectorAll('tr')];
+                      const dat=rows.map(r=>[...r.querySelectorAll('td,th')].map(c=>(c.innerText||'').trim()).filter(Boolean)).filter(a=>a.length>=2);
+                      const links=[...document.querySelectorAll('a[href*="PlayerDetails"]')].length;
+                      return {trs:rows.length, dataRows:dat.length, playerLinks:links, head:(dat[0]||[]).slice(0,12), sample:dat.slice(1,5)};
+                    }""")
+                    print(f"=== {fed} ALLPLAYERS: trs={ap['trs']} dataRows={ap['dataRows']} playerLinks={ap['playerLinks']}")
+                    print(f"    head={ap['head']}")
+                    for s in ap['sample']: print(f"    row={s}")
+                except Exception as e:
+                    print(f"=== {fed} ALLPLAYERS fail: {str(e)[:120]}")
             except Exception as e:
                 print(f"=== {fed} DIAG fail: {str(e)[:120]}")
         b.close(); print("DIAG DONE"); raise SystemExit
