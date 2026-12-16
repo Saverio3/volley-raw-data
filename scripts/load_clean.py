@@ -79,7 +79,8 @@ def load_xls(path):
     df.columns = CANON[:df.shape[1]]
     for c in NUM: df[c] = pd.to_numeric(df[c], errors="coerce")
     df["surname"] = df["surname"].astype(str).str.strip()
-    return df[df["surname"].ne("") & df["surname"].str.lower().ne("nan")]
+    # drop the sort-header row that xls export leaks ("SurnameSorted asc...", team "TeamSorted asc...")
+    return df[df["surname"].ne("") & df["surname"].str.lower().ne("nan") & ~df["surname"].str.contains("Sorted", na=False)]
 
 def women_teammap(fed, cid, season):
     p = f"data/matches/{fed}_{cid}_{season}.csv"
@@ -174,6 +175,16 @@ for j in jobs[:]:
          body=[dict(slug=j["lslug"], name=j["lname"], country=CC.get(j["country"], j["country"][:2]).upper(), gender=j["gender"], tier=1, strength_coefficient=1.0)],
          prefer="resolution=merge-duplicates,return=minimal")
 lids = list({rest("GET", "leagues", params={"select": "id", "slug": f"eq.{s}"}).json()[0]["id"] for s in lslugs})
+# Purge stale leagues from past experiments/old slug schemes (not in current config), keep NCAA.
+KEEP = set(lslugs) | {"ncaa-d1-women"}
+stale_purged = 0
+for L in rest("GET", "leagues", params={"select": "id,slug"}).json():
+    if L["slug"] in KEEP: continue
+    rest("DELETE", "player_seasons", params={"league_id": f"eq.{L['id']}"}, prefer="return=minimal")
+    rest("DELETE", "clubs", params={"league_id": f"eq.{L['id']}"}, prefer="return=minimal")
+    rest("DELETE", "leagues", params={"id": f"eq.{L['id']}"}, prefer="return=minimal")
+    stale_purged += 1
+print(f"stale leagues purged: {stale_purged}")
 old = list({x["player_id"] for x in rest("GET", "player_seasons", params={"select": "player_id", "league_id": f"in.({','.join(lids)})"}).json()})
 for i in range(0, len(old), 100): rest("DELETE", "ratings", params={"player_id": f"in.({','.join(old[i:i+100])})"}, prefer="return=minimal")
 rest("DELETE", "player_seasons", params={"league_id": f"in.({','.join(lids)})"}, prefer="return=minimal")
