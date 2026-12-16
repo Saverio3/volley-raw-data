@@ -40,6 +40,23 @@ def club_key(name):
     if not core: core = toks
     return "-".join(sorted(set(core))).lower() or "club"
 
+def load_overrides():
+    """Manual club de-dup map from club_overrides.csv (human-reviewed). Columns:
+    country, gender, club (raw name), MERGE_INTO (canonical name). Rows with MERGE_INTO set
+    force that raw name to the canonical club, catching variants the auto-clustering misses."""
+    p = "club_overrides.csv"
+    if not os.path.exists(p): return {}
+    out = {}
+    for _, r in pd.read_csv(p, dtype=str, keep_default_na=False).iterrows():
+        raw = (r.get("club") or r.get("raw_name") or "").strip()
+        canon = (r.get("MERGE_INTO") or r.get("merge_into") or r.get("canonical_name") or "").strip()
+        if raw and canon:
+            out[((r.get("country") or "").strip().lower(), (r.get("gender") or "").strip().lower(), raw.lower())] = canon
+    return out
+ALIAS = load_overrides()
+def canon_name(country, gender, t):
+    return ALIAS.get((country.lower(), gender.lower(), str(t).lower()), t) if t else t
+
 def all_rows(path, params):  # paginate past PostgREST's 1000-row cap
     out, off = [], 0
     while True:
@@ -183,13 +200,14 @@ for j in jobs:
     club_id = {}
     if teams:
         cb = {}
-        for t in teams:                               # canonical slug -> last (alphabetical) name wins within season;
-            cs = f"{lslug}-{club_key(t)}"             # across seasons the newest season (processed last) sets the name
-            cb[cs] = dict(slug=cs, name=t, country=CC.get(j["country"], j["country"][:2]).upper(), league_id=lg)
+        for t in teams:                               # apply manual override, then canonical key
+            cn = canon_name(j["country"], g, t)
+            cs = f"{lslug}-{club_key(cn)}"
+            cb[cs] = dict(slug=cs, name=cn, country=CC.get(j["country"], j["country"][:2]).upper(), league_id=lg)
         rest("POST", "clubs", params={"on_conflict": "slug"}, body=list(cb.values()), prefer="resolution=merge-duplicates,return=minimal")
         for c in rest("GET", "clubs", params={"select": "id,slug", "slug": f"in.{inlist(cb.keys())}"}).json():
             club_id[c["slug"]] = c["id"]
-    def cid_of(t): return club_id.get(f"{lslug}-{club_key(t)}") if t else None
+    def cid_of(t): return club_id.get(f"{lslug}-{club_key(canon_name(j['country'], g, t))}") if t else None
     def pos_of(r, att_, rec_):
         ro = rmap.get(nkey(fullname(r)))
         if ro and ro[1]: return ro[1]             # official position from the squad page
@@ -233,6 +251,39 @@ for j in jobs:
 
 # Remove orphan clubs (no player_seasons) across loaded leagues — clears old-scheme leftovers
 # and any club that no longer fields players after canonicalisation.
+# Reconcile clubs: name variants (sponsor/spelling/declension changes across seasons) stay
+# separate under canonical naming. Merge clubs in the same league that share many players across
+# seasons — the squad carries over, so overlap is a sponsor/spelling-independent identity signal.
+SHARE_MIN = 5          # shared players to call two club-rows the same club
+merged_total = 0
+for lid in lids:
+    rows = all_rows("player_seasons", {"select": "club_id,player_id,season", "league_id": f"eq.{lid}"})
+    cp, cseason = defaultdict(set), defaultdict(str)
+    for r in rows:
+        if r["club_id"]:
+            cp[r["club_id"]].add(r["player_id"])
+            if r["season"] > cseason[r["club_id"]]: cseason[r["club_id"]] = r["season"]
+    clubs = list(cp)
+    parent = {c: c for c in clubs}
+    def find(x):
+        while parent[x] != x: parent[x] = parent[parent[x]]; x = parent[x]
+        return x
+    for i in range(len(clubs)):
+        for jx in range(i + 1, len(clubs)):
+            a, b = clubs[i], clubs[jx]
+            if len(cp[a] & cp[b]) >= SHARE_MIN:
+                parent[find(a)] = find(b)
+    groups = defaultdict(list)
+    for c in clubs: groups[find(c)].append(c)
+    for members in groups.values():
+        if len(members) < 2: continue
+        canon = max(members, key=lambda c: (cseason[c], len(cp[c])))  # newest season, then biggest
+        for o in (m for m in members if m != canon):
+            rest("PATCH", "player_seasons", params={"club_id": f"eq.{o}"}, body={"club_id": canon}, prefer="return=minimal")
+            rest("PATCH", "players", params={"current_club_id": f"eq.{o}"}, body={"current_club_id": canon}, prefer="return=minimal")
+            merged_total += 1
+print(f"club rows merged by shared squad: {merged_total}")
+
 removed = 0
 for lid in lids:
     allc = [c["id"] for c in all_rows("clubs", {"select": "id", "league_id": f"eq.{lid}"})]
