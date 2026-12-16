@@ -1,22 +1,155 @@
 cid,season,teamid,team,player,nkey,pos,role_raw
-77,2024-25,351,TIF Viking,Bø Johanna Vikan Slutter . .,b johanna slutter vikan,L,Libero
-77,2024-25,351,TIF Viking,Thue Elise Selstad Slutter . .,elise selstad slutter thue,L,Libero
-77,2024-25,351,TIF Viking,Gjerde Hedda Slutter . .,gjerde hedda slutter,L,Libero
-77,2024-25,352,Førde Volleyballklubb,Tuft Otelie Slutter . .,otelie slutter tuft,L,Libero
-77,2024-25,352,Førde Volleyballklubb,Gundersen Marte Solheim Slutter . .,gundersen marte slutter solheim,L,Libero
-77,2024-25,352,Førde Volleyballklubb,Følling Johanne Slutter . .,flling johanne slutter,L,Libero
-77,2024-25,353,Randaberg IL,Gilje Martine Slutter . .,gilje martine slutter,L,Libero
-77,2024-25,353,Randaberg IL,Eikevik Vår Ravndal Slutter . .,eikevik ravndal slutter var,L,Libero
-77,2024-25,354,NTNUI,Tiala Emma Slutter . .,emma slutter tiala,L,Libero
-77,2024-25,354,NTNUI,Skaug Oda Margrethe Slutter . .,margrethe oda skaug slutter,L,Libero
-77,2024-25,355,Team 355,Aksnes-Øystese Lilli Tuften Slutter . .,aksnes lilli slutter tuften ystese,L,Libero
-77,2024-25,355,Team 355,Fosselie Tale Adine Slutter . .,adine fosselie slutter tale,L,Libero
-77,2024-25,357,Oslo Volley,Buktenes Jane Slutter . .,buktenes jane slutter,L,Libero
-77,2024-25,358,Koll IL,Andreassen Siren Slutter . .,andreassen siren slutter,L,Libero
-77,2024-25,358,Koll IL,Hansen Eline Slutter . .,eline hansen slutter,L,Libero
-77,2024-25,358,Koll IL,Zachariassen Tuva Slutter . .,slutter tuva zachariassen,L,Libero
-77,2024-25,361,Lierne IL,Gåsbakk Maja Skogmo Slutter . .,gasbakk maja skogmo slutter,L,Libero
-77,2024-25,371,BK Tromsø,Robertsen Mina Bergset Slutter . .,bergset mina robertsen slutter,L,Libero
-77,2024-25,371,BK Tromsø,Jakobsen Anna Emilie Slutter . .,anna emilie jakobsen slutter,L,Libero
-77,2024-25,382,ØKSIL,Woie Cecilie Steffensen Slutter . .,cecilie slutter steffensen woie,L,Libero
-77,2024-25,382,ØKSIL,Lassesen Emma Slutter . .,emma lassesen slutter,L,Libero
+77,2024-25,351,TIF Viking,Zachariassen Sigri Lunde,lunde sigri zachariassen,,Slutter
+77,2024-25,351,TIF Viking,Åsmul Maria,asmul maria,,Slutter
+77,2024-25,351,TIF Viking,Bø Johanna Vikan,b johanna vikan,,Slutter
+77,2024-25,351,TIF Viking,Øines Josefine,ines josefine,,Slutter
+77,2024-25,351,TIF Viking,Juliebø Jenny,jenny julieb,,Slutter
+77,2024-25,351,TIF Viking,Einarsdóttir Eyrún Sól,einarsdottir eyrun sol,,Slutter
+77,2024-25,351,TIF Viking,Aksnes Tora,aksnes tora,,Slutter
+77,2024-25,351,TIF Viking,Thue Elise Selstad,elise selstad thue,,Slutter
+77,2024-25,351,TIF Viking,Aarhus Martine,aarhus martine,,Slutter
+77,2024-25,351,TIF Viking,Herland Ida,herland ida,,Slutter
+77,2024-25,351,TIF Viking,Viken Elisabeth Vikum,elisabeth viken vikum,,Slutter
+77,2024-25,351,TIF Viking,Kaelo Terian,kaelo terian,,Slutter
+77,2024-25,351,TIF Viking,Hordvik Live Nilsen,hordvik live nilsen,,Slutter
+77,2024-25,351,TIF Viking,Tuft Soltvedt Grethe,grethe soltvedt tuft,,Slutter
+77,2024-25,351,TIF Viking,Gjerde Hedda,gjerde hedda,,Slutter
+77,2024-25,351,TIF Viking,Gjerde Vera,gjerde vera,,Slutter
+77,2024-25,351,TIF Viking,Eide Cherin Isabel,cherin eide isabel,,Slutter
+77,2024-25,351,TIF Viking,Juliebø Lisa Fløystad,flystad julieb lisa,,Slutter
+77,2024-25,351,TIF Viking,Simonsen Ingrid,ingrid simonsen,,Slutter
+77,2024-25,352,Førde Volleyballklubb,Tuft Otelie,otelie tuft,,Slutter
+77,2024-25,352,Førde Volleyballklubb,Grepstad Nes Sigrid,grepstad nes sigrid,,Slutter
+77,2024-25,352,Førde Volleyballklubb,Vik Silje,silje vik,,Slutter
+77,2024-25,352,Førde Volleyballklubb,Nore Karoline,karoline nore,,Slutter
+77,2024-25,352,Førde Volleyballklubb,Kirketeig Ronja,kirketeig ronja,,Slutter
+77,2024-25,352,Førde Volleyballklubb,Gundersen Marte Solheim,gundersen marte solheim,,Slutter
+77,2024-25,352,Førde Volleyballklubb,Guddal Sarah Kvalvågnes,guddal kvalvagnes sarah,,Slutter
+77,2024-25,352,Førde Volleyballklubb,Halleraker Malin Nummedal,halleraker malin nummedal,,Slutter
+77,2024-25,352,Førde Volleyballklubb,Øen Tilde Magritt,en magritt tilde,,Slutter
+77,2024-25,352,Førde Volleyballklubb,Tvinde Dorthea,dorthea tvinde,,Slutter
+77,2024-25,352,Førde Volleyballklubb,Mutch Erin Isabel,erin isabel mutch,,Slutter
+77,2024-25,352,Førde Volleyballklubb,Vassdal-Kynningsrud Nathalie,kynningsrud nathalie vassdal,,Slutter
+77,2024-25,352,Førde Volleyballklubb,Solberg Mariell,mariell solberg,,Slutter
+77,2024-25,352,Førde Volleyballklubb,Kjerstad Lisa,kjerstad lisa,,Slutter
+77,2024-25,352,Førde Volleyballklubb,Vassdal Selma,selma vassdal,,Slutter
+77,2024-25,352,Førde Volleyballklubb,Hjelmeland Hilde Elvebakk,elvebakk hilde hjelmeland,,Slutter
+77,2024-25,352,Førde Volleyballklubb,Følling Johanne,flling johanne,,Slutter
+77,2024-25,353,Randaberg IL,Torgersen Ragnhild,ragnhild torgersen,,Slutter
+77,2024-25,353,Randaberg IL,Dahl Maria,dahl maria,,Slutter
+77,2024-25,353,Randaberg IL,Sørbø Live,live srb,,Slutter
+77,2024-25,353,Randaberg IL,Gilje Martine,gilje martine,,Slutter
+77,2024-25,353,Randaberg IL,Sørbø Vilde,srb vilde,,Slutter
+77,2024-25,353,Randaberg IL,Aarrestad Tuva,aarrestad tuva,,Slutter
+77,2024-25,353,Randaberg IL,Jakobsen Wilde,jakobsen wilde,,Slutter
+77,2024-25,353,Randaberg IL,Markhus Flatekvål Kaia,flatekval kaia markhus,,Slutter
+77,2024-25,353,Randaberg IL,Vaigafa Ariel,ariel vaigafa,,Slutter
+77,2024-25,353,Randaberg IL,Andresen Thea Nybø,andresen nyb thea,,Slutter
+77,2024-25,353,Randaberg IL,Femsteinvik Stakseng Monika,femsteinvik monika stakseng,,Slutter
+77,2024-25,353,Randaberg IL,Løyning Ragnhild,lyning ragnhild,,Slutter
+77,2024-25,353,Randaberg IL,Fossmark Hermine,fossmark hermine,,Slutter
+77,2024-25,353,Randaberg IL,Eikevik Vår Ravndal,eikevik ravndal var,,Slutter
+77,2024-25,354,NTNUI,Hornnæs Anette,anette hornns,,Slutter
+77,2024-25,354,NTNUI,Tiala Emma,emma tiala,,Slutter
+77,2024-25,354,NTNUI,Buset Marte Gjerde,buset gjerde marte,,Slutter
+77,2024-25,354,NTNUI,Levy Mathilde Øhra,hra levy mathilde,,Slutter
+77,2024-25,354,NTNUI,Sørheim Kristine Ørbech,kristine rbech srheim,,Slutter
+77,2024-25,354,NTNUI,Hobøl Vilde,hobl vilde,,Slutter
+77,2024-25,354,NTNUI,Sørensen Ingrid Stavnar,ingrid srensen stavnar,,Slutter
+77,2024-25,354,NTNUI,Pavlova Nina,nina pavlova,,Slutter
+77,2024-25,354,NTNUI,Vågen Marte Solli,marte solli vagen,,Slutter
+77,2024-25,354,NTNUI,Aasgard Aurora,aasgard aurora,,Slutter
+77,2024-25,354,NTNUI,Dalene Celine,celine dalene,,Slutter
+77,2024-25,354,NTNUI,Nordtømme Kristin Bjelland,bjelland kristin nordtmme,,Slutter
+77,2024-25,354,NTNUI,Skaug Oda Margrethe,margrethe oda skaug,,Slutter
+77,2024-25,354,NTNUI,Sandström Johanna,johanna sandstrom,,Slutter
+77,2024-25,355,Team 355,Aksnes-Øystese Lilli Tuften,aksnes lilli tuften ystese,,Slutter
+77,2024-25,355,Team 355,Fosselie Tale Adine,adine fosselie tale,,Slutter
+77,2024-25,355,Team 355,Halsne Høiby Sofia,halsne hiby sofia,,Slutter
+77,2024-25,355,Team 355,Sunde Solveig,solveig sunde,,Slutter
+77,2024-25,355,Team 355,Engeseth Selma Otterdal,engeseth otterdal selma,,Slutter
+77,2024-25,355,Team 355,Skipevåg Tveit Bertine,bertine skipevag tveit,,Slutter
+77,2024-25,355,Team 355,Aasgard Siri,aasgard siri,,Slutter
+77,2024-25,355,Team 355,Imsland Norma Kristine,imsland kristine norma,,Slutter
+77,2024-25,355,Team 355,Nygaard Ella Linnea,ella linnea nygaard,,Slutter
+77,2024-25,355,Team 355,Jürgensen Lucy Lotta,jurgensen lotta lucy,,Slutter
+77,2024-25,355,Team 355,Hoem Førde Ella,ella frde hoem,,Slutter
+77,2024-25,355,Team 355,Mol Sofia Melina,melina mol sofia,,Slutter
+77,2024-25,355,Team 355,Brimsøe Aurora Kolnes,aurora brimse kolnes,,Slutter
+77,2024-25,355,Team 355,Skjold Tiril Våg,skjold tiril vag,,Slutter
+77,2024-25,355,Team 355,Westersjø Norunn,norunn westersj,,Slutter
+77,2024-25,355,Team 355,Beccer-Brandvold Victoria,beccer brandvold victoria,,Slutter
+77,2024-25,355,Team 355,Nådland Benedicte,benedicte nadland,,Slutter
+77,2024-25,355,Team 355,Hjeltnes Cathrine Eikeland,cathrine eikeland hjeltnes,,Slutter
+77,2024-25,355,Team 355,Vaigafa Zara,vaigafa zara,,Slutter
+77,2024-25,355,Team 355,Hellegaard Live,hellegaard live,,Slutter
+77,2024-25,355,Team 355,Søreng Maja Viland,maja sreng viland,,Slutter
+77,2024-25,357,Oslo Volley,Wangen-Riise Rina,riise rina wangen,,Slutter
+77,2024-25,357,Oslo Volley,Melsether Trine,melsether trine,,Slutter
+77,2024-25,357,Oslo Volley,Langnes Nora Eliassen,eliassen langnes nora,,Slutter
+77,2024-25,357,Oslo Volley,Andreasdottir Iris,andreasdottir iris,,Slutter
+77,2024-25,357,Oslo Volley,Skjelbred Margrethe,margrethe skjelbred,,Slutter
+77,2024-25,357,Oslo Volley,Karlsen Elinor Sema,elinor karlsen sema,,Slutter
+77,2024-25,357,Oslo Volley,Hagen Vilde Dale,dale hagen vilde,,Slutter
+77,2024-25,357,Oslo Volley,Jellestad Demmene Victoria,demmene jellestad victoria,,Slutter
+77,2024-25,357,Oslo Volley,Buktenes Jane,buktenes jane,,Slutter
+77,2024-25,357,Oslo Volley,Eklöf-Flugstad Frida,eklof flugstad frida,,Slutter
+77,2024-25,357,Oslo Volley,Kollia Margarita,kollia margarita,,Slutter
+77,2024-25,358,Koll IL,Bahr Karoline Aase,aase bahr karoline,,Slutter
+77,2024-25,358,Koll IL,Harnes Hedda,harnes hedda,,Slutter
+77,2024-25,358,Koll IL,Andreassen Siren,andreassen siren,,Slutter
+77,2024-25,358,Koll IL,Jürgensen Thea,jurgensen thea,,Slutter
+77,2024-25,358,Koll IL,Bjørsvik Christine,bjrsvik christine,,Slutter
+77,2024-25,358,Koll IL,Scott Julia,julia scott,,Slutter
+77,2024-25,358,Koll IL,Stavem Helma,helma stavem,,Slutter
+77,2024-25,358,Koll IL,Tryggestad Hodne Selma,hodne selma tryggestad,,Slutter
+77,2024-25,358,Koll IL,Hansen Eline,eline hansen,,Slutter
+77,2024-25,358,Koll IL,Molland Ellinor Steen,ellinor molland steen,,Slutter
+77,2024-25,358,Koll IL,Hansen Anna Mathea,anna hansen mathea,,Slutter
+77,2024-25,358,Koll IL,Fauske Karoline,fauske karoline,,Slutter
+77,2024-25,358,Koll IL,Håkstad Aurora,aurora hakstad,,Slutter
+77,2024-25,358,Koll IL,Bjerland Renate,bjerland renate,,Slutter
+77,2024-25,358,Koll IL,Stavem Ane,ane stavem,,Slutter
+77,2024-25,358,Koll IL,Zachariassen Tuva,tuva zachariassen,,Slutter
+77,2024-25,358,Koll IL,Poole Emily,emily poole,,Slutter
+77,2024-25,358,Koll IL,Askeland Ane,ane askeland,,Slutter
+77,2024-25,361,Lierne IL,Gjertsås Synnøve,gjertsas synnve,,Slutter
+77,2024-25,361,Lierne IL,Dunfjeld-Mølnvik Hilma,dunfjeld hilma mlnvik,,Slutter
+77,2024-25,361,Lierne IL,Byberg Emilie,byberg emilie,,Slutter
+77,2024-25,361,Lierne IL,Fjerstad Tuva,fjerstad tuva,,Slutter
+77,2024-25,361,Lierne IL,Valfridsson Nora Bruvoll,bruvoll nora valfridsson,,Slutter
+77,2024-25,361,Lierne IL,Solum Nina Elisabeth,elisabeth nina solum,,Slutter
+77,2024-25,361,Lierne IL,Gjertsås Kine,gjertsas kine,,Slutter
+77,2024-25,361,Lierne IL,Dunfjell Mølnvik Jonna,dunfjell jonna mlnvik,,Slutter
+77,2024-25,361,Lierne IL,Gåsbakk Maja Skogmo,gasbakk maja skogmo,,Slutter
+77,2024-25,361,Lierne IL,Fjerstad Hanna Østborg,fjerstad hanna stborg,,Slutter
+77,2024-25,361,Lierne IL,Holand Silje,holand silje,,Slutter
+77,2024-25,361,Lierne IL,Sivertsvik Hanne,hanne sivertsvik,,Slutter
+77,2024-25,371,BK Tromsø,Sivertsen Malene,malene sivertsen,,Slutter
+77,2024-25,371,BK Tromsø,Bertelsen Marie,bertelsen marie,,Slutter
+77,2024-25,371,BK Tromsø,Robertsen Mina Bergset,bergset mina robertsen,,Slutter
+77,2024-25,371,BK Tromsø,Olsen Lisa Cecilie Rolstad,cecilie lisa olsen rolstad,,
+77,2024-25,371,BK Tromsø,Jakobsen Anna Emilie,anna emilie jakobsen,,Slutter
+77,2024-25,371,BK Tromsø,Bergesen Signe Kristine,bergesen kristine signe,,Slutter
+77,2024-25,371,BK Tromsø,Mørkved Trine,mrkved trine,,Slutter
+77,2024-25,371,BK Tromsø,Hansen Tuva Sofie,hansen sofie tuva,,Slutter
+77,2024-25,371,BK Tromsø,Amundsen Kristin Elise,amundsen elise kristin,,Slutter
+77,2024-25,371,BK Tromsø,Olbryk Wiktoria,olbryk wiktoria,,Slutter
+77,2024-25,371,BK Tromsø,Ødegaard Hanne Lovise Johansen,degaard hanne johansen lovise,,
+77,2024-25,371,BK Tromsø,Jacobsen Solveig Elisabeth,elisabeth jacobsen solveig,,Slutter
+77,2024-25,371,BK Tromsø,Sjøberg Nora Kristine Kjeldsø,kjelds kristine nora sjberg,,
+77,2024-25,371,BK Tromsø,Flatli Odine Jensen,flatli jensen odine,,Slutter
+77,2024-25,382,ØKSIL,Loftesnes Marianne,loftesnes marianne,,Slutter
+77,2024-25,382,ØKSIL,Løkaas Karoline,karoline lkaas,,Slutter
+77,2024-25,382,ØKSIL,Steen Knudsen Ragni,knudsen ragni steen,,Slutter
+77,2024-25,382,ØKSIL,Steffensen Magdalena Johanne,johanne magdalena steffensen,,Slutter
+77,2024-25,382,ØKSIL,McCarthy Erin,erin mccarthy,,Slutter
+77,2024-25,382,ØKSIL,Woie Cecilie Steffensen,cecilie steffensen woie,,Slutter
+77,2024-25,382,ØKSIL,Lassesen Emma,emma lassesen,,Slutter
+77,2024-25,382,ØKSIL,Woie Kaya Elise,elise kaya woie,,Slutter
+77,2024-25,382,ØKSIL,Lockert Mathilde,lockert mathilde,,Slutter
+77,2024-25,382,ØKSIL,Andreassen Annie,andreassen annie,,Slutter
+77,2024-25,382,ØKSIL,Nordli Stine,nordli stine,,Slutter
+77,2024-25,382,ØKSIL,Braseth Åsa Hekneby,asa braseth hekneby,,Slutter
+77,2024-25,382,ØKSIL,Woie Lisbeth,lisbeth woie,,Slutter
+77,2024-25,382,ØKSIL,Todorova Edna Vladislavova,edna todorova vladislavova,,Slutter

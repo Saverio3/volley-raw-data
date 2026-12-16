@@ -1,21 +1,229 @@
 cid,season,teamid,team,player,nkey,pos,role_raw
-16,2020-21,180,Volejbal Přerov,Kulová Adriana Končí v . .,adriana konci kulova v,L,Libero
-16,2020-21,180,Volejbal Přerov,Šádková Barbora Končí v . .,barbora konci sadkova v,L,Libero
-16,2020-21,180,Volejbal Přerov,Zajícová Petra Končí v . .,konci petra v zajicova,L,Libero
-16,2020-21,181,VK Královo Pole,Digrinová Daniela Končí v . .,daniela digrinova konci v,L,Libero
-16,2020-21,181,VK Královo Pole,Šmardová Lucie Končí v . .,konci lucie smardova v,L,Libero
-16,2020-21,182,VK Prostějov,Démar Adéla Končí v . .,adela demar konci v,L,Libero
-16,2020-21,183,VK UP Olomouc,Kulová Denisa Končí v . .,denisa konci kulova v,L,Libero
-16,2020-21,183,VK UP Olomouc,Zilberman Katrina Končí v . .,katrina konci v zilberman,L,Libero
-16,2020-21,184,TJ Ostrava,Chevalierová Adéla Končí v . .,adela chevalierova konci v,L,Libero
-16,2020-21,185,TJ Sokol Frýdek - Místek,Tobolová Radmila Končí v . .,konci radmila tobolova v,L,Libero
-16,2020-21,185,TJ Sokol Frýdek - Místek,Teperová Nikola Končí v . .,konci nikola teperova v,L,Libero
-16,2020-21,186,PVK Olymp Praha,Plačková Alžběta Končí v . .,alzbeta konci plackova v,L,Libero
-16,2020-21,186,PVK Olymp Praha,Pešková Veronika Končí v . .,konci peskova v veronika,L,Libero
-16,2020-21,187,VK Šelmy Brno,Kulhánková Michaela Končí v . .,konci kulhankova michaela v,L,Libero
-16,2020-21,187,VK Šelmy Brno,Chlumská Markéta Končí v . .,chlumska konci marketa v,L,Libero
-16,2020-21,188,TJ Sokol Šternberk,Ambrůzová Klára Končí v . .,ambruzova klara konci v,L,Libero
-16,2020-21,188,TJ Sokol Šternberk,Vyjídáková Amálie Končí v . .,amalie konci v vyjidakova,L,Libero
-16,2020-21,188,TJ Sokol Šternberk,Slavíková Tereza Končí v . .,konci slavikova tereza v,L,Libero
-16,2020-21,189,VK Dukla Liberec,Kolářová Lucie Končí v . .,kolarova konci lucie v,L,Libero
-16,2020-21,189,VK Dukla Liberec,Dostálová Veronika Končí v . .,dostalova konci v veronika,L,Libero
+16,2020-21,180,Volejbal Přerov,Cvrkálová Klára,cvrkalova klara,,Končí
+16,2020-21,180,Volejbal Přerov,Daňková Tereza,dankova tereza,,Končí
+16,2020-21,180,Volejbal Přerov,Grančaiová Veronika,grancaiova veronika,,Končí
+16,2020-21,180,Volejbal Přerov,Horská Kristýna,horska kristyna,,Končí
+16,2020-21,180,Volejbal Přerov,Klichuková Alexandra,alexandra klichukova,,Končí
+16,2020-21,180,Volejbal Přerov,Kromerinská Sára,kromerinska sara,,Končí
+16,2020-21,180,Volejbal Přerov,Miklendová Ivana,ivana miklendova,,Končí
+16,2020-21,180,Volejbal Přerov,Řehořová Katka,katka rehorova,,Končí
+16,2020-21,180,Volejbal Přerov,Ševčíková Sára,sara sevcikova,,Končí
+16,2020-21,180,Volejbal Přerov,Zeithamová Adéla,adela zeithamova,,Končí
+16,2020-21,180,Volejbal Přerov,Přibylová Anna,anna pribylova,,Končí
+16,2020-21,180,Volejbal Přerov,Dlouhá Michaela,dlouha michaela,,Končí
+16,2020-21,180,Volejbal Přerov,Zatloukalová Lucie,lucie zatloukalova,,Končí
+16,2020-21,180,Volejbal Přerov,Kulová Adriana,adriana kulova,,Končí
+16,2020-21,180,Volejbal Přerov,Diatková Tereza,diatkova tereza,,Končí
+16,2020-21,180,Volejbal Přerov,Šádková Barbora,barbora sadkova,,Končí
+16,2020-21,180,Volejbal Přerov,Benediktová Adéla,adela benediktova,,Končí
+16,2020-21,180,Volejbal Přerov,Köhlerová Aneta,aneta kohlerova,,Končí
+16,2020-21,180,Volejbal Přerov,Boudová Veronika,boudova veronika,,Končí
+16,2020-21,180,Volejbal Přerov,Jehlářová Magdaléna,jehlarova magdalena,,Končí
+16,2020-21,180,Volejbal Přerov,Zajícová Petra,petra zajicova,,Končí
+16,2020-21,180,Volejbal Přerov,Semerádová Šárka,sarka semeradova,,Končí
+16,2020-21,180,Volejbal Přerov,Plešingrová Markéta,marketa plesingrova,,Končí
+16,2020-21,180,Volejbal Přerov,Pavlová Silvie,pavlova silvie,,Končí
+16,2020-21,180,Volejbal Přerov,Polášková Lucie,lucie polaskova,,Končí
+16,2020-21,180,Volejbal Přerov,Skřivanová Sandra,sandra skrivanova,,Končí
+16,2020-21,181,VK Královo Pole,Dědková Markéta,dedkova marketa,,Končí
+16,2020-21,181,VK Královo Pole,Hobbs Kelsi,hobbs kelsi,,Končí
+16,2020-21,181,VK Královo Pole,Hrnčířová Adéla,adela hrncirova,,Končí
+16,2020-21,181,VK Královo Pole,Jurdáková Eliška,eliska jurdakova,,Končí
+16,2020-21,181,VK Královo Pole,Pelikánová Kateřina,katerina pelikanova,,Končí
+16,2020-21,181,VK Královo Pole,Řičánková Adéla,adela ricankova,,Končí
+16,2020-21,181,VK Královo Pole,Röderová Adéla,adela roderova,,Končí
+16,2020-21,181,VK Královo Pole,Schwarzová Nikola,nikola schwarzova,,Končí
+16,2020-21,181,VK Královo Pole,Zapletalová Marika,marika zapletalova,,Končí
+16,2020-21,181,VK Královo Pole,Koulisiani Ela,ela koulisiani,,Končí
+16,2020-21,181,VK Královo Pole,Mokrá Radka,mokra radka,,Končí
+16,2020-21,181,VK Královo Pole,Baird Cassidy,baird cassidy,,Končí
+16,2020-21,181,VK Královo Pole,Judlová Hana,hana judlova,,Končí
+16,2020-21,181,VK Královo Pole,Stráská Silvie,silvie straska,,Končí
+16,2020-21,181,VK Královo Pole,Pokorná Eliška,eliska pokorna,,Končí
+16,2020-21,181,VK Královo Pole,Pavlíková Denisa,denisa pavlikova,,Končí
+16,2020-21,181,VK Královo Pole,Digrinová Daniela,daniela digrinova,,Končí
+16,2020-21,181,VK Královo Pole,Kuníková Kateřina,katerina kunikova,,Končí
+16,2020-21,181,VK Královo Pole,Šunderlíková Karin,karin sunderlikova,,Končí
+16,2020-21,181,VK Královo Pole,Weissová Jana,jana weissova,,Končí
+16,2020-21,181,VK Královo Pole,Grabovská Květa,grabovska kveta,,Končí
+16,2020-21,181,VK Královo Pole,Bukovská Magdalena,bukovska magdalena,,Končí
+16,2020-21,181,VK Královo Pole,Dolotova Elvita,dolotova elvita,,Končí
+16,2020-21,181,VK Královo Pole,Šmardová Lucie,lucie smardova,,Končí
+16,2020-21,182,VK Prostějov,Blumentritová Tereza,blumentritova tereza,,Končí
+16,2020-21,182,VK Prostějov,Jurčíková Adriana,adriana jurcikova,,Končí
+16,2020-21,182,VK Prostějov,Marešová Simona,maresova simona,,Končí
+16,2020-21,182,VK Prostějov,Nečasová Viktorie,necasova viktorie,,Končí
+16,2020-21,182,VK Prostějov,Píchalová Andrea,andrea pichalova,,Končí
+16,2020-21,182,VK Prostějov,Plisková Magdaléna,magdalena pliskova,,Končí
+16,2020-21,182,VK Prostějov,Vykopalová Veronika,veronika vykopalova,,Končí
+16,2020-21,182,VK Prostějov,Dvořáčková Klára,dvorackova klara,,Končí
+16,2020-21,182,VK Prostějov,Elblová Michaela,elblova michaela,,Končí
+16,2020-21,182,VK Prostějov,Michalíková Martina,martina michalikova,,Končí
+16,2020-21,182,VK Prostějov,Kožoušková Petra,kozouskova petra,,Končí
+16,2020-21,182,VK Prostějov,Fricova Karolina,fricova karolina,,Končí
+16,2020-21,182,VK Prostějov,Démar Adéla,adela demar,,Končí
+16,2020-21,182,VK Prostějov,Weidenthalerová Aneta,aneta weidenthalerova,,Končí
+16,2020-21,182,VK Prostějov,Marčanová Tereza,marcanova tereza,,Končí
+16,2020-21,182,VK Prostějov,Pluhařová Tereza,pluharova tereza,,Končí
+16,2020-21,182,VK Prostějov,Kopáčová Gabriela,gabriela kopacova,,Končí
+16,2020-21,182,VK Prostějov,Navrátilová Iva,iva navratilova,,Končí
+16,2020-21,182,VK Prostějov,Knorová Lenka,knorova lenka,,Končí
+16,2020-21,182,VK Prostějov,Kvapilová Kateřina,katerina kvapilova,,Končí
+16,2020-21,182,VK Prostějov,Kratochvílová Ivana,ivana kratochvilova,,Končí
+16,2020-21,183,VK UP Olomouc,Barančíková Helena,barancikova helena,,Končí
+16,2020-21,183,VK UP Olomouc,Bartošková Denisa,bartoskova denisa,,Končí
+16,2020-21,183,VK UP Olomouc,Bělohoubková Sandra,belohoubkova sandra,,Končí
+16,2020-21,183,VK UP Olomouc,Grigarová Ellen,ellen grigarova,,Končí
+16,2020-21,183,VK UP Olomouc,Keková Alexandra,alexandra kekova,,Končí
+16,2020-21,183,VK UP Olomouc,Langerová Petra,langerova petra,,Končí
+16,2020-21,183,VK UP Olomouc,Mědílková Veronika,medilkova veronika,,Končí
+16,2020-21,183,VK UP Olomouc,Melicherová Klára,klara melicherova,,Končí
+16,2020-21,183,VK UP Olomouc,Rodová Klára,klara rodova,,Končí
+16,2020-21,183,VK UP Olomouc,Skopalová Erlina,erlina skopalova,,Končí
+16,2020-21,183,VK UP Olomouc,Štolfová Kateřina,katerina stolfova,,Končí
+16,2020-21,183,VK UP Olomouc,Štolfová Natálie,natalie stolfova,,Končí
+16,2020-21,183,VK UP Olomouc,Zapletalová Lucie,lucie zapletalova,,Končí
+16,2020-21,183,VK UP Olomouc,Kneiflová Ema,ema kneiflova,,Končí
+16,2020-21,183,VK UP Olomouc,Kofie Olivia,kofie olivia,,Končí
+16,2020-21,183,VK UP Olomouc,Michalíková Martina,martina michalikova,,Končí
+16,2020-21,183,VK UP Olomouc,Lazárková Karina,karina lazarkova,,Končí
+16,2020-21,183,VK UP Olomouc,Bjerregärd Madsen Krista Michaela,bjerregard krista madsen michaela,,
+16,2020-21,183,VK UP Olomouc,Hendrichová Radka,hendrichova radka,,Končí
+16,2020-21,183,VK UP Olomouc,Pilepič Katarina,katarina pilepic,,Končí
+16,2020-21,183,VK UP Olomouc,Šmídová Nicole,nicole smidova,,Končí
+16,2020-21,183,VK UP Olomouc,Ambrožová Michaela,ambrozova michaela,,Končí
+16,2020-21,183,VK UP Olomouc,Kamidinová Adriani,adriani kamidinova,,Končí
+16,2020-21,183,VK UP Olomouc,Nová Lucie,lucie nova,,Končí
+16,2020-21,183,VK UP Olomouc,Stümpelová Nikola,nikola stumpelova,,Končí
+16,2020-21,183,VK UP Olomouc,Kulová Denisa,denisa kulova,,Končí
+16,2020-21,183,VK UP Olomouc,Zilberman Katrina,katrina zilberman,,Končí
+16,2020-21,183,VK UP Olomouc,Abendroth Bára,abendroth bara,,Končí
+16,2020-21,183,VK UP Olomouc,Valková Kateřina,katerina valkova,,Končí
+16,2020-21,183,VK UP Olomouc,Schlegel Mosegui Maria Priscilla,maria mosegui priscilla schlegel,,
+16,2020-21,183,VK UP Olomouc,Gogic Jovana,gogic jovana,,Končí
+16,2020-21,184,TJ Ostrava,Augustinová Eliška,augustinova eliska,,Končí
+16,2020-21,184,TJ Ostrava,Fukalová Veronika,fukalova veronika,,Končí
+16,2020-21,184,TJ Ostrava,Makovcová Marie,makovcova marie,,Končí
+16,2020-21,184,TJ Ostrava,Míková Nicole,mikova nicole,,Končí
+16,2020-21,184,TJ Ostrava,Planková Karolína,karolina plankova,,Končí
+16,2020-21,184,TJ Ostrava,Poláchová Ivana,ivana polachova,,Končí
+16,2020-21,184,TJ Ostrava,Ruszová Anna,anna ruszova,,Končí
+16,2020-21,184,TJ Ostrava,Jedličková Elen,elen jedlickova,,Končí
+16,2020-21,184,TJ Ostrava,Kašparová Petra,kasparova petra,,Končí
+16,2020-21,184,TJ Ostrava,Žolnerčíková Karin,karin zolnercikova,,Končí
+16,2020-21,184,TJ Ostrava,Pospíšilová Anna,anna pospisilova,,Končí
+16,2020-21,184,TJ Ostrava,Žarnovická Klára,klara zarnovicka,,Končí
+16,2020-21,184,TJ Ostrava,Bauerová Aneta,aneta bauerova,,Končí
+16,2020-21,184,TJ Ostrava,Faltínová Anežka,anezka faltinova,,Končí
+16,2020-21,184,TJ Ostrava,Kalusková Iva,iva kaluskova,,Končí
+16,2020-21,184,TJ Ostrava,Matuszková Tereza,matuszkova tereza,,Končí
+16,2020-21,184,TJ Ostrava,Chevalierová Adéla,adela chevalierova,,Končí
+16,2020-21,184,TJ Ostrava,Štrbová Andrea,andrea strbova,,Končí
+16,2020-21,184,TJ Ostrava,Koloničná Petra,kolonicna petra,,Končí
+16,2020-21,184,TJ Ostrava,Nečasová Michaela,michaela necasova,,Končí
+16,2020-21,184,TJ Ostrava,Hrdličková Helena,helena hrdlickova,,Končí
+16,2020-21,184,TJ Ostrava,Šmídlová Jolana,jolana smidlova,,Končí
+16,2020-21,184,TJ Ostrava,Zemanová Kateřina,katerina zemanova,,Končí
+16,2020-21,184,TJ Ostrava,Výtisková Eliška,eliska vytiskova,,Končí
+16,2020-21,185,TJ Sokol Frýdek - Místek,Adamková Michaela,adamkova michaela,,Končí
+16,2020-21,185,TJ Sokol Frýdek - Místek,Garbová Alena,alena garbova,,Končí
+16,2020-21,185,TJ Sokol Frýdek - Místek,Ševčíková Kamila,kamila sevcikova,,Končí
+16,2020-21,185,TJ Sokol Frýdek - Místek,Smýkalová Vanessa,smykalova vanessa,,Končí
+16,2020-21,185,TJ Sokol Frýdek - Místek,Šnapková Silvie,silvie snapkova,,Končí
+16,2020-21,185,TJ Sokol Frýdek - Místek,Tošenovjanová Tereza,tereza tosenovjanova,,Končí
+16,2020-21,185,TJ Sokol Frýdek - Místek,Tvarůžková Lucie,lucie tvaruzkova,,Končí
+16,2020-21,185,TJ Sokol Frýdek - Místek,Zajícová Vendula,vendula zajicova,,Končí
+16,2020-21,185,TJ Sokol Frýdek - Místek,Zajícová Michaela,michaela zajicova,,Končí
+16,2020-21,185,TJ Sokol Frýdek - Místek,Žižková Klára,klara zizkova,,Končí
+16,2020-21,185,TJ Sokol Frýdek - Místek,Farská Adéla,adela farska,,Končí
+16,2020-21,185,TJ Sokol Frýdek - Místek,Koloničná Saša,kolonicna sasa,,Končí
+16,2020-21,185,TJ Sokol Frýdek - Místek,Petrová Markéta,marketa petrova,,Končí
+16,2020-21,185,TJ Sokol Frýdek - Místek,Tobolová Radmila,radmila tobolova,,Končí
+16,2020-21,185,TJ Sokol Frýdek - Místek,Pavlicová Romana,pavlicova romana,,Končí
+16,2020-21,185,TJ Sokol Frýdek - Místek,Uhrová Markéta,marketa uhrova,,Končí
+16,2020-21,185,TJ Sokol Frýdek - Místek,Mitrega Mamica Agnieszka,agnieszka mamica mitrega,,Končí
+16,2020-21,185,TJ Sokol Frýdek - Místek,Tkáčová Klára,klara tkacova,,Končí
+16,2020-21,185,TJ Sokol Frýdek - Místek,Šnellyová Veronika,snellyova veronika,,Končí
+16,2020-21,185,TJ Sokol Frýdek - Místek,Teperová Nikola,nikola teperova,,Končí
+16,2020-21,185,TJ Sokol Frýdek - Místek,Krejčí Sabina,krejci sabina,,Končí
+16,2020-21,185,TJ Sokol Frýdek - Místek,Drozdová Michaela,drozdova michaela,,Končí
+16,2020-21,185,TJ Sokol Frýdek - Místek,Strušková Veronika,struskova veronika,,Končí
+16,2020-21,185,TJ Sokol Frýdek - Místek,Pavelková Daniela,daniela pavelkova,,Končí
+16,2020-21,185,TJ Sokol Frýdek - Místek,Grygarová Tereza,grygarova tereza,,Končí
+16,2020-21,186,PVK Olymp Praha,Jaňourová Sarah,janourova sarah,,Končí
+16,2020-21,186,PVK Olymp Praha,Plačková Alžběta,alzbeta plackova,,Končí
+16,2020-21,186,PVK Olymp Praha,Kocmanová Havlíčková Aneta,aneta havlickova kocmanova,,Končí
+16,2020-21,186,PVK Olymp Praha,Hodanová Eva,eva hodanova,,Končí
+16,2020-21,186,PVK Olymp Praha,Smutná Lucie,lucie smutna,,Končí
+16,2020-21,186,PVK Olymp Praha,Honzovičová Julie,honzovicova julie,,Končí
+16,2020-21,186,PVK Olymp Praha,Šimáňová Pavlína,pavlina simanova,,Končí
+16,2020-21,186,PVK Olymp Praha,Foktová Anna,anna foktova,,Končí
+16,2020-21,186,PVK Olymp Praha,Bartošová Aneta,aneta bartosova,,Končí
+16,2020-21,186,PVK Olymp Praha,Pešková Veronika,peskova veronika,,Končí
+16,2020-21,186,PVK Olymp Praha,Boušková Šárka,bouskova sarka,,Končí
+16,2020-21,186,PVK Olymp Praha,Neumannová Leona,leona neumannova,,Končí
+16,2020-21,186,PVK Olymp Praha,Brichtová Michaela,brichtova michaela,,Končí
+16,2020-21,186,PVK Olymp Praha,Purchartová Barbora,barbora purchartova,,Končí
+16,2020-21,187,VK Šelmy Brno,Šmídová Pavla,pavla smidova,,Končí
+16,2020-21,187,VK Šelmy Brno,Kulhánková Michaela,kulhankova michaela,,Končí
+16,2020-21,187,VK Šelmy Brno,Horká Helena,helena horka,,Končí
+16,2020-21,187,VK Šelmy Brno,Beránková Michaela,berankova michaela,,Končí
+16,2020-21,187,VK Šelmy Brno,Faltínová Klára,faltinova klara,,Končí
+16,2020-21,187,VK Šelmy Brno,Nováková Soňa,novakova sona,,Končí
+16,2020-21,187,VK Šelmy Brno,Chlumská Markéta,chlumska marketa,,Končí
+16,2020-21,187,VK Šelmy Brno,Janečková Simona,janeckova simona,,Končí
+16,2020-21,187,VK Šelmy Brno,Benediktová Adéla,adela benediktova,,Končí
+16,2020-21,187,VK Šelmy Brno,Šloufová Šárka,sarka sloufova,,Končí
+16,2020-21,187,VK Šelmy Brno,Boulová Kristýna,boulova kristyna,,Končí
+16,2020-21,187,VK Šelmy Brno,Širůčková Anna,anna siruckova,,Končí
+16,2020-21,187,VK Šelmy Brno,Mikysková Soňa,mikyskova sona,,Končí
+16,2020-21,187,VK Šelmy Brno,Beránková Eva,berankova eva,,Končí
+16,2020-21,187,VK Šelmy Brno,Marková Ivona,ivona markova,,Končí
+16,2020-21,187,VK Šelmy Brno,Podhrázká Lenka,lenka podhrazka,,Končí
+16,2020-21,187,VK Šelmy Brno,Sklenářová Šárka,sarka sklenarova,,Končí
+16,2020-21,187,VK Šelmy Brno,Kozubíková Marie,kozubikova marie,,Končí
+16,2020-21,188,TJ Sokol Šternberk,Hrabská Lucie,hrabska lucie,,Končí
+16,2020-21,188,TJ Sokol Šternberk,Hrnková Gita,gita hrnkova,,Končí
+16,2020-21,188,TJ Sokol Šternberk,Mertová Bára,bara mertova,,Končí
+16,2020-21,188,TJ Sokol Šternberk,Musilová Alena,alena musilova,,Končí
+16,2020-21,188,TJ Sokol Šternberk,Švestková Jolana,jolana svestkova,,Končí
+16,2020-21,188,TJ Sokol Šternberk,Tobiášová Aneta,aneta tobiasova,,Končí
+16,2020-21,188,TJ Sokol Šternberk,Kneiflová Ema,ema kneiflova,,Končí
+16,2020-21,188,TJ Sokol Šternberk,Hudylivová Eva,eva hudylivova,,Končí
+16,2020-21,188,TJ Sokol Šternberk,Látalová Nikola,latalova nikola,,Končí
+16,2020-21,188,TJ Sokol Šternberk,Wanczyk Aleksandra,aleksandra wanczyk,,Končí
+16,2020-21,188,TJ Sokol Šternberk,Látalová Zuzana,latalova zuzana,,Končí
+16,2020-21,188,TJ Sokol Šternberk,Šmídová Nicole,nicole smidova,,Končí
+16,2020-21,188,TJ Sokol Šternberk,Kamidinová Adriani,adriani kamidinova,,Končí
+16,2020-21,188,TJ Sokol Šternberk,Kořínková Eliška,eliska korinkova,,Končí
+16,2020-21,188,TJ Sokol Šternberk,Dudová Katarina,dudova katarina,,Končí
+16,2020-21,188,TJ Sokol Šternberk,Bakowska Katsiaryna,bakowska katsiaryna,,Končí
+16,2020-21,188,TJ Sokol Šternberk,Ambrůzová Klára,ambruzova klara,,Končí
+16,2020-21,188,TJ Sokol Šternberk,Herdova Lucia,herdova lucia,,Končí
+16,2020-21,188,TJ Sokol Šternberk,Vyjídáková Amálie,amalie vyjidakova,,Končí
+16,2020-21,188,TJ Sokol Šternberk,Abendroth Bára,abendroth bara,,Končí
+16,2020-21,188,TJ Sokol Šternberk,Jarošová Kristýna,jarosova kristyna,,Končí
+16,2020-21,188,TJ Sokol Šternberk,Dosoudilová Denisa,denisa dosoudilova,,Končí
+16,2020-21,188,TJ Sokol Šternberk,Slavíková Tereza,slavikova tereza,,Končí
+16,2020-21,188,TJ Sokol Šternberk,Orvošová Gabriela,gabriela orvosova,,Končí
+16,2020-21,188,TJ Sokol Šternberk,Oborná Lena,lena oborna,,Končí
+16,2020-21,188,TJ Sokol Šternberk,Hanousková Lucie,hanouskova lucie,,Končí
+16,2020-21,189,VK Dukla Liberec,Dvořáková Viktorie,dvorakova viktorie,,Končí
+16,2020-21,189,VK Dukla Liberec,Formánková Caroline,caroline formankova,,Končí
+16,2020-21,189,VK Dukla Liberec,Jakuškina Fedora,fedora jakuskina,,Končí
+16,2020-21,189,VK Dukla Liberec,Smolková Joséfina,josefina smolkova,,Končí
+16,2020-21,189,VK Dukla Liberec,Smolková Michaela,michaela smolkova,,Končí
+16,2020-21,189,VK Dukla Liberec,Žáková Zuzana,zakova zuzana,,Končí
+16,2020-21,189,VK Dukla Liberec,Kolářová Lucie,kolarova lucie,,Končí
+16,2020-21,189,VK Dukla Liberec,Trnková Veronika,trnkova veronika,,Končí
+16,2020-21,189,VK Dukla Liberec,Kasalová Anna,anna kasalova,,Končí
+16,2020-21,189,VK Dukla Liberec,Kohoutová Kateřina,katerina kohoutova,,Končí
+16,2020-21,189,VK Dukla Liberec,Bajusz Simona,bajusz simona,,Končí
+16,2020-21,189,VK Dukla Liberec,Šulcová Lucie,lucie sulcova,,Končí
+16,2020-21,189,VK Dukla Liberec,Svobodová Eva,eva svobodova,,Končí
+16,2020-21,189,VK Dukla Liberec,Kvapilová Nikola,kvapilova nikola,,Končí
+16,2020-21,189,VK Dukla Liberec,Bartošová Karolína,bartosova karolina,,Končí
+16,2020-21,189,VK Dukla Liberec,Ovečková Lenka,lenka oveckova,,Končí
+16,2020-21,189,VK Dukla Liberec,Emelina Angelina,angelina emelina,,Končí
+16,2020-21,189,VK Dukla Liberec,Dostálová Veronika,dostalova veronika,,Končí
+16,2020-21,189,VK Dukla Liberec,Gálíková Dita,dita galikova,,Končí

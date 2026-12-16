@@ -1,18 +1,149 @@
 cid,season,teamid,team,player,nkey,pos,role_raw
-39,2020-21,121,TIF Viking,Morken Tilde Helvik Slutter . .,helvik morken slutter tilde,L,Libero
-39,2020-21,121,TIF Viking,Thue Elise Selstad Slutter . .,elise selstad slutter thue,L,Libero
-39,2020-21,122,Førde Volleyballklubb,Farsund Maria Slutter . .,farsund maria slutter,L,Libero
-39,2020-21,122,Førde Volleyballklubb,Gundersen Marte Solheim Slutter . .,gundersen marte slutter solheim,L,Libero
-39,2020-21,123,Randaberg IL,Fredheim Marthe Lassesen Slutter . .,fredheim lassesen marthe slutter,L,Libero
-39,2020-21,123,Randaberg IL,Salanto Susanna Slutter . .,salanto slutter susanna,L,Libero
-39,2020-21,123,Randaberg IL,Gilje Martine Slutter . .,gilje martine slutter,L,Libero
-39,2020-21,125,Team 125,Tveit Ella Skipevåg Slutter . .,ella skipevag slutter tveit,L,Libero
-39,2020-21,125,Team 125,Gjerde Hedda Slutter . .,gjerde hedda slutter,L,Libero
-39,2020-21,127,Oslo Volley,Babic Andelina Slutter . .,andelina babic slutter,L,Libero
-39,2020-21,128,Koll IL,Bratlie Mathilde Slutter . .,bratlie mathilde slutter,L,Libero
-39,2020-21,128,Koll IL,Øfstaas Pia Slutter . .,fstaas pia slutter,L,Libero
-39,2020-21,128,Koll IL,Duesund Mathea Slutter . .,duesund mathea slutter,L,Libero
-39,2020-21,141,BK Tromsø,Woie Cecilie Steffensen Slutter . .,cecilie slutter steffensen woie,L,Libero
-39,2020-21,144,KFUM Volda,Strand Silje Slutter . .,silje slutter strand,L,Libero
-39,2020-21,147,Skjetten,Tapac Aimee Ferreria Slutter . .,aimee ferreria slutter tapac,L,Libero
-39,2020-21,147,Skjetten,Hjellset Sara Indine Slutter . .,hjellset indine sara slutter,L,Libero
+39,2020-21,121,TIF Viking,Morken Tilde Helvik,helvik morken tilde,,Slutter
+39,2020-21,121,TIF Viking,Visnes Nora,nora visnes,,Slutter
+39,2020-21,121,TIF Viking,Hansen Julia Søreide,hansen julia sreide,,Slutter
+39,2020-21,121,TIF Viking,Bjelland Solveig Morken,bjelland morken solveig,,Slutter
+39,2020-21,121,TIF Viking,Solberg Anja,anja solberg,,Slutter
+39,2020-21,121,TIF Viking,Haram Anna,anna haram,,Slutter
+39,2020-21,121,TIF Viking,Aksnes Tora,aksnes tora,,Slutter
+39,2020-21,121,TIF Viking,Thue Elise Selstad,elise selstad thue,,Slutter
+39,2020-21,121,TIF Viking,Hansen Charlotte Renee,charlotte hansen renee,,Slutter
+39,2020-21,121,TIF Viking,Walle Lisa Løftingsmo,lftingsmo lisa walle,,Slutter
+39,2020-21,121,TIF Viking,Hellum Ingrid Gladsøy,gladsy hellum ingrid,,Slutter
+39,2020-21,121,TIF Viking,Stakseng Vilde Femsteinevik,femsteinevik stakseng vilde,,Slutter
+39,2020-21,121,TIF Viking,Janbu Michelle Ann,ann janbu michelle,,Slutter
+39,2020-21,121,TIF Viking,Tuft Soltvedt Grethe,grethe soltvedt tuft,,Slutter
+39,2020-21,121,TIF Viking,Skeie Malin Hrannardottir,hrannardottir malin skeie,,Slutter
+39,2020-21,121,TIF Viking,Nore Anna,anna nore,,Slutter
+39,2020-21,122,Førde Volleyballklubb,Vestgarden Nora,nora vestgarden,,Slutter
+39,2020-21,122,Førde Volleyballklubb,Krumsvik Sara,krumsvik sara,,Slutter
+39,2020-21,122,Førde Volleyballklubb,Walle Maria,maria walle,,Slutter
+39,2020-21,122,Førde Volleyballklubb,Juliebø Jenny,jenny julieb,,Slutter
+39,2020-21,122,Førde Volleyballklubb,Berge Nora,berge nora,,Slutter
+39,2020-21,122,Førde Volleyballklubb,Farsund Maria,farsund maria,,Slutter
+39,2020-21,122,Førde Volleyballklubb,Bjerkreim Karoline,bjerkreim karoline,,Slutter
+39,2020-21,122,Førde Volleyballklubb,Mundal Kråkås Guro,guro krakas mundal,,Slutter
+39,2020-21,122,Førde Volleyballklubb,Hafstad Silje Vik,hafstad silje vik,,Slutter
+39,2020-21,122,Førde Volleyballklubb,Reeks Laura,laura reeks,,Slutter
+39,2020-21,122,Førde Volleyballklubb,Byberg Emilie,byberg emilie,,Slutter
+39,2020-21,122,Førde Volleyballklubb,Ødegaard Hanne Lovise Johansen,degaard hanne johansen lovise,,
+39,2020-21,122,Førde Volleyballklubb,Fosse Elisabeth,elisabeth fosse,,Slutter
+39,2020-21,122,Førde Volleyballklubb,Gundersen Marte Solheim,gundersen marte solheim,,Slutter
+39,2020-21,122,Førde Volleyballklubb,Hjelmeland Hilde Elvebakk,elvebakk hilde hjelmeland,,Slutter
+39,2020-21,122,Førde Volleyballklubb,Eklöf-Flugstad Frida,eklof flugstad frida,,Slutter
+39,2020-21,122,Førde Volleyballklubb,Agledal Celina,agledal celina,,Slutter
+39,2020-21,122,Førde Volleyballklubb,Vassdal Selma,selma vassdal,,Slutter
+39,2020-21,122,Førde Volleyballklubb,Anton Ninela,anton ninela,,Slutter
+39,2020-21,122,Førde Volleyballklubb,Galek Weronika,galek weronika,,Slutter
+39,2020-21,122,Førde Volleyballklubb,Sørgulen Jenny,jenny srgulen,,Slutter
+39,2020-21,123,Randaberg IL,Fredheim Marthe Lassesen,fredheim lassesen marthe,,Slutter
+39,2020-21,123,Randaberg IL,Salanto Susanna,salanto susanna,,Slutter
+39,2020-21,123,Randaberg IL,Dahl Maria,dahl maria,,Slutter
+39,2020-21,123,Randaberg IL,Gilje Martine,gilje martine,,Slutter
+39,2020-21,123,Randaberg IL,Nore Karoline,karoline nore,,Slutter
+39,2020-21,123,Randaberg IL,Aarrestad Tuva,aarrestad tuva,,Slutter
+39,2020-21,123,Randaberg IL,Jakobsen Wilde,jakobsen wilde,,Slutter
+39,2020-21,123,Randaberg IL,Poole Maria,maria poole,,Slutter
+39,2020-21,123,Randaberg IL,Poole Emily,emily poole,,Slutter
+39,2020-21,123,Randaberg IL,Kvammen Ingrid,ingrid kvammen,,Slutter
+39,2020-21,123,Randaberg IL,Kjosås Mille Solvik,kjosas mille solvik,,Slutter
+39,2020-21,125,Team 125,Øines Josefine,ines josefine,,Slutter
+39,2020-21,125,Team 125,Åsmul Maria,asmul maria,,Slutter
+39,2020-21,125,Team 125,Tvinde Dorthea,dorthea tvinde,,Slutter
+39,2020-21,125,Team 125,Tveit Ella Skipevåg,ella skipevag tveit,,Slutter
+39,2020-21,125,Team 125,Roland de Novaes Yedda,de novaes roland yedda,,
+39,2020-21,125,Team 125,Maaseide Birgitte,birgitte maaseide,,Slutter
+39,2020-21,125,Team 125,Gjerde Hedda,gjerde hedda,,Slutter
+39,2020-21,125,Team 125,Aasgard Aurora,aasgard aurora,,Slutter
+39,2020-21,125,Team 125,Aarhus Martine,aarhus martine,,Slutter
+39,2020-21,125,Team 125,Windelstad Maja Sofie,maja sofie windelstad,,Slutter
+39,2020-21,125,Team 125,Volden Line Rudjord,line rudjord volden,,Slutter
+39,2020-21,125,Team 125,Thelle Julia Solgaard,julia solgaard thelle,,Slutter
+39,2020-21,125,Team 125,Semb Martine Våge,martine semb vage,,Slutter
+39,2020-21,125,Team 125,Nordtømme Kristin Bjelland,bjelland kristin nordtmme,,Slutter
+39,2020-21,125,Team 125,Lavickyte Liepa,lavickyte liepa,,Slutter
+39,2020-21,125,Team 125,Lager Synnøve Ruset,lager ruset synnve,,Slutter
+39,2020-21,125,Team 125,Kaelo Terian,kaelo terian,,Slutter
+39,2020-21,125,Team 125,Juliebø Lisa Fløystad,flystad julieb lisa,,Slutter
+39,2020-21,125,Team 125,Ivanauskaite Juste,ivanauskaite juste,,Slutter
+39,2020-21,125,Team 125,Isachsen Eiril Jensen,eiril isachsen jensen,,Slutter
+39,2020-21,125,Team 125,Byberg Frida,byberg frida,,Slutter
+39,2020-21,125,Team 125,Benninghoff Siri Hustveit,benninghoff hustveit siri,,Slutter
+39,2020-21,125,Team 125,Korkus Paulina Ewa,ewa korkus paulina,,Slutter
+39,2020-21,125,Team 125,Stavem Ane,ane stavem,,Slutter
+39,2020-21,125,Team 125,Vaigafa Ariel,ariel vaigafa,,Slutter
+39,2020-21,127,Oslo Volley,Varga Julie,julie varga,,Slutter
+39,2020-21,127,Oslo Volley,Reinhardsen Helene,helene reinhardsen,,Slutter
+39,2020-21,127,Oslo Volley,Imbrasaite Ema,ema imbrasaite,,Slutter
+39,2020-21,127,Oslo Volley,Hellebust Inger,hellebust inger,,Slutter
+39,2020-21,127,Oslo Volley,Bakken Elise Rehn,bakken elise rehn,,Slutter
+39,2020-21,127,Oslo Volley,Spurkeland Ane,ane spurkeland,,Slutter
+39,2020-21,127,Oslo Volley,Berg Ida Jørundland,berg ida jrundland,,Slutter
+39,2020-21,127,Oslo Volley,Seierstad Karen Evelyn,evelyn karen seierstad,,Slutter
+39,2020-21,127,Oslo Volley,Aastebøl Ane Therese,aastebl ane therese,,Slutter
+39,2020-21,127,Oslo Volley,Kiserud Sara,kiserud sara,,Slutter
+39,2020-21,127,Oslo Volley,Eikeri Cornelia,cornelia eikeri,,Slutter
+39,2020-21,127,Oslo Volley,Babic Andelina,andelina babic,,Slutter
+39,2020-21,127,Oslo Volley,Jellestad Demmene Victoria,demmene jellestad victoria,,Slutter
+39,2020-21,128,Koll IL,Bahr Rebekka Aase,aase bahr rebekka,,Slutter
+39,2020-21,128,Koll IL,Bratlie Mathilde,bratlie mathilde,,Slutter
+39,2020-21,128,Koll IL,Kolsvik Synne Grøttum,grttum kolsvik synne,,Slutter
+39,2020-21,128,Koll IL,Lund Saga Karen Elise,elise karen lund saga,,
+39,2020-21,128,Koll IL,Silang Guen Angela Garcia,angela garcia guen silang,,
+39,2020-21,128,Koll IL,Michalsen Julie,julie michalsen,,Slutter
+39,2020-21,128,Koll IL,Askeland Ane,ane askeland,,Slutter
+39,2020-21,128,Koll IL,Speilberg Nora,nora speilberg,,Slutter
+39,2020-21,128,Koll IL,Rasmussen Kamilla Vasvik,kamilla rasmussen vasvik,,Slutter
+39,2020-21,128,Koll IL,Øfstaas Pia,fstaas pia,,Slutter
+39,2020-21,128,Koll IL,Fauske Karoline,fauske karoline,,Slutter
+39,2020-21,128,Koll IL,Reikvam Gudrun,gudrun reikvam,,Slutter
+39,2020-21,128,Koll IL,Hole Mari Aase,aase hole mari,,Slutter
+39,2020-21,128,Koll IL,Duesund Mathea,duesund mathea,,Slutter
+39,2020-21,128,Koll IL,Melsether Trine,melsether trine,,Slutter
+39,2020-21,128,Koll IL,Beckhmann Ragnhild,beckhmann ragnhild,,Slutter
+39,2020-21,128,Koll IL,Sørensen Ingrid Stavnar,ingrid srensen stavnar,,Slutter
+39,2020-21,128,Koll IL,Hansen Anna Mathea,anna hansen mathea,,Slutter
+39,2020-21,141,BK Tromsø,Løkaas Karoline,karoline lkaas,,Slutter
+39,2020-21,141,BK Tromsø,Strandbu Regine,regine strandbu,,Slutter
+39,2020-21,141,BK Tromsø,Woie Cecilie Steffensen,cecilie steffensen woie,,Slutter
+39,2020-21,141,BK Tromsø,Steen Knudsen Ragni,knudsen ragni steen,,Slutter
+39,2020-21,141,BK Tromsø,Danielsen Marte,danielsen marte,,Slutter
+39,2020-21,141,BK Tromsø,Rinde Nikoline,nikoline rinde,,Slutter
+39,2020-21,141,BK Tromsø,Mørkved Trine,mrkved trine,,Slutter
+39,2020-21,141,BK Tromsø,Nilsen Leni Berg,berg leni nilsen,,Slutter
+39,2020-21,141,BK Tromsø,Solheim Madeleine Eriksen,eriksen madeleine solheim,,Slutter
+39,2020-21,141,BK Tromsø,Woie Lisbeth Steffensen,lisbeth steffensen woie,,Slutter
+39,2020-21,141,BK Tromsø,Adolfsen Jenny,adolfsen jenny,,Slutter
+39,2020-21,141,BK Tromsø,Nilsen Aleksandra,aleksandra nilsen,,Slutter
+39,2020-21,141,BK Tromsø,Håkstad Aurora,aurora hakstad,,Slutter
+39,2020-21,141,BK Tromsø,Zachariassen Sigri Lunde,lunde sigri zachariassen,,Slutter
+39,2020-21,141,BK Tromsø,Dahl-Sigurdsen Madelen,dahl madelen sigurdsen,,Slutter
+39,2020-21,144,KFUM Volda,Bernås Ingrid Indresøvde,bernas indresvde ingrid,,Slutter
+39,2020-21,144,KFUM Volda,Brænde Helle Julie,brnde helle julie,,Slutter
+39,2020-21,144,KFUM Volda,Øvereng Nora Jenny,jenny nora vereng,,Slutter
+39,2020-21,144,KFUM Volda,Øvereng Hedda Jonette,hedda jonette vereng,,Slutter
+39,2020-21,144,KFUM Volda,Aarseth Anna Maria Maalø,aarseth anna maal maria,,
+39,2020-21,144,KFUM Volda,Sunde Solveig Gladsøy,gladsy solveig sunde,,Slutter
+39,2020-21,144,KFUM Volda,Strand Silje,silje strand,,Slutter
+39,2020-21,144,KFUM Volda,Vik Henriksen Eline,eline henriksen vik,,Slutter
+39,2020-21,144,KFUM Volda,Bø Johanna Vikan,b johanna vikan,,Slutter
+39,2020-21,144,KFUM Volda,Georgieva Ralitsa Emilova,emilova georgieva ralitsa,,Slutter
+39,2020-21,144,KFUM Volda,Brænde Marie,brnde marie,,Slutter
+39,2020-21,144,KFUM Volda,Todorova Maria,maria todorova,,Slutter
+39,2020-21,144,KFUM Volda,Eriksen Henna Holsvik,eriksen henna holsvik,,Slutter
+39,2020-21,147,Skjetten,Szynalik Edyta,edyta szynalik,,Slutter
+39,2020-21,147,Skjetten,Hsieh Anna,anna hsieh,,Slutter
+39,2020-21,147,Skjetten,Lauveng Mette Lahaug,lahaug lauveng mette,,Slutter
+39,2020-21,147,Skjetten,Granlund Pernille,granlund pernille,,Slutter
+39,2020-21,147,Skjetten,Waldekrantz Maria,maria waldekrantz,,Slutter
+39,2020-21,147,Skjetten,Karlsen Elinor Sema,elinor karlsen sema,,Slutter
+39,2020-21,147,Skjetten,Tran Jenny,jenny tran,,Slutter
+39,2020-21,147,Skjetten,Kritkamchon Nathaporn Yawara,kritkamchon nathaporn yawara,,Slutter
+39,2020-21,147,Skjetten,Sørum Josefine,josefine srum,,Slutter
+39,2020-21,147,Skjetten,Iversen Isabel Erdal,erdal isabel iversen,,Slutter
+39,2020-21,147,Skjetten,Tapac Aimee Ferreria,aimee ferreria tapac,,Slutter
+39,2020-21,147,Skjetten,Hjellset Sara Indine,hjellset indine sara,,Slutter
+39,2020-21,147,Skjetten,Brattli-Singh Siri Elen,brattli elen singh siri,,Slutter
+39,2020-21,147,Skjetten,Andreassen Lise,andreassen lise,,Slutter
+39,2020-21,147,Skjetten,Maksimovic Nina,maksimovic nina,,Slutter
+39,2020-21,147,Skjetten,Halgunset Louise,halgunset louise,,Slutter

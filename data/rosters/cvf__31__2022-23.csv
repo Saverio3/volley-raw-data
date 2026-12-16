@@ -1,22 +1,213 @@
 cid,season,teamid,team,player,nkey,pos,role_raw
-31,2022-23,256,VK Prostějov,Démar Adéla Končí v . .,adela demar konci v,L,Libero
-31,2022-23,256,VK Prostějov,Píchalová Andrea Končí v . .,andrea konci pichalova v,L,Libero
-31,2022-23,257,VK Královo Pole,Digrinová Daniela Končí v . .,daniela digrinova konci v,L,Libero
-31,2022-23,257,VK Královo Pole,Šmardová Lucie Končí v . .,konci lucie smardova v,L,Libero
-31,2022-23,281,VK Dukla Liberec,Kolářová Lucie Končí v . .,kolarova konci lucie v,L,Libero
-31,2022-23,282,VK UP Olomouc,Kulová Denisa Končí v . .,denisa konci kulova v,L,Libero
-31,2022-23,282,VK UP Olomouc,Slavíková Tereza Končí v . .,konci slavikova tereza v,L,Libero
-31,2022-23,283,PVK Olymp Praha,Pešková Veronika Končí v . .,konci peskova v veronika,L,Libero
-31,2022-23,283,PVK Olymp Praha,Dostálová Veronika Končí v . .,dostalova konci v veronika,L,Libero
-31,2022-23,284,TJ Ostrava,Tobiášová Nela Končí v . .,konci nela tobiasova v,L,Libero
-31,2022-23,284,TJ Ostrava,Jančová Skarleta Končí v . .,jancova konci skarleta v,L,Libero
-31,2022-23,285,VK Šelmy Brno,Chevalierová Adéla Končí v . .,adela chevalierova konci v,L,Libero
-31,2022-23,286,TJ Sokol Frýdek - Místek,Teperová Nikola Končí v . .,konci nikola teperova v,L,Libero
-31,2022-23,286,TJ Sokol Frýdek - Místek,Šrámková Daniela Končí v . .,daniela konci sramkova v,L,Libero
-31,2022-23,287,TJ Sokol Šternberk,Vyjídáková Amálie Končí v . .,amalie konci v vyjidakova,L,Libero
-31,2022-23,287,TJ Sokol Šternberk,Chaloupková Barbora Končí v . .,barbora chaloupkova konci v,L,Libero
-31,2022-23,288,Volejbal Přerov,Michálková Julie Končí v . .,julie konci michalkova v,L,Libero
-31,2022-23,288,Volejbal Přerov,Kulová Adriana Končí v . .,adriana konci kulova v,L,Libero
-31,2022-23,288,Volejbal Přerov,Horská Kristýna Končí v . .,horska konci kristyna v,L,Libero
-31,2022-23,289,SC Prometey Dnipro (UKR),Niemtseva Krystyna Končí v . .,konci krystyna niemtseva v,L,Libero
-31,2022-23,289,SC Prometey Dnipro (UKR),Karasova Anastasiia Končí v . .,anastasiia karasova konci v,L,Libero
+31,2022-23,256,VK Prostějov,HUDEČKOVÁ Eva,eva hudeckova,,Končí
+31,2022-23,256,VK Prostějov,Jurčíková Adriana,adriana jurcikova,,Končí
+31,2022-23,256,VK Prostějov,Kučerová Petra,kucerova petra,,Končí
+31,2022-23,256,VK Prostějov,Marešová Simona,maresova simona,,Končí
+31,2022-23,256,VK Prostějov,Nikolova Yoana,nikolova yoana,,Končí
+31,2022-23,256,VK Prostějov,Panchartek Anna,anna panchartek,,Končí
+31,2022-23,256,VK Prostějov,Smolková Joséfina,josefina smolkova,,Končí
+31,2022-23,256,VK Prostějov,Meidlová Pavla,meidlova pavla,,Končí
+31,2022-23,256,VK Prostějov,Faltínová Klára,faltinova klara,,Končí
+31,2022-23,256,VK Prostějov,Trnková Veronika,trnkova veronika,,Končí
+31,2022-23,256,VK Prostějov,Nováková Soňa,novakova sona,,Končí
+31,2022-23,256,VK Prostějov,Dostálová Zuzana,dostalova zuzana,,Končí
+31,2022-23,256,VK Prostějov,Démar Adéla,adela demar,,Končí
+31,2022-23,256,VK Prostějov,Bajusz Simona,bajusz simona,,Končí
+31,2022-23,256,VK Prostějov,Loff Da Silva Raquel,da loff raquel silva,,
+31,2022-23,256,VK Prostějov,Abendroth Bára,abendroth bara,,Končí
+31,2022-23,256,VK Prostějov,Tesařová Darina,darina tesarova,,Končí
+31,2022-23,256,VK Prostějov,Kožoušková Petra,kozouskova petra,,Končí
+31,2022-23,256,VK Prostějov,Kvapilová Kateřina,katerina kvapilova,,Končí
+31,2022-23,256,VK Prostějov,Píchalová Andrea,andrea pichalova,,Končí
+31,2022-23,256,VK Prostějov,dos Santos Silva Jéssica,dos jessica santos silva,,
+31,2022-23,256,VK Prostějov,Beránková Michaela,berankova michaela,,Končí
+31,2022-23,256,VK Prostějov,Smolková Michaela,michaela smolkova,,Končí
+31,2022-23,257,VK Královo Pole,Chlupová Tereza,chlupova tereza,,Končí
+31,2022-23,257,VK Královo Pole,Křižanovská Tereza,krizanovska tereza,,Končí
+31,2022-23,257,VK Královo Pole,Moudrá Daniela,daniela moudra,,Končí
+31,2022-23,257,VK Královo Pole,Pohanková Simona,pohankova simona,,Končí
+31,2022-23,257,VK Královo Pole,Skoumalová Sára,sara skoumalova,,Končí
+31,2022-23,257,VK Královo Pole,Srnská Barbora,barbora srnska,,Končí
+31,2022-23,257,VK Královo Pole,Vafková Kateřina,katerina vafkova,,Končí
+31,2022-23,257,VK Královo Pole,Koulisiani Ela,ela koulisiani,,Končí
+31,2022-23,257,VK Královo Pole,Stojkovic Anđela,anela stojkovic,,Končí
+31,2022-23,257,VK Královo Pole,Vystrčilová Jana,jana vystrcilova,,Končí
+31,2022-23,257,VK Královo Pole,Jelínková Simona,jelinkova simona,,Končí
+31,2022-23,257,VK Královo Pole,Prchalová Lenka,lenka prchalova,,Končí
+31,2022-23,257,VK Královo Pole,Pelikánová Kateřina,katerina pelikanova,,Končí
+31,2022-23,257,VK Královo Pole,Vítková Kristýna,kristyna vitkova,,Končí
+31,2022-23,257,VK Královo Pole,Veselá Lucie,lucie vesela,,Končí
+31,2022-23,257,VK Královo Pole,Pavlíková Denisa,denisa pavlikova,,Končí
+31,2022-23,257,VK Královo Pole,Digrinová Daniela,daniela digrinova,,Končí
+31,2022-23,257,VK Královo Pole,Kuníková Kateřina,katerina kunikova,,Končí
+31,2022-23,257,VK Královo Pole,Moreno Borrero Gretell Elena,borrero elena gretell moreno,,
+31,2022-23,257,VK Královo Pole,Kamasova Zuzana,kamasova zuzana,,Končí
+31,2022-23,257,VK Královo Pole,Hrušecká Tereza,hrusecka tereza,,Končí
+31,2022-23,257,VK Královo Pole,Bukovská Magdalena,bukovska magdalena,,Končí
+31,2022-23,257,VK Královo Pole,Nikolova Simona,nikolova simona,,Končí
+31,2022-23,257,VK Královo Pole,Rožnovjaková Marie,marie roznovjakova,,Končí
+31,2022-23,257,VK Královo Pole,Šmardová Lucie,lucie smardova,,Končí
+31,2022-23,281,VK Dukla Liberec,Dvořáková Viktorie,dvorakova viktorie,,Končí
+31,2022-23,281,VK Dukla Liberec,Fixová Jana,fixova jana,,Končí
+31,2022-23,281,VK Dukla Liberec,Ptáčková Ivana,ivana ptackova,,Končí
+31,2022-23,281,VK Dukla Liberec,Kolářová Lucie,kolarova lucie,,Končí
+31,2022-23,281,VK Dukla Liberec,Kohoutová Kateřina,katerina kohoutova,,Končí
+31,2022-23,281,VK Dukla Liberec,Lyklema Hyke,hyke lyklema,,Končí
+31,2022-23,281,VK Dukla Liberec,Nečasová Michaela,michaela necasova,,Končí
+31,2022-23,281,VK Dukla Liberec,Kasalová Anna,anna kasalova,,Končí
+31,2022-23,281,VK Dukla Liberec,Šulcová Lucie,lucie sulcova,,Končí
+31,2022-23,281,VK Dukla Liberec,Kvapilová Nikola,kvapilova nikola,,Končí
+31,2022-23,281,VK Dukla Liberec,Frankevych Diana,diana frankevych,,Končí
+31,2022-23,281,VK Dukla Liberec,Bartošová Karolína,bartosova karolina,,Končí
+31,2022-23,281,VK Dukla Liberec,Javůrková Karolína,javurkova karolina,,Končí
+31,2022-23,281,VK Dukla Liberec,Blažková Lucie,blazkova lucie,,Končí
+31,2022-23,281,VK Dukla Liberec,Deisl Victoria,deisl victoria,,Končí
+31,2022-23,281,VK Dukla Liberec,Kojdová Petra,kojdova petra,,Končí
+31,2022-23,282,VK UP Olomouc,Dapić Barbara,barbara dapic,,Končí
+31,2022-23,282,VK UP Olomouc,Hrabská Lucie,hrabska lucie,,Končí
+31,2022-23,282,VK UP Olomouc,Keková Alexandra,alexandra kekova,,Končí
+31,2022-23,282,VK UP Olomouc,Kňourková Jana,jana knourkova,,Končí
+31,2022-23,282,VK UP Olomouc,Košáková Eliška,eliska kosakova,,Končí
+31,2022-23,282,VK UP Olomouc,Mostsitska Viktoriia,mostsitska viktoriia,,Končí
+31,2022-23,282,VK UP Olomouc,Sepelova Zuzana,sepelova zuzana,,Končí
+31,2022-23,282,VK UP Olomouc,Herdova Lucia,herdova lucia,,Končí
+31,2022-23,282,VK UP Olomouc,Hrochová Tereza,hrochova tereza,,Končí
+31,2022-23,282,VK UP Olomouc,Tinklová Veronika,tinklova veronika,,Končí
+31,2022-23,282,VK UP Olomouc,Weidenthalerová Aneta,aneta weidenthalerova,,Končí
+31,2022-23,282,VK UP Olomouc,Farská Adéla,adela farska,,Končí
+31,2022-23,282,VK UP Olomouc,da Mata Galvao Ana,ana da galvao mata,,
+31,2022-23,282,VK UP Olomouc,Kulová Denisa,denisa kulova,,Končí
+31,2022-23,282,VK UP Olomouc,Rajlić Milana,milana rajlic,,Končí
+31,2022-23,282,VK UP Olomouc,Kneiflová Ema,ema kneiflova,,Končí
+31,2022-23,282,VK UP Olomouc,Slavíková Tereza,slavikova tereza,,Končí
+31,2022-23,282,VK UP Olomouc,Kormendyova Katarina,katarina kormendyova,,Končí
+31,2022-23,283,PVK Olymp Praha,Bohuslavová Barbora,barbora bohuslavova,,Končí
+31,2022-23,283,PVK Olymp Praha,Doudová Veronika,doudova veronika,,Končí
+31,2022-23,283,PVK Olymp Praha,Filipová Barbora,barbora filipova,,Končí
+31,2022-23,283,PVK Olymp Praha,Mitáčová Adéla,adela mitacova,,Končí
+31,2022-23,283,PVK Olymp Praha,Vlčková Michaela,michaela vlckova,,Končí
+31,2022-23,283,PVK Olymp Praha,Kalhousová Lucie,kalhousova lucie,,Končí
+31,2022-23,283,PVK Olymp Praha,Virtová Veronika,veronika virtova,,Končí
+31,2022-23,283,PVK Olymp Praha,Šmídová Natalie,natalie smidova,,Končí
+31,2022-23,283,PVK Olymp Praha,Brancuská Monika,brancuska monika,,Končí
+31,2022-23,283,PVK Olymp Praha,Šmídová Nicole,nicole smidova,,Končí
+31,2022-23,283,PVK Olymp Praha,Brichtová Michaela,brichtova michaela,,Končí
+31,2022-23,283,PVK Olymp Praha,Šimáňová Pavlína,pavlina simanova,,Končí
+31,2022-23,283,PVK Olymp Praha,Kelnárová Antonie,antonie kelnarova,,Končí
+31,2022-23,283,PVK Olymp Praha,Kopáčová Gabriela,gabriela kopacova,,Končí
+31,2022-23,283,PVK Olymp Praha,Bartošová Aneta,aneta bartosova,,Končí
+31,2022-23,283,PVK Olymp Praha,Poloučková Karla,karla polouckova,,Končí
+31,2022-23,283,PVK Olymp Praha,Pešková Veronika,peskova veronika,,Končí
+31,2022-23,283,PVK Olymp Praha,Pospíšilová Barbora,barbora pospisilova,,Končí
+31,2022-23,283,PVK Olymp Praha,Gajdová Karolína,gajdova karolina,,Končí
+31,2022-23,283,PVK Olymp Praha,Dostálová Veronika,dostalova veronika,,Končí
+31,2022-23,283,PVK Olymp Praha,Žáková Zuzana,zakova zuzana,,Končí
+31,2022-23,284,TJ Ostrava,Gavlasová Adéla,adela gavlasova,,Končí
+31,2022-23,284,TJ Ostrava,Gavlasová Anna,anna gavlasova,,Končí
+31,2022-23,284,TJ Ostrava,Zedníková Beáta,beata zednikova,,Končí
+31,2022-23,284,TJ Ostrava,Zedníková Ema,ema zednikova,,Končí
+31,2022-23,284,TJ Ostrava,Jedličková Elen,elen jedlickova,,Končí
+31,2022-23,284,TJ Ostrava,Kašparová Petra,kasparova petra,,Končí
+31,2022-23,284,TJ Ostrava,Dabrowska Marta,dabrowska marta,,Končí
+31,2022-23,284,TJ Ostrava,Žolnerčíková Karin,karin zolnercikova,,Končí
+31,2022-23,284,TJ Ostrava,Tobiášová Nela,nela tobiasova,,Končí
+31,2022-23,284,TJ Ostrava,Žarnovická Klára,klara zarnovicka,,Končí
+31,2022-23,284,TJ Ostrava,Mikelová Klára,klara mikelova,,Končí
+31,2022-23,284,TJ Ostrava,Výtisková Eliška,eliska vytiskova,,Končí
+31,2022-23,284,TJ Ostrava,Fukalová Veronika,fukalova veronika,,Končí
+31,2022-23,284,TJ Ostrava,Kalusková Iva,iva kaluskova,,Končí
+31,2022-23,284,TJ Ostrava,Jasečková Nela,jaseckova nela,,Končí
+31,2022-23,284,TJ Ostrava,Bauerová Aneta,aneta bauerova,,Končí
+31,2022-23,284,TJ Ostrava,Buvinić Margarita,buvinic margarita,,Končí
+31,2022-23,284,TJ Ostrava,Jančová Skarleta,jancova skarleta,,Končí
+31,2022-23,284,TJ Ostrava,Zemanová Kateřina,katerina zemanova,,Končí
+31,2022-23,284,TJ Ostrava,Drozdová Michaela,drozdova michaela,,Končí
+31,2022-23,284,TJ Ostrava,Chládková Adéla,adela chladkova,,Končí
+31,2022-23,284,TJ Ostrava,Skřivanová Sandra,sandra skrivanova,,Končí
+31,2022-23,285,VK Šelmy Brno,Boulová Kristýna,boulova kristyna,,Končí
+31,2022-23,285,VK Šelmy Brno,Chlumská Markéta,chlumska marketa,,Končí
+31,2022-23,285,VK Šelmy Brno,Kyrychenko Hanna,hanna kyrychenko,,Končí
+31,2022-23,285,VK Šelmy Brno,Vrabcová Anna,anna vrabcova,,Končí
+31,2022-23,285,VK Šelmy Brno,Pluhařová Tereza,pluharova tereza,,Končí
+31,2022-23,285,VK Šelmy Brno,Mokrá Radka,mokra radka,,Končí
+31,2022-23,285,VK Šelmy Brno,Kasalová Anna,anna kasalova,,Končí
+31,2022-23,285,VK Šelmy Brno,Chevalierová Adéla,adela chevalierova,,Končí
+31,2022-23,285,VK Šelmy Brno,Benediktová Adéla,adela benediktova,,Končí
+31,2022-23,285,VK Šelmy Brno,Kocmanová Havlíčková Aneta,aneta havlickova kocmanova,,Končí
+31,2022-23,285,VK Šelmy Brno,Širůčková Anna,anna siruckova,,Končí
+31,2022-23,285,VK Šelmy Brno,Dubianska Anhelina,anhelina dubianska,,Končí
+31,2022-23,285,VK Šelmy Brno,Beránková Eva,berankova eva,,Končí
+31,2022-23,285,VK Šelmy Brno,Marková Ivona,ivona markova,,Končí
+31,2022-23,285,VK Šelmy Brno,Podhrázká Lenka,lenka podhrazka,,Končí
+31,2022-23,285,VK Šelmy Brno,Šmídová Pavla,pavla smidova,,Končí
+31,2022-23,285,VK Šelmy Brno,Kozubíková Marie,kozubikova marie,,Končí
+31,2022-23,286,TJ Sokol Frýdek - Místek,Liczmanová Kateřina,katerina liczmanova,,Končí
+31,2022-23,286,TJ Sokol Frýdek - Místek,Michalčíková Klára,klara michalcikova,,Končí
+31,2022-23,286,TJ Sokol Frýdek - Místek,Zajícová Vendula,vendula zajicova,,Končí
+31,2022-23,286,TJ Sokol Frýdek - Místek,Žižková Klára,klara zizkova,,Končí
+31,2022-23,286,TJ Sokol Frýdek - Místek,Dvořáčková Klára,dvorackova klara,,Končí
+31,2022-23,286,TJ Sokol Frýdek - Místek,Smýkalová Vanessa,smykalova vanessa,,Končí
+31,2022-23,286,TJ Sokol Frýdek - Místek,Petrová Markéta,marketa petrova,,Končí
+31,2022-23,286,TJ Sokol Frýdek - Místek,Šprochová Karolína,karolina sprochova,,Končí
+31,2022-23,286,TJ Sokol Frýdek - Místek,Shumeiko Anna,anna shumeiko,,Končí
+31,2022-23,286,TJ Sokol Frýdek - Místek,Kavková Denisa,denisa kavkova,,Končí
+31,2022-23,286,TJ Sokol Frýdek - Místek,Tkáčová Klára,klara tkacova,,Končí
+31,2022-23,286,TJ Sokol Frýdek - Místek,Silva de Mello Thamiere,de mello silva thamiere,,
+31,2022-23,286,TJ Sokol Frýdek - Místek,Teperová Nikola,nikola teperova,,Končí
+31,2022-23,286,TJ Sokol Frýdek - Místek,Livingston Natalie,livingston natalie,,Končí
+31,2022-23,286,TJ Sokol Frýdek - Místek,Krejčí Sabina,krejci sabina,,Končí
+31,2022-23,286,TJ Sokol Frýdek - Místek,Strušková Veronika,struskova veronika,,Končí
+31,2022-23,286,TJ Sokol Frýdek - Místek,Grygarová Tereza,grygarova tereza,,Končí
+31,2022-23,286,TJ Sokol Frýdek - Místek,Šmídová Pavla,pavla smidova,,Končí
+31,2022-23,286,TJ Sokol Frýdek - Místek,Šrámková Daniela,daniela sramkova,,Končí
+31,2022-23,287,TJ Sokol Šternberk,Heilborn Calley,calley heilborn,,Končí
+31,2022-23,287,TJ Sokol Šternberk,Loch Kaoane,kaoane loch,,Končí
+31,2022-23,287,TJ Sokol Šternberk,Kamidinová Adriani,adriani kamidinova,,Končí
+31,2022-23,287,TJ Sokol Šternberk,Mhairi Agnew,agnew mhairi,,Končí
+31,2022-23,287,TJ Sokol Šternberk,Přibylová Anna,anna pribylova,,Končí
+31,2022-23,287,TJ Sokol Šternberk,Látalová Nikola,latalova nikola,,Končí
+31,2022-23,287,TJ Sokol Šternberk,Denina Inna,denina inna,,Končí
+31,2022-23,287,TJ Sokol Šternberk,Látalová Zuzana,latalova zuzana,,Končí
+31,2022-23,287,TJ Sokol Šternberk,Weidenthalerová Aneta,aneta weidenthalerova,,Končí
+31,2022-23,287,TJ Sokol Šternberk,Kořínková Eliška,eliska korinkova,,Končí
+31,2022-23,287,TJ Sokol Šternberk,Truksová Lucie,lucie truksova,,Končí
+31,2022-23,287,TJ Sokol Šternberk,Kochetkova Polina,kochetkova polina,,Končí
+31,2022-23,287,TJ Sokol Šternberk,Vyjídáková Amálie,amalie vyjidakova,,Končí
+31,2022-23,287,TJ Sokol Šternberk,Chaloupková Barbora,barbora chaloupkova,,Končí
+31,2022-23,287,TJ Sokol Šternberk,Zemánková Natálie,natalie zemankova,,Končí
+31,2022-23,287,TJ Sokol Šternberk,Orvošová Gabriela,gabriela orvosova,,Končí
+31,2022-23,287,TJ Sokol Šternberk,Ramajova Dominika,dominika ramajova,,Končí
+31,2022-23,287,TJ Sokol Šternberk,Piantkovska Yana,piantkovska yana,,Končí
+31,2022-23,288,Volejbal Přerov,Dočkalová Klára,dockalova klara,,Končí
+31,2022-23,288,Volejbal Přerov,Martincová Adéla,adela martincova,,Končí
+31,2022-23,288,Volejbal Přerov,Šimurdová Natálie,natalie simurdova,,Končí
+31,2022-23,288,Volejbal Přerov,Atanasova Joanna,atanasova joanna,,Končí
+31,2022-23,288,Volejbal Přerov,Lazárková Karina,karina lazarkova,,Končí
+31,2022-23,288,Volejbal Přerov,Michálková Julie,julie michalkova,,Končí
+31,2022-23,288,Volejbal Přerov,Kulová Adriana,adriana kulova,,Končí
+31,2022-23,288,Volejbal Přerov,Šrámková Klára,klara sramkova,,Končí
+31,2022-23,288,Volejbal Přerov,McClellan Alicia,alicia mcclellan,,Končí
+31,2022-23,288,Volejbal Přerov,Köhlerová Aneta,aneta kohlerova,,Končí
+31,2022-23,288,Volejbal Přerov,Hůsková Aneta,aneta huskova,,Končí
+31,2022-23,288,Volejbal Přerov,Kovačić Isabel Petra,isabel kovacic petra,,Končí
+31,2022-23,288,Volejbal Přerov,Horská Kristýna,horska kristyna,,Končí
+31,2022-23,288,Volejbal Přerov,Dlouhá Michaela,dlouha michaela,,Končí
+31,2022-23,288,Volejbal Přerov,Daňková Tereza,dankova tereza,,Končí
+31,2022-23,288,Volejbal Přerov,Zatloukalová Michaela,michaela zatloukalova,,Končí
+31,2022-23,288,Volejbal Přerov,Oborná Lena,lena oborna,,Končí
+31,2022-23,288,Volejbal Přerov,Marčanová Tereza,marcanova tereza,,Končí
+31,2022-23,289,SC Prometey Dnipro (UKR),Huseinova Kateryna,huseinova kateryna,,Končí
+31,2022-23,289,SC Prometey Dnipro (UKR),Milenko Oleksandra,milenko oleksandra,,Končí
+31,2022-23,289,SC Prometey Dnipro (UKR),Niemtseva Krystyna,krystyna niemtseva,,Končí
+31,2022-23,289,SC Prometey Dnipro (UKR),Dorsman Svitlana,dorsman svitlana,,Končí
+31,2022-23,289,SC Prometey Dnipro (UKR),Savard Vicky,savard vicky,,Končí
+31,2022-23,289,SC Prometey Dnipro (UKR),Artyshuk Anna,anna artyshuk,,Končí
+31,2022-23,289,SC Prometey Dnipro (UKR),Stepanenko Margarita,margarita stepanenko,,Končí
+31,2022-23,289,SC Prometey Dnipro (UKR),Grbac Mirta,grbac mirta,,Končí
+31,2022-23,289,SC Prometey Dnipro (UKR),Karasova Anastasiia,anastasiia karasova,,Končí
+31,2022-23,289,SC Prometey Dnipro (UKR),Velykokon Daria,daria velykokon,,Končí
+31,2022-23,289,SC Prometey Dnipro (UKR),Maievska Anastasiia,anastasiia maievska,,Končí
+31,2022-23,289,SC Prometey Dnipro (UKR),Khober Yevheniia,khober yevheniia,,Končí
+31,2022-23,289,SC Prometey Dnipro (UKR),Danchak Viktoriia,danchak viktoriia,,Končí
+31,2022-23,289,SC Prometey Dnipro (UKR),Zharkova Kima,kima zharkova,,Končí
+31,2022-23,289,SC Prometey Dnipro (UKR),Jonjev Ana Marija,ana jonjev marija,,Končí

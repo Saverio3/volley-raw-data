@@ -1,20 +1,125 @@
 cid,season,teamid,team,player,nkey,pos,role_raw
-3,2017-18,12,TIF Viking,Morken Tilde Helvik Slutter . .,helvik morken slutter tilde,L,Libero
-3,2017-18,12,TIF Viking,Lanto Hannah Slutter . .,hannah lanto slutter,L,Libero
-3,2017-18,13,Førde Volleyballklubb,Husby Eline Bye Slutter . .,bye eline husby slutter,L,Libero
-3,2017-18,13,Førde Volleyballklubb,Thue Elise Selstad Slutter . .,elise selstad slutter thue,L,Libero
-3,2017-18,14,Randaberg IL,Salanto Susanna Slutter . .,salanto slutter susanna,L,Libero
-3,2017-18,14,Randaberg IL,Gilje Martine Slutter . .,gilje martine slutter,L,Libero
-3,2017-18,15,NTNUI Volleyball,Gjertsås Synnøve Slutter . .,gjertsas slutter synnve,L,Libero
-3,2017-18,15,NTNUI Volleyball,Schmidt-Hanssen Frida Slutter . .,frida hanssen schmidt slutter,L,Libero
-3,2017-18,16,Team 16,Olsson Linn Slutter . .,linn olsson slutter,L,Libero
-3,2017-18,16,Team 16,Dahl Maria Slutter . .,dahl maria slutter,L,Libero
-3,2017-18,16,Team 16,Lund Saga Karen Elise Slutter . .,elise karen lund saga slutter,L,Libero
-3,2017-18,16,Team 16,Vølstad Bogen Kari Slutter . .,bogen kari slutter vlstad,L,Libero
-3,2017-18,17,OSI,Mamadova Negina Slutter . .,mamadova negina slutter,L,Libero
-3,2017-18,17,OSI,Øvstetun Anneli Slutter . .,anneli slutter vstetun,L,Libero
-3,2017-18,17,OSI,Bjørnevik Sissel Eline Slutter . .,bjrnevik eline sissel slutter,L,Libero
-3,2017-18,18,Oslo Volley,Jansdatter Amalie Slutter . .,amalie jansdatter slutter,L,Libero
-3,2017-18,18,Oslo Volley,Tvinde Julie Slutter . .,julie slutter tvinde,L,Libero
-3,2017-18,18,Oslo Volley,Kjølberg Victoria Faye Slutter . .,faye kjlberg slutter victoria,L,Libero
-3,2017-18,19,Koll IL,Kløvfjell Johanna Drivenes Slutter . .,drivenes johanna klvfjell slutter,L,Libero
+3,2017-18,12,TIF Viking,Kiserud Sara,kiserud sara,,Slutter
+3,2017-18,12,TIF Viking,Spurkeland Ane,ane spurkeland,,Slutter
+3,2017-18,12,TIF Viking,Morken Birte Helvik,birte helvik morken,,Slutter
+3,2017-18,12,TIF Viking,Bjelland Solveig Morken,bjelland morken solveig,,Slutter
+3,2017-18,12,TIF Viking,Morken Tilde Helvik,helvik morken tilde,,Slutter
+3,2017-18,12,TIF Viking,Morken Malene Helvik,helvik malene morken,,Slutter
+3,2017-18,12,TIF Viking,Aksnes Tora,aksnes tora,,Slutter
+3,2017-18,12,TIF Viking,Eikeland Hanna,eikeland hanna,,Slutter
+3,2017-18,12,TIF Viking,Hansen Charlotte Renee,charlotte hansen renee,,Slutter
+3,2017-18,12,TIF Viking,Walle Lisa Løftingsmo,lftingsmo lisa walle,,Slutter
+3,2017-18,12,TIF Viking,Edholm Ingunn,edholm ingunn,,Slutter
+3,2017-18,12,TIF Viking,Lanto Hannah,hannah lanto,,Slutter
+3,2017-18,12,TIF Viking,Tuft Soltvedt Grethe,grethe soltvedt tuft,,Slutter
+3,2017-18,12,TIF Viking,Kjosås Mille Solvik,kjosas mille solvik,,Slutter
+3,2017-18,12,TIF Viking,Nore Karoline,karoline nore,,Slutter
+3,2017-18,12,TIF Viking,Aandahl Emilie,aandahl emilie,,Slutter
+3,2017-18,12,TIF Viking,Dale Kamilla,dale kamilla,,Slutter
+3,2017-18,12,TIF Viking,Glosvik Vanessa,glosvik vanessa,,Slutter
+3,2017-18,13,Førde Volleyballklubb,Loftesnes Marianne,loftesnes marianne,,Slutter
+3,2017-18,13,Førde Volleyballklubb,Bahr Rebekka Aase,aase bahr rebekka,,Slutter
+3,2017-18,13,Førde Volleyballklubb,Wolf Alyssa,alyssa wolf,,Slutter
+3,2017-18,13,Førde Volleyballklubb,Husby Eline Bye,bye eline husby,,Slutter
+3,2017-18,13,Førde Volleyballklubb,Hjelmeland Hilde Elvebakk,elvebakk hilde hjelmeland,,Slutter
+3,2017-18,13,Førde Volleyballklubb,Nore Karoline,karoline nore,,Slutter
+3,2017-18,13,Førde Volleyballklubb,Viken Martine,martine viken,,Slutter
+3,2017-18,13,Førde Volleyballklubb,Riabova Valeriia,riabova valeriia,,Slutter
+3,2017-18,13,Førde Volleyballklubb,Thue Elise Selstad,elise selstad thue,,Slutter
+3,2017-18,13,Førde Volleyballklubb,Berg Ida Jørundland,berg ida jrundland,,Slutter
+3,2017-18,13,Førde Volleyballklubb,Fjellanger Martine,fjellanger martine,,Slutter
+3,2017-18,13,Førde Volleyballklubb,Fauske Karoline,fauske karoline,,Slutter
+3,2017-18,13,Førde Volleyballklubb,Vindedal Langlo Eli,eli langlo vindedal,,Slutter
+3,2017-18,13,Førde Volleyballklubb,Viken Elisabeth Vikum,elisabeth viken vikum,,Slutter
+3,2017-18,14,Randaberg IL,Salanto Susanna,salanto susanna,,Slutter
+3,2017-18,14,Randaberg IL,Solberg Maria Celine,celine maria solberg,,Slutter
+3,2017-18,14,Randaberg IL,Woie Lisbeth,lisbeth woie,,Slutter
+3,2017-18,14,Randaberg IL,Sørbø Vilde,srb vilde,,Slutter
+3,2017-18,14,Randaberg IL,Tønnessen Hanne Synnøve,hanne synnve tnnessen,,Slutter
+3,2017-18,14,Randaberg IL,Zylstra Hanne Haugen,hanne haugen zylstra,,Slutter
+3,2017-18,14,Randaberg IL,Johnsgaard Irene Bilstad,bilstad irene johnsgaard,,Slutter
+3,2017-18,14,Randaberg IL,Gilje Martine,gilje martine,,Slutter
+3,2017-18,14,Randaberg IL,Torgersen Ragnhild,ragnhild torgersen,,Slutter
+3,2017-18,14,Randaberg IL,Kvammen Ingrid,ingrid kvammen,,Slutter
+3,2017-18,14,Randaberg IL,Ozola-Pallesen Zane,ozola pallesen zane,,Slutter
+3,2017-18,14,Randaberg IL,Haaland Sunniva Lundal,haaland lundal sunniva,,Slutter
+3,2017-18,15,NTNUI Volleyball,Gjertsås Synnøve,gjertsas synnve,,Slutter
+3,2017-18,15,NTNUI Volleyball,Schmidt-Hanssen Frida,frida hanssen schmidt,,Slutter
+3,2017-18,15,NTNUI Volleyball,Meisingset Tora Eline,eline meisingset tora,,Slutter
+3,2017-18,15,NTNUI Volleyball,Gjertsås Kine,gjertsas kine,,Slutter
+3,2017-18,15,NTNUI Volleyball,Sæter Julie Caroline,caroline julie ster,,Slutter
+3,2017-18,15,NTNUI Volleyball,Nimz Rosali,nimz rosali,,Slutter
+3,2017-18,15,NTNUI Volleyball,Strøm Karlsen Tone-Alice,alice karlsen strm tone,,Slutter
+3,2017-18,15,NTNUI Volleyball,Finstad Gunn Mari,finstad gunn mari,,Slutter
+3,2017-18,15,NTNUI Volleyball,Langeng Hammerås Mona,hammeras langeng mona,,Slutter
+3,2017-18,15,NTNUI Volleyball,Hestnes Thea,hestnes thea,,Slutter
+3,2017-18,15,NTNUI Volleyball,Holand Silje,holand silje,,Slutter
+3,2017-18,15,NTNUI Volleyball,Beckhmann Ragnhild,beckhmann ragnhild,,Slutter
+3,2017-18,15,NTNUI Volleyball,Henden Kålsås Ingvil,henden ingvil kalsas,,Slutter
+3,2017-18,16,Team 16,Olsson Linn,linn olsson,,Slutter
+3,2017-18,16,Team 16,Olimstad Emilie,emilie olimstad,,Slutter
+3,2017-18,16,Team 16,Dahl Maria,dahl maria,,Slutter
+3,2017-18,16,Team 16,Berntsen Frida,berntsen frida,,Slutter
+3,2017-18,16,Team 16,Lund Saga Karen Elise,elise karen lund saga,,
+3,2017-18,16,Team 16,Sørbø Live,live srb,,Slutter
+3,2017-18,16,Team 16,Askeland Ane,ane askeland,,Slutter
+3,2017-18,16,Team 16,Aarrestad Tuva,aarrestad tuva,,Slutter
+3,2017-18,16,Team 16,Vølstad Bogen Kari,bogen kari vlstad,,Slutter
+3,2017-18,16,Team 16,Løvø Steinsvåg Oda,lv oda steinsvag,,Slutter
+3,2017-18,16,Team 16,Lavickyte Rugile,lavickyte rugile,,Slutter
+3,2017-18,16,Team 16,Adolfsen Jenny,adolfsen jenny,,Slutter
+3,2017-18,16,Team 16,Kragholm Martine,kragholm martine,,Slutter
+3,2017-18,16,Team 16,Ødegaard Hanne Lovise Johansen,degaard hanne johansen lovise,,
+3,2017-18,16,Team 16,Stray Homme Oda,homme oda stray,,Slutter
+3,2017-18,16,Team 16,Garder Kirstine,garder kirstine,,Slutter
+3,2017-18,16,Team 16,Krumsvik Sara,krumsvik sara,,Slutter
+3,2017-18,16,Team 16,Jakobsen Wilde,jakobsen wilde,,Slutter
+3,2017-18,16,Team 16,Breivik Frida,breivik frida,,Slutter
+3,2017-18,17,OSI,Mamadova Negina,mamadova negina,,Slutter
+3,2017-18,17,OSI,Stokkenes Elisabeth,elisabeth stokkenes,,Slutter
+3,2017-18,17,OSI,Hatlestad Maren,hatlestad maren,,Slutter
+3,2017-18,17,OSI,Kristoffersen Ida Mari,ida kristoffersen mari,,Slutter
+3,2017-18,17,OSI,Rekdal Skåre Kjersti,kjersti rekdal skare,,Slutter
+3,2017-18,17,OSI,Vik Henriksen Eline,eline henriksen vik,,Slutter
+3,2017-18,17,OSI,Larsen Schei Yngvild,larsen schei yngvild,,Slutter
+3,2017-18,17,OSI,Lind Sande Maja,lind maja sande,,Slutter
+3,2017-18,17,OSI,Skarland Fiskum Oda,fiskum oda skarland,,Slutter
+3,2017-18,17,OSI,Øvstetun Anneli,anneli vstetun,,Slutter
+3,2017-18,17,OSI,Bjørnevik Sissel Eline,bjrnevik eline sissel,,Slutter
+3,2017-18,17,OSI,Våg Ingeborg,ingeborg vag,,Slutter
+3,2017-18,17,OSI,Bjørhusdal Hundseth Ane,ane bjrhusdal hundseth,,Slutter
+3,2017-18,17,OSI,Brattli-Singh Siri Elen,brattli elen singh siri,,Slutter
+3,2017-18,18,Oslo Volley,Sivertsen Malene,malene sivertsen,,Slutter
+3,2017-18,18,Oslo Volley,Lunde Ingrid,ingrid lunde,,Slutter
+3,2017-18,18,Oslo Volley,Dale Marita Bjørnøy,bjrny dale marita,,Slutter
+3,2017-18,18,Oslo Volley,Jansdatter Amalie,amalie jansdatter,,Slutter
+3,2017-18,18,Oslo Volley,Ulveseth Oda,oda ulveseth,,Slutter
+3,2017-18,18,Oslo Volley,Bech Silje Jægtnes,bech jgtnes silje,,Slutter
+3,2017-18,18,Oslo Volley,Bech Susann Jægtnes,bech jgtnes susann,,Slutter
+3,2017-18,18,Oslo Volley,Aas Ragnhild,aas ragnhild,,Slutter
+3,2017-18,18,Oslo Volley,Aastebøl Ane Therese,aastebl ane therese,,Slutter
+3,2017-18,18,Oslo Volley,Tvinde Julie,julie tvinde,,Slutter
+3,2017-18,18,Oslo Volley,Hjortland Ane Guro Tveit,ane guro hjortland tveit,,
+3,2017-18,18,Oslo Volley,Bjerland Renate,bjerland renate,,Slutter
+3,2017-18,18,Oslo Volley,Krahn Frieda,frieda krahn,,Slutter
+3,2017-18,18,Oslo Volley,Fossen Mona,fossen mona,,Slutter
+3,2017-18,18,Oslo Volley,Karlsen Elinor Sema,elinor karlsen sema,,Slutter
+3,2017-18,18,Oslo Volley,Kjølberg Victoria Faye,faye kjlberg victoria,,Slutter
+3,2017-18,18,Oslo Volley,Fossdal Live Lunde,fossdal live lunde,,Slutter
+3,2017-18,18,Oslo Volley,Østønsjø Ina Marie,ina marie stnsj,,Slutter
+3,2017-18,19,Koll IL,Ingebretsen Kari Solhaug,ingebretsen kari solhaug,,Slutter
+3,2017-18,19,Koll IL,Bratlie Mathilde,bratlie mathilde,,Slutter
+3,2017-18,19,Koll IL,Kolsvik Synne Grøttum,grttum kolsvik synne,,Slutter
+3,2017-18,19,Koll IL,Dalnoki Tessa,dalnoki tessa,,Slutter
+3,2017-18,19,Koll IL,Rolfsen Sandra Heggebø,heggeb rolfsen sandra,,Slutter
+3,2017-18,19,Koll IL,Røksund Mona,mona rksund,,Slutter
+3,2017-18,19,Koll IL,Rasmussen Kamilla Vasvik,kamilla rasmussen vasvik,,Slutter
+3,2017-18,19,Koll IL,Bahr Karoline Aase,aase bahr karoline,,Slutter
+3,2017-18,19,Koll IL,Kavli Caroline Holst,caroline holst kavli,,Slutter
+3,2017-18,19,Koll IL,Tuft Otelie,otelie tuft,,Slutter
+3,2017-18,19,Koll IL,Reikvam Gudrun,gudrun reikvam,,Slutter
+3,2017-18,19,Koll IL,Rygh Maren,maren rygh,,Slutter
+3,2017-18,19,Koll IL,Gilen Tarina,gilen tarina,,Slutter
+3,2017-18,19,Koll IL,Kløvfjell Johanna Drivenes,drivenes johanna klvfjell,,Slutter
+3,2017-18,19,Koll IL,Reinhardsen Helene,helene reinhardsen,,Slutter
+3,2017-18,19,Koll IL,Melsether Trine,melsether trine,,Slutter

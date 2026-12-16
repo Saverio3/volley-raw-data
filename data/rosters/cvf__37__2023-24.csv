@@ -1,20 +1,203 @@
 cid,season,teamid,team,player,nkey,pos,role_raw
-37,2023-24,325,PVK Olymp Praha,Mitáčová Adéla Končí v . .,adela konci mitacova v,L,Libero
-37,2023-24,325,PVK Olymp Praha,Dostálová Veronika Končí v . .,dostalova konci v veronika,L,Libero
-37,2023-24,326,VK Šantovka Olomouc UP,Chaloupková Barbora Končí v . .,barbora chaloupkova konci v,L,Libero
-37,2023-24,327,VK Prostějov,Pallová Michaela Končí v . .,konci michaela pallova v,L,Libero
-37,2023-24,328,VK Královo Pole Brno,Šmardová Lucie Končí v . .,konci lucie smardova v,L,Libero
-37,2023-24,329,TJ Ostrava,Tobiášová Nela Končí v . .,konci nela tobiasova v,L,Libero
-37,2023-24,329,TJ Ostrava,Slavíková Tereza Končí v . .,konci slavikova tereza v,L,Libero
-37,2023-24,330,VK Dukla Liberec,Kolářová Lucie Končí v . .,kolarova konci lucie v,L,Libero
-37,2023-24,330,VK Dukla Liberec,Démar Adéla Končí v . .,adela demar konci v,L,Libero
-37,2023-24,331,TJ Sokol Šternberk,Brunclíková Kateřina Končí v . .,brunclikova katerina konci v,L,Libero
-37,2023-24,331,TJ Sokol Šternberk,Vyjídáková Amálie Končí v . .,amalie konci v vyjidakova,L,Libero
-37,2023-24,332,TJ Sokol Frýdek - Místek,Kulová Denisa Končí v . .,denisa konci kulova v,L,Libero
-37,2023-24,332,TJ Sokol Frýdek - Místek,Šrámková Tereza Končí v . .,konci sramkova tereza v,L,Libero
-37,2023-24,332,TJ Sokol Frýdek - Místek,Šrámková Daniela Končí v . .,daniela konci sramkova v,L,Libero
-37,2023-24,333,Šelmy Brno,Chevalierová Adéla Končí v . .,adela chevalierova konci v,L,Libero
-37,2023-24,333,Šelmy Brno,Píchalová Andrea Končí v . .,andrea konci pichalova v,L,Libero
-37,2023-24,334,Volejbal Přerov,Kulová Adriana Končí v . .,adriana konci kulova v,L,Libero
-37,2023-24,334,Volejbal Přerov,Zajícová Petra Končí v . .,konci petra v zajicova,L,Libero
-37,2023-24,334,Volejbal Přerov,Horská Kristýna Končí v . .,horska konci kristyna v,L,Libero
+37,2023-24,325,PVK Olymp Praha,Doudová Veronika,doudova veronika,,Končí
+37,2023-24,325,PVK Olymp Praha,Drahorádová Lucie,drahoradova lucie,,Končí
+37,2023-24,325,PVK Olymp Praha,Kalhousová Lucie,kalhousova lucie,,Končí
+37,2023-24,325,PVK Olymp Praha,Virtová Veronika,veronika virtova,,Končí
+37,2023-24,325,PVK Olymp Praha,Hodanová Eva,eva hodanova,,Končí
+37,2023-24,325,PVK Olymp Praha,Šmídová Nicole,nicole smidova,,Končí
+37,2023-24,325,PVK Olymp Praha,Brichtová Michaela,brichtova michaela,,Končí
+37,2023-24,325,PVK Olymp Praha,Šimáňová Pavlína,pavlina simanova,,Končí
+37,2023-24,325,PVK Olymp Praha,Vlčková Michaela,michaela vlckova,,Končí
+37,2023-24,325,PVK Olymp Praha,Průšová Kristýna,kristyna prusova,,Končí
+37,2023-24,325,PVK Olymp Praha,Mitáčová Adéla,adela mitacova,,Končí
+37,2023-24,325,PVK Olymp Praha,Kindlová Eliška,eliska kindlova,,Končí
+37,2023-24,325,PVK Olymp Praha,Gajdová Karolína,gajdova karolina,,Končí
+37,2023-24,325,PVK Olymp Praha,Dostálová Veronika,dostalova veronika,,Končí
+37,2023-24,325,PVK Olymp Praha,Žáková Zuzana,zakova zuzana,,Končí
+37,2023-24,325,PVK Olymp Praha,Brancuská Monika,brancuska monika,,Končí
+37,2023-24,326,VK Šantovka Olomouc UP,Chládková Simona,chladkova simona,,Končí
+37,2023-24,326,VK Šantovka Olomouc UP,Ryšavá Lucie,lucie rysava,,Končí
+37,2023-24,326,VK Šantovka Olomouc UP,Stoppenová Julie,julie stoppenova,,Končí
+37,2023-24,326,VK Šantovka Olomouc UP,Farská Adéla,adela farska,,Končí
+37,2023-24,326,VK Šantovka Olomouc UP,Shevkenek Leah,leah shevkenek,,Končí
+37,2023-24,326,VK Šantovka Olomouc UP,Kasalová Anna,anna kasalova,,Končí
+37,2023-24,326,VK Šantovka Olomouc UP,Nečasová Michaela,michaela necasova,,Končí
+37,2023-24,326,VK Šantovka Olomouc UP,Kořínková Eliška,eliska korinkova,,Končí
+37,2023-24,326,VK Šantovka Olomouc UP,Nowak Wiktoria,nowak wiktoria,,Končí
+37,2023-24,326,VK Šantovka Olomouc UP,Artyshuk Anna,anna artyshuk,,Končí
+37,2023-24,326,VK Šantovka Olomouc UP,Přibylová Anna,anna pribylova,,Končí
+37,2023-24,326,VK Šantovka Olomouc UP,Chaloupková Barbora,barbora chaloupkova,,Končí
+37,2023-24,326,VK Šantovka Olomouc UP,Pluhařová Tereza,pluharova tereza,,Končí
+37,2023-24,326,VK Šantovka Olomouc UP,Fedchuk Maryna,fedchuk maryna,,Končí
+37,2023-24,327,VK Prostějov,Doubková Edita,doubkova edita,,Končí
+37,2023-24,327,VK Prostějov,Mikulášková Rozálie,mikulaskova rozalie,,Končí
+37,2023-24,327,VK Prostějov,Meidlová Pavla,meidlova pavla,,Končí
+37,2023-24,327,VK Prostějov,Trnková Veronika,trnkova veronika,,Končí
+37,2023-24,327,VK Prostějov,Cholet Jade,cholet jade,,Končí
+37,2023-24,327,VK Prostějov,Nováková Soňa,novakova sona,,Končí
+37,2023-24,327,VK Prostějov,Tosic Milica,milica tosic,,Končí
+37,2023-24,327,VK Prostějov,Abendroth Bára,abendroth bara,,Končí
+37,2023-24,327,VK Prostějov,Bajusz Simona,bajusz simona,,Končí
+37,2023-24,327,VK Prostějov,Smolková Joséfina,josefina smolkova,,Končí
+37,2023-24,327,VK Prostějov,Loff Da Silva Raquel,da loff raquel silva,,
+37,2023-24,327,VK Prostějov,Dvořáková Jana,dvorakova jana,,Končí
+37,2023-24,327,VK Prostějov,Šunderlíková Karin,karin sunderlikova,,Končí
+37,2023-24,327,VK Prostějov,Kožoušková Petra,kozouskova petra,,Končí
+37,2023-24,327,VK Prostějov,Pallová Michaela,michaela pallova,,Končí
+37,2023-24,327,VK Prostějov,Bažó Julie,bazo julie,,Končí
+37,2023-24,327,VK Prostějov,Marešová Simona,maresova simona,,Končí
+37,2023-24,327,VK Prostějov,Faltínová Klára,faltinova klara,,Končí
+37,2023-24,327,VK Prostějov,Smolková Michaela,michaela smolkova,,Končí
+37,2023-24,328,VK Královo Pole Brno,Beranová Markéta,beranova marketa,,Končí
+37,2023-24,328,VK Královo Pole Brno,Gronichová Leona,gronichova leona,,Končí
+37,2023-24,328,VK Královo Pole Brno,Hrušová Kristina,hrusova kristina,,Končí
+37,2023-24,328,VK Královo Pole Brno,Matyášová Nela,matyasova nela,,Končí
+37,2023-24,328,VK Královo Pole Brno,Moudrá Daniela,daniela moudra,,Končí
+37,2023-24,328,VK Královo Pole Brno,Raabová Tereza,raabova tereza,,Končí
+37,2023-24,328,VK Královo Pole Brno,Topinková Eliška,eliska topinkova,,Končí
+37,2023-24,328,VK Královo Pole Brno,Valentová Aneta,aneta valentova,,Končí
+37,2023-24,328,VK Královo Pole Brno,Matějková Nela,matejkova nela,,Končí
+37,2023-24,328,VK Královo Pole Brno,Chlupová Tereza,chlupova tereza,,Končí
+37,2023-24,328,VK Královo Pole Brno,Jelínková Simona,jelinkova simona,,Končí
+37,2023-24,328,VK Královo Pole Brno,Pelikánová Kateřina,katerina pelikanova,,Končí
+37,2023-24,328,VK Královo Pole Brno,Zapletalová Lucie,lucie zapletalova,,Končí
+37,2023-24,328,VK Královo Pole Brno,Pavlíková Denisa,denisa pavlikova,,Končí
+37,2023-24,328,VK Královo Pole Brno,Prchalová Lenka,lenka prchalova,,Končí
+37,2023-24,328,VK Královo Pole Brno,Kuníková Kateřina,katerina kunikova,,Končí
+37,2023-24,328,VK Královo Pole Brno,Křižanovská Tereza,krizanovska tereza,,Končí
+37,2023-24,328,VK Královo Pole Brno,Gronichová Linda,gronichova linda,,Končí
+37,2023-24,328,VK Královo Pole Brno,Stojanovic Bjanka,bjanka stojanovic,,Končí
+37,2023-24,328,VK Královo Pole Brno,Hrušecká Tereza,hrusecka tereza,,Končí
+37,2023-24,328,VK Královo Pole Brno,Vystrčilová Jana,jana vystrcilova,,Končí
+37,2023-24,328,VK Královo Pole Brno,Šmardová Lucie,lucie smardova,,Končí
+37,2023-24,328,VK Královo Pole Brno,Kormendyova Katarina,katarina kormendyova,,Končí
+37,2023-24,329,TJ Ostrava,Bidláková Tereza,bidlakova tereza,,Končí
+37,2023-24,329,TJ Ostrava,Hublová Simona,hublova simona,,Končí
+37,2023-24,329,TJ Ostrava,Kopečková Michaela,kopeckova michaela,,Končí
+37,2023-24,329,TJ Ostrava,Šínová Veronika,sinova veronika,,Končí
+37,2023-24,329,TJ Ostrava,Zedníková Ema,ema zednikova,,Končí
+37,2023-24,329,TJ Ostrava,Jedličková Elen,elen jedlickova,,Končí
+37,2023-24,329,TJ Ostrava,Kašparová Petra,kasparova petra,,Končí
+37,2023-24,329,TJ Ostrava,Mikelová Klára,klara mikelova,,Končí
+37,2023-24,329,TJ Ostrava,Tobiášová Nela,nela tobiasova,,Končí
+37,2023-24,329,TJ Ostrava,Žarnovická Klára,klara zarnovicka,,Končí
+37,2023-24,329,TJ Ostrava,Látalová Zuzana,latalova zuzana,,Končí
+37,2023-24,329,TJ Ostrava,Výtisková Eliška,eliska vytiskova,,Končí
+37,2023-24,329,TJ Ostrava,Fukalová Veronika,fukalova veronika,,Končí
+37,2023-24,329,TJ Ostrava,Kalusková Iva,iva kaluskova,,Končí
+37,2023-24,329,TJ Ostrava,Jasečková Nela,jaseckova nela,,Končí
+37,2023-24,329,TJ Ostrava,Bauerová Aneta,aneta bauerova,,Končí
+37,2023-24,329,TJ Ostrava,Slavíková Tereza,slavikova tereza,,Končí
+37,2023-24,329,TJ Ostrava,Jakuškina Fedora,fedora jakuskina,,Končí
+37,2023-24,329,TJ Ostrava,Drozdová Michaela,drozdova michaela,,Končí
+37,2023-24,329,TJ Ostrava,Chládková Adéla,adela chladkova,,Končí
+37,2023-24,329,TJ Ostrava,Skřivanová Sandra,sandra skrivanova,,Končí
+37,2023-24,329,TJ Ostrava,Kojdová Petra,kojdova petra,,Končí
+37,2023-24,330,VK Dukla Liberec,Burianová Hana,burianova hana,,Končí
+37,2023-24,330,VK Dukla Liberec,Burianová Hana,burianova hana,,Končí
+37,2023-24,330,VK Dukla Liberec,Němečková Kristýna,kristyna nemeckova,,Končí
+37,2023-24,330,VK Dukla Liberec,Nováková Justýna,justyna novakova,,Končí
+37,2023-24,330,VK Dukla Liberec,Nováková Justýna,justyna novakova,,Končí
+37,2023-24,330,VK Dukla Liberec,Pragerová Anna,anna pragerova,,Končí
+37,2023-24,330,VK Dukla Liberec,Pragerová Anna,anna pragerova,,Končí
+37,2023-24,330,VK Dukla Liberec,Úradníková Karolína,karolina uradnikova,,Končí
+37,2023-24,330,VK Dukla Liberec,Úradníková Karolína,karolina uradnikova,,Končí
+37,2023-24,330,VK Dukla Liberec,Dvořáková Viktorie,dvorakova viktorie,,Končí
+37,2023-24,330,VK Dukla Liberec,Robins-Hardy Taira,hardy robins taira,,Končí
+37,2023-24,330,VK Dukla Liberec,Kolářová Lucie,kolarova lucie,,Končí
+37,2023-24,330,VK Dukla Liberec,Úradníková Karolína,karolina uradnikova,,Končí
+37,2023-24,330,VK Dukla Liberec,Fixová Jana,fixova jana,,Končí
+37,2023-24,330,VK Dukla Liberec,Démar Adéla,adela demar,,Končí
+37,2023-24,330,VK Dukla Liberec,Němečková Kristýna,kristyna nemeckova,,Končí
+37,2023-24,330,VK Dukla Liberec,Silva de Mello Thamiere,de mello silva thamiere,,
+37,2023-24,330,VK Dukla Liberec,Burianová Hana,burianova hana,,Končí
+37,2023-24,330,VK Dukla Liberec,Šulcová Lucie,lucie sulcova,,Končí
+37,2023-24,330,VK Dukla Liberec,Vyklická Klára,klara vyklicka,,Končí
+37,2023-24,330,VK Dukla Liberec,Herdova Lucia,herdova lucia,,Končí
+37,2023-24,330,VK Dukla Liberec,Kvapilová Nikola,kvapilova nikola,,Končí
+37,2023-24,330,VK Dukla Liberec,Frankevych Diana,diana frankevych,,Končí
+37,2023-24,330,VK Dukla Liberec,Nováková Justýna,justyna novakova,,Končí
+37,2023-24,330,VK Dukla Liberec,Kvapilová Kateřina,katerina kvapilova,,Končí
+37,2023-24,330,VK Dukla Liberec,Pragerová Anna,anna pragerova,,Končí
+37,2023-24,330,VK Dukla Liberec,Javůrková Karolína,javurkova karolina,,Končí
+37,2023-24,330,VK Dukla Liberec,Blažková Lucie,blazkova lucie,,Končí
+37,2023-24,330,VK Dukla Liberec,Formánková Caroline,caroline formankova,,Končí
+37,2023-24,331,TJ Sokol Šternberk,Pavlovska Sofiia,pavlovska sofiia,,Končí
+37,2023-24,331,TJ Sokol Šternberk,Švestková Daniela,daniela svestkova,,Končí
+37,2023-24,331,TJ Sokol Šternberk,Václavíková Nicol,nicol vaclavikova,,Končí
+37,2023-24,331,TJ Sokol Šternberk,Westphalová Maria,maria westphalova,,Končí
+37,2023-24,331,TJ Sokol Šternberk,Kamidinová Adriani,adriani kamidinova,,Končí
+37,2023-24,331,TJ Sokol Šternberk,Kloda Martyna,kloda martyna,,Končí
+37,2023-24,331,TJ Sokol Šternberk,Brunclíková Kateřina,brunclikova katerina,,Končí
+37,2023-24,331,TJ Sokol Šternberk,Látalová Nikola,latalova nikola,,Končí
+37,2023-24,331,TJ Sokol Šternberk,Laskowska Lucja,laskowska lucja,,Končí
+37,2023-24,331,TJ Sokol Šternberk,Úradníková Karolína,karolina uradnikova,,Končí
+37,2023-24,331,TJ Sokol Šternberk,Kurerova Ksenia,ksenia kurerova,,Končí
+37,2023-24,331,TJ Sokol Šternberk,Němečková Kristýna,kristyna nemeckova,,Končí
+37,2023-24,331,TJ Sokol Šternberk,Weidenthalerová Aneta,aneta weidenthalerova,,Končí
+37,2023-24,331,TJ Sokol Šternberk,Dudková Magdaléna,dudkova magdalena,,Končí
+37,2023-24,331,TJ Sokol Šternberk,Kořínková Eliška,eliska korinkova,,Končí
+37,2023-24,331,TJ Sokol Šternberk,Přibylová Anna,anna pribylova,,Končí
+37,2023-24,331,TJ Sokol Šternberk,Deptuch Aleksandra,aleksandra deptuch,,Končí
+37,2023-24,331,TJ Sokol Šternberk,Vyjídáková Amálie,amalie vyjidakova,,Končí
+37,2023-24,331,TJ Sokol Šternberk,Pluhařová Tereza,pluharova tereza,,Končí
+37,2023-24,331,TJ Sokol Šternberk,Cohen Dana,cohen dana,,Končí
+37,2023-24,331,TJ Sokol Šternberk,Zemánková Natálie,natalie zemankova,,Končí
+37,2023-24,331,TJ Sokol Šternberk,Orvošová Gabriela,gabriela orvosova,,Končí
+37,2023-24,332,TJ Sokol Frýdek - Místek,Dohnalová Ivana,dohnalova ivana,,Končí
+37,2023-24,332,TJ Sokol Frýdek - Místek,Gebauerová Nela,gebauerova nela,,Končí
+37,2023-24,332,TJ Sokol Frýdek - Místek,Montoya Murillo Yeny Liseth,liseth montoya murillo yeny,,
+37,2023-24,332,TJ Sokol Frýdek - Místek,Šrámková Tereza,sramkova tereza,,Končí
+37,2023-24,332,TJ Sokol Frýdek - Místek,Dvořáčková Klára,dvorackova klara,,Končí
+37,2023-24,332,TJ Sokol Frýdek - Místek,Dohnalová Ivana,dohnalova ivana,,Končí
+37,2023-24,332,TJ Sokol Frýdek - Místek,Elblová Michaela,elblova michaela,,Končí
+37,2023-24,332,TJ Sokol Frýdek - Místek,Petrová Markéta,marketa petrova,,Končí
+37,2023-24,332,TJ Sokol Frýdek - Místek,Gebauerová Nela,gebauerova nela,,Končí
+37,2023-24,332,TJ Sokol Frýdek - Místek,Fukalová Veronika,fukalova veronika,,Končí
+37,2023-24,332,TJ Sokol Frýdek - Místek,Michalčíková Klára,klara michalcikova,,Končí
+37,2023-24,332,TJ Sokol Frýdek - Místek,Doshkova Ralina,doshkova ralina,,Končí
+37,2023-24,332,TJ Sokol Frýdek - Místek,Agbolossou Joyce,agbolossou joyce,,Končí
+37,2023-24,332,TJ Sokol Frýdek - Místek,Motalová Tereza,motalova tereza,,Končí
+37,2023-24,332,TJ Sokol Frýdek - Místek,Krejčí Sabina,krejci sabina,,Končí
+37,2023-24,332,TJ Sokol Frýdek - Místek,Strušková Veronika,struskova veronika,,Končí
+37,2023-24,332,TJ Sokol Frýdek - Místek,Böhmová Beáta,beata bohmova,,Končí
+37,2023-24,332,TJ Sokol Frýdek - Místek,Kulová Denisa,denisa kulova,,Končí
+37,2023-24,332,TJ Sokol Frýdek - Místek,Šrámková Tereza,sramkova tereza,,Končí
+37,2023-24,332,TJ Sokol Frýdek - Místek,Šrámková Daniela,daniela sramkova,,Končí
+37,2023-24,333,Šelmy Brno,Kelnárová Antonie,antonie kelnarova,,Končí
+37,2023-24,333,Šelmy Brno,Jehličková Helena,helena jehlickova,,Končí
+37,2023-24,333,Šelmy Brno,Mokrá Radka,mokra radka,,Končí
+37,2023-24,333,Šelmy Brno,Chevalierová Adéla,adela chevalierova,,Končí
+37,2023-24,333,Šelmy Brno,Benediktová Adéla,adela benediktova,,Končí
+37,2023-24,333,Šelmy Brno,Janečková Simona,janeckova simona,,Končí
+37,2023-24,333,Šelmy Brno,Širůčková Anna,anna siruckova,,Končí
+37,2023-24,333,Šelmy Brno,Beránková Eva,berankova eva,,Končí
+37,2023-24,333,Šelmy Brno,Píchalová Andrea,andrea pichalova,,Končí
+37,2023-24,333,Šelmy Brno,dos Santos Silva Jéssica,dos jessica santos silva,,
+37,2023-24,333,Šelmy Brno,Marková Ivona,ivona markova,,Končí
+37,2023-24,333,Šelmy Brno,Formánková Caroline,caroline formankova,,Končí
+37,2023-24,333,Šelmy Brno,Šmídová Pavla,pavla smidova,,Končí
+37,2023-24,333,Šelmy Brno,Bjerregard Madsen Rosa Yasmine,bjerregard madsen rosa yasmine,,
+37,2023-24,333,Šelmy Brno,Kozubíková Marie,kozubikova marie,,Končí
+37,2023-24,334,Volejbal Přerov,Biassou Kaitlynn,biassou kaitlynn,,Končí
+37,2023-24,334,Volejbal Přerov,Dočkalová Klára,dockalova klara,,Končí
+37,2023-24,334,Volejbal Přerov,Dokoupilová Radana,dokoupilova radana,,Končí
+37,2023-24,334,Volejbal Přerov,Hrudíková Soňa,hrudikova sona,,Končí
+37,2023-24,334,Volejbal Přerov,Paige Melody,melody paige,,Končí
+37,2023-24,334,Volejbal Přerov,Lazárková Karina,karina lazarkova,,Končí
+37,2023-24,334,Volejbal Přerov,Vajdová Alexandra,alexandra vajdova,,Končí
+37,2023-24,334,Volejbal Přerov,Kulová Adriana,adriana kulova,,Končí
+37,2023-24,334,Volejbal Přerov,Šrámková Klára,klara sramkova,,Končí
+37,2023-24,334,Volejbal Přerov,Tinklová Veronika,tinklova veronika,,Končí
+37,2023-24,334,Volejbal Přerov,Köhlerová Aneta,aneta kohlerova,,Končí
+37,2023-24,334,Volejbal Přerov,Hůsková Aneta,aneta huskova,,Končí
+37,2023-24,334,Volejbal Přerov,Martincová Adéla,adela martincova,,Končí
+37,2023-24,334,Volejbal Přerov,Kovačić Isabel Petra,isabel kovacic petra,,Končí
+37,2023-24,334,Volejbal Přerov,Zajícová Petra,petra zajicova,,Končí
+37,2023-24,334,Volejbal Přerov,Horská Kristýna,horska kristyna,,Končí
+37,2023-24,334,Volejbal Přerov,Kohoutová Kateřina,katerina kohoutova,,Končí
+37,2023-24,334,Volejbal Přerov,Polášková Lucie,lucie polaskova,,Končí
+37,2023-24,334,Volejbal Přerov,Zatloukalová Michaela,michaela zatloukalova,,Končí
+37,2023-24,334,Volejbal Přerov,Oborná Lena,lena oborna,,Končí
+37,2023-24,334,Volejbal Přerov,Oujezdská Lucie,lucie oujezdska,,Končí
+37,2023-24,334,Volejbal Přerov,McClellan Alicia,alicia mcclellan,,Končí

@@ -1,20 +1,182 @@
 cid,season,teamid,team,player,nkey,pos,role_raw
-6,2018-19,135,VK UP Olomouc,Kulová Denisa Končí v . .,denisa konci kulova v,L,Libero
-6,2018-19,135,VK UP Olomouc,Kovářová Julie Končí v . .,julie konci kovarova v,L,Libero
-6,2018-19,136,VK Prostějov,Slavíková Tereza Končí v . .,konci slavikova tereza v,L,Libero
-6,2018-19,137,Volejbal Přerov,Vaňková Nikola Končí v . .,konci nikola v vankova,L,Libero
-6,2018-19,137,Volejbal Přerov,Zajícová Petra Končí v . .,konci petra v zajicova,L,Libero
-6,2018-19,138,VK Dukla Liberec,Kolářová Lucie Končí v . .,kolarova konci lucie v,L,Libero
-6,2018-19,138,VK Dukla Liberec,Dostálová Veronika Končí v . .,dostalova konci v veronika,L,Libero
-6,2018-19,139,VK Královo Pole,Digrinová Daniela Končí v . .,daniela digrinova konci v,L,Libero
-6,2018-19,140,TJ Sokol Šternberk,Kaňková Ivana Končí v . .,ivana kankova konci v,L,Libero
-6,2018-19,140,TJ Sokol Šternberk,Kulová Denisa Končí v . .,denisa konci kulova v,L,Libero
-6,2018-19,140,TJ Sokol Šternberk,Oborná Bára Končí v . .,bara konci oborna v,L,Libero
-6,2018-19,141,TJ Ostrava,Chevalierová Adéla Končí v . .,adela chevalierova konci v,L,Libero
-6,2018-19,141,TJ Ostrava,Červenková Kamila Končí v . .,cervenkova kamila konci v,L,Libero
-6,2018-19,142,PVK Olymp Praha,Démar Adéla Končí v . .,adela demar konci v,L,Libero
-6,2018-19,142,PVK Olymp Praha,Pešková Veronika Končí v . .,konci peskova v veronika,L,Libero
-6,2018-19,143,TJ Sokol Frýdek - Místek,Teperová Nikola Končí v . .,konci nikola teperova v,L,Libero
-6,2018-19,143,TJ Sokol Frýdek - Místek,Radivojevičová Natalie Končí v . .,konci natalie radivojevicova v,L,Libero
-6,2018-19,144,Volejbal Brno,Chlumská Markéta Končí v . .,chlumska konci marketa v,L,Libero
-6,2018-19,144,Volejbal Brno,Kuníková Klára Končí v . .,klara konci kunikova v,L,Libero
+6,2018-19,135,VK UP Olomouc,Kossányiová Andrea,andrea kossanyiova,,Končí
+6,2018-19,135,VK UP Olomouc,Michalíková Martina,martina michalikova,,Končí
+6,2018-19,135,VK UP Olomouc,Trnková Veronika,trnkova veronika,,Končí
+6,2018-19,135,VK UP Olomouc,Sokolová Nikol,nikol sokolova,,Končí
+6,2018-19,135,VK UP Olomouc,Poddaná Šárka,poddana sarka,,Končí
+6,2018-19,135,VK UP Olomouc,Košická Darina,darina kosicka,,Končí
+6,2018-19,135,VK UP Olomouc,Dudová Katarina,dudova katarina,,Končí
+6,2018-19,135,VK UP Olomouc,Dedíková Monika,dedikova monika,,Končí
+6,2018-19,135,VK UP Olomouc,Kulová Denisa,denisa kulova,,Končí
+6,2018-19,135,VK UP Olomouc,Kovářová Julie,julie kovarova,,Končí
+6,2018-19,135,VK UP Olomouc,Napolitano Šenková Jana,jana napolitano senkova,,Končí
+6,2018-19,135,VK UP Olomouc,Strušková Veronika,struskova veronika,,Končí
+6,2018-19,135,VK UP Olomouc,Orvošová Gabriela,gabriela orvosova,,Končí
+6,2018-19,136,VK Prostějov,Dvořáčková Klára,dvorackova klara,,Končí
+6,2018-19,136,VK Prostějov,Horká Helena,helena horka,,Končí
+6,2018-19,136,VK Prostějov,Rutarová Eva,eva rutarova,,Končí
+6,2018-19,136,VK Prostějov,Šmídová Nicole,nicole smidova,,Končí
+6,2018-19,136,VK Prostějov,Weidenthalerová Aneta,aneta weidenthalerova,,Končí
+6,2018-19,136,VK Prostějov,Kozmík Tomášeková Gabriela,gabriela kozmik tomasekova,,Končí
+6,2018-19,136,VK Prostějov,Bezhandolska Veronika,bezhandolska veronika,,Končí
+6,2018-19,136,VK Prostějov,Polášková Lucie,lucie polaskova,,Končí
+6,2018-19,136,VK Prostějov,Nová Lucie,lucie nova,,Končí
+6,2018-19,136,VK Prostějov,Adamčíková Kristýna,adamcikova kristyna,,Končí
+6,2018-19,136,VK Prostějov,Zatloukalová Michaela,michaela zatloukalova,,Končí
+6,2018-19,136,VK Prostějov,Slavíková Tereza,slavikova tereza,,Končí
+6,2018-19,136,VK Prostějov,Marčanová Tereza,marcanova tereza,,Končí
+6,2018-19,136,VK Prostějov,Kojdová Petra,kojdova petra,,Končí
+6,2018-19,136,VK Prostějov,Kozubíková Marie,kozubikova marie,,Končí
+6,2018-19,137,Volejbal Přerov,Bartošíková Barbora,barbora bartosikova,,Končí
+6,2018-19,137,Volejbal Přerov,Burešová Vendula,buresova vendula,,Končí
+6,2018-19,137,Volejbal Přerov,Holubová Kateřina,holubova katerina,,Končí
+6,2018-19,137,Volejbal Přerov,Köhlerová Aneta,aneta kohlerova,,Končí
+6,2018-19,137,Volejbal Přerov,Kulová Adriana,adriana kulova,,Končí
+6,2018-19,137,Volejbal Přerov,Nováková Nela,nela novakova,,Končí
+6,2018-19,137,Volejbal Přerov,Šálková Lucie,lucie salkova,,Končí
+6,2018-19,137,Volejbal Přerov,Šádková Barbora,barbora sadkova,,Končí
+6,2018-19,137,Volejbal Přerov,Vaňková Nikola,nikola vankova,,Končí
+6,2018-19,137,Volejbal Přerov,Zatloukalová Lucie,lucie zatloukalova,,Končí
+6,2018-19,137,Volejbal Přerov,Vander Meer Megan,meer megan vander,,Končí
+6,2018-19,137,Volejbal Přerov,Person Arianna,arianna person,,Končí
+6,2018-19,137,Volejbal Přerov,Měrková Vendula,merkova vendula,,Končí
+6,2018-19,137,Volejbal Přerov,Krejčířová Lenka,krejcirova lenka,,Končí
+6,2018-19,137,Volejbal Přerov,Kohoutová Lenka,kohoutova lenka,,Končí
+6,2018-19,137,Volejbal Přerov,Svobodová Eva,eva svobodova,,Končí
+6,2018-19,137,Volejbal Přerov,Jehlářová Magdaléna,jehlarova magdalena,,Končí
+6,2018-19,137,Volejbal Přerov,Zajícová Petra,petra zajicova,,Končí
+6,2018-19,137,Volejbal Přerov,Shapaval Katsiaryna,katsiaryna shapaval,,Končí
+6,2018-19,137,Volejbal Přerov,Jurášová Tamara,jurasova tamara,,Končí
+6,2018-19,138,VK Dukla Liberec,Bartošová Karolína,bartosova karolina,,Končí
+6,2018-19,138,VK Dukla Liberec,Candrakova Michaela,candrakova michaela,,Končí
+6,2018-19,138,VK Dukla Liberec,Čermáková Kristýna,cermakova kristyna,,Končí
+6,2018-19,138,VK Dukla Liberec,Majorová Tereza,majorova tereza,,Končí
+6,2018-19,138,VK Dukla Liberec,Šulcová Lucie,lucie sulcova,,Končí
+6,2018-19,138,VK Dukla Liberec,Vrábelová Adéla,adela vrabelova,,Končí
+6,2018-19,138,VK Dukla Liberec,Kolářová Lucie,kolarova lucie,,Končí
+6,2018-19,138,VK Dukla Liberec,Kasalová Anna,anna kasalova,,Končí
+6,2018-19,138,VK Dukla Liberec,Kohoutová Kateřina,katerina kohoutova,,Končí
+6,2018-19,138,VK Dukla Liberec,Hamplová Kateřina,hamplova katerina,,Končí
+6,2018-19,138,VK Dukla Liberec,Bajusz Simona,bajusz simona,,Končí
+6,2018-19,138,VK Dukla Liberec,Vaňková Karolína,karolina vankova,,Končí
+6,2018-19,138,VK Dukla Liberec,Veselá Markéta,marketa vesela,,Končí
+6,2018-19,138,VK Dukla Liberec,Kvapilová Nikola,kvapilova nikola,,Končí
+6,2018-19,138,VK Dukla Liberec,Šustrová Kristýna,kristyna sustrova,,Končí
+6,2018-19,138,VK Dukla Liberec,Mikšíková Lucia,lucia miksikova,,Končí
+6,2018-19,138,VK Dukla Liberec,Holubcová Laura,holubcova laura,,Končí
+6,2018-19,138,VK Dukla Liberec,Dostálová Veronika,dostalova veronika,,Končí
+6,2018-19,138,VK Dukla Liberec,Gálíková Dita,dita galikova,,Končí
+6,2018-19,139,VK Královo Pole,Fialová Gabriela,fialova gabriela,,Končí
+6,2018-19,139,VK Královo Pole,Grabovská Květa,grabovska kveta,,Končí
+6,2018-19,139,VK Královo Pole,Koulisiani Ela,ela koulisiani,,Končí
+6,2018-19,139,VK Královo Pole,Kuníková Kateřina,katerina kunikova,,Končí
+6,2018-19,139,VK Královo Pole,Navrátilová Karolína,karolina navratilova,,Končí
+6,2018-19,139,VK Královo Pole,Stráská Silvie,silvie straska,,Končí
+6,2018-19,139,VK Královo Pole,Vondráková Petra,petra vondrakova,,Končí
+6,2018-19,139,VK Královo Pole,Weissová Jana,jana weissova,,Končí
+6,2018-19,139,VK Královo Pole,Wilková Natálie,natalie wilkova,,Končí
+6,2018-19,139,VK Královo Pole,Meidlová Pavla,meidlova pavla,,Končí
+6,2018-19,139,VK Královo Pole,Nichol Bailey,bailey nichol,,Končí
+6,2018-19,139,VK Královo Pole,Fricano Taylor,fricano taylor,,Končí
+6,2018-19,139,VK Královo Pole,Vyklická Klára,klara vyklicka,,Končí
+6,2018-19,139,VK Královo Pole,Pavlíková Denisa,denisa pavlikova,,Končí
+6,2018-19,139,VK Královo Pole,Digrinová Daniela,daniela digrinova,,Končí
+6,2018-19,139,VK Královo Pole,Kopáčová Gabriela,gabriela kopacova,,Končí
+6,2018-19,139,VK Královo Pole,Kvapilová Kateřina,katerina kvapilova,,Končí
+6,2018-19,139,VK Královo Pole,Šloufová Šárka,sarka sloufova,,Končí
+6,2018-19,139,VK Královo Pole,Skiba Agata,agata skiba,,Končí
+6,2018-19,139,VK Královo Pole,Vaďurová Jitka,jitka vadurova,,Končí
+6,2018-19,139,VK Královo Pole,Podhrázká Lenka,lenka podhrazka,,Končí
+6,2018-19,140,TJ Sokol Šternberk,Dosoudilová Denisa,denisa dosoudilova,,Končí
+6,2018-19,140,TJ Sokol Šternberk,Jančová Monika,jancova monika,,Končí
+6,2018-19,140,TJ Sokol Šternberk,Langerová Petra,langerova petra,,Končí
+6,2018-19,140,TJ Sokol Šternberk,Mircheva Anhelina,anhelina mircheva,,Končí
+6,2018-19,140,TJ Sokol Šternberk,Shvanska Svitlana,shvanska svitlana,,Končí
+6,2018-19,140,TJ Sokol Šternberk,Borovcová Adéla,adela borovcova,,Končí
+6,2018-19,140,TJ Sokol Šternberk,Kneiflová Ema,ema kneiflova,,Končí
+6,2018-19,140,TJ Sokol Šternberk,Hudylivová Eva,eva hudylivova,,Končí
+6,2018-19,140,TJ Sokol Šternberk,Gogová Viktorie,gogova viktorie,,Končí
+6,2018-19,140,TJ Sokol Šternberk,Kořínková Eliška,eliska korinkova,,Končí
+6,2018-19,140,TJ Sokol Šternberk,Ambrožová Michaela,ambrozova michaela,,Končí
+6,2018-19,140,TJ Sokol Šternberk,Oborná Lena,lena oborna,,Končí
+6,2018-19,140,TJ Sokol Šternberk,Ticháčková Eliška,eliska tichackova,,Končí
+6,2018-19,140,TJ Sokol Šternberk,Dedíková Monika,dedikova monika,,Končí
+6,2018-19,140,TJ Sokol Šternberk,Kaňková Ivana,ivana kankova,,Končí
+6,2018-19,140,TJ Sokol Šternberk,Kulová Denisa,denisa kulova,,Končí
+6,2018-19,140,TJ Sokol Šternberk,Oborná Bára,bara oborna,,Končí
+6,2018-19,140,TJ Sokol Šternberk,Schandlová Veronika,schandlova veronika,,Končí
+6,2018-19,140,TJ Sokol Šternberk,Zemánková Natálie,natalie zemankova,,Končí
+6,2018-19,140,TJ Sokol Šternberk,Dias Godoi Caroline,caroline dias godoi,,Končí
+6,2018-19,140,TJ Sokol Šternberk,Skřivanová Sandra,sandra skrivanova,,Končí
+6,2018-19,140,TJ Sokol Šternberk,Hanousková Lucie,hanouskova lucie,,Končí
+6,2018-19,141,TJ Ostrava,Augustinová Eliška,augustinova eliska,,Končí
+6,2018-19,141,TJ Ostrava,Faltínová Anežka,anezka faltinova,,Končí
+6,2018-19,141,TJ Ostrava,Poláchová Ivana,ivana polachova,,Končí
+6,2018-19,141,TJ Ostrava,Sedláčková Klára,klara sedlackova,,Končí
+6,2018-19,141,TJ Ostrava,Lukáčová Simona,lukacova simona,,Končí
+6,2018-19,141,TJ Ostrava,Žolnerčíková Karin,karin zolnercikova,,Končí
+6,2018-19,141,TJ Ostrava,Diatková Tereza,diatkova tereza,,Končí
+6,2018-19,141,TJ Ostrava,Kašparová Petra,kasparova petra,,Končí
+6,2018-19,141,TJ Ostrava,Nečasová Michaela,michaela necasova,,Končí
+6,2018-19,141,TJ Ostrava,Makauskaite Vilte,makauskaite vilte,,Končí
+6,2018-19,141,TJ Ostrava,Chevalierová Adéla,adela chevalierova,,Končí
+6,2018-19,141,TJ Ostrava,Faltínová Klára,faltinova klara,,Končí
+6,2018-19,141,TJ Ostrava,Koloničná Petra,kolonicna petra,,Končí
+6,2018-19,141,TJ Ostrava,Hrdličková Helena,helena hrdlickova,,Končí
+6,2018-19,141,TJ Ostrava,Zedníková Magdaléna,magdalena zednikova,,Končí
+6,2018-19,141,TJ Ostrava,Zemanová Kateřina,katerina zemanova,,Končí
+6,2018-19,141,TJ Ostrava,Červenková Kamila,cervenkova kamila,,Končí
+6,2018-19,142,PVK Olymp Praha,Bicanová Anna,anna bicanova,,Končí
+6,2018-19,142,PVK Olymp Praha,Hošková Barbora,barbora hoskova,,Končí
+6,2018-19,142,PVK Olymp Praha,Jaňourová Sarah,janourova sarah,,Končí
+6,2018-19,142,PVK Olymp Praha,Nová Karolína,karolina nova,,Končí
+6,2018-19,142,PVK Olymp Praha,Plačková Alžběta,alzbeta plackova,,Končí
+6,2018-19,142,PVK Olymp Praha,Purchartová Barbora,barbora purchartova,,Končí
+6,2018-19,142,PVK Olymp Praha,Šmídová Pavla,pavla smidova,,Končí
+6,2018-19,142,PVK Olymp Praha,Kalhousová Lucie,kalhousova lucie,,Končí
+6,2018-19,142,PVK Olymp Praha,Cihlářová Aneta,aneta cihlarova,,Končí
+6,2018-19,142,PVK Olymp Praha,Bartecká Nikola,bartecka nikola,,Končí
+6,2018-19,142,PVK Olymp Praha,Pavlicová Romana,pavlicova romana,,Končí
+6,2018-19,142,PVK Olymp Praha,Démar Adéla,adela demar,,Končí
+6,2018-19,142,PVK Olymp Praha,Šimáňová Pavlína,pavlina simanova,,Končí
+6,2018-19,142,PVK Olymp Praha,Foktová Anna,anna foktova,,Končí
+6,2018-19,142,PVK Olymp Praha,Fomenková Klára,fomenkova klara,,Končí
+6,2018-19,142,PVK Olymp Praha,Yakushkina Varvara,varvara yakushkina,,Končí
+6,2018-19,142,PVK Olymp Praha,Černá Daniela,cerna daniela,,Končí
+6,2018-19,142,PVK Olymp Praha,Vojíková Kristýna,kristyna vojikova,,Končí
+6,2018-19,142,PVK Olymp Praha,Pešková Veronika,peskova veronika,,Končí
+6,2018-19,142,PVK Olymp Praha,Valková Kateřina,katerina valkova,,Končí
+6,2018-19,143,TJ Sokol Frýdek - Místek,Foltýnová Klára,foltynova klara,,Končí
+6,2018-19,143,TJ Sokol Frýdek - Místek,Petrová Markéta,marketa petrova,,Končí
+6,2018-19,143,TJ Sokol Frýdek - Místek,Borovcová Adéla,adela borovcova,,Končí
+6,2018-19,143,TJ Sokol Frýdek - Místek,Štundová Alena,alena stundova,,Končí
+6,2018-19,143,TJ Sokol Frýdek - Místek,Uhrová Markéta,marketa uhrova,,Končí
+6,2018-19,143,TJ Sokol Frýdek - Místek,Vašinová Kateřina,katerina vasinova,,Končí
+6,2018-19,143,TJ Sokol Frýdek - Místek,Pavelková Daniela,daniela pavelkova,,Končí
+6,2018-19,143,TJ Sokol Frýdek - Místek,Mitrega Mamica Agnieszka,agnieszka mamica mitrega,,Končí
+6,2018-19,143,TJ Sokol Frýdek - Místek,Šprochová Karolína,karolina sprochova,,Končí
+6,2018-19,143,TJ Sokol Frýdek - Místek,Kavková Denisa,denisa kavkova,,Končí
+6,2018-19,143,TJ Sokol Frýdek - Místek,Navrátilová Iva,iva navratilova,,Končí
+6,2018-19,143,TJ Sokol Frýdek - Místek,Šnellyová Veronika,snellyova veronika,,Končí
+6,2018-19,143,TJ Sokol Frýdek - Místek,Teperová Nikola,nikola teperova,,Končí
+6,2018-19,143,TJ Sokol Frýdek - Místek,Radivojevičová Natalie,natalie radivojevicova,,Končí
+6,2018-19,143,TJ Sokol Frýdek - Místek,Drozdová Michaela,drozdova michaela,,Končí
+6,2018-19,143,TJ Sokol Frýdek - Místek,Grygarová Tereza,grygarova tereza,,Končí
+6,2018-19,144,Volejbal Brno,Benediktová Adéla,adela benediktova,,Končí
+6,2018-19,144,Volejbal Brno,Beránková Michaela,berankova michaela,,Končí
+6,2018-19,144,Volejbal Brno,Bergrová Milada,bergrova milada,,Končí
+6,2018-19,144,Volejbal Brno,Dudová Veronika,dudova veronika,,Končí
+6,2018-19,144,Volejbal Brno,Marková Ivona,ivona markova,,Končí
+6,2018-19,144,Volejbal Brno,Přibylová Anna,anna pribylova,,Končí
+6,2018-19,144,Volejbal Brno,Pospíšilová Petra,petra pospisilova,,Končí
+6,2018-19,144,Volejbal Brno,Boulová Kristýna,boulova kristyna,,Končí
+6,2018-19,144,Volejbal Brno,Pospíšilová Anna,anna pospisilova,,Končí
+6,2018-19,144,Volejbal Brno,Kuželová Sára,kuzelova sara,,Končí
+6,2018-19,144,Volejbal Brno,Nováková Soňa,novakova sona,,Končí
+6,2018-19,144,Volejbal Brno,Chlumská Markéta,chlumska marketa,,Končí
+6,2018-19,144,Volejbal Brno,Matuszková Tereza,matuszkova tereza,,Končí
+6,2018-19,144,Volejbal Brno,Janečková Simona,janeckova simona,,Končí
+6,2018-19,144,Volejbal Brno,Kuníková Klára,klara kunikova,,Končí
+6,2018-19,144,Volejbal Brno,Kočvarová Kateřina,katerina kocvarova,,Končí
+6,2018-19,144,Volejbal Brno,Beránková Eva,berankova eva,,Končí
+6,2018-19,144,Volejbal Brno,Sklenářová Šárka,sarka sklenarova,,Končí

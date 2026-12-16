@@ -1,43 +1,168 @@
 cid,season,teamid,team,player,nkey,pos,role_raw
-151,2025-26,1257,Arenal Emevé,Batista Dos Santos Yasmin Hasta el,batista dos el hasta santos yasmin,MB,Middle-blocker
-151,2025-26,1257,Arenal Emevé,Osayande Morales Irene Hasta el,el hasta irene morales osayande,MB,Middle-blocker
-151,2025-26,1257,Arenal Emevé,Clark Tess Elizabeth Hasta el,clark el elizabeth hasta tess,MB,Middle-blocker
-151,2025-26,1257,Arenal Emevé,Gaya Lampert Djosey Hasta el,djosey el gaya hasta lampert,MB,Middle-blocker
-151,2025-26,1274,F. Cajasol Andalucía VB,Evans Kennedi Hale Hasta el,el evans hale hasta kennedi,MB,Middle-blocker
-151,2025-26,1274,F. Cajasol Andalucía VB,Delagrammatikas Laredo Leticia Hasta el,delagrammatikas el hasta laredo leticia,MB,Middle-blocker
-151,2025-26,1274,F. Cajasol Andalucía VB,Sansó Elle Louise Hasta el,el elle hasta louise sanso,MB,Middle-blocker
-151,2025-26,1275,Emalsa Gran Canaria,Castellano Engo Lucrecia Hasta el,castellano el engo hasta lucrecia,MB,Middle-blocker
-151,2025-26,1275,Emalsa Gran Canaria,Brown Margaret Latham Hasta el,brown el hasta latham margaret,MB,Middle-blocker
-151,2025-26,1275,Emalsa Gran Canaria,Ignacio Arean Inés Hasta el,arean el hasta ignacio ines,MB,Middle-blocker
-151,2025-26,1275,Emalsa Gran Canaria,Suárez Hernández Laura Beatriz Hasta el,beatriz el hasta hernandez laura suarez,MB,Middle-blocker
-151,2025-26,1276,DSV CV Sant Cugat,Berbel Ventura Aina Hasta el,aina berbel el hasta ventura,MB,Middle-blocker
-151,2025-26,1276,DSV CV Sant Cugat,Jovancic Lana Hasta el,el hasta jovancic lana,MB,Middle-blocker
-151,2025-26,1276,DSV CV Sant Cugat,Hurtado Martínez Alessandra Hasta el,alessandra el hasta hurtado martinez,MB,Middle-blocker
-151,2025-26,1276,DSV CV Sant Cugat,Durán Sabater Jana Hasta el,duran el hasta jana sabater,MB,Middle-blocker
-151,2025-26,1278,Feel Alcobendas,Lopez Méndez Candela Hasta el,candela el hasta lopez mendez,MB,Middle-blocker
-151,2025-26,1278,Feel Alcobendas,Morgade Muñoz Teresa Hasta el,el hasta morgade munoz teresa,MB,Middle-blocker
-151,2025-26,1278,Feel Alcobendas,Bulgarella Sofía Hasta el,bulgarella el hasta sofia,MB,Middle-blocker
-151,2025-26,1278,Feel Alcobendas,Gimeno Gil Nerea Hasta el,el gil gimeno hasta nerea,MB,Middle-blocker
-151,2025-26,1279,CV Tenerife Libby's La Laguna,Essayadi Haski Nada Hasta el,el essayadi haski hasta nada,MB,Middle-blocker
-151,2025-26,1279,CV Tenerife Libby's La Laguna,Akamere Ogochukwu Jessica Hasta el,akamere el hasta jessica ogochukwu,MB,Middle-blocker
-151,2025-26,1279,CV Tenerife Libby's La Laguna,Soto Nuñez Yeisi Paola Hasta el,el hasta nunez paola soto yeisi,MB,Middle-blocker
-151,2025-26,1280,OCISA Haro Rioja Voley,Gritzbach Fernanda Hasta el,el fernanda gritzbach hasta,MB,Middle-blocker
-151,2025-26,1280,OCISA Haro Rioja Voley,Martins Silva Natalia Aparecida Hasta el,aparecida el hasta martins natalia silva,MB,Middle-blocker
-151,2025-26,1280,OCISA Haro Rioja Voley,Jones Suárez Geneve Michele Hasta el,el geneve hasta jones michele suarez,MB,Middle-blocker
-151,2025-26,1282,Avarca de Menorca,Amaral Antunes Marcella Hasta el,amaral antunes el hasta marcella,MB,Middle-blocker
-151,2025-26,1282,Avarca de Menorca,Sulser Samira Hasta el,el hasta samira sulser,MB,Middle-blocker
-151,2025-26,1282,Avarca de Menorca,Koehler Borras Alba Hasta el,alba borras el hasta koehler,MB,Middle-blocker
-151,2025-26,1282,Avarca de Menorca,Jiménez Ruiz Carla Hasta el,carla el hasta jimenez ruiz,MB,Middle-blocker
-151,2025-26,1286,Club Voleibol Melilla,Lukasik Justyna Hasta el,el hasta justyna lukasik,MB,Middle-blocker
-151,2025-26,1286,Club Voleibol Melilla,Madalina David Alexandra Hasta el,alexandra david el hasta madalina,MB,Middle-blocker
-151,2025-26,1286,Club Voleibol Melilla,Allouch Ahmed Nour el Houda Hasta el,ahmed allouch el el hasta houda nour,MB,Middle-blocker
-151,2025-26,1287,Kiele Socuellamos,Smith Aaynde Torkwase Hasta el,aaynde el hasta smith torkwase,MB,Middle-blocker
-151,2025-26,1287,Kiele Socuellamos,Benedito Renata Hasta el,benedito el hasta renata,MB,Middle-blocker
-151,2025-26,1287,Kiele Socuellamos,Costa Linda Jessica Hasta el,costa el hasta jessica linda,MB,Middle-blocker
-151,2025-26,1288,CV Sayre CC La Ballena,Lavado Fernández Inmaculada Hasta el,el fernandez hasta inmaculada lavado,MB,Middle-blocker
-151,2025-26,1288,CV Sayre CC La Ballena,Martí Alegre Marina Hasta el,alegre el hasta marina marti,MB,Middle-blocker
-151,2025-26,1288,CV Sayre CC La Ballena,Odell Kaycee Ryan Hasta el,el hasta kaycee odell ryan,MB,Middle-blocker
-151,2025-26,1289,Heidelberg Volkswagen,Hernández Van den Bosch Lola Hasta el,bosch den el hasta hernandez lola van,MB,Middle-blocker
-151,2025-26,1289,Heidelberg Volkswagen,Martínez Gálvez Blanca Hasta el,blanca el galvez hasta martinez,MB,Middle-blocker
-151,2025-26,1289,Heidelberg Volkswagen,McKenzie Cara Christine Hasta el,cara christine el hasta mckenzie,MB,Middle-blocker
-151,2025-26,1289,Heidelberg Volkswagen,Betancor Gámez Mia Hasta el,betancor el gamez hasta mia,MB,Middle-blocker
+151,2025-26,1257,Arenal Emevé,Vázquez Pérez Mónica,monica perez vazquez,,Hasta
+151,2025-26,1257,Arenal Emevé,Batista Dos Santos Yasmin,batista dos santos yasmin,,
+151,2025-26,1257,Arenal Emevé,Sánchez Torregrosa Lara,lara sanchez torregrosa,,Hasta
+151,2025-26,1257,Arenal Emevé,Ter Brugge Anneclaire Gesina,anneclaire brugge gesina ter,,
+151,2025-26,1257,Arenal Emevé,Barrasa García María,barrasa garcia maria,,Hasta
+151,2025-26,1257,Arenal Emevé,González Pérez Olalla,gonzalez olalla perez,,Hasta
+151,2025-26,1257,Arenal Emevé,Jiménez De Lucas Blanca,blanca de jimenez lucas,,
+151,2025-26,1257,Arenal Emevé,Margaria Milena Belen,belen margaria milena,,Hasta
+151,2025-26,1257,Arenal Emevé,Starck Anjelina Nicole,anjelina nicole starck,,Hasta
+151,2025-26,1257,Arenal Emevé,Llamedo Díaz Marta,diaz llamedo marta,,Hasta
+151,2025-26,1257,Arenal Emevé,Portero Losilla Amelia,amelia losilla portero,,Hasta
+151,2025-26,1257,Arenal Emevé,Osayande Morales Irene,irene morales osayande,,Hasta
+151,2025-26,1257,Arenal Emevé,Clark Tess Elizabeth,clark elizabeth tess,,Hasta
+151,2025-26,1257,Arenal Emevé,Castiglione Yael,castiglione yael,,Hasta
+151,2025-26,1257,Arenal Emevé,Carreira Iglesias Clara,carreira clara iglesias,,Hasta
+151,2025-26,1257,Arenal Emevé,Gaya Lampert Djosey,djosey gaya lampert,,Hasta
+151,2025-26,1274,F. Cajasol Andalucía VB,Barón Barceló Isabel,barcelo baron isabel,,Hasta
+151,2025-26,1274,F. Cajasol Andalucía VB,Thomsen Kira Jade,jade kira thomsen,,Hasta
+151,2025-26,1274,F. Cajasol Andalucía VB,Polo Martínez Bianca,bianca martinez polo,,Hasta
+151,2025-26,1274,F. Cajasol Andalucía VB,Prol Bruña Lucía,bruna lucia prol,,Hasta
+151,2025-26,1274,F. Cajasol Andalucía VB,Burse Jada,burse jada,,Hasta
+151,2025-26,1274,F. Cajasol Andalucía VB,Plaza Matos Sira,matos plaza sira,,Hasta
+151,2025-26,1274,F. Cajasol Andalucía VB,De Blas Gálvez Irene,blas de galvez irene,,
+151,2025-26,1274,F. Cajasol Andalucía VB,Frías Pomiano Maguilaura Dessire,dessire frias maguilaura pomiano,,
+151,2025-26,1274,F. Cajasol Andalucía VB,Orejas Tans Helena,helena orejas tans,,Hasta
+151,2025-26,1274,F. Cajasol Andalucía VB,Pérez López Alejandra,alejandra lopez perez,,Hasta
+151,2025-26,1274,F. Cajasol Andalucía VB,Evans Kennedi Hale,evans hale kennedi,,Hasta
+151,2025-26,1274,F. Cajasol Andalucía VB,Delagrammatikas Laredo Leticia,delagrammatikas laredo leticia,,Hasta
+151,2025-26,1274,F. Cajasol Andalucía VB,Herman Emery Ashlyn,ashlyn emery herman,,Hasta
+151,2025-26,1274,F. Cajasol Andalucía VB,Sansó Elle Louise,elle louise sanso,,Hasta
+151,2025-26,1275,Emalsa Gran Canaria,Pavón Bezerra Alejandra,alejandra bezerra pavon,,Hasta
+151,2025-26,1275,Emalsa Gran Canaria,Goyanes Ribeiro Jessica,goyanes jessica ribeiro,,Hasta
+151,2025-26,1275,Emalsa Gran Canaria,Scherer Marina,marina scherer,,Hasta
+151,2025-26,1275,Emalsa Gran Canaria,Malual Ajack,ajack malual,,Hasta
+151,2025-26,1275,Emalsa Gran Canaria,Nsunguimina Meñana Bely Bella,bella bely menana nsunguimina,,
+151,2025-26,1275,Emalsa Gran Canaria,Castellano Engo Lucrecia,castellano engo lucrecia,,Hasta
+151,2025-26,1275,Emalsa Gran Canaria,Arcos Pineda Blanca,arcos blanca pineda,,Hasta
+151,2025-26,1275,Emalsa Gran Canaria,Manzano Romero Saray,manzano romero saray,,Hasta
+151,2025-26,1275,Emalsa Gran Canaria,Gutiérrez Cabello Caridad del,cabello caridad del gutierrez,,
+151,2025-26,1275,Emalsa Gran Canaria,Brown Margaret Latham,brown latham margaret,,Hasta
+151,2025-26,1275,Emalsa Gran Canaria,Ignacio Arean Inés,arean ignacio ines,,Hasta
+151,2025-26,1275,Emalsa Gran Canaria,Indrova Petra,indrova petra,,Hasta
+151,2025-26,1275,Emalsa Gran Canaria,Maida Eterovic María Fernanda,eterovic fernanda maida maria,,
+151,2025-26,1275,Emalsa Gran Canaria,Suárez Hernández Laura Beatriz,beatriz hernandez laura suarez,,
+151,2025-26,1275,Emalsa Gran Canaria,Corelli Katherine Elisabeth,corelli elisabeth katherine,,Hasta
+151,2025-26,1276,DSV CV Sant Cugat,Berbel Ventura Aina,aina berbel ventura,,Hasta
+151,2025-26,1276,DSV CV Sant Cugat,Jovancic Lana,jovancic lana,,Hasta
+151,2025-26,1276,DSV CV Sant Cugat,Aparecida Lopes Ana Cecilia,ana aparecida cecilia lopes,,
+151,2025-26,1276,DSV CV Sant Cugat,Cengotitabengoa Ane,ane cengotitabengoa,,Hasta
+151,2025-26,1276,DSV CV Sant Cugat,Clavel Bravo Berta,berta bravo clavel,,Hasta
+151,2025-26,1276,DSV CV Sant Cugat,Nieto Gutiérrez Claudia,claudia gutierrez nieto,,Hasta
+151,2025-26,1276,DSV CV Sant Cugat,Gomila Perello María Antonia,antonia gomila maria perello,,
+151,2025-26,1276,DSV CV Sant Cugat,Hurtado Martínez Alessandra,alessandra hurtado martinez,,Hasta
+151,2025-26,1276,DSV CV Sant Cugat,Roberts Valentina,roberts valentina,,Hasta
+151,2025-26,1276,DSV CV Sant Cugat,Victory Gomáriz Inés,gomariz ines victory,,Hasta
+151,2025-26,1276,DSV CV Sant Cugat,Cano Martín Marta,cano marta martin,,Hasta
+151,2025-26,1276,DSV CV Sant Cugat,Durán Sabater Jana,duran jana sabater,,Hasta
+151,2025-26,1276,DSV CV Sant Cugat,Westergaard Maira,maira westergaard,,Hasta
+151,2025-26,1276,DSV CV Sant Cugat,Ginesta Romera Aina,aina ginesta romera,,Hasta
+151,2025-26,1278,Feel Alcobendas,Corcelles Escudero Amaya,amaya corcelles escudero,,Hasta
+151,2025-26,1278,Feel Alcobendas,Martín Gadea Cristina,cristina gadea martin,,Hasta
+151,2025-26,1278,Feel Alcobendas,Muntañola Rallo Lola,lola muntanola rallo,,Hasta
+151,2025-26,1278,Feel Alcobendas,Rodríguez Machado Martina,machado martina rodriguez,,Hasta
+151,2025-26,1278,Feel Alcobendas,Martín Ramírez Carolina,carolina martin ramirez,,Hasta
+151,2025-26,1278,Feel Alcobendas,Lopez Méndez Candela,candela lopez mendez,,Hasta
+151,2025-26,1278,Feel Alcobendas,Zamarro Pradies Ana,ana pradies zamarro,,Hasta
+151,2025-26,1278,Feel Alcobendas,Ferrer García Sofía,ferrer garcia sofia,,Hasta
+151,2025-26,1278,Feel Alcobendas,Renedo Cuesta Sofía,cuesta renedo sofia,,Hasta
+151,2025-26,1278,Feel Alcobendas,Rodríguez Gómez María Fernanda,fernanda gomez maria rodriguez,,
+151,2025-26,1278,Feel Alcobendas,Morgade Muñoz Teresa,morgade munoz teresa,,Hasta
+151,2025-26,1278,Feel Alcobendas,Vera Tatiana,tatiana vera,,Hasta
+151,2025-26,1278,Feel Alcobendas,Bardin Thuany Cristina,bardin cristina thuany,,Hasta
+151,2025-26,1278,Feel Alcobendas,Ocaña Pizarro Juliana,juliana ocana pizarro,,Hasta
+151,2025-26,1278,Feel Alcobendas,Bulgarella Sofía,bulgarella sofia,,Hasta
+151,2025-26,1278,Feel Alcobendas,Rey Ferrer Milena Sara,ferrer milena rey sara,,
+151,2025-26,1278,Feel Alcobendas,Velasco Rodrigo María,maria rodrigo velasco,,Hasta
+151,2025-26,1278,Feel Alcobendas,Gimeno Gil Nerea,gil gimeno nerea,,Hasta
+151,2025-26,1279,CV Tenerife Libby's La Laguna,Camino Fernández Carolina,camino carolina fernandez,,Hasta
+151,2025-26,1279,CV Tenerife Libby's La Laguna,Cudworth Alli,alli cudworth,,Hasta
+151,2025-26,1279,CV Tenerife Libby's La Laguna,Essayadi Haski Nada,essayadi haski nada,,Hasta
+151,2025-26,1279,CV Tenerife Libby's La Laguna,Olguín Camila Lidia,camila lidia olguin,,Hasta
+151,2025-26,1279,CV Tenerife Libby's La Laguna,Hnatyszn Rozalia,hnatyszn rozalia,,Hasta
+151,2025-26,1279,CV Tenerife Libby's La Laguna,Piza Margalida,margalida piza,,Hasta
+151,2025-26,1279,CV Tenerife Libby's La Laguna,Zinger Emily Jewel,emily jewel zinger,,Hasta
+151,2025-26,1279,CV Tenerife Libby's La Laguna,Akamere Ogochukwu Jessica,akamere jessica ogochukwu,,Hasta
+151,2025-26,1279,CV Tenerife Libby's La Laguna,López Itziar,itziar lopez,,Hasta
+151,2025-26,1279,CV Tenerife Libby's La Laguna,Fortuna Antonela Guadalupe,antonela fortuna guadalupe,,Hasta
+151,2025-26,1279,CV Tenerife Libby's La Laguna,Rodríguez Lorenzo Andrea,andrea lorenzo rodriguez,,Hasta
+151,2025-26,1279,CV Tenerife Libby's La Laguna,Soto Nuñez Yeisi Paola,nunez paola soto yeisi,,
+151,2025-26,1279,CV Tenerife Libby's La Laguna,Pelland Quinn Grace,grace pelland quinn,,Hasta
+151,2025-26,1280,OCISA Haro Rioja Voley,Giglio Florencia Paz Sabina,florencia giglio paz sabina,,
+151,2025-26,1280,OCISA Haro Rioja Voley,Gritzbach Fernanda,fernanda gritzbach,,Hasta
+151,2025-26,1280,OCISA Haro Rioja Voley,Tur Pérez Aurora,aurora perez tur,,Hasta
+151,2025-26,1280,OCISA Haro Rioja Voley,Lope Vega,lope vega,,Hasta
+151,2025-26,1280,OCISA Haro Rioja Voley,Carpintero Gómez Paula,carpintero gomez paula,,Hasta
+151,2025-26,1280,OCISA Haro Rioja Voley,Etxebarria Aida,aida etxebarria,,Hasta
+151,2025-26,1280,OCISA Haro Rioja Voley,Burgo Durán Ainara,ainara burgo duran,,Hasta
+151,2025-26,1280,OCISA Haro Rioja Voley,Martins Beatriz,beatriz martins,,Hasta
+151,2025-26,1280,OCISA Haro Rioja Voley,Martins Silva Natalia Aparecida,aparecida martins natalia silva,,
+151,2025-26,1280,OCISA Haro Rioja Voley,Folgueira Fernandez Sara,fernandez folgueira sara,,Hasta
+151,2025-26,1280,OCISA Haro Rioja Voley,Manso Esther,esther manso,,Hasta
+151,2025-26,1280,OCISA Haro Rioja Voley,Jones Suárez Geneve Michele,geneve jones michele suarez,,
+151,2025-26,1280,OCISA Haro Rioja Voley,Vivas Rquena Mariangel Victoria,mariangel rquena victoria vivas,,
+151,2025-26,1282,Avarca de Menorca,Martínez Villarreal Ivone,ivone martinez villarreal,,Hasta
+151,2025-26,1282,Avarca de Menorca,Saucedo Marina,marina saucedo,,Hasta
+151,2025-26,1282,Avarca de Menorca,Rodríguez Iglesias Patricia,iglesias patricia rodriguez,,Hasta
+151,2025-26,1282,Avarca de Menorca,Amaral Antunes Marcella,amaral antunes marcella,,Hasta
+151,2025-26,1282,Avarca de Menorca,Sulser Samira,samira sulser,,Hasta
+151,2025-26,1282,Avarca de Menorca,Koehler Borras Alba,alba borras koehler,,Hasta
+151,2025-26,1282,Avarca de Menorca,Echávarri Llobera Carlota,carlota echavarri llobera,,Hasta
+151,2025-26,1282,Avarca de Menorca,Neves Terilli Sofía,neves sofia terilli,,Hasta
+151,2025-26,1282,Avarca de Menorca,Jiménez Ruiz Carla,carla jimenez ruiz,,Hasta
+151,2025-26,1282,Avarca de Menorca,Hiruela Camila,camila hiruela,,Hasta
+151,2025-26,1282,Avarca de Menorca,Ortiz Carmona Alba,alba carmona ortiz,,Hasta
+151,2025-26,1282,Avarca de Menorca,Grajales Pascua Laura Vanessa,grajales laura pascua vanessa,,
+151,2025-26,1286,Club Voleibol Melilla,Lacerda Pereira Heloisa,heloisa lacerda pereira,,Hasta
+151,2025-26,1286,Club Voleibol Melilla,Nadal Fiol Aina,aina fiol nadal,,Hasta
+151,2025-26,1286,Club Voleibol Melilla,Rosado Flecha Valeria Enid,enid flecha rosado valeria,,
+151,2025-26,1286,Club Voleibol Melilla,Buendía Peña Lucía,buendia lucia pena,,Hasta
+151,2025-26,1286,Club Voleibol Melilla,Cruzado Trujillo Cristina,cristina cruzado trujillo,,Hasta
+151,2025-26,1286,Club Voleibol Melilla,Al-Lal Mimon Sheila,al lal mimon sheila,,Hasta
+151,2025-26,1286,Club Voleibol Melilla,Lazurenko Yelizaveta,lazurenko yelizaveta,,Hasta
+151,2025-26,1286,Club Voleibol Melilla,Braselle Sarah,braselle sarah,,Hasta
+151,2025-26,1286,Club Voleibol Melilla,Lukasik Justyna,justyna lukasik,,Hasta
+151,2025-26,1286,Club Voleibol Melilla,Madalina David Alexandra,alexandra david madalina,,Hasta
+151,2025-26,1286,Club Voleibol Melilla,Bengoechea Schmorantz Djuly,bengoechea djuly schmorantz,,Hasta
+151,2025-26,1286,Club Voleibol Melilla,Staunion Erica May,erica may staunion,,Hasta
+151,2025-26,1286,Club Voleibol Melilla,Allouch Ahmed Nour el,ahmed allouch el nour,,
+151,2025-26,1286,Club Voleibol Melilla,Martín Rojas Almudena,almudena martin rojas,,Hasta
+151,2025-26,1287,Kiele Socuellamos,Smith Aaynde Torkwase,aaynde smith torkwase,,Hasta
+151,2025-26,1287,Kiele Socuellamos,Araco Serrano Silvia,araco serrano silvia,,Hasta
+151,2025-26,1287,Kiele Socuellamos,Ramos Richards Olivia,olivia ramos richards,,Hasta
+151,2025-26,1287,Kiele Socuellamos,González Leone Eliana Aylen,aylen eliana gonzalez leone,,
+151,2025-26,1287,Kiele Socuellamos,Martínez Watkinson Carolina,carolina martinez watkinson,,Hasta
+151,2025-26,1287,Kiele Socuellamos,Bravo Culebras Denia,bravo culebras denia,,Hasta
+151,2025-26,1287,Kiele Socuellamos,Benedito Renata,benedito renata,,Hasta
+151,2025-26,1287,Kiele Socuellamos,Chávez Vílchez Tamara Gabriela,chavez gabriela tamara vilchez,,
+151,2025-26,1287,Kiele Socuellamos,Fatu Conteh Kamani Kanina,conteh fatu kamani kanina,,
+151,2025-26,1287,Kiele Socuellamos,Villa Navarro Ines,ines navarro villa,,Hasta
+151,2025-26,1287,Kiele Socuellamos,Galiano Valentina,galiano valentina,,Hasta
+151,2025-26,1287,Kiele Socuellamos,Costa Linda Jessica,costa jessica linda,,Hasta
+151,2025-26,1287,Kiele Socuellamos,Banguero Isajar Wanda,banguero isajar wanda,,Hasta
+151,2025-26,1288,CV Sayre CC La Ballena,Stockmann Sina,sina stockmann,,Hasta
+151,2025-26,1288,CV Sayre CC La Ballena,Sundara Sullie,sullie sundara,,Hasta
+151,2025-26,1288,CV Sayre CC La Ballena,Ligorria Ángeles,angeles ligorria,,Hasta
+151,2025-26,1288,CV Sayre CC La Ballena,Lavado Fernández Inmaculada,fernandez inmaculada lavado,,Hasta
+151,2025-26,1288,CV Sayre CC La Ballena,Vela Jiménez M Celeste,celeste jimenez m vela,,
+151,2025-26,1288,CV Sayre CC La Ballena,Rodríguez Sanjurjo María,maria rodriguez sanjurjo,,Hasta
+151,2025-26,1288,CV Sayre CC La Ballena,Juan González Laura,gonzalez juan laura,,Hasta
+151,2025-26,1288,CV Sayre CC La Ballena,Martí Alegre Marina,alegre marina marti,,Hasta
+151,2025-26,1288,CV Sayre CC La Ballena,Redondo Álvarez de Sotomayor,alvarez de redondo sotomayor,,
+151,2025-26,1288,CV Sayre CC La Ballena,Odell Kaycee Ryan,kaycee odell ryan,,Hasta
+151,2025-26,1288,CV Sayre CC La Ballena,Hidalgo Cicily Rose,cicily hidalgo rose,,Hasta
+151,2025-26,1288,CV Sayre CC La Ballena,Figueira González Lidia,figueira gonzalez lidia,,Hasta
+151,2025-26,1289,Heidelberg Volkswagen,Guilabert Navarro Mireia,guilabert mireia navarro,,Hasta
+151,2025-26,1289,Heidelberg Volkswagen,Bednarek Martina,bednarek martina,,Hasta
+151,2025-26,1289,Heidelberg Volkswagen,Van der Meer Arlene,arlene der meer van,,
+151,2025-26,1289,Heidelberg Volkswagen,Hernández Van den Bosch,bosch den hernandez van,,
+151,2025-26,1289,Heidelberg Volkswagen,Menegozzo Carlevaro Agostina,agostina carlevaro menegozzo,,Hasta
+151,2025-26,1289,Heidelberg Volkswagen,Tummino Sofía,sofia tummino,,Hasta
+151,2025-26,1289,Heidelberg Volkswagen,Aranda Patricia,aranda patricia,,Hasta
+151,2025-26,1289,Heidelberg Volkswagen,Martínez Gálvez Blanca,blanca galvez martinez,,Hasta
+151,2025-26,1289,Heidelberg Volkswagen,Hernández Figueroa Claudia,claudia figueroa hernandez,,Hasta
+151,2025-26,1289,Heidelberg Volkswagen,Matienzo Sulian,matienzo sulian,,Hasta
+151,2025-26,1289,Heidelberg Volkswagen,McKenzie Cara Christine,cara christine mckenzie,,Hasta
+151,2025-26,1289,Heidelberg Volkswagen,Betancor Gámez Mia,betancor gamez mia,,Hasta
+151,2025-26,1289,Heidelberg Volkswagen,Novoa Valencia Beatriz,beatriz novoa valencia,,Hasta
