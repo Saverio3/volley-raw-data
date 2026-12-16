@@ -26,6 +26,28 @@ CC = {"greece": "gr", "italy": "it", "france": "fr", "poland": "pl", "turkey": "
       "lithuania": "lt", "iceland": "is", "israel": "il", "bosnia": "ba", "ukraine": "ua",
       "germany": "de", "belgium": "be", "slovenia": "si", "estonia": "ee", "argentina": "ar"}
 MIN_ATT = 25
+# Canonical club identity: strip punctuation, generic org abbreviations, sponsors and years,
+# so "G.S. PANIONIOS", "PANIONIOS BETSSON" and "Panionios" all map to one club.
+CLUB_STOP = {"GS","GSS","AO","AON","AS","ASP","AC","PAE","APS","GAS","OAA","OFA","OF","SFP",
+    "NO","VC","BC","SC","PVC","VBC","VK","OK","ZOK","OKS","GKS","KS","MKS","UKS","TS","CV","CF","CD",
+    "CLUB","VOLLEY","VOLLEYBALL","VOLEY","VOLEI","PALLAVOLO","ODBOJKA","ODBOJKASKI","KLUB","TSV","SV","VFB"}
+SPONSORS = {"BETSSON","REVOIL"}  # extend as sponsor names surface
+def club_key(name):
+    s = unicodedata.normalize("NFKD", str(name)).encode("ascii", "ignore").decode().upper()
+    s = s.replace(".", "").replace("'", "")        # A.E.K. -> AEK (keep acronyms whole)
+    toks = re.findall(r"[A-Z0-9]+", s)
+    core = [t for t in toks if t not in CLUB_STOP and t not in SPONSORS and not t.isdigit()]
+    if not core: core = toks
+    return "-".join(sorted(set(core))).lower() or "club"
+
+def all_rows(path, params):  # paginate past PostgREST's 1000-row cap
+    out, off = [], 0
+    while True:
+        r = rest("GET", path, params={**params, "offset": str(off), "limit": "1000"}).json()
+        out += r
+        if len(r) < 1000: break
+        off += 1000
+    return out
 def slug(s): return (re.sub(r"[^a-z0-9]+", "-", str(s).lower().strip()).strip("-")) or "x"
 def norm(s): return re.sub(r"\s+", " ", str(s).strip().lower())
 def num(v): return 0 if pd.isna(v) else float(v)
@@ -155,11 +177,14 @@ for j in jobs:
     teams = sorted({team_of(r) for _, r in df.iterrows() if team_of(r)})
     club_id = {}
     if teams:
-        cb = {slug(t): dict(slug=f"{lslug}-{slug(t)}", name=t, country=CC.get(j["country"], j["country"][:2]).upper(), league_id=lg) for t in teams}
+        cb = {}
+        for t in teams:                               # canonical slug -> last (alphabetical) name wins within season;
+            cs = f"{lslug}-{club_key(t)}"             # across seasons the newest season (processed last) sets the name
+            cb[cs] = dict(slug=cs, name=t, country=CC.get(j["country"], j["country"][:2]).upper(), league_id=lg)
         rest("POST", "clubs", params={"on_conflict": "slug"}, body=list(cb.values()), prefer="resolution=merge-duplicates,return=minimal")
-        for c in rest("GET", "clubs", params={"select": "id,slug", "slug": f"in.{inlist(v['slug'] for v in cb.values())}"}).json():
+        for c in rest("GET", "clubs", params={"select": "id,slug", "slug": f"in.{inlist(cb.keys())}"}).json():
             club_id[c["slug"]] = c["id"]
-    def cid_of(t): return club_id.get(f"{lslug}-{slug(t)}") if t else None
+    def cid_of(t): return club_id.get(f"{lslug}-{club_key(t)}") if t else None
     def pos_of(r, att_, rec_):
         ro = rmap.get(nkey(fullname(r)))
         if ro and ro[1]: return ro[1]             # official position from the squad page
@@ -200,4 +225,18 @@ for j in jobs:
     for i in range(0, len(rr), 500):
         if rr[i:i+500]: rest("POST", "ratings", body=rr[i:i+500], prefer="return=minimal")
     print(f"{lslug} {season}: players={len(psl)} rated={len(rr)} clubs={len(teams)}")
+
+# Remove orphan clubs (no player_seasons) across loaded leagues — clears old-scheme leftovers
+# and any club that no longer fields players after canonicalisation.
+removed = 0
+for lid in lids:
+    allc = [c["id"] for c in all_rows("clubs", {"select": "id", "league_id": f"eq.{lid}"})]
+    used = {x["club_id"] for x in all_rows("player_seasons", {"select": "club_id", "league_id": f"eq.{lid}"}) if x["club_id"]}
+    orph = [i for i in allc if i not in used]
+    for i in range(0, len(orph), 100):
+        b = orph[i:i+100]
+        rest("PATCH", "players", params={"current_club_id": f"in.({','.join(b)})"}, body={"current_club_id": None}, prefer="return=minimal")
+        rest("DELETE", "clubs", params={"id": f"in.({','.join(b)})"}, prefer="return=minimal")
+    removed += len(orph)
+print(f"orphan clubs removed: {removed}")
 print("DONE")
