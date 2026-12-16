@@ -93,14 +93,17 @@ TEAMS_JS = """() => {
     const m = a.href.match(/TeamID=(\\d+)/i); if (!m) return;
     const id = m[1];
     const img = a.querySelector('img');
+    // prioritise the logo title (cleanest), then alt, then the anchor's own title/text;
+    // reject URL-like strings (the standings puts the href itself as link text in a column)
+    const bad = /\\.aspx|teamid=|https?:|^\\d+$/i;
     const cands = [
+      img ? (img.getAttribute('title')||'').trim() : '',
+      img ? (img.getAttribute('alt')||'').trim() : '',
       (a.getAttribute('title')||'').trim(),
       (a.innerText||'').trim(),
-      img ? (img.getAttribute('alt')||'').trim() : '',
-      img ? (img.getAttribute('title')||'').trim() : '',
-    ].filter(x => x && x.length>1 && x.length<60);
+    ].filter(x => x && x.length>1 && x.length<60 && !bad.test(x));
     if (dbg.length<3) dbg.push({id, cands});
-    const name = cands.sort((x,y)=>y.length-x.length)[0] || '';
+    const name = cands[0] || '';
     if (name && (!out[id] || out[id].length < name.length)) out[id] = name;
     else if (!(id in out)) out[id] = name;
   });

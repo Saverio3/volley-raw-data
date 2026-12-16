@@ -33,6 +33,8 @@ CLUB_STOP = {"GS","GSS","AO","AON","AS","ASP","AC","PAE","APS","GAS","OAA","OFA"
     "CLUB","VOLLEY","VOLLEYBALL","VOLEY","VOLEI","PALLAVOLO","ODBOJKA","ODBOJKASKI","KLUB","TSV","SV","VFB"}
 SPONSORS = {"BETSSON","REVOIL"}  # extend as sponsor names surface
 def club_key(name):
+    m = re.match(r"^\s*team\s+(\d+)\s*$", str(name), re.I)   # unnamed-team fallback: keep its id distinct
+    if m: return f"team-{m.group(1)}"
     s = unicodedata.normalize("NFKD", str(name)).encode("ascii", "ignore").decode().upper()
     s = s.replace(".", "").replace("'", "")        # A.E.K. -> AEK (keep acronyms whole)
     toks = re.findall(r"[A-Z0-9]+", s)
