@@ -231,14 +231,18 @@ with sync_playwright() as p:
                 # probe all-players page (source when team pages have no roster)
                 try:
                     pg.goto(f"https://{fed}-web.dataproject.com/Statistics_AllPlayers.aspx?ID={cid}", wait_until="networkidle", timeout=90000)
-                    pg.wait_for_timeout(2500)
+                    pg.wait_for_timeout(6000)
+                    try: pg.wait_for_function("document.querySelectorAll('tr').length>5 || document.querySelectorAll('[class*=rgRow],[class*=Row]').length>5", timeout=15000)
+                    except Exception: pass
                     ap = pg.evaluate("""() => {
+                      const sels={tr:'tr', rgRow:'tr.rgRow, tr.rgAltRow', roleRow:'[role=row]', divRow:'div[class*=Row]'};
+                      const counts={}; for(const k in sels) counts[k]=document.querySelectorAll(sels[k]).length;
                       const rows=[...document.querySelectorAll('tr')];
-                      const dat=rows.map(r=>[...r.querySelectorAll('td,th')].map(c=>(c.innerText||'').trim()).filter(Boolean)).filter(a=>a.length>=2);
+                      const dat=rows.map(r=>[...r.querySelectorAll('td,th')].map(c=>(c.innerText||'').trim())).filter(a=>a.filter(Boolean).length>=3);
                       const links=[...document.querySelectorAll('a[href*="PlayerDetails"]')].length;
-                      return {trs:rows.length, dataRows:dat.length, playerLinks:links, head:(dat[0]||[]).slice(0,12), sample:dat.slice(1,5)};
+                      return {counts, dataRows:dat.length, playerLinks:links, head:(dat[0]||[]).slice(0,14), sample:dat.slice(1,6).map(r=>r.slice(0,8))};
                     }""")
-                    print(f"=== {fed} ALLPLAYERS: trs={ap['trs']} dataRows={ap['dataRows']} playerLinks={ap['playerLinks']}")
+                    print(f"=== {fed} ALLPLAYERS: counts={ap['counts']} dataRows={ap['dataRows']} playerLinks={ap['playerLinks']}")
                     print(f"    head={ap['head']}")
                     for s in ap['sample']: print(f"    row={s}")
                 except Exception as e:
