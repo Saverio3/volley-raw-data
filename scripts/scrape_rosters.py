@@ -15,7 +15,22 @@ from playwright.sync_api import sync_playwright
 ap = argparse.ArgumentParser()
 ap.add_argument("--only", nargs="*", help="limit to these <country>-<gender> keys")
 ap.add_argument("--latest", action="store_true", help="only most recent season per competition")
+ap.add_argument("--diag", action="store_true", help="dump page-structure signals for the first comp/team of each key")
 args = ap.parse_args()
+
+HOME_DIAG = """() => ({
+  teamDetails: document.querySelectorAll('a[href*="CompetitionTeamDetails"]').length,
+  teamAnchorsAny: document.querySelectorAll('a[href*="Team"]').length,
+  allAnchors: document.querySelectorAll('a').length,
+  sampleTeamHrefs: [...document.querySelectorAll('a')].map(a=>a.getAttribute('href')).filter(h=>h&&/team/i.test(h)).slice(0,6),
+})"""
+TEAM_DIAG = """() => ({
+  teamPlayerImgs: document.querySelectorAll('img[src*="TeamPlayer"]').length,
+  allImgs: document.querySelectorAll('img').length,
+  playerDetail: document.querySelectorAll('a[href*="PlayerDetails"]').length,
+  sampleImgSrc: [...document.querySelectorAll('img')].map(i=>i.getAttribute('src')).filter(Boolean).slice(0,10),
+  textSample: (document.body.innerText||'').replace(/\\s+/g,' ').slice(0,500),
+})"""
 
 cfg = {k: v for k, v in json.load(open("config.json")).items() if not k.startswith("_")}
 BADNAME = re.compile(r"league|championship|volley\s|women|men\b|serie|liga|division|\d{4}", re.I)
@@ -131,6 +146,30 @@ with sync_playwright() as p:
     b = p.chromium.launch()
     pg = b.new_page()
     done = 0
+    if args.diag:
+        seen_fed = set()
+        for country, gender, fed, comp, season, cid in jobs:
+            if fed in seen_fed: continue
+            seen_fed.add(fed)
+            try:
+                pg.goto(f"https://{fed}-web.dataproject.com/CompetitionHome.aspx?ID={cid}", wait_until="networkidle", timeout=90000)
+                pg.wait_for_timeout(3000)
+                hd = pg.evaluate(HOME_DIAG)
+                print(f"\n=== {fed} (cid {cid}) HOME: {hd}")
+                tj = pg.evaluate(TEAMS_JS); teams = tj.get("out", {})
+                if teams:
+                    tid = list(teams.keys())[0]
+                    pg.goto(f"https://{fed}-web.dataproject.com/CompetitionTeamDetails.aspx?TeamID={tid}&ID={cid}", wait_until="networkidle", timeout=90000)
+                    pg.wait_for_timeout(2500)
+                    td = pg.evaluate(TEAM_DIAG)
+                    print(f"=== {fed} TEAM {tid}: imgs_TeamPlayer={td['teamPlayerImgs']} allImgs={td['allImgs']} playerDetail={td['playerDetail']}")
+                    print(f"    sampleImgSrc={td['sampleImgSrc']}")
+                    print(f"    text='{td['textSample']}'")
+                else:
+                    print(f"=== {fed} TEAM: no teams found on home page")
+            except Exception as e:
+                print(f"=== {fed} DIAG fail: {str(e)[:120]}")
+        b.close(); print("DIAG DONE"); raise SystemExit
     for country, gender, fed, comp, season, cid in jobs:
         out = f"data/rosters/{fed}__{cid}__{season}.csv"
         try:

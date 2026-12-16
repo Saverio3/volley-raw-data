@@ -10,6 +10,10 @@ on:
         description: "Only the most recent season per competition"
         type: boolean
         default: false
+      diag:
+        description: "Diagnostic: dump page structure for each fed, no scrape"
+        type: boolean
+        default: false
 permissions:
   contents: write
 jobs:
@@ -25,7 +29,7 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install -q playwright && python -m playwright install --with-deps chromium
-      - run: python scripts/scrape_rosters.py ${{ inputs.only && format('--only {0}', inputs.only) || '' }} ${{ inputs.latest && '--latest' || '' }}
+      - run: python scripts/scrape_rosters.py ${{ inputs.only && format('--only {0}', inputs.only) || '' }} ${{ inputs.latest && '--latest' || '' }} ${{ inputs.diag && '--diag' || '' }}
       - name: commit rosters
         run: |
           git config user.email "actions@github.com"; git config user.name "roster-scraper"
