@@ -58,7 +58,7 @@ ROLE = {
 }
 # longest keys first so "middle blocker" matches before "middle", etc.
 ROLE_KEYS = sorted(ROLE, key=len, reverse=True)
-ROLE_PATTERN = "|".join(re.escape(k) for k in ROLE_KEYS)
+ROLE_PATTERN = "|".join(ROLE_KEYS)  # plain words/hyphens — safe as an alternation, no escaping
 def map_role(txt):
     t = (txt or "").strip().lower()
     for k in ROLE_KEYS:
@@ -92,7 +92,7 @@ TEAMS_JS = """() => {
 # number, and cut the name off at the first role word (any language) OR the first digit — so the name
 # is language-independent and never includes the position or height.
 ROSTER_JS = ("""() => {
-  const roleRe = new RegExp('(' + __ROLE__ + ')', 'i');
+  const roleRe = new RegExp('(__ROLE__)', 'i');
   const rows = [], seen = new Set();
   let dbg = '';
   document.querySelectorAll('img[src*="TeamPlayer_"]').forEach(img => {
