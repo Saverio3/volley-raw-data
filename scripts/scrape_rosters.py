@@ -151,19 +151,20 @@ ROSTER_JS = ("""() => {
     let txt = (cont.innerText||'').replace(/\\s+/g,' ').trim();
     if (!dbg) dbg = txt.slice(0,200);
     txt = txt.replace(/^[\\s#]*[-–]?\\s*\\d{0,3}\\s*/,'').replace(/^[\\s#\\-–]+/,''); // drop jersey #
-    // collect word tokens up to the first digit (the roster columns go: name, position, height...)
-    const toks = [];
+    // name = leading tokens, stopping at the FIRST digit OR known position/transfer word
+    // (so "ROSELY NOGUEIRA Terminado em 30/..." stops at "Terminado", not after it)
+    const toks = []; let role = '', hitKnown = false;
     for (const tk of txt.split(' ')){
       if (/\\d/.test(tk)) break;
       const c = clean(tk);
-      if (c) toks.push({raw: tk, c});
+      if (!c) continue;
+      if (posSet.has(c)) { role = tk; hitKnown = true; break; }
+      toks.push({raw: tk, c});
+      if (toks.length >= 5) break;
     }
-    // strip trailing KNOWN position / transfer-note words
-    let role = '', stripped = false;
-    while (toks.length && posSet.has(toks[toks.length-1].c)) { role = toks.pop().raw; stripped = true; }
-    // if none was recognised and 3+ tokens remain, the last is likely a position word in a language
-    // we don't list — drop it so it never pollutes the name
-    if (!stripped && toks.length >= 3) role = toks.pop().raw;
+    // if we stopped on a digit (no known word) and 3+ tokens remain, the last is likely a
+    // position word in a language we don't list — drop it
+    if (!hitKnown && toks.length >= 3) role = toks.pop().raw;
     const name = toks.slice(0,4).map(t=>t.raw).join(' ')
       .replace(/[^A-Za-z\\u00C0-\\u024F'’\\-\\. ]/g,'').replace(/\\s+/g,' ').trim();
     if (name.length >= 2) rows.push({pid, name, role});
