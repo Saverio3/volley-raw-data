@@ -55,7 +55,15 @@ ROLE = {
     "ütő": "OH", "band": "OH",
     "middle-blocker": "MB", "middle blocker": "MB", "middle": "MB", "centrale": "MB", "central": "MB",
     "blokař": "MB", "blokařka": "MB", "midtblokker": "MB", "mitte": "MB", "blocker": "MB", "center": "MB",
-    "opplegger": "S", "kõik": "S",
+    "opplegger": "S",
+    # Portuguese (Brazil)
+    "levantador": "S", "levantadora": "S", "oposto": "OPP", "oposta": "OPP", "ponteiro": "OH",
+    "ponteira": "OH", "líbero": "L", "centralo": "MB",
+    # Swedish / Finnish / Slovak / French (table-layout federations)
+    "spelfördelare": "S", "passare": "S", "passari": "S", "yleispelaaja": "OPP", "keskitorjuja": "MB",
+    "hakkuri": "OPP", "pistemies": "OH", "univerzál": "OPP", "smečiar": "OH", "smečiarka": "OH",
+    "blokár": "MB", "blokárka": "MB", "passeur": "S", "passeuse": "S", "pointu": "OPP", "pointue": "OPP",
+    "réceptionneur": "OH", "réceptionneuse": "OH", "libéro": "L", "diagonaal": "OPP",
 }
 # longest keys first so "middle blocker" matches before "middle", etc.
 ROLE_KEYS = sorted(ROLE, key=len, reverse=True)
@@ -73,7 +81,8 @@ for _k in ROLE:
     for _t in re.split(r"[^0-9A-Za-zÀ-ɏ]+", _k):
         if len(_t) > 2: POS_TOKENS.add(_t.lower())
 POS_TOKENS |= {"ends", "starts", "until", "from", "till", "konci", "končí", "slutter", "endet",
-               "begint", "fino", "desde", "hasta", "fins", "cedido", "baja"}
+               "begint", "fino", "desde", "hasta", "fins", "cedido", "baja", "terminado", "terminou",
+               "slutar", "lämnar", "paattyy", "päättyy", "fino al", "al"}
 POSTOKENS_JS = ",".join("'" + t.replace("'", "") + "'" for t in sorted(POS_TOKENS))
 
 # JS: from a CompetitionHome page, collect {teamId, name}. The name sits in the anchor's
@@ -139,18 +148,21 @@ ROSTER_JS = ("""() => {
     let txt = (cont.innerText||'').replace(/\\s+/g,' ').trim();
     if (!dbg) dbg = txt.slice(0,200);
     txt = txt.replace(/^[\\s#]*[-–]?\\s*\\d{0,3}\\s*/,'').replace(/^[\\s#\\-–]+/,''); // drop jersey #
-    // name = leading word tokens until a digit, a position word, or a transfer-note word
-    const toks = txt.split(' ');
-    const nameToks = []; let role = '';
-    for (const tk of toks){
+    // collect word tokens up to the first digit (the roster columns go: name, position, height...)
+    const toks = [];
+    for (const tk of txt.split(' ')){
       if (/\\d/.test(tk)) break;
       const c = clean(tk);
-      if (!c) continue;
-      if (posSet.has(c)) { role = tk; break; }
-      nameToks.push(tk);
-      if (nameToks.length >= 4) break;
+      if (c) toks.push({raw: tk, c});
     }
-    const name = nameToks.join(' ').replace(/[^A-Za-z\\u00C0-\\u024F'’\\-\\. ]/g,'').replace(/\\s+/g,' ').trim();
+    // strip trailing KNOWN position / transfer-note words
+    let role = '', stripped = false;
+    while (toks.length && posSet.has(toks[toks.length-1].c)) { role = toks.pop().raw; stripped = true; }
+    // if none was recognised and 3+ tokens remain, the last is likely a position word in a language
+    // we don't list — drop it so it never pollutes the name
+    if (!stripped && toks.length >= 3) role = toks.pop().raw;
+    const name = toks.slice(0,4).map(t=>t.raw).join(' ')
+      .replace(/[^A-Za-z\\u00C0-\\u024F'’\\-\\. ]/g,'').replace(/\\s+/g,' ').trim();
     if (name.length >= 2) rows.push({pid, name, role});
   });
   return {rows, dbg};
