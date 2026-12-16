@@ -55,30 +55,35 @@ TEAMS_JS = """() => {
   return out;
 }"""
 
-# JS: from a CompetitionTeamDetails page, collect players: name + nearby role text.
+# JS: players are rendered as cards with an image named TeamPlayer_<teamid>_<playerid>.jpg,
+# and the card text holds "<number> <NAME> <ROLE> <height> cm <year>". No <a> links.
 ROSTER_JS = """() => {
-  const rows = [];
-  const seen = new Set();
-  document.querySelectorAll('a[href*="PlayerDetails.aspx"]').forEach(a => {
-    const m = a.href.match(/PlayerID=(\\d+)/i); if (!m) return;
+  const roleRe = /(Libero|Setter|Opposite|Opposto|Diagonale|Wing[- ]?spiker|Outside(?: hitter)?|Spiker|Schiacciatore|Schiacciatrice|Middle[- ]?blocker|Middle|Centrale|Palleggiator[ei]|Band)/i;
+  const rows = [], seen = new Set();
+  let dbg = '';
+  document.querySelectorAll('img[src*="TeamPlayer_"]').forEach(img => {
+    const m = (img.getAttribute('src')||'').match(/TeamPlayer_\\d+_(\\d+)/);
+    if (!m) return;
     const pid = m[1];
-    const name = (a.innerText || a.getAttribute('title') || '').replace(/\\s+/g,' ').trim();
-    if (!name || name.length < 2) return;
-    const key = pid + '|' + name;
-    if (seen.has(key)) return; seen.add(key);
-    // climb up to a card/row and read its text for a role keyword
-    let el = a, role = '';
-    for (let i=0; i<5 && el; i++) {
-      el = el.parentElement; if (!el) break;
+    if (seen.has(pid)) return; seen.add(pid);
+    // climb to the smallest ancestor that looks like a single player card
+    let el = img, cont = null;
+    for (let i=0;i<8 && el;i++){ el = el.parentElement; if(!el) break;
       const t = (el.innerText||'');
-      if (/libero|setter|opposite|opposto|diagonale|wing|outside|spiker|schiacc|middle|centrale|palleggiat|band/i.test(t)) {
-        const mm = t.match(/(libero|setter|opposite|opposto|diagonale|wing[- ]?spiker|outside(?: hitter)?|spiker|schiacciatore|schiacciatrice|middle[- ]?blocker|middle|centrale|palleggiatore|palleggiatrice|band)/i);
-        if (mm) { role = mm[1]; break; }
-      }
+      if (roleRe.test(t) && t.length < 240) { cont = el; break; }
+    }
+    let name='', role='';
+    if (cont){
+      const txt = (cont.innerText||'').replace(/\\s+/g,' ').trim();
+      if (!dbg) dbg = txt.slice(0,200);
+      const rm = txt.match(roleRe); role = rm ? rm[1] : '';
+      let before = role ? txt.slice(0, txt.search(roleRe)) : txt;
+      before = before.replace(/^\\D*?(\\d+\\s*)/,'');            // drop leading jersey number
+      name = before.replace(/[^A-Za-z\\u00C0-\\u024F'’\\-\\. ]/g,' ').replace(/\\s+/g,' ').trim();
     }
     rows.push({pid, name, role});
   });
-  return rows;
+  return {rows, dbg};
 }"""
 
 jobs = []
@@ -107,14 +112,18 @@ with sync_playwright() as p:
                     wait_until="networkidle", timeout=90000)
             pg.wait_for_timeout(1500)
             teams = pg.evaluate(TEAMS_JS)  # {teamid: name}
-            rows = []
+            rows = []; first = True
             for tid, tname in teams.items():
                 try:
                     pg.goto(f"https://{fed}-web.dataproject.com/CompetitionTeamDetails.aspx?TeamID={tid}&ID={cid}",
                             wait_until="networkidle", timeout=90000)
-                    pg.wait_for_timeout(1200)
-                    players = pg.evaluate(ROSTER_JS)
+                    pg.wait_for_timeout(1800)
+                    res = pg.evaluate(ROSTER_JS)
+                    players = res.get("rows", [])
+                    if first:
+                        print(f"  DEBUG {tname}: n={len(players)} card='{res.get('dbg','')[:120]}'"); first = False
                     for pl in players:
+                        if not pl["name"]: continue
                         rows.append(dict(cid=cid, season=season, teamid=tid, team=tname,
                                          player=pl["name"], nkey=nkey(pl["name"]),
                                          pos=map_role(pl["role"]) or "", role_raw=pl["role"]))
