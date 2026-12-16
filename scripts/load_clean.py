@@ -1,7 +1,7 @@
 """Clean loader: official .xls stats (downloaded) + team mapping
    (men from the file's Team column; women from the archived match CSV, by most-common team name).
    Wipes prior Greek data so this is the single clean source."""
-import os, io, re, json, statistics, requests, pandas as pd
+import os, io, re, json, statistics, unicodedata, requests, pandas as pd
 from collections import defaultdict, Counter
 
 URL = os.environ["SUPABASE_URL"].rstrip("/"); KEY = os.environ["SUPABASE_SERVICE_ROLE_KEY"]
@@ -50,6 +50,20 @@ def women_teammap(fed, cid, season):
         if pd.notna(r.get("tname")): bn[norm(r["name"])][str(r["tname"]).strip()] += 1
     return {k: v.most_common(1)[0][0] for k, v in bn.items() if v}
 
+def nkey(s):  # accent/order/case-insensitive name key — matches scrape_rosters.py
+    s = unicodedata.normalize("NFKD", str(s)).encode("ascii", "ignore").decode()
+    return " ".join(sorted(re.findall(r"[a-z]+", s.lower())))
+
+def load_roster(fed, cid, season):
+    """Official squad from DataProject team pages: {nkey: (team_name, position_or_None)}."""
+    p = f"data/rosters/{fed}__{cid}__{season}.csv"
+    if not os.path.exists(p): return {}
+    out = {}
+    for _, r in pd.read_csv(p).iterrows():
+        k = str(r.get("nkey") or "").strip()
+        if k: out[k] = (str(r["team"]).strip(), (str(r.get("pos") or "").strip() or None))
+    return out
+
 def infer_pos(att, blocks, rec, sets):
     s = sets or 1
     a, b, rc = att / s, blocks / s, rec / s
@@ -58,28 +72,39 @@ def infer_pos(att, blocks, rec, sets):
     if b >= 0.7 and a < 4.5: return "MB"     # middle blocker
     return "OH"                              # outside / opposite hitter
 
-# Position-aware rating: everyone is scored, standardized within their position group.
-POS_METRIC = {
-    "L":  lambda x: 0.7 * x["rec_set"] + 0.3 * (x["rec_exc"] or 0) * 5,
-    "S":  lambda x: 0.4 * x["aset"] + 0.3 * x["bset"] + 0.3 * x["kset"],
-    "MB": lambda x: 0.5 * x["bset"] + 0.3 * (x["hit"] or 0) + 0.2 * x["kset"],
-    "OH": lambda x: 0.45 * (x["hit"] or 0) + 0.35 * x["kset"] + 0.12 * x["bset"] + 0.08 * x["aset"],
+# Every facet is computed for EVERY player (full stats kept); the SCORE blends them with
+# position weights so relevant facets dominate and off-position ones still count a little.
+# Facets: atk=kills/set, eff=hit%, blk=blocks/set, srv=aces/set, rcv=reception positivity, rvol=rec/set
+POS_W = {   #        atk   eff   blk   srv   rcv   rvol
+    "OH":  dict(atk=.32, eff=.18, blk=.12, srv=.10, rcv=.18, rvol=.10),
+    "OPP": dict(atk=.42, eff=.20, blk=.18, srv=.15, rcv=.03, rvol=.02),
+    "MB":  dict(atk=.20, eff=.18, blk=.42, srv=.10, rcv=.06, rvol=.04),
+    "S":   dict(atk=.14, eff=.10, blk=.26, srv=.26, rcv=.12, rvol=.12),
+    "L":   dict(atk=.00, eff=.00, blk=.00, srv=.05, rcv=.45, rvol=.50),
 }
+FACETS = ["atk", "eff", "blk", "srv", "rcv", "rvol"]
 def ratings_for(rin):
+    pool = [x for x in rin if (x["sets"] or 0) >= 4]  # need minimal court time
+    if len(pool) < 6: return {x["pid"]: 60 for x in pool}
+    # league-wide mean/std per facet (missing facet -> neutral, contributes 0)
+    stats = {}
+    for fct in FACETS:
+        vals = [x[fct] for x in pool if x[fct] is not None]
+        if vals:
+            m = statistics.mean(vals); sd = statistics.pstdev(vals) or 1.0
+        else:
+            m, sd = 0.0, 1.0
+        stats[fct] = (m, sd)
     out = {}
-    groups = defaultdict(list)
-    for x in rin:
-        if (x["sets"] or 0) >= 4:  # need minimal playing time for a meaningful score
-            groups[x["pos"]].append(x)
-    for pos, xs in groups.items():
-        f = POS_METRIC[pos]
-        vals = [f(x) for x in xs]
-        if len(xs) < 4:
-            for x in xs: out[x["pid"]] = 55
-            continue
-        m = statistics.mean(vals); sd = statistics.pstdev(vals) or 1.0
-        for x in xs:
-            out[x["pid"]] = max(1, min(99, round(50 + 15 * ((f(x) - m) / sd))))
+    for x in pool:
+        w = POS_W.get(x["pos"], POS_W["OH"])
+        z = 0.0
+        for fct in FACETS:
+            if x[fct] is None: continue
+            m, sd = stats[fct]
+            z += w[fct] * ((x[fct] - m) / sd)
+        out[x["pid"]] = max(1, min(99, round(58 + 16 * z)))  # 58 baseline so mid players sit ~50-65
+    return out
     return out
 
 cfg = {k: v for k, v in json.load(open("config.json")).items() if not k.startswith("_")}
@@ -115,11 +140,15 @@ for j in jobs:
         print("MISSING", path); continue
     df = load_xls(path)
     wmap = women_teammap(j["fed"], j["cid"], season) if g == "women" else {}
+    rmap = load_roster(j["fed"], j["cid"], season)  # official squad: {nkey: (team, pos)}
     lg = rest("GET", "leagues", params={"select": "id", "slug": f"eq.{lslug}"}).json()[0]["id"]
+    print(f"  {lslug} {season}: roster players={len(rmap)}")
 
     def team_of(r):
+        ro = rmap.get(nkey(fullname(r)))          # official roster is source of truth
+        if ro: return ro[0]
         if g == "men": return None if pd.isna(r["team"]) else str(r["team"]).strip()
-        return wmap.get(norm(fullname(r)))
+        return wmap.get(norm(fullname(r)))        # women fallback: match-archive guess
     teams = sorted({team_of(r) for _, r in df.iterrows() if team_of(r)})
     club_id = {}
     if teams:
@@ -128,14 +157,17 @@ for j in jobs:
         for c in rest("GET", "clubs", params={"select": "id,slug", "slug": f"in.{inlist(v['slug'] for v in cb.values())}"}).json():
             club_id[c["slug"]] = c["id"]
     def cid_of(t): return club_id.get(f"{lslug}-{slug(t)}") if t else None
+    def pos_of(r, att_, rec_):
+        ro = rmap.get(nkey(fullname(r)))
+        if ro and ro[1]: return ro[1]             # official position from the squad page
+        return infer_pos(att_, num(r["b_point"]), rec_, num(r["sets"]))  # else infer from stats
 
     players = {}
     for _, r in df.iterrows():
         k = slug(fullname(r)) + "-" + g
         att_ = sum(num(r[c]) for c in ["a_err","a_ex","a_blocked","a_neg","a_pos","a_kill"])
         rec_ = sum(num(r[c]) for c in ["r_err","r_ex","r_half","r_neg","r_pos","r_perf"])
-        pos = infer_pos(att_, num(r["b_point"]), rec_, num(r["sets"]))
-        players[k] = dict(slug=k, full_name=fullname(r), current_club_id=cid_of(team_of(r)), position=pos)
+        players[k] = dict(slug=k, full_name=fullname(r), current_club_id=cid_of(team_of(r)), position=pos_of(r, att_, rec_))
     rest("POST", "players", params={"on_conflict": "slug"}, body=list(players.values()), prefer="resolution=merge-duplicates,return=minimal")
     pid = {p["slug"]: p["id"] for p in rest("GET", "players", params={"select": "id,slug", "slug": f"in.{inlist(players.keys())}"}).json()}
 
@@ -152,8 +184,9 @@ for j in jobs:
             receptions=int(rec), reception_pos=int(num(r["r_pos"])), reception_exc=pct(r["r_exc_pct"]),
             hit_pct=hit, points=num(r["points"]), raw=dict(atk_blocked=int(num(r["a_blocked"])), serve_total=int(sum(num(r[c]) for c in ["s_err","s_ex","s_half","s_neg","s_pos","s_ace"]))))
         s1 = sets or 1
-        rin[p] = dict(pid=p, pos=infer_pos(att, blocks, rec, sets), sets=sets, att=att, hit=hit,
-            kset=kills/s1, bset=blocks/s1, aset=aces/s1, rec_set=rec/s1, rec_exc=pct(r["r_exc_pct"]))
+        recq = (num(r["r_pos"]) + num(r["r_perf"])) / rec if rec > 0 else None  # reception positivity
+        rin[p] = dict(pid=p, pos=pos_of(r, att, rec), sets=sets,
+            atk=kills/s1, eff=hit, blk=blocks/s1, srv=aces/s1, rcv=recq, rvol=rec/s1)
     rest("DELETE", "player_seasons", params={"league_id": f"eq.{lg}", "season": f"eq.{season}", "competition": "eq.league"}, prefer="return=minimal")
     psl = list(ps.values())
     for i in range(0, len(psl), 500): rest("POST", "player_seasons", body=psl[i:i+500], prefer="return=minimal")
