@@ -65,5 +65,53 @@ for (country, fed), (lrx, k) in SEASONLESS.items():
     else:
         print(f"{key}: NONE matched")
 
+# ---- WOMEN leagues (top division per federation) ----
+# Year-labelled women top leagues: (country, fed): regex
+WOMEN_HINTS = {
+    ("sweden", "svbf"): r"elitserien damer",
+    ("brazil", "cbv"): r"superliga( \w+)? feminina(?!\s+2\b)",
+    ("czechia", "cvf"): r"extraliga ženy",
+    ("finland", "lml"): r"mestaruusliiga( \d\d/\d\d)? naiset",
+    ("israel", "iva"): r"women league",
+    ("norway", "nvbf"): r"mizunoliga kvinner",
+    ("romania", "frv"): r"divizia a1 feminin",
+    ("switzerland", "swi"): r"volleyball nla women",
+    ("slovakia", "svf"): r"extraliga ženy",
+    ("iceland", "bli"): r"(úrvalsdeild|unbrokendeild|mizunodeild) kvenna",
+}
+for (country, fed), lrx in WOMEN_HINTS.items():
+    seasons = {}
+    for cid, lbl in feds.get(fed, []):
+        if re.search(lrx, lbl, re.I):
+            s = season(lbl)
+            if s and s not in seasons:
+                seasons[s] = int(cid)
+    key = f"{country}-women"
+    if seasons:
+        cfg[key] = {"fed": fed, "competitions": {"league": dict(sorted(seasons.items(), reverse=True))}}
+        print(f"{key}: {len(seasons)} seasons -> {sorted(seasons.keys(), reverse=True)}")
+    else:
+        print(f"{key}: NONE matched")
+
+# Season-less women leagues (positional): (country, fed): (regex, max_seasons)
+WOMEN_SEASONLESS = {
+    ("belgium", "bevl"): (r"belgian volley league women", 4),
+    ("bosnia", "osbih"): (r"premijer liga osbih - žene", 5),
+    ("bulgaria", "bvf"): (r"women top league", 2),
+    ("germany", "vbl"): (r"1\. bundesliga frauen", 12),
+    ("slovenia", "ozs"): (r"1a\. dol ženske", 6),
+    ("spain", "rfevb"): (r"liga iberdrola", 4),
+}
+for (country, fed), (lrx, k) in WOMEN_SEASONLESS.items():
+    ids = sorted(int(cid) for cid, lbl in feds.get(fed, []) if re.search(lrx, lbl, re.I))
+    ids = ids[-k:]
+    seasons = {season_back(i): cid for i, cid in enumerate(reversed(ids))}
+    key = f"{country}-women"
+    if seasons:
+        cfg[key] = {"fed": fed, "competitions": {"league": dict(sorted(seasons.items(), reverse=True))}}
+        print(f"{key}: {len(seasons)} seasons (positional) -> {sorted(seasons.keys(), reverse=True)}")
+    else:
+        print(f"{key}: NONE matched")
+
 json.dump(cfg, open("config.json", "w", encoding="utf-8"), indent=2)
 print("config.json updated")
