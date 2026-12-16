@@ -249,11 +249,20 @@ with sync_playwright() as p:
                     }""")
                     print(f"=== {fed} ALLPLAYERS: counts={ap['counts']} dataRows={ap['dataRows']} playerLinks={ap['playerLinks']}")
                     print(f"    head={ap['head']}")
+                    # try to trigger the grid load (search/filter button)
+                    btns = pg.evaluate("""() => [...document.querySelectorAll('input[type=image],input[type=submit],a,span[onclick]')].map((e,i)=>({i,id:e.id||'',cls:(e.className||'').slice(0,30),t:(e.alt||e.value||e.innerText||'').slice(0,25)})).filter(x=>/search|cerca|filtr|view|load|go\\b/i.test(x.id+x.cls+x.t)).slice(0,8)""")
+                    print(f"    btns={btns}")
+                    for sel in ["input[id*=Search]","input[id*=search]","a[id*=Search]","input[type=image]"]:
+                        try:
+                            el=pg.query_selector(sel)
+                            if el: el.click(); pg.wait_for_timeout(5000); break
+                        except Exception: pass
                     aprr = pg.evaluate("""() => {
                       const rr=[...document.querySelectorAll('tr.rgRow, tr.rgAltRow, [class*=rgRow]')];
-                      return rr.slice(0,5).map(r=>(r.innerText||'').replace(/\\s+/g,' ').trim().slice(0,140));
+                      return {n:rr.length, texts:rr.slice(0,5).map(r=>(r.innerText||'').replace(/\\s+/g,' ').trim().slice(0,140))};
                     }""")
-                    for t in aprr: print(f"    aprow='{t}'")
+                    print(f"    after-click rgRow n={aprr['n']}")
+                    for t in aprr['texts']: print(f"    aprow='{t}'")
                 except Exception as e:
                     print(f"=== {fed} ALLPLAYERS fail: {str(e)[:120]}")
             except Exception as e:
