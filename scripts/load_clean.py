@@ -107,7 +107,10 @@ def ratings_for(rin):
     return out
     return out
 
+import argparse
+_ap = argparse.ArgumentParser(); _ap.add_argument("--only", nargs="*"); _args = _ap.parse_args()
 cfg = {k: v for k, v in json.load(open("config.json")).items() if not k.startswith("_")}
+if _args.only: cfg = {k: v for k, v in cfg.items() if k in _args.only}
 
 # build job list
 jobs = []

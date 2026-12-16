@@ -1,5 +1,11 @@
 name: load_clean
-on: { workflow_dispatch: {} }
+on:
+  workflow_dispatch:
+    inputs:
+      only:
+        description: "Limit to keys (space-separated, e.g. 'greece-women'); blank = all"
+        required: false
+        default: ""
 jobs:
   load:
     runs-on: ubuntu-latest
@@ -13,7 +19,7 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install -q requests pandas xlrd
-      - run: python scripts/load_clean.py
+      - run: python scripts/load_clean.py ${{ inputs.only && format('--only {0}', inputs.only) || '' }}
         env:
           SUPABASE_URL: "https://vrosepjopwqgfnpefkki.supabase.co"
           SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
