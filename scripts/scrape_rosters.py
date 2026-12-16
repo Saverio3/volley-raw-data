@@ -78,12 +78,29 @@ ROSTER_JS = """() => {
       if (!dbg) dbg = txt.slice(0,200);
       const rm = txt.match(roleRe); role = rm ? rm[1] : '';
       let before = role ? txt.slice(0, txt.search(roleRe)) : txt;
-      before = before.replace(/^\\D*?(\\d+\\s*)/,'');            // drop leading jersey number
+      before = before.replace(/Ends at.*$/i,'').replace(/Starts at.*$/i,'');  // drop transfer dates
+      before = before.replace(/^[-\\s]*\\d*\\s*/,'');           // drop leading "- " and jersey number
       name = before.replace(/[^A-Za-z\\u00C0-\\u024F'’\\-\\. ]/g,' ').replace(/\\s+/g,' ').trim();
     }
     rows.push({pid, name, role});
   });
   return {rows, dbg};
+}"""
+
+# Team name from the team page itself (CompetitionHome anchors carry no text).
+TEAMNAME_JS = """() => {
+  const bad = /details|statistics|competition|home|dataproject/i;
+  const cands = [];
+  document.querySelectorAll('[id*="TeamName" i],[class*="TeamName" i],h1,h2,.PageTitle,#Content_Main_LB_Team').forEach(e=>{
+    const t=(e.innerText||'').replace(/\\s+/g,' ').trim();
+    if(t && t.length>2 && t.length<60 && !bad.test(t)) cands.push(t);
+  });
+  // team crest alt as fallback
+  document.querySelectorAll('img[src*="/Teams/" i],img[src*="TeamLogo" i]').forEach(im=>{
+    const a=(im.getAttribute('alt')||'').trim(); if(a && a.length>2 && a.length<60) cands.push(a);
+  });
+  let title=(document.title||'').split(/[-|]/)[0].trim();
+  return {pick: cands[0] || title || '', title, cands: cands.slice(0,4)};
 }"""
 
 jobs = []
@@ -120,11 +137,13 @@ with sync_playwright() as p:
                     pg.wait_for_timeout(1800)
                     res = pg.evaluate(ROSTER_JS)
                     players = res.get("rows", [])
+                    nm = pg.evaluate(TEAMNAME_JS)
+                    tn = (nm.get("pick") or tname or f"Team {tid}").strip()
                     if first:
-                        print(f"  DEBUG {tname}: n={len(players)} card='{res.get('dbg','')[:120]}'"); first = False
+                        print(f"  DEBUG team='{tn}' cands={nm.get('cands')} title='{nm.get('title','')[:40]}' n={len(players)} card='{res.get('dbg','')[:110]}'"); first = False
                     for pl in players:
                         if not pl["name"]: continue
-                        rows.append(dict(cid=cid, season=season, teamid=tid, team=tname,
+                        rows.append(dict(cid=cid, season=season, teamid=tid, team=tn,
                                          player=pl["name"], nkey=nkey(pl["name"]),
                                          pos=map_role(pl["role"]) or "", role_raw=pl["role"]))
                 except Exception as e:
