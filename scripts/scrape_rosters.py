@@ -55,15 +55,26 @@ ROLE = {
     "ütő": "OH", "band": "OH",
     "middle-blocker": "MB", "middle blocker": "MB", "middle": "MB", "centrale": "MB", "central": "MB",
     "blokař": "MB", "blokařka": "MB", "midtblokker": "MB", "mitte": "MB", "blocker": "MB", "center": "MB",
+    "opplegger": "S", "kõik": "S",
 }
 # longest keys first so "middle blocker" matches before "middle", etc.
 ROLE_KEYS = sorted(ROLE, key=len, reverse=True)
-ROLE_PATTERN = "|".join(ROLE_KEYS)  # plain words/hyphens — safe as an alternation, no escaping
 def map_role(txt):
     t = (txt or "").strip().lower()
     for k in ROLE_KEYS:
         if k in t: return ROLE[k]
     return None
+
+# Single lowercase tokens that mark where the NAME ends on a roster row: the position column
+# and common transfer-note words (any language). Name = tokens before the first of these or a digit.
+POS_TOKENS = set()
+for _k in ROLE:
+    POS_TOKENS.add(re.sub(r"[^0-9a-zÀ-ɏ]", "", _k.lower()))  # cleaned full key (e.g. middleblocker)
+    for _t in re.split(r"[^0-9A-Za-zÀ-ɏ]+", _k):
+        if len(_t) > 2: POS_TOKENS.add(_t.lower())
+POS_TOKENS |= {"ends", "starts", "until", "from", "till", "konci", "končí", "slutter", "endet",
+               "begint", "fino", "desde", "hasta", "fins", "cedido", "baja"}
+POSTOKENS_JS = ",".join("'" + t.replace("'", "") + "'" for t in sorted(POS_TOKENS))
 
 # JS: from a CompetitionHome page, collect {teamId, name}. The name sits in the anchor's
 # title, a child img alt/title, or the surrounding row — try all, longest wins.
@@ -92,9 +103,10 @@ TEAMS_JS = """() => {
 # number, and cut the name off at the first role word (any language) OR the first digit — so the name
 # is language-independent and never includes the position or height.
 ROSTER_JS = ("""() => {
-  const roleRe = new RegExp('(__ROLE__)', 'i');
+  const posSet = new Set([__POSTOKENS__]);
   const rows = [], seen = new Set();
   let dbg = '';
+  const clean = s => s.toLowerCase().replace(/[^0-9a-z\\u00C0-\\u024F]/g,'');
   document.querySelectorAll('img[src*="TeamPlayer_"]').forEach(img => {
     const m = (img.getAttribute('src')||'').match(/TeamPlayer_\\d+_(\\d+)/);
     if (!m) return;
@@ -104,25 +116,30 @@ ROSTER_JS = ("""() => {
     let el = img, cont = null;
     for (let i=0;i<8 && el;i++){ el = el.parentElement; if(!el) break;
       const t = (el.innerText||'').trim();
-      if (!/[A-Za-z\\u00C0-\\u024F]{3,}/.test(t)) continue;   // need real name letters, not a number cell
+      if (!/[A-Za-z\\u00C0-\\u024F]{3,}/.test(t)) continue;
       if (el.tagName === 'TR') { cont = el; break; }
       if (t.length < 160) { cont = el; break; }
     }
     if (!cont) cont = img.parentElement;
     let txt = (cont.innerText||'').replace(/\\s+/g,' ').trim();
     if (!dbg) dbg = txt.slice(0,200);
-    txt = txt.replace(/Ends at.*$/i,'').replace(/Starts at.*$/i,'');       // drop transfer notes
     txt = txt.replace(/^[\\s#]*[-–]?\\s*\\d{0,3}\\s*/,'').replace(/^[\\s#\\-–]+/,''); // drop jersey #
-    const rm = txt.match(roleRe); const role = rm ? rm[0] : '';
-    let cut = txt.length;
-    if (rm) cut = Math.min(cut, txt.search(roleRe));
-    const dm = txt.match(/\\d/); if (dm) cut = Math.min(cut, txt.indexOf(dm[0]));
-    let name = txt.slice(0, cut).replace(/[^A-Za-z\\u00C0-\\u024F'’\\-\\. ]/g,' ').replace(/\\s+/g,' ').trim();
-    name = name.split(' ').slice(0,4).join(' ');                           // cap at 4 tokens
+    // name = leading word tokens until a digit, a position word, or a transfer-note word
+    const toks = txt.split(' ');
+    const nameToks = []; let role = '';
+    for (const tk of toks){
+      if (/\\d/.test(tk)) break;
+      const c = clean(tk);
+      if (!c) continue;
+      if (posSet.has(c)) { role = tk; break; }
+      nameToks.push(tk);
+      if (nameToks.length >= 4) break;
+    }
+    const name = nameToks.join(' ').replace(/[^A-Za-z\\u00C0-\\u024F'’\\-\\. ]/g,'').replace(/\\s+/g,' ').trim();
     if (name.length >= 2) rows.push({pid, name, role});
   });
   return {rows, dbg};
-}""").replace("__ROLE__", ROLE_PATTERN)
+}""").replace("__POSTOKENS__", POSTOKENS_JS)
 
 # Team name from the team page itself (CompetitionHome anchors carry no text).
 TEAMNAME_JS = """() => {
