@@ -71,7 +71,7 @@ for key, entry in cfg.items():
     lname = f"{country.title()} — {'Women' if gender == 'women' else 'Men'}"
     for comp, seasons in entry["competitions"].items():
         if comp != "league": continue  # load league into the app; cups archived only for now
-        for season, cid in seasons.items():
+        for season, cid in sorted(seasons.items()):  # oldest first so newest season sets current_club_id last
             jobs.append(dict(country=country, gender=gender, fed=entry["fed"], comp=comp, season=season, cid=cid, lslug=lslug, lname=lname))
 
 # wipe existing data for the leagues we're about to load
