@@ -44,5 +44,26 @@ for (country, fed), lrx in HINTS.items():
         print(f"{key}: {len(seasons)} seasons -> {sorted(seasons.keys(), reverse=True)}")
     else:
         print(f"{key}: NONE matched")
+# Season-less federations: labels carry no year, but competition IDs run in season order.
+# Assign seasons positionally from the current one backward. (country, fed): (regex, max_seasons)
+SEASONLESS = {
+    ("germany", "vbl"): (r"1\. Bundesliga Männer", 12),
+    ("belgium", "bevl"): (r"LOTTO VOLLEY LEAGUE MEN", 4),
+    ("slovenia", "ozs"): (r"Superliga moški|1\. DOL moški", 4),
+}
+def season_back(n):
+    y = 2026 - n
+    return f"{y}-{str(y + 1)[-2:]}"
+for (country, fed), (lrx, k) in SEASONLESS.items():
+    ids = sorted(int(cid) for cid, lbl in feds.get(fed, []) if re.search(lrx, lbl, re.I))
+    ids = ids[-k:]  # most recent k (highest IDs)
+    seasons = {season_back(i): cid for i, cid in enumerate(reversed(ids))}
+    key = f"{country}-men"
+    if seasons:
+        cfg[key] = {"fed": fed, "competitions": {"league": dict(sorted(seasons.items(), reverse=True))}}
+        print(f"{key}: {len(seasons)} seasons (positional) -> {sorted(seasons.keys(), reverse=True)}")
+    else:
+        print(f"{key}: NONE matched")
+
 json.dump(cfg, open("config.json", "w", encoding="utf-8"), indent=2)
 print("config.json updated")
