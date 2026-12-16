@@ -50,15 +50,36 @@ def women_teammap(fed, cid, season):
         if pd.notna(r.get("tname")): bn[norm(r["name"])][str(r["tname"]).strip()] += 1
     return {k: v.most_common(1)[0][0] for k, v in bn.items() if v}
 
+def infer_pos(att, blocks, rec, sets):
+    s = sets or 1
+    a, b, rc = att / s, blocks / s, rec / s
+    if a < 1.0 and rc > 2.0: return "L"      # libero
+    if a < 2.0 and b < 0.4 and rc < 2.0: return "S"   # setter (low attack/block/reception)
+    if b >= 0.7 and a < 4.5: return "MB"     # middle blocker
+    return "OH"                              # outside / opposite hitter
+
+# Position-aware rating: everyone is scored, standardized within their position group.
+POS_METRIC = {
+    "L":  lambda x: 0.7 * x["rec_set"] + 0.3 * (x["rec_exc"] or 0) * 5,
+    "S":  lambda x: 0.4 * x["aset"] + 0.3 * x["bset"] + 0.3 * x["kset"],
+    "MB": lambda x: 0.5 * x["bset"] + 0.3 * (x["hit"] or 0) + 0.2 * x["kset"],
+    "OH": lambda x: 0.45 * (x["hit"] or 0) + 0.35 * x["kset"] + 0.12 * x["bset"] + 0.08 * x["aset"],
+}
 def ratings_for(rin):
-    elig = [x for x in rin if x["att"] >= MIN_ATT]
-    if len(elig) < 5: return {x["pid"]: 65 for x in elig}
-    def ms(v): m = statistics.mean(v); return m, (statistics.pstdev(v) or 1.0)
-    mh = ms([x["hit"] or 0 for x in elig]); mp = ms([x["pset"] for x in elig]); mb = ms([x["bset"] for x in elig]); ma = ms([x["aset"] for x in elig])
     out = {}
-    for x in elig:
-        z = (0.45*(((x["hit"] or 0)-mh[0])/mh[1]) + 0.35*((x["pset"]-mp[0])/mp[1]) + 0.12*((x["bset"]-mb[0])/mb[1]) + 0.08*((x["aset"]-ma[0])/ma[1]))
-        out[x["pid"]] = max(1, min(99, round(50 + 15*z)))
+    groups = defaultdict(list)
+    for x in rin:
+        if (x["sets"] or 0) >= 4:  # need minimal playing time for a meaningful score
+            groups[x["pos"]].append(x)
+    for pos, xs in groups.items():
+        f = POS_METRIC[pos]
+        vals = [f(x) for x in xs]
+        if len(xs) < 4:
+            for x in xs: out[x["pid"]] = 55
+            continue
+        m = statistics.mean(vals); sd = statistics.pstdev(vals) or 1.0
+        for x in xs:
+            out[x["pid"]] = max(1, min(99, round(50 + 15 * ((f(x) - m) / sd))))
     return out
 
 cfg = {k: v for k, v in json.load(open("config.json")).items() if not k.startswith("_")}
@@ -111,7 +132,10 @@ for j in jobs:
     players = {}
     for _, r in df.iterrows():
         k = slug(fullname(r)) + "-" + g
-        players[k] = dict(slug=k, full_name=fullname(r), current_club_id=cid_of(team_of(r)))
+        att_ = sum(num(r[c]) for c in ["a_err","a_ex","a_blocked","a_neg","a_pos","a_kill"])
+        rec_ = sum(num(r[c]) for c in ["r_err","r_ex","r_half","r_neg","r_pos","r_perf"])
+        pos = infer_pos(att_, num(r["b_point"]), rec_, num(r["sets"]))
+        players[k] = dict(slug=k, full_name=fullname(r), current_club_id=cid_of(team_of(r)), position=pos)
     rest("POST", "players", params={"on_conflict": "slug"}, body=list(players.values()), prefer="resolution=merge-duplicates,return=minimal")
     pid = {p["slug"]: p["id"] for p in rest("GET", "players", params={"select": "id,slug", "slug": f"in.{inlist(players.keys())}"}).json()}
 
@@ -127,14 +151,16 @@ for j in jobs:
             attack_errors=int(num(r["a_err"])), blocks=blocks, digs=None, aces=aces, serve_errors=int(num(r["s_err"])),
             receptions=int(rec), reception_pos=int(num(r["r_pos"])), reception_exc=pct(r["r_exc_pct"]),
             hit_pct=hit, points=num(r["points"]), raw=dict(atk_blocked=int(num(r["a_blocked"])), serve_total=int(sum(num(r[c]) for c in ["s_err","s_ex","s_half","s_neg","s_pos","s_ace"]))))
-        rin[p] = dict(pid=p, att=att, hit=hit, pset=(num(r["points"])/sets if sets else 0), bset=(blocks/sets if sets else 0), aset=(aces/sets if sets else 0))
+        s1 = sets or 1
+        rin[p] = dict(pid=p, pos=infer_pos(att, blocks, rec, sets), sets=sets, att=att, hit=hit,
+            kset=kills/s1, bset=blocks/s1, aset=aces/s1, rec_set=rec/s1, rec_exc=pct(r["r_exc_pct"]))
     rest("DELETE", "player_seasons", params={"league_id": f"eq.{lg}", "season": f"eq.{season}", "competition": "eq.league"}, prefer="return=minimal")
     psl = list(ps.values())
     for i in range(0, len(psl), 500): rest("POST", "player_seasons", body=psl[i:i+500], prefer="return=minimal")
     pids = list(rin.keys())
     for i in range(0, len(pids), 100): rest("DELETE", "ratings", params={"season": f"eq.{season}", "player_id": f"in.({','.join(pids[i:i+100])})"}, prefer="return=minimal")
     rt = ratings_for(list(rin.values()))
-    rr = [dict(player_id=p, season=season, rating=v, rating_low=max(1, v-5), rating_high=min(99, v+5), method_version="clean-v1") for p, v in rt.items()]
+    rr = [dict(player_id=p, season=season, rating=v, rating_low=max(1, v-5), rating_high=min(99, v+5), method_version="pos-v1") for p, v in rt.items()]
     for i in range(0, len(rr), 500):
         if rr[i:i+500]: rest("POST", "ratings", body=rr[i:i+500], prefer="return=minimal")
     print(f"{lslug} {season}: players={len(psl)} rated={len(rr)} clubs={len(teams)}")
