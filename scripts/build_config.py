@@ -4,10 +4,12 @@ import json, re
 
 # (country, fed): regex for the men's top-division league label
 HINTS = {
-    ("sweden", "svbf"): r"Elitserien Herrar",
-    ("switzerland", "swi"): r"NLA Volleyball League Men",
-    ("brazil", "cbv"): r"Superliga Masculina",
-    ("norway", "nvbf"): r"Mizunoliga menn",
+    ("latvia", "latvf"): r"Latvijas Čempionāts \d\d/\d\d v[īi]riešiem",
+    ("lithuania", "lvf"): r"Vyr\w* Tinklinio Čempionatas",
+    ("iceland", "bli"): r"(Úrvalsdeild|Unbrokendeild) Karla",
+    ("israel", "iva"): r"Men League",
+    ("bosnia", "osbih"): r"Premijer Liga.*Mu[sš]karci",
+    ("ukraine", "uvf"): r"чоловічих команд Суперліги",
 }
 
 text = open("discovery.md", encoding="utf-8").read()
