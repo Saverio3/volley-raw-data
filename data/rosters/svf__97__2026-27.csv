@@ -1,21 +1,158 @@
 cid,season,teamid,team,player,nkey,pos,role_raw
+97,2026-27,652,KOOPERATIVA Slávia EUBA,Kolen Földesiová Rebecca,foldesiova kolen rebecca,MB,Blokár
+97,2026-27,652,KOOPERATIVA Slávia EUBA,Bahnová Gréta Elizabeth,bahnova elizabeth greta,MB,Blokár
+97,2026-27,652,KOOPERATIVA Slávia EUBA,Paštrnáková Sofia,pastrnakova sofia,MB,Blokár
+97,2026-27,652,KOOPERATIVA Slávia EUBA,Kiniková Žofia,kinikova zofia,OH,Smečiar
+97,2026-27,652,KOOPERATIVA Slávia EUBA,Chudová Alexandra,alexandra chudova,OPP,Univerzál
+97,2026-27,652,KOOPERATIVA Slávia EUBA,Kánová Michaela,kanova michaela,OH,Smečiar
 97,2026-27,652,KOOPERATIVA Slávia EUBA,Pavlíková Jasmína,jasmina pavlikova,L,Libero
+97,2026-27,652,KOOPERATIVA Slávia EUBA,Matalíková Justína,justina matalikova,OH,Smečiar
+97,2026-27,652,KOOPERATIVA Slávia EUBA,Polcíková Nina,nina polcikova,OH,Smečiar
+97,2026-27,652,KOOPERATIVA Slávia EUBA,Matalíková Karolína,karolina matalikova,OH,Smečiar
+97,2026-27,652,KOOPERATIVA Slávia EUBA,Libáková Sofia,libakova sofia,MB,Blokár
+97,2026-27,652,KOOPERATIVA Slávia EUBA,Boldocká Hana,boldocka hana,OPP,Univerzál
+97,2026-27,652,KOOPERATIVA Slávia EUBA,Sedláčková Lucia,lucia sedlackova,S,Nahrávač
+97,2026-27,652,KOOPERATIVA Slávia EUBA,Matyushenková Ľudmila,ludmila matyushenkova,S,Nahrávač
+97,2026-27,652,KOOPERATIVA Slávia EUBA,Barošová Nela,barosova nela,OH,Smečiar
+97,2026-27,652,KOOPERATIVA Slávia EUBA,Nemcová Martina,martina nemcova,OH,Smečiar
+97,2026-27,653,Team 653,Dahlström Matilda,dahlstrom matilda,OH,Smečiar
+97,2026-27,653,Team 653,Špačková Katarína,katarina spackova,S,Nahrávač
+97,2026-27,653,Team 653,Rumanová Olívia,olivia rumanova,OPP,Univerzál
+97,2026-27,653,Team 653,Rešutíková Erika,erika resutikova,S,Nahrávač
+97,2026-27,653,Team 653,Dlhošová Sára,dlhosova sara,OH,Smečiar
 97,2026-27,653,Team 653,Maťová Natália,matova natalia,L,Libero
 97,2026-27,653,Team 653,Maľová Karin,karin malova,L,Libero
 97,2026-27,653,Team 653,Urbančoková Patrícia,patricia urbancokova,L,Libero
+97,2026-27,653,Team 653,Bodnárová Bianka,bianka bodnarova,OH,Smečiar
+97,2026-27,653,Team 653,Laukkanen Laura,laukkanen laura,MB,Blokár
+97,2026-27,653,Team 653,Šuhalová Laura,laura suhalova,,
+97,2026-27,653,Team 653,Nebusová Dorota,dorota nebusova,OPP,Univerzál
+97,2026-27,653,Team 653,Königová Viktória,konigova viktoria,MB,Blokár
+97,2026-27,653,Team 653,Matejovová Ema,ema matejovova,OH,Smečiar
+97,2026-27,653,Team 653,Bailey Wesley-Ann,ann bailey wesley,MB,Blokár
+97,2026-27,653,Team 653,Henčeková Karolína,hencekova karolina,OH,Smečiar
+97,2026-27,653,Team 653,Kanásová Stela,kanasova stela,S,Nahrávač
+97,2026-27,655,HIT UCM Trnava,Krausová Zuzana,krausova zuzana,OH,Smečiar
 97,2026-27,655,HIT UCM Trnava,Antalová Janka,antalova janka,L,Libero
 97,2026-27,655,HIT UCM Trnava,Pagáčová Alžbeta,alzbeta pagacova,L,Libero
+97,2026-27,655,HIT UCM Trnava,Ondrejková Viktória,ondrejkova viktoria,MB,Blokár
+97,2026-27,655,HIT UCM Trnava,Vaškaninová Stela,stela vaskaninova,OH,Smečiar
+97,2026-27,655,HIT UCM Trnava,Doluda Darja,darja doluda,OPP,Univerzál
+97,2026-27,655,HIT UCM Trnava,Ritterová Petra,petra ritterova,S,Nahrávač
+97,2026-27,655,HIT UCM Trnava,Bilčík Grófová Tatiana,bilcik grofova tatiana,S,Nahrávač
+97,2026-27,655,HIT UCM Trnava,Sudnik Julia Kinga,julia kinga sudnik,MB,Blokár
+97,2026-27,655,HIT UCM Trnava,Sadloňová Karin,karin sadlonova,OPP,Univerzál
+97,2026-27,655,HIT UCM Trnava,Fartelová Marta,fartelova marta,OH,Smečiar
+97,2026-27,655,HIT UCM Trnava,Dzurová Katarína,dzurova katarina,,
+97,2026-27,655,HIT UCM Trnava,Jakabová Nina,jakabova nina,MB,Blokár
+97,2026-27,655,HIT UCM Trnava,Schmidtová Lucia,lucia schmidtova,,
+97,2026-27,655,HIT UCM Trnava,Franz Ewelina,ewelina franz,OH,Smečiar
+97,2026-27,655,HIT UCM Trnava,Jakubcová Timea,jakubcova timea,,
+97,2026-27,657,VK PIRANE Brusno,Oxenknecht Kara,kara oxenknecht,,Koniec
+97,2026-27,657,VK PIRANE Brusno,Kubančíková Terézia,kubancikova terezia,,
+97,2026-27,657,VK PIRANE Brusno,Krajčírová Alica,alica krajcirova,S,Nahrávač
 97,2026-27,657,VK PIRANE Brusno,Sujová Tímea,sujova timea,L,Libero
+97,2026-27,657,VK PIRANE Brusno,Floyd Ellen Josephine,ellen floyd josephine,S,Nahrávač
+97,2026-27,657,VK PIRANE Brusno,Plačková Linda,linda plackova,OH,Smečiar
+97,2026-27,657,VK PIRANE Brusno,Jánošíková Natália,janosikova natalia,OH,Smečiar
+97,2026-27,657,VK PIRANE Brusno,Fričová Ivana,fricova ivana,MB,Blokár
+97,2026-27,657,VK PIRANE Brusno,Magová Eliška,eliska magova,OPP,Univerzál
+97,2026-27,657,VK PIRANE Brusno,Beerová Tamara,beerova tamara,MB,Blokár
 97,2026-27,657,VK PIRANE Brusno,Dlhošová Tamara,dlhosova tamara,L,Libero
+97,2026-27,657,VK PIRANE Brusno,Bartelová Alexandra,alexandra bartelova,OPP,Univerzál
+97,2026-27,657,VK PIRANE Brusno,Brown Molly,brown molly,MB,Blokár
+97,2026-27,657,VK PIRANE Brusno,Robey Kiari,kiari robey,OH,Smečiar
+97,2026-27,658,VK Nové Mesto nad Váhom,Hogan Isabelle Esther,esther hogan isabelle,S,Nahrávač
+97,2026-27,658,VK Nové Mesto nad Váhom,Dančová Dominika,dancova dominika,OPP,Univerzál
+97,2026-27,658,VK Nové Mesto nad Váhom,Melicherová Martina,martina melicherova,OPP,Univerzál
+97,2026-27,658,VK Nové Mesto nad Váhom,Límová Adriána,adriana limova,MB,Blokár
+97,2026-27,658,VK Nové Mesto nad Váhom,Sivičeková Sofia,sivicekova sofia,S,Nahrávač
+97,2026-27,658,VK Nové Mesto nad Váhom,Biloshapkina Mariia,biloshapkina mariia,OH,Smečiar
+97,2026-27,658,VK Nové Mesto nad Váhom,Špilárová Lara,lara spilarova,MB,Blokár
+97,2026-27,658,VK Nové Mesto nad Váhom,Smolander Eveliina,eveliina smolander,MB,Blokár
+97,2026-27,658,VK Nové Mesto nad Váhom,Balberčáková Miriama,balbercakova miriama,MB,Blokár
+97,2026-27,658,VK Nové Mesto nad Váhom,Ochránková Kamila,kamila ochrankova,OH,Smečiar
 97,2026-27,658,VK Nové Mesto nad Váhom,Miková Natália,mikova natalia,L,Libero
+97,2026-27,658,VK Nové Mesto nad Váhom,Bíliková Nika,bilikova nika,OPP,Univerzál
+97,2026-27,658,VK Nové Mesto nad Váhom,Maťašová Ema,ema matasova,OPP,Univerzál
 97,2026-27,658,VK Nové Mesto nad Váhom,Kozáková Lucia,kozakova lucia,L,Libero
+97,2026-27,658,VK Nové Mesto nad Váhom,Zelenáková Lea,lea zelenakova,OPP,Univerzál
+97,2026-27,658,VK Nové Mesto nad Váhom,Zapotoková Hana,hana zapotokova,OH,Smečiar
+97,2026-27,658,VK Nové Mesto nad Váhom,Viedenská Mária,maria viedenska,MB,Blokár
+97,2026-27,658,VK Nové Mesto nad Váhom,Richweissová Veronika,richweissova veronika,OH,Smečiar
+97,2026-27,660,VK Slovan Bratislava,Fričová Alexandra,alexandra fricova,OH,Smečiar
+97,2026-27,660,VK Slovan Bratislava,Umburana Lopes Sofhia,lopes sofhia umburana,S,Nahrávač
+97,2026-27,660,VK Slovan Bratislava,Morais Borges Ariadne,ariadne borges morais,MB,Blokár
+97,2026-27,660,VK Slovan Bratislava,Pazúriková Katarína,katarina pazurikova,OH,Smečiar
+97,2026-27,660,VK Slovan Bratislava,Skoric Marija,marija skoric,OH,Smečiar
+97,2026-27,660,VK Slovan Bratislava,Adamcová Jaroslava,adamcova jaroslava,MB,Blokár
+97,2026-27,660,VK Slovan Bratislava,Kabinová Kristína,kabinova kristina,MB,Blokár
+97,2026-27,660,VK Slovan Bratislava,Jonuzi Erjona,erjona jonuzi,S,Nahrávač
+97,2026-27,660,VK Slovan Bratislava,Snopková Andrea,andrea snopkova,S,Nahrávač
+97,2026-27,660,VK Slovan Bratislava,Návratová Adela,adela navratova,OH,Smečiar
 97,2026-27,660,VK Slovan Bratislava,Justhová Zuzana,justhova zuzana,L,Libero
+97,2026-27,660,VK Slovan Bratislava,Písečná Zuzana,pisecna zuzana,OPP,Univerzál
+97,2026-27,660,VK Slovan Bratislava,Palkovičová Ema,ema palkovicova,OPP,Univerzál
+97,2026-27,660,VK Slovan Bratislava,Truchlá Barbora,barbora truchla,MB,Blokár
 97,2026-27,660,VK Slovan Bratislava,Blahová Lara,blahova lara,L,Libero
 97,2026-27,660,VK Slovan Bratislava,Čavojská Daniela,cavojska daniela,L,Libero
+97,2026-27,660,VK Slovan Bratislava,Katsikaris Laura,katsikaris laura,MB,Blokár
+97,2026-27,661,ŠVK Pezinok,Hodáňová Bára,bara hodanova,OH,Smečiar
+97,2026-27,661,ŠVK Pezinok,Keszeghová Dáša,dasa keszeghova,OPP,Univerzál
+97,2026-27,661,ŠVK Pezinok,Rybaničová Martina,martina rybanicova,OH,Smečiar
+97,2026-27,661,ŠVK Pezinok,Písečná Ľubica,lubica pisecna,MB,Blokár
+97,2026-27,661,ŠVK Pezinok,Rusnáková Sabina,rusnakova sabina,S,Nahrávač
 97,2026-27,661,ŠVK Pezinok,Borkaová Veronika,borkaova veronika,L,Libero
+97,2026-27,661,ŠVK Pezinok,Rarigová Nikola,nikola rarigova,MB,Blokár
+97,2026-27,661,ŠVK Pezinok,Šrámeková Miriam,miriam sramekova,OH,Smečiar
+97,2026-27,661,ŠVK Pezinok,Verešová Alexandra,alexandra veresova,OPP,Univerzál
+97,2026-27,661,ŠVK Pezinok,Krajmerová Sofia,krajmerova sofia,MB,Blokár
+97,2026-27,661,ŠVK Pezinok,Kujovičová Sára,kujovicova sara,S,Nahrávač
+97,2026-27,661,ŠVK Pezinok,Hasová Ela,ela hasova,OH,Smečiar
+97,2026-27,661,ŠVK Pezinok,Burdanová Ivana,burdanova ivana,MB,Blokár
+97,2026-27,661,ŠVK Pezinok,Hasová Nina,hasova nina,S,Nahrávač
+97,2026-27,662,VA UNIZA Žilina,Raabová Tereza,raabova tereza,OH,Smečiar
+97,2026-27,662,VA UNIZA Žilina,Kartíková Kristína,kartikova kristina,MB,Blokár
+97,2026-27,662,VA UNIZA Žilina,Kováčiková Magdaléna,kovacikova magdalena,OH,Smečiar
+97,2026-27,662,VA UNIZA Žilina,Talafová Sofia,sofia talafova,OH,Smečiar
 97,2026-27,662,VA UNIZA Žilina,Hudecová Natália,hudecova natalia,L,Libero
 97,2026-27,662,VA UNIZA Žilina,Kardošová Ivana,ivana kardosova,L,Libero
+97,2026-27,662,VA UNIZA Žilina,Slivková Kamila,kamila slivkova,MB,Blokár
+97,2026-27,662,VA UNIZA Žilina,Pavlovska Sofiia,pavlovska sofiia,OH,Smečiar
+97,2026-27,662,VA UNIZA Žilina,Horváthová Linda,horvathova linda,MB,Blokár
+97,2026-27,662,VA UNIZA Žilina,Slivková Simona,simona slivkova,S,Nahrávač
+97,2026-27,662,VA UNIZA Žilina,Siládiová Marína,marina siladiova,OPP,Univerzál
+97,2026-27,662,VA UNIZA Žilina,Olbertová Michaela,michaela olbertova,S,Nahrávač
+97,2026-27,672,VK ŠKM Liptovský Hrádok,Filipková Mária,filipkova maria,,
+97,2026-27,672,VK ŠKM Liptovský Hrádok,Šimková Jana,jana simkova,S,Nahrávač
+97,2026-27,672,VK ŠKM Liptovský Hrádok,Lehotská Karolína,karolina lehotska,OH,Smečiar
+97,2026-27,672,VK ŠKM Liptovský Hrádok,Polóni Paula,paula poloni,OH,Smečiar
+97,2026-27,672,VK ŠKM Liptovský Hrádok,Machová Kristína,kristina machova,MB,Blokár
+97,2026-27,672,VK ŠKM Liptovský Hrádok,Zimáni Zuzana,zimani zuzana,S,Nahrávač
+97,2026-27,672,VK ŠKM Liptovský Hrádok,Konárová Zuzana,konarova zuzana,OH,Smečiar
+97,2026-27,672,VK ŠKM Liptovský Hrádok,Kafková Júlia,julia kafkova,MB,Blokár
+97,2026-27,672,VK ŠKM Liptovský Hrádok,Kiráľová Natália,kiralova natalia,OH,Smečiar
+97,2026-27,672,VK ŠKM Liptovský Hrádok,Stanislavová Simona,simona stanislavova,MB,Blokár
 97,2026-27,672,VK ŠKM Liptovský Hrádok,Chrabačková Sofia,chrabackova sofia,L,Libero
 97,2026-27,672,VK ŠKM Liptovský Hrádok,Jankovičová Dorota,dorota jankovicova,L,Libero
+97,2026-27,672,VK ŠKM Liptovský Hrádok,Paulínyová Katarína,katarina paulinyova,OH,Smečiar
+97,2026-27,672,VK ŠKM Liptovský Hrádok,Moníková Barbora,barbora monikova,S,Nahrávač
+97,2026-27,672,VK ŠKM Liptovský Hrádok,Hrkľová Viktória,hrklova viktoria,,
+97,2026-27,672,VK ŠKM Liptovský Hrádok,Žiačíková Nela,nela ziacikova,MB,Blokár
+97,2026-27,674,ŠK ELBA Prešov,Pisarčíková Sára,pisarcikova sara,OH,Smečiar
+97,2026-27,674,ŠK ELBA Prešov,Istóková Ivana,istokova ivana,OH,Smečiar
+97,2026-27,674,ŠK ELBA Prešov,Verešpejová Laura,laura verespejova,,
+97,2026-27,674,ŠK ELBA Prešov,Ubavić Nina,nina ubavic,OPP,Univerzál
+97,2026-27,674,ŠK ELBA Prešov,Štefančíková Lenka,lenka stefancikova,MB,Blokár
+97,2026-27,674,ŠK ELBA Prešov,Rodrigues Larissa,larissa rodrigues,MB,Blokár
+97,2026-27,674,ŠK ELBA Prešov,Zapotoková Marína,marina zapotokova,,
+97,2026-27,674,ŠK ELBA Prešov,Vrabľová Alžbeta,alzbeta vrablova,MB,Blokár
 97,2026-27,674,ŠK ELBA Prešov,Želonková Ivana,ivana zelonkova,L,Libero
+97,2026-27,674,ŠK ELBA Prešov,Semjonová Stanislava,semjonova stanislava,S,Nahrávač
 97,2026-27,674,ŠK ELBA Prešov,Gerbocová Tamara,gerbocova tamara,L,Libero
+97,2026-27,674,ŠK ELBA Prešov,Šterbáková Petra,petra sterbakova,OPP,Univerzál
+97,2026-27,674,ŠK ELBA Prešov,Lissyová Kiara,kiara lissyova,MB,Blokár
+97,2026-27,674,ŠK ELBA Prešov,Grofčíkova Soňa,grofcikova sona,S,Nahrávač
+97,2026-27,674,ŠK ELBA Prešov,Bahnová Karolína,bahnova karolina,OH,Smečiar
+97,2026-27,674,ŠK ELBA Prešov,Matúsová Michaela,matusova michaela,,
+97,2026-27,674,ŠK ELBA Prešov,Hajzušová Simona,hajzusova simona,,

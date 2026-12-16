@@ -1,84 +1,119 @@
 cid,season,teamid,team,player,nkey,pos,role_raw
-7,2016-17,31,Þróttur R,Erla Bjarný Gunnarsdóttir Endar . .,bjarny endar erla gunnarsdottir,L,Libero
-7,2016-17,31,Þróttur R,Eldey Hrafnsdóttir Endar . .,eldey endar hrafnsdottir,MB,Middle-blocker
-7,2016-17,31,Þróttur R,María Gunnarsdóttir Endar . .,endar gunnarsdottir maria,OPP,Opposite
-7,2016-17,31,Þróttur R,Sunna Þrastardóttir Endar . .,endar rastardottir sunna,OH,Wing-spiker
-7,2016-17,31,Þróttur R,Tinna Sif Arnarsdóttir Endar . .,arnarsdottir endar sif tinna,S,Setter
-7,2016-17,31,Þróttur R,Gunnþóra Mist Björnsdóttir Endar . .,bjornsdottir endar gunnora mist,L,Libero
-7,2016-17,31,Þróttur R,Brynja Guðjónsdóttir Endar . .,brynja endar gujonsdottir,OH,Wing-spiker
-7,2016-17,32,Afturelding,Guðrún Elva Sveinsdóttir Endar . .,elva endar gurun sveinsdottir,MB,Middle-blocker
-7,2016-17,32,Afturelding,Sigdís Lind Sigurðardóttir Endar . .,endar lind sigdis sigurardottir,MB,Middle-blocker
-7,2016-17,32,Afturelding,Gomzina Nataliya Alekseevna Endar . .,alekseevna endar gomzina nataliya,S,Setter
-7,2016-17,32,Afturelding,Velina Apostolova Endar . .,apostolova endar velina,OH,Wing-spiker
-7,2016-17,32,Afturelding,Kristina Apostolova Endar . .,apostolova endar kristina,L,Libero
-7,2016-17,32,Afturelding,Karitas Ýr Jakobsdóttir Endar . .,endar jakobsdottir karitas yr,S,Setter
-7,2016-17,32,Afturelding,Karen Björg Gunnarsdóttir Endar . .,bjorg endar gunnarsdottir karen,OH,Wing-spiker
-7,2016-17,32,Afturelding,Kristín Fríða Sigurborgardóttir Endar . .,endar fria kristin sigurborgardottir,MB,Middle-blocker
-7,2016-17,32,Afturelding,Kolbrún Gísladóttir Endar . .,endar gisladottir kolbrun,OH,Wing-spiker
-7,2016-17,32,Afturelding,Fjóla Rut Svavarsdóttir Endar . .,endar fjola rut svavarsdottir,MB,Middle-blocker
-7,2016-17,32,Afturelding,Kristín Salín Þórhallsdóttir Endar . .,endar kristin orhallsdottir salin,S,Setter
-7,2016-17,32,Afturelding,Thelma Dögg Grétarsdóttir Endar . .,dogg endar gretarsdottir thelma,OPP,Opposite
-7,2016-17,32,Afturelding,Anna Kara Eiríksdóttir Endar . .,anna eiriksdottir endar kara,OH,Wing-spiker
-7,2016-17,32,Afturelding,Steinunn Guðbrandsdóttir Endar . .,endar gubrandsdottir steinunn,MB,Middle-blocker
-7,2016-17,32,Afturelding,Yeazel Kate Endar . .,endar kate yeazel,OPP,Opposite
-7,2016-17,32,Afturelding,Hilma Jakobsdóttir Endar . .,endar hilma jakobsdottir,L,Libero
-7,2016-17,32,Afturelding,Kincade Ceannia Endar . .,ceannia endar kincade,OH,Wing-spiker
-7,2016-17,32,Afturelding,Dagrún Lóa Einarsdóttir Endar . .,dagrun einarsdottir endar loa,OH,Wing-spiker
-7,2016-17,33,KA,Halldóra Margrét Bjarnadóttir Endar . .,bjarnadottir endar halldora margret,OH,Wing-spiker
-7,2016-17,33,KA,Unnur Árnadóttir Endar . .,arnadottir endar unnur,MB,Middle-blocker
-7,2016-17,33,KA,Stapleton Caila Rose Endar . .,caila endar rose stapleton,S,Setter
-7,2016-17,33,KA,Harpa María Guðrúnardóttir Endar . .,endar gurunardottir harpa maria,MB,Middle-blocker
-7,2016-17,33,KA,Eyrún Tanja Karlsdóttir Endar . .,endar eyrun karlsdottir tanja,S,Setter
-7,2016-17,33,KA,Sólrún Hulda Sigtryggsdóttir Endar . .,endar hulda sigtryggsdottir solrun,OH,Wing-spiker
-7,2016-17,33,KA,Eyrún Gígja Káradóttir Endar . .,endar eyrun gigja karadottir,OPP,Opposite
-7,2016-17,33,KA,Hulda Elma Eysteinsdóttir Endar . .,elma endar eysteinsdottir hulda,S,Setter
-7,2016-17,33,KA,Hildur Davíðsdóttir Endar . .,davisdottir endar hildur,OPP,Opposite
-7,2016-17,33,KA,Ásta Lilja Harðardóttir Endar . .,asta endar harardottir lilja,MB,Middle-blocker
-7,2016-17,33,KA,Arnrún Eik Guðmundsdóttir Endar . .,arnrun eik endar gumundsdottir,OH,Wing-spiker
-7,2016-17,33,KA,Andrea Þorvaldsdóttir Endar . .,andrea endar orvaldsdottir,OH,Wing-spiker
-7,2016-17,33,KA,Hrönn Gunnarsdóttir Endar . .,endar gunnarsdottir hronn,L,Libero
-7,2016-17,33,KA,Helga Guðrún Magnúsdóttir Endar . .,endar gurun helga magnusdottir,L,Libero
-7,2016-17,33,KA,Arnarsdóttir Alda Ólína Endar . .,alda arnarsdottir endar olina,OH,Wing-spiker
-7,2016-17,33,KA,Birgisdóttir Harpa Björk Endar . .,birgisdottir bjork endar harpa,OH,Wing-spiker
-7,2016-17,34,Þróttur Nes,Hrafnhildur Ásta Njálsdóttir Endar . .,asta endar hrafnhildur njalsdottir,MB,Middle-blocker
-7,2016-17,34,Þróttur Nes,María Rún Karlsdóttir Endar . .,endar karlsdottir maria run,OH,Wing-spiker
-7,2016-17,34,Þróttur Nes,Aníta Rakel Hauksdóttir Endar . .,anita endar hauksdottir rakel,MB,Middle-blocker
-7,2016-17,34,Þróttur Nes,Særún Birta Eiríksdóttir Endar . .,birta eiriksdottir endar srun,MB,Middle-blocker
-7,2016-17,34,Þróttur Nes,Heiða Elísabet Gunnarsdóttir Endar . .,elisabet endar gunnarsdottir heia,S,Setter
-7,2016-17,34,Þróttur Nes,Gígja Guðnadóttir Endar . .,endar gigja gunadottir,OPP,Opposite
-7,2016-17,34,Þróttur Nes,Ana Maria Vidal Bouza Endar . .,ana bouza endar maria vidal,S,Setter
-7,2016-17,34,Þróttur Nes,Valdís Kapitola Þorvarðardóttir Endar . .,endar kapitola orvarardottir valdis,L,Libero
-7,2016-17,35,HK,Hjördís Eiríksdóttir Endar . .,eiriksdottir endar hjordis,OH,Wing-spiker
-7,2016-17,35,HK,Matthildur Einarsdóttir Endar . .,einarsdottir endar matthildur,OH,Wing-spiker
-7,2016-17,35,HK,Edda Björk Ásgeirsdóttir Endar . .,asgeirsdottir bjork edda endar,S,Setter
-7,2016-17,35,HK,Ólöf Erla Jónsdóttir Endar . .,endar erla jonsdottir olof,OH,Wing-spiker
-7,2016-17,35,HK,Guðbjörg Valdimarsdóttir Endar . .,endar gubjorg valdimarsdottir,OH,Wing-spiker
-7,2016-17,35,HK,Aleksandra Agata Knasiak Endar . .,agata aleksandra endar knasiak,L,Libero
-7,2016-17,35,HK,Birta Björnsdóttir Endar . .,birta bjornsdottir endar,S,Setter
-7,2016-17,35,HK,Laufey Björk Sigmundsdóttir Endar . .,bjork endar laufey sigmundsdottir,OPP,Opposite
-7,2016-17,35,HK,Fríða Sigurðardóttir Endar . .,endar fria sigurardottir,MB,Middle-blocker
-7,2016-17,35,HK,Sigríður Gísladóttir Endar . .,endar gisladottir sigriur,MB,Middle-blocker
-7,2016-17,35,HK,Elísabet Einarsdóttir Endar . .,einarsdottir elisabet endar,OH,Wing-spiker
-7,2016-17,35,HK,Hanna María Friðriksdóttir Endar . .,endar fririksdottir hanna maria,MB,Middle-blocker
-7,2016-17,35,HK,Birta Rós Þrastardóttir Endar . .,birta endar rastardottir ros,MB,Middle-blocker
-7,2016-17,35,HK,Steinunn Helga Björgólfsdóttir Endar . .,bjorgolfsdottir endar helga steinunn,L,Libero
-7,2016-17,35,HK,Guðný Rut Guðnadóttir Endar . .,endar gunadottir guny rut,MB,Middle-blocker
-7,2016-17,35,HK,Silina Anastasija K. Endar . .,anastasija endar k silina,OH,Wing-spiker
-7,2016-17,35,HK,Sóley Sævarsdóttir Meyer Endar . .,endar meyer soley svarsdottir,MB,Middle-blocker
-7,2016-17,35,HK,Kristey Lilja Valgeirsdóttir Endar . .,endar kristey lilja valgeirsdottir,OH,Wing-spiker
-7,2016-17,35,HK,Marinova Ventseslava Toteva Endar . .,endar marinova toteva ventseslava,S,Setter
-7,2016-17,36,Stjarnan,Brynja María Ólafsdóttir Endar . .,brynja endar maria olafsdottir,OH,Wing-spiker
-7,2016-17,36,Stjarnan,Dýrleif Hanna Sigmundsdóttir Endar . .,dyrleif endar hanna sigmundsdottir,MB,Middle-blocker
-7,2016-17,36,Stjarnan,Ragnheiður Tryggvadóttir Endar . .,endar ragnheiur tryggvadottir,S,Setter
-7,2016-17,36,Stjarnan,Guðrún Ása Kristleifsdóttir Endar . .,asa endar gurun kristleifsdottir,S,Setter
-7,2016-17,36,Stjarnan,Nicole Hannah Johansen Endar . .,endar hannah johansen nicole,OH,Wing-spiker
-7,2016-17,36,Stjarnan,Rosilyn Rae Cummings Endar . .,cummings endar rae rosilyn,OH,Wing-spiker
-7,2016-17,36,Stjarnan,Laufey Hjaltadóttir Endar . .,endar hjaltadottir laufey,L,Libero
-7,2016-17,36,Stjarnan,Ásthildur Gunnarsdóttir Endar . .,asthildur endar gunnarsdottir,OH,Wing-spiker
-7,2016-17,36,Stjarnan,Rósa Dögg Ægisdóttir Endar . .,dogg endar gisdottir rosa,S,Setter
-7,2016-17,36,Stjarnan,Pálmey Kamilla Pálmadóttir Endar . .,endar kamilla palmadottir palmey,OH,Wing-spiker
-7,2016-17,36,Stjarnan,Sóley Berg Victorsdóttir Endar . .,berg endar soley victorsdottir,L,Libero
-7,2016-17,36,Stjarnan,Bergþóra Þórarinsdóttir Endar . .,bergora endar orarinsdottir,MB,Middle-blocker
-7,2016-17,36,Stjarnan,Erla Rán Eiríksdóttir Endar . .,eiriksdottir endar erla ran,MB,Middle-blocker
-7,2016-17,36,Stjarnan,Heiðrún Ómarsdóttir Endar . .,endar heirun omarsdottir,MB,Middle-blocker
-7,2016-17,40,Völsungur,Helga Sigurbjörnsdóttir Endar . .,endar helga sigurbjornsdottir,S,Setter
+7,2016-17,31,Þróttur R,Erla Bjarný Gunnarsdóttir,bjarny erla gunnarsdottir,,Endar
+7,2016-17,31,Þróttur R,Eldey Hrafnsdóttir,eldey hrafnsdottir,,Endar
+7,2016-17,31,Þróttur R,María Gunnarsdóttir,gunnarsdottir maria,,Endar
+7,2016-17,31,Þróttur R,Stadtmuller Larissa,larissa stadtmuller,,Endar
+7,2016-17,31,Þróttur R,Sunna Björk Skarphéðinsdóttir,bjork skarpheinsdottir sunna,,Endar
+7,2016-17,31,Þróttur R,Sunna Þrastardóttir,rastardottir sunna,,Endar
+7,2016-17,31,Þróttur R,Hekla Hrafnsdóttir,hekla hrafnsdottir,,Endar
+7,2016-17,31,Þróttur R,Ingunn Júlía Ingimundardóttir,ingimundardottir ingunn julia,,Endar
+7,2016-17,31,Þróttur R,Tinna Sif Arnarsdóttir,arnarsdottir sif tinna,,Endar
+7,2016-17,31,Þróttur R,Dana Gunnarsdóttir,dana gunnarsdottir,,Endar
+7,2016-17,31,Þróttur R,Gunnþóra Mist Björnsdóttir,bjornsdottir gunnora mist,,Endar
+7,2016-17,31,Þróttur R,Elísabet Nhien Yen Huynh,elisabet huynh nhien yen,,Endar
+7,2016-17,31,Þróttur R,Katla Hrafnsdóttir,hrafnsdottir katla,,Endar
+7,2016-17,31,Þróttur R,Brynja Guðjónsdóttir,brynja gujonsdottir,,Endar
+7,2016-17,32,Afturelding,Guðrún Elva Sveinsdóttir,elva gurun sveinsdottir,,Endar
+7,2016-17,32,Afturelding,Sigdís Lind Sigurðardóttir,lind sigdis sigurardottir,,Endar
+7,2016-17,32,Afturelding,Gomzina Nataliya Alekseevna,alekseevna gomzina nataliya,,Endar
+7,2016-17,32,Afturelding,Velina Apostolova,apostolova velina,,Endar
+7,2016-17,32,Afturelding,Kristina Apostolova,apostolova kristina,,Endar
+7,2016-17,32,Afturelding,Karitas Ýr Jakobsdóttir,jakobsdottir karitas yr,,Endar
+7,2016-17,32,Afturelding,Karen Björg Gunnarsdóttir,bjorg gunnarsdottir karen,,Endar
+7,2016-17,32,Afturelding,Kristín Fríða Sigurborgardóttir,fria kristin sigurborgardottir,,Endar
+7,2016-17,32,Afturelding,Kolbrún Gísladóttir,gisladottir kolbrun,,Endar
+7,2016-17,32,Afturelding,Fjóla Rut Svavarsdóttir,fjola rut svavarsdottir,,Endar
+7,2016-17,32,Afturelding,Kristín Salín Þórhallsdóttir,kristin orhallsdottir salin,,Endar
+7,2016-17,32,Afturelding,Thelma Dögg Grétarsdóttir,dogg gretarsdottir thelma,,Endar
+7,2016-17,32,Afturelding,Anna Kara Eiríksdóttir,anna eiriksdottir kara,,Endar
+7,2016-17,32,Afturelding,Steinunn Guðbrandsdóttir,gubrandsdottir steinunn,,Endar
+7,2016-17,32,Afturelding,Yeazel Kate,kate yeazel,,Endar
+7,2016-17,32,Afturelding,Hilma Jakobsdóttir,hilma jakobsdottir,,Endar
+7,2016-17,32,Afturelding,Kincade Ceannia,ceannia kincade,,Endar
+7,2016-17,32,Afturelding,Dagrún Lóa Einarsdóttir,dagrun einarsdottir loa,,Endar
+7,2016-17,32,Afturelding,Þórey Símonardóttir,orey simonardottir,,Endar
+7,2016-17,33,KA,Halldóra Margrét Bjarnadóttir,bjarnadottir halldora margret,,Endar
+7,2016-17,33,KA,Unnur Árnadóttir,arnadottir unnur,,Endar
+7,2016-17,33,KA,Stapleton Caila Rose,caila rose stapleton,,Endar
+7,2016-17,33,KA,Harpa María Guðrúnardóttir,gurunardottir harpa maria,,Endar
+7,2016-17,33,KA,Jóna Margrét Arnarsdóttir,arnarsdottir jona margret,,Endar
+7,2016-17,33,KA,Eyrún Tanja Karlsdóttir,eyrun karlsdottir tanja,,Endar
+7,2016-17,33,KA,Sólrún Hulda Sigtryggsdóttir,hulda sigtryggsdottir solrun,,Endar
+7,2016-17,33,KA,Eyrún Gígja Káradóttir,eyrun gigja karadottir,,Endar
+7,2016-17,33,KA,Jóhanna Kristjánsdóttir,johanna kristjansdottir,,Endar
+7,2016-17,33,KA,Hulda Elma Eysteinsdóttir,elma eysteinsdottir hulda,,Endar
+7,2016-17,33,KA,Hildur Davíðsdóttir,davisdottir hildur,,Endar
+7,2016-17,33,KA,Ásta Lilja Harðardóttir,asta harardottir lilja,,Endar
+7,2016-17,33,KA,Arnrún Eik Guðmundsdóttir,arnrun eik gumundsdottir,,Endar
+7,2016-17,33,KA,Andrea Þorvaldsdóttir,andrea orvaldsdottir,,Endar
+7,2016-17,33,KA,Hrönn Gunnarsdóttir,gunnarsdottir hronn,,Endar
+7,2016-17,33,KA,Helga Guðrún Magnúsdóttir,gurun helga magnusdottir,,Endar
+7,2016-17,33,KA,Sunna Valdimarsdóttir,sunna valdimarsdottir,,Endar
+7,2016-17,33,KA,Sóley Karlsdóttir,karlsdottir soley,,Endar
+7,2016-17,33,KA,Arnarsdóttir Alda Ólína,alda arnarsdottir olina,,Endar
+7,2016-17,33,KA,Briansdóttir Silja Kristina,briansdottir kristina silja,,Endar
+7,2016-17,33,KA,Ninna Rún Vésteinsdóttir,ninna run vesteinsdottir,,Endar
+7,2016-17,33,KA,Birgisdóttir Harpa Björk,birgisdottir bjork harpa,,Endar
+7,2016-17,34,Þróttur Nes,Kristrún Thanyaton Rodpitak,kristrun rodpitak thanyaton,,Endar
+7,2016-17,34,Þróttur Nes,Hrafnhildur Ásta Njálsdóttir,asta hrafnhildur njalsdottir,,Endar
+7,2016-17,34,Þróttur Nes,Tinna Rut Þórarinsdóttir,orarinsdottir rut tinna,,Endar
+7,2016-17,34,Þróttur Nes,María Rún Karlsdóttir,karlsdottir maria run,,Endar
+7,2016-17,34,Þróttur Nes,Aníta Rakel Hauksdóttir,anita hauksdottir rakel,,Endar
+7,2016-17,34,Þróttur Nes,Særún Birta Eiríksdóttir,birta eiriksdottir srun,,Endar
+7,2016-17,34,Þróttur Nes,Heiða Elísabet Gunnarsdóttir,elisabet gunnarsdottir heia,,Endar
+7,2016-17,34,Þróttur Nes,María Bóel Guðmundsdóttir,boel gumundsdottir maria,,Endar
+7,2016-17,34,Þróttur Nes,Gígja Guðnadóttir,gigja gunadottir,,Endar
+7,2016-17,34,Þróttur Nes,Ana Maria Vidal Bouza,ana bouza maria vidal,,Endar
+7,2016-17,34,Þróttur Nes,Jóhanna Lind Stefánsdóttir,johanna lind stefansdottir,,Endar
+7,2016-17,34,Þróttur Nes,Valdís Kapitola Þorvarðardóttir,kapitola orvarardottir valdis,,Endar
+7,2016-17,34,Þróttur Nes,Anna Karen Marinósdóttir,anna karen marinosdottir,,Endar
+7,2016-17,35,HK,Hjördís Eiríksdóttir,eiriksdottir hjordis,,Endar
+7,2016-17,35,HK,Matthildur Einarsdóttir,einarsdottir matthildur,,Endar
+7,2016-17,35,HK,Edda Björk Ásgeirsdóttir,asgeirsdottir bjork edda,,Endar
+7,2016-17,35,HK,Ólöf Erla Jónsdóttir,erla jonsdottir olof,,Endar
+7,2016-17,35,HK,Guðbjörg Valdimarsdóttir,gubjorg valdimarsdottir,,Endar
+7,2016-17,35,HK,Aleksandra Agata Knasiak,agata aleksandra knasiak,,Endar
+7,2016-17,35,HK,Birta Björnsdóttir,birta bjornsdottir,,Endar
+7,2016-17,35,HK,Laufey Björk Sigmundsdóttir,bjork laufey sigmundsdottir,,Endar
+7,2016-17,35,HK,Fríða Sigurðardóttir,fria sigurardottir,,Endar
+7,2016-17,35,HK,Sigríður Gísladóttir,gisladottir sigriur,,Endar
+7,2016-17,35,HK,Elísabet Einarsdóttir,einarsdottir elisabet,,Endar
+7,2016-17,35,HK,Hanna María Friðriksdóttir,fririksdottir hanna maria,,Endar
+7,2016-17,35,HK,Birta Rós Þrastardóttir,birta rastardottir ros,,Endar
+7,2016-17,35,HK,Steinunn Helga Björgólfsdóttir,bjorgolfsdottir helga steinunn,,Endar
+7,2016-17,35,HK,Guðný Rut Guðnadóttir,gunadottir guny rut,,Endar
+7,2016-17,35,HK,Silina Anastasija K.,anastasija k silina,,Endar
+7,2016-17,35,HK,Sóley Sævarsdóttir Meyer,meyer soley svarsdottir,,Endar
+7,2016-17,35,HK,Kristey Lilja Valgeirsdóttir,kristey lilja valgeirsdottir,,Endar
+7,2016-17,35,HK,Marinova Ventseslava Toteva,marinova toteva ventseslava,,Endar
+7,2016-17,36,Stjarnan,Brynja María Ólafsdóttir,brynja maria olafsdottir,,Endar
+7,2016-17,36,Stjarnan,Dýrleif Hanna Sigmundsdóttir,dyrleif hanna sigmundsdottir,,Endar
+7,2016-17,36,Stjarnan,Ragnheiður Tryggvadóttir,ragnheiur tryggvadottir,,Endar
+7,2016-17,36,Stjarnan,Guðrún Ása Kristleifsdóttir,asa gurun kristleifsdottir,,Endar
+7,2016-17,36,Stjarnan,Nicole Hannah Johansen,hannah johansen nicole,,Endar
+7,2016-17,36,Stjarnan,Rosilyn Rae Cummings,cummings rae rosilyn,,Endar
+7,2016-17,36,Stjarnan,Laufey Hjaltadóttir,hjaltadottir laufey,,Endar
+7,2016-17,36,Stjarnan,Ásthildur Gunnarsdóttir,asthildur gunnarsdottir,,Endar
+7,2016-17,36,Stjarnan,Herborg Vera Leifsdóttir,herborg leifsdottir vera,,Endar
+7,2016-17,36,Stjarnan,Rósa Dögg Ægisdóttir,dogg gisdottir rosa,,Endar
+7,2016-17,36,Stjarnan,Pálmey Kamilla Pálmadóttir,kamilla palmadottir palmey,,Endar
+7,2016-17,36,Stjarnan,Sóley Berg Victorsdóttir,berg soley victorsdottir,,Endar
+7,2016-17,36,Stjarnan,Bergþóra Þórarinsdóttir,bergora orarinsdottir,,Endar
+7,2016-17,36,Stjarnan,Erla Rán Eiríksdóttir,eiriksdottir erla ran,,Endar
+7,2016-17,36,Stjarnan,Heiðrún Ómarsdóttir,heirun omarsdottir,,Endar
+7,2016-17,36,Stjarnan,Katrín Sara Reyes,katrin reyes sara,,Endar
+7,2016-17,40,Völsungur,Helga Sigurbjörnsdóttir,helga sigurbjornsdottir,,Endar
+7,2016-17,40,Völsungur,Jóney Jónsdóttir,joney jonsdottir,,Endar
+7,2016-17,40,Völsungur,Helga Björg Pálmadóttir,bjorg helga palmadottir,,Endar
+7,2016-17,40,Völsungur,Jóna Björg Pálmadóttir,bjorg jona palmadottir,,Endar
+7,2016-17,40,Völsungur,Þórunn Harðardóttir,harardottir orunn,,Endar
+7,2016-17,40,Völsungur,Jóna Björk Gunnarsdóttir,bjork gunnarsdottir jona,,Endar
+7,2016-17,40,Völsungur,Ágústa Tryggvadóttir,agusta tryggvadottir,,Endar
+7,2016-17,40,Völsungur,Michelle Traini,michelle traini,,Endar
+7,2016-17,40,Völsungur,Dagbjört Erla Gunnarsdóttir,dagbjort erla gunnarsdottir,,Endar
+7,2016-17,40,Völsungur,Katrín Guðmundsdóttir,gumundsdottir katrin,,Endar
+7,2016-17,40,Völsungur,Berta María Hreinsdóttir,berta hreinsdottir maria,,Endar
+7,2016-17,40,Völsungur,Helga Jóna Jónasdóttir,helga jona jonasdottir,,Endar
+7,2016-17,40,Völsungur,Arna Védís Bjarnadóttir,arna bjarnadottir vedis,,Endar
+7,2016-17,40,Völsungur,Ágústa Pálsdóttir,agusta palsdottir,,Endar
+7,2016-17,40,Völsungur,Sladjana Smiljanic,sladjana smiljanic,,Endar

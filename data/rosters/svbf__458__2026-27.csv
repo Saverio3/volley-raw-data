@@ -1,79 +1,177 @@
 cid,season,teamid,team,player,nkey,pos,role_raw
-458,2026-27,2834,Engelholms VS,Slominska Michalina Höger,hoger michalina slominska,OH,spiker
-458,2026-27,2834,Engelholms VS,Jernetz Tyra Vänster,jernetz tyra vanster,OH,spiker
-458,2026-27,2834,Engelholms VS,Johansson Oda Vänster,johansson oda vanster,OH,spiker
+458,2026-27,2834,Engelholms VS,Bento Elis,bento elis,,
+458,2026-27,2834,Engelholms VS,Falk Tuva,falk tuva,,
+458,2026-27,2834,Engelholms VS,Larsson Emma,emma larsson,,
+458,2026-27,2834,Engelholms VS,Larsson Ida,ida larsson,,
+458,2026-27,2834,Engelholms VS,Nilsson Ellen,ellen nilsson,,
+458,2026-27,2834,Engelholms VS,Tjernqvist Matilda,matilda tjernqvist,MB,Center
+458,2026-27,2834,Engelholms VS,Matre Elsa,elsa matre,MB,Center
+458,2026-27,2834,Engelholms VS,Eklund Sophia,eklund sophia,MB,Center
+458,2026-27,2834,Engelholms VS,Slominska Michalina,michalina slominska,OH,Högerspiker
+458,2026-27,2834,Engelholms VS,Johansson Andrea,andrea johansson,S,Passare
+458,2026-27,2834,Engelholms VS,Grankvist Thea,grankvist thea,MB,Center
+458,2026-27,2834,Engelholms VS,Jernetz Tyra,jernetz tyra,OH,Vänsterspiker
+458,2026-27,2834,Engelholms VS,Johansson Oda,johansson oda,OH,Vänsterspiker
 458,2026-27,2834,Engelholms VS,Bringmyr Ida,bringmyr ida,L,Libero
-458,2026-27,2834,Engelholms VS,Eduardo Oliveira Maria Vänster,eduardo maria oliveira vanster,OH,spiker
-458,2026-27,2834,Engelholms VS,Schossler Karine Höger,hoger karine schossler,OH,spiker
+458,2026-27,2834,Engelholms VS,Eduardo Oliveira Maria,eduardo maria oliveira,OH,Vänsterspiker
+458,2026-27,2834,Engelholms VS,Glendert Johansson,glendert johansson,,Sofie
+458,2026-27,2834,Engelholms VS,Schossler Karine,karine schossler,OH,Högerspiker
+458,2026-27,2834,Engelholms VS,Sandberg Ella,ella sandberg,S,Passare
 458,2026-27,2834,Engelholms VS,Cooper Catarina,catarina cooper,L,Libero
+458,2026-27,2835,Gislaveds VBK,Åqvist Beata,aqvist beata,,
 458,2026-27,2835,Gislaveds VBK,Lindström Wilma,lindstrom wilma,L,Libero
+458,2026-27,2835,Gislaveds VBK,Bystedt Allzén Liv,allzen bystedt liv,S,Passare
+458,2026-27,2835,Gislaveds VBK,Johansson My,johansson my,MB,Center
 458,2026-27,2835,Gislaveds VBK,Bogenroth Julia,bogenroth julia,L,Libero
-458,2026-27,2835,Gislaveds VBK,Åqvist Ellie Vänster,aqvist ellie vanster,OH,spiker
-458,2026-27,2835,Gislaveds VBK,Nilsson Saga Vänster,nilsson saga vanster,OH,spiker
-458,2026-27,2835,Gislaveds VBK,Stenvall Nina Vänster,nina stenvall vanster,OH,spiker
-458,2026-27,2835,Gislaveds VBK,Dojcinovska Lara Vänster,dojcinovska lara vanster,OH,spiker
-458,2026-27,2835,Gislaveds VBK,Skär Ida Höger,hoger ida skar,OH,spiker
-458,2026-27,2835,Gislaveds VBK,Andersson Céline Höger,andersson celine hoger,OH,spiker
+458,2026-27,2835,Gislaveds VBK,Åqvist Ellie,aqvist ellie,OH,Vänsterspiker
+458,2026-27,2835,Gislaveds VBK,Nilsson Saga,nilsson saga,OH,Vänsterspiker
+458,2026-27,2835,Gislaveds VBK,Stenvall Nina,nina stenvall,OH,Vänsterspiker
+458,2026-27,2835,Gislaveds VBK,Ingolfsdottir Borgenström,borgenstrom ingolfsdottir,,Elva
+458,2026-27,2835,Gislaveds VBK,Dojcinovska Lara,dojcinovska lara,OH,Vänsterspiker
+458,2026-27,2835,Gislaveds VBK,Manojlovska Nellie,manojlovska nellie,MB,Center
+458,2026-27,2835,Gislaveds VBK,Skär Ida,ida skar,OH,Högerspiker
+458,2026-27,2835,Gislaveds VBK,Andersson Céline,andersson celine,OH,Högerspiker
+458,2026-27,2835,Gislaveds VBK,Palacios Moreno Geraldyn,geraldyn moreno palacios,MB,Center
 458,2026-27,2836,Göteborg VBK,Ståhlberg Garcia Emma,emma garcia stahlberg,L,Libero
 458,2026-27,2836,Göteborg VBK,Axrup Disa,axrup disa,L,Libero
-458,2026-27,2836,Göteborg VBK,Babalj Milica Vänster,babalj milica vanster,OH,spiker
+458,2026-27,2836,Göteborg VBK,Babalj Milica,babalj milica,OH,Vänsterspiker
 458,2026-27,2836,Göteborg VBK,Rosengren Vilma,rosengren vilma,L,Libero
-458,2026-27,2836,Göteborg VBK,Gonton Ella Vänster,ella gonton vanster,OH,spiker
-458,2026-27,2836,Göteborg VBK,Olsson Nora Vänster,nora olsson vanster,OH,spiker
-458,2026-27,2836,Göteborg VBK,Babalj Aleksandra Vänster,aleksandra babalj vanster,OH,spiker
-458,2026-27,2836,Göteborg VBK,Harengerd Ylva Höger,harengerd hoger ylva,OH,spiker
-458,2026-27,2836,Göteborg VBK,Kröger De Hollanda Louisa Vänster,de hollanda kroger louisa vanster,OH,spiker
-458,2026-27,2836,Göteborg VBK,Edlund Frida Vänster,edlund frida vanster,OH,spiker
-458,2026-27,2836,Göteborg VBK,Serneke Wolmebrant Cornelia Höger,cornelia hoger serneke wolmebrant,OH,spiker
+458,2026-27,2836,Göteborg VBK,Gonton Ella,ella gonton,OH,Vänsterspiker
+458,2026-27,2836,Göteborg VBK,Olsson Nora,nora olsson,OH,Vänsterspiker
+458,2026-27,2836,Göteborg VBK,Babalj Aleksandra,aleksandra babalj,OH,Vänsterspiker
+458,2026-27,2836,Göteborg VBK,Harengerd Ylva,harengerd ylva,OH,Högerspiker
+458,2026-27,2836,Göteborg VBK,Quintero Castillo Madeline,castillo madeline quintero,MB,Center
+458,2026-27,2836,Göteborg VBK,Ring Lina,lina ring,MB,Center
+458,2026-27,2836,Göteborg VBK,Jepson Maja,jepson maja,S,Passare
+458,2026-27,2836,Göteborg VBK,Kröger De Hollanda Louisa,de hollanda kroger louisa,OH,Vänsterspiker
+458,2026-27,2836,Göteborg VBK,O'sullivan Amy,amy o sullivan,MB,Center
+458,2026-27,2836,Göteborg VBK,Edlund Frida,edlund frida,OH,Vänsterspiker
+458,2026-27,2836,Göteborg VBK,Serneke Wolmebrant Cornelia,cornelia serneke wolmebrant,OH,Högerspiker
+458,2026-27,2836,Göteborg VBK,Ek Ella,ek ella,S,Passare
+458,2026-27,2836,Göteborg VBK,Thitz Malva,malva thitz,MB,Center
+458,2026-27,2837,Hylte Halmstad VBK,Andersson Elin,andersson elin,,
+458,2026-27,2837,Hylte Halmstad VBK,Correia Machado,correia machado,,Beatriz
+458,2026-27,2837,Hylte Halmstad VBK,Drapalski Jéssica,drapalski jessica,,
+458,2026-27,2837,Hylte Halmstad VBK,Julevik Klara,julevik klara,,
+458,2026-27,2837,Hylte Halmstad VBK,Vikström Tilda,tilda vikstrom,,
 458,2026-27,2837,Hylte Halmstad VBK,Nordin Ottosson Elsa,elsa nordin ottosson,L,Libero
-458,2026-27,2837,Hylte Halmstad VBK,Grahn Sonja Vänster,grahn sonja vanster,OH,spiker
-458,2026-27,2837,Hylte Halmstad VBK,Stojanovic Mia Vänster,mia stojanovic vanster,OH,spiker
-458,2026-27,2837,Hylte Halmstad VBK,Estephanie Nayara Vänster,estephanie nayara vanster,OH,spiker
-458,2026-27,2837,Hylte Halmstad VBK,Johansson Savannah Vänster,johansson savannah vanster,OH,spiker
-458,2026-27,2837,Hylte Halmstad VBK,Benjaminsson Linn Vänster,benjaminsson linn vanster,OH,spiker
-458,2026-27,2837,Hylte Halmstad VBK,Savchenko Viktoriia Höger,hoger savchenko viktoriia,OH,spiker
+458,2026-27,2837,Hylte Halmstad VBK,Viggars Megan,megan viggars,S,Passare
+458,2026-27,2837,Hylte Halmstad VBK,Gustafsson Emmy,emmy gustafsson,S,Passare
+458,2026-27,2837,Hylte Halmstad VBK,Grahn Sonja,grahn sonja,OH,Vänsterspiker
+458,2026-27,2837,Hylte Halmstad VBK,Stojanovic Mia,mia stojanovic,OH,Vänsterspiker
+458,2026-27,2837,Hylte Halmstad VBK,Nilsson Strömblad Clara,clara nilsson stromblad,MB,Center
+458,2026-27,2837,Hylte Halmstad VBK,Estephanie Nayara,estephanie nayara,OH,Vänsterspiker
+458,2026-27,2837,Hylte Halmstad VBK,Jepson Tilda,jepson tilda,MB,Center
+458,2026-27,2837,Hylte Halmstad VBK,Johansson Savannah,johansson savannah,OH,Vänsterspiker
+458,2026-27,2837,Hylte Halmstad VBK,Benjaminsson Linn,benjaminsson linn,OH,Vänsterspiker
+458,2026-27,2837,Hylte Halmstad VBK,Savchenko Viktoriia,savchenko viktoriia,OH,Högerspiker
+458,2026-27,2837,Hylte Halmstad VBK,Lindqvist Erika,erika lindqvist,MB,Center
 458,2026-27,2838,Lunds VK,Ottosson Anna,anna ottosson,L,Libero
 458,2026-27,2838,Lunds VK,Åhman Ida,ahman ida,L,Libero
-458,2026-27,2838,Lunds VK,Schiöth Mira Vänster,mira schioth vanster,OH,spiker
-458,2026-27,2838,Lunds VK,Ek Tarland Ellen Vänster,ek ellen tarland vanster,OH,spiker
-458,2026-27,2838,Lunds VK,Borisova Aleksandra Vänster,aleksandra borisova vanster,OH,spiker
-458,2026-27,2838,Lunds VK,Rankovic Katarina Vänster,katarina rankovic vanster,OH,spiker
-458,2026-27,2838,Lunds VK,Maric Malin Höger,hoger malin maric,OH,spiker
-458,2026-27,2838,Lunds VK,Jansson Filippa Höger,filippa hoger jansson,OH,spiker
-458,2026-27,2840,Sollentuna VK,Larsson Elin Vänster,elin larsson vanster,OH,spiker
-458,2026-27,2840,Sollentuna VK,Lund Leia Vänster,leia lund vanster,OH,spiker
-458,2026-27,2840,Sollentuna VK,Pattison Anna Till och med - - Vänster,anna med och pattison till vanster,OH,spiker
+458,2026-27,2838,Lunds VK,Van Niekerk Alice,alice niekerk van,MB,Center
+458,2026-27,2838,Lunds VK,Blylod Jennifer,blylod jennifer,,
+458,2026-27,2838,Lunds VK,Waldh Astrid,astrid waldh,S,Passare
+458,2026-27,2838,Lunds VK,Schiöth Mira,mira schioth,OH,Vänsterspiker
+458,2026-27,2838,Lunds VK,Ahlm Elin,ahlm elin,S,Passare
+458,2026-27,2838,Lunds VK,Feigl Valentina Victoria,feigl valentina victoria,MB,Center
+458,2026-27,2838,Lunds VK,Ek Tarland Ellen,ek ellen tarland,OH,Vänsterspiker
+458,2026-27,2838,Lunds VK,Borisova Aleksandra,aleksandra borisova,OH,Vänsterspiker
+458,2026-27,2838,Lunds VK,Andersson Thea,andersson thea,S,Passare
+458,2026-27,2838,Lunds VK,Rankovic Katarina,katarina rankovic,OH,Vänsterspiker
+458,2026-27,2838,Lunds VK,Maric Malin,malin maric,OH,Högerspiker
+458,2026-27,2838,Lunds VK,Gudenkauf Thea,gudenkauf thea,MB,Center
+458,2026-27,2838,Lunds VK,Jansson Filippa,filippa jansson,OH,Högerspiker
+458,2026-27,2838,Lunds VK,Johansson Ida,ida johansson,MB,Center
+458,2026-27,2840,Sollentuna VK,Erginbas Elif,elif erginbas,,
+458,2026-27,2840,Sollentuna VK,Larsson Elin,elin larsson,OH,Vänsterspiker
+458,2026-27,2840,Sollentuna VK,Lund Leia,leia lund,OH,Vänsterspiker
+458,2026-27,2840,Sollentuna VK,Tinnert Philippa,philippa tinnert,S,Passare
+458,2026-27,2840,Sollentuna VK,Hübinette Felicia,felicia hubinette,S,Passare
+458,2026-27,2840,Sollentuna VK,Pattison Anna Till och,anna och pattison till,,med
 458,2026-27,2840,Sollentuna VK,Blomgren Ulrika,blomgren ulrika,L,Libero
-458,2026-27,2840,Sollentuna VK,Dovrell Loge Lovisa Vänster,dovrell loge lovisa vanster,OH,spiker
-458,2026-27,2840,Sollentuna VK,Anheim Olga Vänster,anheim olga vanster,OH,spiker
-458,2026-27,2840,Sollentuna VK,Pierre Blom Elise Vänster,blom elise pierre vanster,OH,spiker
+458,2026-27,2840,Sollentuna VK,Dovrell Loge Lovisa,dovrell loge lovisa,OH,Vänsterspiker
+458,2026-27,2840,Sollentuna VK,Sjölander Jasmin,jasmin sjolander,MB,Center
+458,2026-27,2840,Sollentuna VK,Anheim Olga,anheim olga,OH,Vänsterspiker
+458,2026-27,2840,Sollentuna VK,Segerkvist Ingrid,ingrid segerkvist,MB,Center
+458,2026-27,2840,Sollentuna VK,Pierre Blom Elise,blom elise pierre,OH,Vänsterspiker
+458,2026-27,2840,Sollentuna VK,Långström Ella,ella langstrom,MB,Center
 458,2026-27,2840,Sollentuna VK,Widaeus Vendela,vendela widaeus,L,Libero
+458,2026-27,2840,Sollentuna VK,Tolstoy Krantz Nina,krantz nina tolstoy,MB,Center
 458,2026-27,2840,Sollentuna VK,Österdahl Linnea,linnea osterdahl,L,Libero
-458,2026-27,2840,Sollentuna VK,Österdahl Sofia Vänster,osterdahl sofia vanster,OH,spiker
-458,2026-27,2840,Sollentuna VK,Harders Eva Vänster,eva harders vanster,OH,spiker
-458,2026-27,2840,Sollentuna VK,Erginbac Elif Vänster,elif erginbac vanster,OH,spiker
-458,2026-27,2841,Stöcke IF,Kilapilo Andersson Lily Höger,andersson hoger kilapilo lily,OH,spiker
-458,2026-27,2841,Stöcke IF,Stenman Maja Vänster,maja stenman vanster,OH,spiker
-458,2026-27,2841,Stöcke IF,Widströmer Amanda Vänster,amanda vanster widstromer,OH,spiker
-458,2026-27,2841,Stöcke IF,Lundgren Nelly Vänster,lundgren nelly vanster,OH,spiker
-458,2026-27,2841,Stöcke IF,Manole Saga Vänster,manole saga vanster,OH,spiker
+458,2026-27,2840,Sollentuna VK,Österdahl Sofia,osterdahl sofia,OH,Vänsterspiker
+458,2026-27,2840,Sollentuna VK,Harders Eva,eva harders,OH,Vänsterspiker
+458,2026-27,2840,Sollentuna VK,Lidgren Ebbalisa,ebbalisa lidgren,,
+458,2026-27,2840,Sollentuna VK,Erginbac Elif,elif erginbac,OH,Vänsterspiker
+458,2026-27,2840,Sollentuna VK,Lora Campos Isabella,campos isabella lora,MB,Center
+458,2026-27,2841,Stöcke IF,Norberg Lea,lea norberg,,
+458,2026-27,2841,Stöcke IF,Kilapilo Andersson Lily,andersson kilapilo lily,OH,Högerspiker
+458,2026-27,2841,Stöcke IF,Stenman Maja,maja stenman,OH,Vänsterspiker
+458,2026-27,2841,Stöcke IF,Widströmer Amanda,amanda widstromer,OH,Vänsterspiker
+458,2026-27,2841,Stöcke IF,Harnesk Isabell,harnesk isabell,MB,Center
+458,2026-27,2841,Stöcke IF,Winberg Signe,signe winberg,MB,Center
+458,2026-27,2841,Stöcke IF,Stenman Emma,emma stenman,S,Passare
+458,2026-27,2841,Stöcke IF,Lundgren Nelly,lundgren nelly,OH,Vänsterspiker
+458,2026-27,2841,Stöcke IF,Manole Saga,manole saga,OH,Vänsterspiker
 458,2026-27,2841,Stöcke IF,Westerlund Alva,alva westerlund,L,Libero
 458,2026-27,2841,Stöcke IF,Widmark Hanna,hanna widmark,L,Libero
-458,2026-27,2843,Linköpings VC,Åström Daniella Vänster,astrom daniella vanster,OH,spiker
+458,2026-27,2841,Stöcke IF,Kilapilo Andersson Linnea,andersson kilapilo linnea,MB,Center
+458,2026-27,2841,Stöcke IF,Vilcu Alice,alice vilcu,,
+458,2026-27,2841,Stöcke IF,Åström Astrid,astrid astrom,S,Passare
+458,2026-27,2841,Stöcke IF,Grundberg Ebba,ebba grundberg,MB,Center
+458,2026-27,2843,Linköpings VC,Bjurstam Annie,annie bjurstam,MB,Center
+458,2026-27,2843,Linköpings VC,Åström Daniella,astrom daniella,OH,Vänsterspiker
+458,2026-27,2843,Linköpings VC,Sylva Arvidson Nathalie,arvidson nathalie sylva,S,Passare
 458,2026-27,2843,Linköpings VC,Gomillion Milan,gomillion milan,L,Libero
-458,2026-27,2843,Linköpings VC,Engström Siri Vänster,engstrom siri vanster,OH,spiker
-458,2026-27,2843,Linköpings VC,Lang Elsa Höger,elsa hoger lang,OH,spiker
-458,2026-27,2843,Linköpings VC,Stenlund Hanna Vänster,hanna stenlund vanster,OH,spiker
-458,2026-27,2843,Linköpings VC,Andersson Poa Vänster,andersson poa vanster,OH,spiker
+458,2026-27,2843,Linköpings VC,Engström Siri,engstrom siri,OH,Vänsterspiker
+458,2026-27,2843,Linköpings VC,Lang Elsa,elsa lang,OH,Högerspiker
+458,2026-27,2843,Linköpings VC,Stenlund Hanna,hanna stenlund,OH,Vänsterspiker
+458,2026-27,2843,Linköpings VC,Hellvig Agnes,agnes hellvig,S,Passare
+458,2026-27,2843,Linköpings VC,Andersson Poa,andersson poa,OH,Vänsterspiker
 458,2026-27,2843,Linköpings VC,Tornell Mikaela,mikaela tornell,L,Libero
-458,2026-27,2843,Linköpings VC,Lemoine Sells Natalie Höger,hoger lemoine natalie sells,OH,spiker
-458,2026-27,2844,Örebro VBS,Bielova Iryna Höger,bielova hoger iryna,OH,spiker
+458,2026-27,2843,Linköpings VC,Lindlöf Lovisa,lindlof lovisa,MB,Center
+458,2026-27,2843,Linköpings VC,Holst Tyra,holst tyra,MB,Center
+458,2026-27,2843,Linköpings VC,Dag Elisa,dag elisa,,
+458,2026-27,2843,Linköpings VC,Lemoine Sells Natalie,lemoine natalie sells,OH,Högerspiker
+458,2026-27,2843,Linköpings VC,Sundqvist Lovisa,lovisa sundqvist,,
+458,2026-27,2843,Linköpings VC,Lobzhanidze Lizzy Irine,irine lizzy lobzhanidze,MB,Center
+458,2026-27,2844,Örebro VBS,Bielova Iryna,bielova iryna,OH,Högerspiker
 458,2026-27,2844,Örebro VBS,Persson Maya,maya persson,L,Libero
-458,2026-27,2844,Örebro VBS,Wester Klara Höger,hoger klara wester,OH,spiker
+458,2026-27,2844,Örebro VBS,Wester Klara,klara wester,OH,Högerspiker
+458,2026-27,2844,Örebro VBS,Reed Reese,reed reese,S,Passare
 458,2026-27,2844,Örebro VBS,Eriksson Sofia,eriksson sofia,L,Libero
-458,2026-27,2844,Örebro VBS,Phinizy Sabrina Vänster,phinizy sabrina vanster,OH,spiker
-458,2026-27,2844,Örebro VBS,Pavlovic Stevanovic Anastasia Vänster,anastasia pavlovic stevanovic vanster,OH,spiker
-458,2026-27,2844,Örebro VBS,Schön Lea Vänster,lea schon vanster,OH,spiker
-458,2026-27,2844,Örebro VBS,Larsson Ida Vänster,ida larsson vanster,OH,spiker
-458,2026-27,2844,Örebro VBS,Hedén Maja Vänster,heden maja vanster,OH,spiker
-458,2026-27,2844,Örebro VBS,Källströmer Ellen Vänster,ellen kallstromer vanster,OH,spiker
+458,2026-27,2844,Örebro VBS,Phinizy Sabrina,phinizy sabrina,OH,Vänsterspiker
+458,2026-27,2844,Örebro VBS,Mauksch Isabella,isabella mauksch,S,Passare
+458,2026-27,2844,Örebro VBS,Schön Lea,lea schon,OH,Vänsterspiker
+458,2026-27,2844,Örebro VBS,Ustyna Ivanko,ivanko ustyna,MB,Center
+458,2026-27,2844,Örebro VBS,Holmkvist Elvira,elvira holmkvist,MB,Center
+458,2026-27,2844,Örebro VBS,Beraki Elsa,beraki elsa,S,Passare
+458,2026-27,2844,Örebro VBS,Pavlovic Stevanovic Anastasia,anastasia pavlovic stevanovic,OH,Vänsterspiker
+458,2026-27,2844,Örebro VBS,Larsson Ida,ida larsson,OH,Vänsterspiker
+458,2026-27,2844,Örebro VBS,Hedén Maja,heden maja,OH,Vänsterspiker
+458,2026-27,2844,Örebro VBS,Källströmer Ellen,ellen kallstromer,OH,Vänsterspiker
+458,2026-27,2845,VBF RIG Falköping,Adinger Maja,adinger maja,,
+458,2026-27,2845,VBF RIG Falköping,Andreasson Franceska,andreasson franceska,,
+458,2026-27,2845,VBF RIG Falköping,Vikström Linn,linn vikstrom,,
+458,2026-27,2845,VBF RIG Falköping,Olofsson Vera,olofsson vera,,
+458,2026-27,2845,VBF RIG Falköping,Svensson Lilly,lilly svensson,,
+458,2026-27,2845,VBF RIG Falköping,Hallin Malin,hallin malin,,
+458,2026-27,2845,VBF RIG Falköping,Focardi Alma,alma focardi,,
+458,2026-27,2845,VBF RIG Falköping,Elingstam Siri,elingstam siri,,
+458,2026-27,2845,VBF RIG Falköping,Hultcrantz Hilma,hilma hultcrantz,,
+458,2026-27,2845,VBF RIG Falköping,Strandahl Stina,stina strandahl,,
+458,2026-27,2845,VBF RIG Falköping,Axelsson Selma,axelsson selma,,
+458,2026-27,2845,VBF RIG Falköping,Blomqvist My,blomqvist my,,
+458,2026-27,2845,VBF RIG Falköping,Gelbart Maja,gelbart maja,,
+458,2026-27,2845,VBF RIG Falköping,Johansson Leah,johansson leah,,
+458,2026-27,2845,VBF RIG Falköping,Velander Rabiei,rabiei velander,,Anahita
+458,2026-27,2845,VBF RIG Falköping,Westerlund Maja,maja westerlund,,
+458,2026-27,2845,VBF RIG Falköping,Wisniewska Sophia,sophia wisniewska,,
+458,2026-27,2845,VBF RIG Falköping,Onema Josephine,josephine onema,,
+458,2026-27,2845,VBF RIG Falköping,Åström Elsa,astrom elsa,,
+458,2026-27,2845,VBF RIG Falköping,Tannerfalk Ebba,ebba tannerfalk,,
+458,2026-27,2845,VBF RIG Falköping,Lindquister Astrid,astrid lindquister,,
+458,2026-27,2845,VBF RIG Falköping,Östberg Amanda,amanda ostberg,,
+458,2026-27,2845,VBF RIG Falköping,Melin Alicia,alicia melin,,
+458,2026-27,2845,VBF RIG Falköping,Edlund Malva,edlund malva,,
+458,2026-27,2845,VBF RIG Falköping,Schön Lydia,lydia schon,,
+458,2026-27,2845,VBF RIG Falköping,Nordlund Alice,alice nordlund,,

@@ -1,13 +1,140 @@
 cid,season,teamid,team,player,nkey,pos,role_raw
-7,2013-14,37,COP Nitra,Jaščurová Jana Koniec . .,jana jascurova koniec,L,Libero
-7,2013-14,37,COP Nitra,Michalovičová Michaela Koniec . .,koniec michaela michalovicova,L,Libero
-7,2013-14,38,KV MŠK Oktan Kežmarok,Jakušová Katarína Koniec . .,jakusova katarina koniec,L,Libero
-7,2013-14,41,VISTA real Pezinok,Paveleková Zuzana Koniec . .,koniec pavelekova zuzana,L,Libero
-7,2013-14,42,VK Doprastav Bratislava,Nikmonová Lucia Koniec . .,koniec lucia nikmonova,L,Libero
-7,2013-14,43,VK Slávia EU Bratislava,Doležajová Monika Koniec . .,dolezajova koniec monika,L,Libero
-7,2013-14,44,VK Spišská Nová Ves,Bodáková Natália Koniec . .,bodakova koniec natalia,L,Libero
-7,2013-14,44,VK Spišská Nová Ves,Jagodzińska Michalina Koniec . .,jagodzinska koniec michalina,L,Libero
-7,2013-14,45,Team 45,Hradecká Lenka Koniec . .,hradecka koniec lenka,L,Libero
-7,2013-14,46,VŠK Paneurópa,Plavčanová Veronika Koniec . .,koniec plavcanova veronika,L,Libero
-7,2013-14,46,VŠK Paneurópa,Kubaliaková Radka Koniec . .,koniec kubaliakova radka,L,Libero
-7,2013-14,49,VC Univerzita J. Selyeho Komárno,Pisarčíková Veronika Koniec . .,koniec pisarcikova veronika,L,Libero
+7,2013-14,37,COP Nitra,Balcová Natália,balcova natalia,,Koniec
+7,2013-14,37,COP Nitra,Rešutíková Erika,erika resutikova,,Koniec
+7,2013-14,37,COP Nitra,Jaščurová Jana,jana jascurova,,Koniec
+7,2013-14,37,COP Nitra,Kočišová Diana,diana kocisova,,Koniec
+7,2013-14,37,COP Nitra,Chrenková Veronika,chrenkova veronika,,Koniec
+7,2013-14,37,COP Nitra,Candráková Michaela,candrakova michaela,,Koniec
+7,2013-14,37,COP Nitra,Gladišová Dominika,dominika gladisova,,Koniec
+7,2013-14,37,COP Nitra,Čepová Agáta,agata cepova,,Koniec
+7,2013-14,37,COP Nitra,Kmecová Simona,kmecova simona,,Koniec
+7,2013-14,37,COP Nitra,Korená Michaela,korena michaela,,Koniec
+7,2013-14,37,COP Nitra,Maštalírová Kristína,kristina mastalirova,,Koniec
+7,2013-14,37,COP Nitra,Michalovičová Michaela,michaela michalovicova,,Koniec
+7,2013-14,37,COP Nitra,Budáčová Lenka,budacova lenka,,Koniec
+7,2013-14,37,COP Nitra,Ninačová Barbora,barbora ninacova,,Koniec
+7,2013-14,37,COP Nitra,Šípková Dana,dana sipkova,,Koniec
+7,2013-14,37,COP Nitra,Písečná Zuzana,pisecna zuzana,,Koniec
+7,2013-14,37,COP Nitra,Pomothy Lucia,lucia pomothy,,Koniec
+7,2013-14,37,COP Nitra,Vendéghová Valentína,valentina vendeghova,,Koniec
+7,2013-14,37,COP Nitra,Klatá Kristína,klata kristina,,Koniec
+7,2013-14,37,COP Nitra,Šimková Monika,monika simkova,,Koniec
+7,2013-14,38,KV MŠK Oktan Kežmarok,Jakušová Katarína,jakusova katarina,,Koniec
+7,2013-14,38,KV MŠK Oktan Kežmarok,Kredátusová Zuzana,kredatusova zuzana,,Koniec
+7,2013-14,38,KV MŠK Oktan Kežmarok,Kaplanová Lucia,kaplanova lucia,,Koniec
+7,2013-14,38,KV MŠK Oktan Kežmarok,Petranová Katarína,katarina petranova,,Koniec
+7,2013-14,38,KV MŠK Oktan Kežmarok,Labudová Lýdia,labudova lydia,,Koniec
+7,2013-14,38,KV MŠK Oktan Kežmarok,Rajčanová Viera,rajcanova viera,,Koniec
+7,2013-14,38,KV MŠK Oktan Kežmarok,Dragašeková Tatiana,dragasekova tatiana,,Koniec
+7,2013-14,38,KV MŠK Oktan Kežmarok,Becková Anna,anna beckova,,Koniec
+7,2013-14,38,KV MŠK Oktan Kežmarok,Harčárová Zuzana,harcarova zuzana,,Koniec
+7,2013-14,38,KV MŠK Oktan Kežmarok,Skupinová Veronika,skupinova veronika,,Koniec
+7,2013-14,38,KV MŠK Oktan Kežmarok,Smák Monika,monika smak,,Koniec
+7,2013-14,38,KV MŠK Oktan Kežmarok,Závadská Alexandra,alexandra zavadska,,Koniec
+7,2013-14,38,KV MŠK Oktan Kežmarok,Hudáková Daniela,daniela hudakova,,Koniec
+7,2013-14,41,VISTA real Pezinok,Hlavová Veronika,hlavova veronika,,Koniec
+7,2013-14,41,VISTA real Pezinok,Paveleková Zuzana,pavelekova zuzana,,Koniec
+7,2013-14,41,VISTA real Pezinok,Bundzelová Andrea,andrea bundzelova,,Koniec
+7,2013-14,41,VISTA real Pezinok,Fábryová Katarína,fabryova katarina,,Koniec
+7,2013-14,41,VISTA real Pezinok,Žernovič Mária,maria zernovic,,Koniec
+7,2013-14,41,VISTA real Pezinok,Grolmusová Adela,adela grolmusova,,Koniec
+7,2013-14,41,VISTA real Pezinok,Šmitalová Monika,monika smitalova,,Koniec
+7,2013-14,41,VISTA real Pezinok,Cagáňová Hana,caganova hana,,Koniec
+7,2013-14,41,VISTA real Pezinok,Ďurišová Petra,durisova petra,,Koniec
+7,2013-14,41,VISTA real Pezinok,Glóriková Valéria,glorikova valeria,,Koniec
+7,2013-14,41,VISTA real Pezinok,Patschová Miroslava,miroslava patschova,,Koniec
+7,2013-14,41,VISTA real Pezinok,Šavoltová Lenka,lenka savoltova,,Koniec
+7,2013-14,41,VISTA real Pezinok,Blanco Iriarte Aleoscar,aleoscar blanco iriarte,,Koniec
+7,2013-14,42,VK Doprastav Bratislava,Martináková Michaela,martinakova michaela,,Koniec
+7,2013-14,42,VK Doprastav Bratislava,Spevár Lucia,lucia spevar,,Koniec
+7,2013-14,42,VK Doprastav Bratislava,Abrhámová Michaela,abrhamova michaela,,Koniec
+7,2013-14,42,VK Doprastav Bratislava,Drobňáková Dominika,dominika drobnakova,,Koniec
+7,2013-14,42,VK Doprastav Bratislava,Potocká Petra,petra potocka,,Koniec
+7,2013-14,42,VK Doprastav Bratislava,Koseková Barbora,barbora kosekova,,Koniec
+7,2013-14,42,VK Doprastav Bratislava,Reháková Miroslava,miroslava rehakova,,Koniec
+7,2013-14,42,VK Doprastav Bratislava,Mesková Daniela,daniela meskova,,Koniec
+7,2013-14,42,VK Doprastav Bratislava,Skalová Radka,radka skalova,,Koniec
+7,2013-14,42,VK Doprastav Bratislava,Stankovianska Monika,monika stankovianska,,Koniec
+7,2013-14,42,VK Doprastav Bratislava,Ovečková Lenka,lenka oveckova,,Koniec
+7,2013-14,42,VK Doprastav Bratislava,Nikmonová Lucia,lucia nikmonova,,Koniec
+7,2013-14,43,VK Slávia EU Bratislava,Hudecová Romana,hudecova romana,,Koniec
+7,2013-14,43,VK Slávia EU Bratislava,Mitrengová Diana,diana mitrengova,,Koniec
+7,2013-14,43,VK Slávia EU Bratislava,Kuciaková Miroslava,kuciakova miroslava,,Koniec
+7,2013-14,43,VK Slávia EU Bratislava,Svatošová Barbora,barbora svatosova,,Koniec
+7,2013-14,43,VK Slávia EU Bratislava,Sikelová Valentína,sikelova valentina,,Koniec
+7,2013-14,43,VK Slávia EU Bratislava,Smataníková Jaroslava,jaroslava smatanikova,,Koniec
+7,2013-14,43,VK Slávia EU Bratislava,Kóšová Simona,kosova simona,,Koniec
+7,2013-14,43,VK Slávia EU Bratislava,Harmanová Kristína,harmanova kristina,,Koniec
+7,2013-14,43,VK Slávia EU Bratislava,Doležajová Monika,dolezajova monika,,Koniec
+7,2013-14,43,VK Slávia EU Bratislava,Rákošová Monika,monika rakosova,,Koniec
+7,2013-14,43,VK Slávia EU Bratislava,Pištěláková Nikola,nikola pistelakova,,Koniec
+7,2013-14,43,VK Slávia EU Bratislava,Mikšíková Lucia,lucia miksikova,,Koniec
+7,2013-14,43,VK Slávia EU Bratislava,Szabóová Sandra,sandra szaboova,,Koniec
+7,2013-14,43,VK Slávia EU Bratislava,Mitrengová Lucia Michaela,lucia michaela mitrengova,,Koniec
+7,2013-14,43,VK Slávia EU Bratislava,Doluda Darja,darja doluda,,Koniec
+7,2013-14,44,VK Spišská Nová Ves,Zaťková Kamila,kamila zatkova,,Koniec
+7,2013-14,44,VK Spišská Nová Ves,Zeleňáková Lucia,lucia zelenakova,,Koniec
+7,2013-14,44,VK Spišská Nová Ves,Bodáková Natália,bodakova natalia,,Koniec
+7,2013-14,44,VK Spišská Nová Ves,Yordanska Kristina,kristina yordanska,,Koniec
+7,2013-14,44,VK Spišská Nová Ves,Mikušová Jana,jana mikusova,,Koniec
+7,2013-14,44,VK Spišská Nová Ves,Sandtnerová Nina,nina sandtnerova,,Koniec
+7,2013-14,44,VK Spišská Nová Ves,Kwasowska Michalina,kwasowska michalina,,Koniec
+7,2013-14,44,VK Spišská Nová Ves,Urbanová Bibiána,bibiana urbanova,,Koniec
+7,2013-14,44,VK Spišská Nová Ves,Olejníková Katarína,katarina olejnikova,,Koniec
+7,2013-14,44,VK Spišská Nová Ves,Sikora Malgorzata,malgorzata sikora,,Koniec
+7,2013-14,44,VK Spišská Nová Ves,Jagodzińska Michalina,jagodzinska michalina,,Koniec
+7,2013-14,44,VK Spišská Nová Ves,Nováková Veronika,novakova veronika,,Koniec
+7,2013-14,44,VK Spišská Nová Ves,Povrazníková Ivana,ivana povraznikova,,Koniec
+7,2013-14,45,Team 45,Repovská Lucia,lucia repovska,,Koniec
+7,2013-14,45,Team 45,Grulišová Ria,grulisova ria,,Koniec
+7,2013-14,45,Team 45,Hradecká Daniela,daniela hradecka,,Koniec
+7,2013-14,45,Team 45,Netolická Lívia,livia netolicka,,Koniec
+7,2013-14,45,Team 45,Frindtová Monika,frindtova monika,,Koniec
+7,2013-14,45,Team 45,Uváčiková Mária,maria uvacikova,,Koniec
+7,2013-14,45,Team 45,Kukučková Katarína,katarina kukuckova,,Koniec
+7,2013-14,45,Team 45,Hradecká Lenka,hradecka lenka,,Koniec
+7,2013-14,45,Team 45,Rudyová Silvia,rudyova silvia,,Koniec
+7,2013-14,45,Team 45,Stümpelová Nikola,nikola stumpelova,,Koniec
+7,2013-14,45,Team 45,Janovcová Lucia,janovcova lucia,,Koniec
+7,2013-14,45,Team 45,Štrbová Andrea,andrea strbova,,Koniec
+7,2013-14,45,Team 45,Mikulajová Pavlína,mikulajova pavlina,,Koniec
+7,2013-14,45,Team 45,Richweissová Veronika,richweissova veronika,,Koniec
+7,2013-14,45,Team 45,Hunčárová Veronika,huncarova veronika,,Koniec
+7,2013-14,45,Team 45,Oriabincová Michaela,michaela oriabincova,,Koniec
+7,2013-14,45,Team 45,Lukáčová Simona,lukacova simona,,Koniec
+7,2013-14,45,Team 45,Ružbaská Dominika,dominika ruzbaska,,Koniec
+7,2013-14,45,Team 45,Ružbaská Alena,alena ruzbaska,,Koniec
+7,2013-14,45,Team 45,Floreková Dominika,dominika florekova,,Koniec
+7,2013-14,45,Team 45,Nociarová Natália,natalia nociarova,,Koniec
+7,2013-14,46,VŠK Paneurópa,Bognárová Lucia,bognarova lucia,,Koniec
+7,2013-14,46,VŠK Paneurópa,Pozorová Katarína,katarina pozorova,,Koniec
+7,2013-14,46,VŠK Paneurópa,Nagyová Alexandra,alexandra nagyova,,Koniec
+7,2013-14,46,VŠK Paneurópa,Behúnová Lucia,behunova lucia,,Koniec
+7,2013-14,46,VŠK Paneurópa,Plavčanová Veronika,plavcanova veronika,,Koniec
+7,2013-14,46,VŠK Paneurópa,Pifková Hana,hana pifkova,,Koniec
+7,2013-14,46,VŠK Paneurópa,Šipošová Ľubica,lubica siposova,,Koniec
+7,2013-14,46,VŠK Paneurópa,Golitková Antónia,antonia golitkova,,Koniec
+7,2013-14,46,VŠK Paneurópa,Halmová Michala,halmova michala,,Koniec
+7,2013-14,46,VŠK Paneurópa,Šimšíková Ada,ada simsikova,,Koniec
+7,2013-14,46,VŠK Paneurópa,Marjenková Adriana,adriana marjenkova,,Koniec
+7,2013-14,46,VŠK Paneurópa,Hronská Kručovská Lívia,hronska krucovska livia,,Koniec
+7,2013-14,46,VŠK Paneurópa,Srncová Martina,martina srncova,,Koniec
+7,2013-14,46,VŠK Paneurópa,Kubaliaková Radka,kubaliakova radka,,Koniec
+7,2013-14,46,VŠK Paneurópa,Santová Tatiana,santova tatiana,,Koniec
+7,2013-14,46,VŠK Paneurópa,Čižmárová Lucia,cizmarova lucia,,Koniec
+7,2013-14,49,VC Univerzita J. Selyeho Komárno,Mičianová Simona,micianova simona,,Koniec
+7,2013-14,49,VC Univerzita J. Selyeho Komárno,Pavlíková Denisa,denisa pavlikova,,Koniec
+7,2013-14,49,VC Univerzita J. Selyeho Komárno,Kuffová Tamara,kuffova tamara,,Koniec
+7,2013-14,49,VC Univerzita J. Selyeho Komárno,Pisarčíková Veronika,pisarcikova veronika,,Koniec
+7,2013-14,49,VC Univerzita J. Selyeho Komárno,Sikelová Valentína,sikelova valentina,,Koniec
+7,2013-14,49,VC Univerzita J. Selyeho Komárno,Babjaková Soňa,babjakova sona,,Koniec
+7,2013-14,49,VC Univerzita J. Selyeho Komárno,Poláková Petra,petra polakova,,Koniec
+7,2013-14,49,VC Univerzita J. Selyeho Komárno,Móderová Katarína,katarina moderova,,Koniec
+7,2013-14,49,VC Univerzita J. Selyeho Komárno,Čontofalská Zuzana,contofalska zuzana,,Koniec
+7,2013-14,49,VC Univerzita J. Selyeho Komárno,Škodová Dominika,dominika skodova,,Koniec
+7,2013-14,49,VC Univerzita J. Selyeho Komárno,Malíková Barbara,barbara malikova,,Koniec
+7,2013-14,49,VC Univerzita J. Selyeho Komárno,Roštárová Vladimíra,rostarova vladimira,,Koniec
+7,2013-14,49,VC Univerzita J. Selyeho Komárno,Začková Laura,laura zackova,,Koniec
+7,2013-14,49,VC Univerzita J. Selyeho Komárno,Martinatová Lenka,lenka martinatova,,Koniec
+7,2013-14,49,VC Univerzita J. Selyeho Komárno,Kóšová Iveta,iveta kosova,,Koniec
+7,2013-14,49,VC Univerzita J. Selyeho Komárno,Hrubinová Monika,hrubinova monika,,Koniec

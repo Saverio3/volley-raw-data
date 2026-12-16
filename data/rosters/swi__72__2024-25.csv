@@ -1,78 +1,106 @@
 cid,season,teamid,team,player,nkey,pos,role_raw
-72,2024-25,531,Team 531,Betz Leslie Tanja,betz leslie tanja,OH,Wing Spiker
-72,2024-25,531,Team 531,Häseli Catrina,catrina haseli,OPP,Opposite
-72,2024-25,531,Team 531,Ishikawa Mana,ishikawa mana,OH,Wing Spiker
-72,2024-25,531,Team 531,Prskalo Gabrijela,gabrijela prskalo,MB,Middle Blocker
-72,2024-25,531,Team 531,Reiser Miriam,miriam reiser,MB,Middle Blocker
-72,2024-25,531,Team 531,Werfeli Lea,lea werfeli,MB,Middle Blocker
-72,2024-25,531,Team 531,Spiess Vera,spiess vera,OH,Wing Spiker
-72,2024-25,531,Team 531,Henderson Kortlyn,henderson kortlyn,OPP,Opposite
-72,2024-25,531,Team 531,Petris Luana,luana petris,S,Setter
-72,2024-25,531,Team 531,Lewis Cara,cara lewis,MB,Middle Blocker
-72,2024-25,531,Team 531,Suriano Elisa,elisa suriano,OH,Wing Spiker
-72,2024-25,531,Team 531,Ilic Mia,ilic mia,S,Setter
-72,2024-25,531,Team 531,Payano Julibeth,julibeth payano,OH,Wing Spiker
-72,2024-25,533,Volleyball Academy,Licka Fiona,fiona licka,OH,Wing Spiker
-72,2024-25,533,Volleyball Academy,Hindgren Gun,gun hindgren,MB,Middle Blocker
-72,2024-25,533,Volleyball Academy,Kellenberger Simone,kellenberger simone,OH,Wing Spiker
-72,2024-25,533,Volleyball Academy,Zuvic Leana,leana zuvic,OH,Wing Spiker
-72,2024-25,533,Volleyball Academy,Kuch Jasmin Tian yi,jasmin kuch tian yi,MB,Middle Blocker
-72,2024-25,533,Volleyball Academy,Morandi Alina,alina morandi,L,Libero
-72,2024-25,534,VC Kanti Schaffhausen,Popić Astrid,astrid popic,MB,Middle Blocker
-72,2024-25,534,VC Kanti Schaffhausen,Capraro Lia,capraro lia,OPP,Opposite
-72,2024-25,534,VC Kanti Schaffhausen,Botkin Brooke Ann,ann botkin brooke,OH,Wing Spiker
-72,2024-25,534,VC Kanti Schaffhausen,Lieb Lina-Marie,lieb lina marie,OH,Wing Spiker
-72,2024-25,534,VC Kanti Schaffhausen,Russell Jordan Tylar,jordan russell tylar,OPP,Opposite
-72,2024-25,534,VC Kanti Schaffhausen,Guyer Vivian,guyer vivian,S,Setter
-72,2024-25,534,VC Kanti Schaffhausen,Petrenkó Brigitta,brigitta petrenko,S,Setter
-72,2024-25,534,VC Kanti Schaffhausen,Ambrosius Lea,ambrosius lea,MB,Middle Blocker
-72,2024-25,535,VBC Cheseaux,Petitat Chiara,chiara petitat,OH,Wing Spiker
-72,2024-25,535,VBC Cheseaux,Attieh Gabrielle,attieh gabrielle,OH,Wing Spiker
-72,2024-25,535,VBC Cheseaux,De Rham Luce,de luce rham,MB,Middle Blocker
-72,2024-25,535,VBC Cheseaux,Gros Naya,gros naya,MB,Middle Blocker
-72,2024-25,535,VBC Cheseaux,Herzog Wanda,herzog wanda,MB,Middle Blocker
-72,2024-25,536,Team 536,Firmino Soares Jaqueline,firmino jaqueline soares,OPP,Opposite
-72,2024-25,536,Team 536,Wieland Sarina,sarina wieland,OH,Wing Spiker
-72,2024-25,536,Team 536,Erni Annouk,annouk erni,OH,Wing Spiker
-72,2024-25,536,Team 536,Nevot Marie Louise,louise marie nevot,OH,Wing Spiker
-72,2024-25,536,Team 536,Vondran Josephine Louise,josephine louise vondran,S,Setter
-72,2024-25,536,Team 536,Sacher Diana Alexandra,alexandra diana sacher,OH,Wing Spiker
-72,2024-25,536,Team 536,Staffelbach Xenia Alissa,alissa staffelbach xenia,MB,Middle Blocker
-72,2024-25,537,Sm'Aesch Pfeffingen,LARSON Jody,jody larson,OH,Wing Spiker
-72,2024-25,537,Sm'Aesch Pfeffingen,Wetzstein Rahel,rahel wetzstein,OH,Wing Spiker
-72,2024-25,537,Sm'Aesch Pfeffingen,Reinhard Debora Lynn,debora lynn reinhard,L,Libero
-72,2024-25,537,Sm'Aesch Pfeffingen,Cudworth Alli,alli cudworth,OH,Wing Spiker
-72,2024-25,537,Sm'Aesch Pfeffingen,Campos Batista Fernanda Angelica,angelica batista campos fernanda,MB,Middle Blocker
-72,2024-25,537,Sm'Aesch Pfeffingen,Schenker Noelle Lisa,lisa noelle schenker,OH,Wing Spiker
-72,2024-25,538,Viteos NUC,Chase Raeven,chase raeven,MB,Middle Blocker
-72,2024-25,538,Viteos NUC,Doyat Noa,doyat noa,L,Libero
-72,2024-25,538,Viteos NUC,Waeber Anaïs,anais waeber,L,Libero
-72,2024-25,538,Viteos NUC,Meuth Caroline,caroline meuth,OH,Wing Spiker
-72,2024-25,538,Viteos NUC,Mico Sindi,mico sindi,OH,Wing Spiker
-72,2024-25,538,Viteos NUC,Mutiri Gloria,gloria mutiri,OPP,Opposite
-72,2024-25,543,Team 543,Hayward Natalie Olivia,hayward natalie olivia,S,Setter
-72,2024-25,543,Team 543,Cveticanin Aleksandra,aleksandra cveticanin,OH,Wing Spiker
-72,2024-25,543,Team 543,Garovi Julia,garovi julia,MB,Middle Blocker
-72,2024-25,543,Team 543,Leban Selena,leban selena,OH,Wing Spiker
-72,2024-25,543,Team 543,Payá Fabienne Cristina,cristina fabienne paya,L,Libero
-72,2024-25,543,Team 543,Kovačić Isabel,isabel kovacic,OPP,Opposite
-72,2024-25,543,Team 543,Sordo Alessia,alessia sordo,OH,Wing Spiker
-72,2024-25,543,Team 543,Mortati Arianna,arianna mortati,L,Libero
-72,2024-25,543,Team 543,Kjosås Mille Solvik,kjosas mille solvik,MB,Middle Blocker
-72,2024-25,543,Team 543,Rè Victoria,re victoria,OH,Wing Spiker
-72,2024-25,543,Team 543,Sacher Nora,nora sacher,S,Setter
-72,2024-25,543,Team 543,Armer Jacque Lynn,armer jacque lynn,MB,Middle Blocker
-72,2024-25,543,Team 543,Zanetti Seline,seline zanetti,MB,Middle Blocker
-72,2024-25,546,Infomaniak Genève Volley,Matul Magda,magda matul,S,Setter
-72,2024-25,546,Infomaniak Genève Volley,Sager Leila Helena,helena leila sager,L,Libero
-72,2024-25,546,Infomaniak Genève Volley,Boonstra Famke,boonstra famke,OH,Wing Spiker
-72,2024-25,546,Infomaniak Genève Volley,Famke Boonstra,boonstra famke,OH,Wing Spiker
-72,2024-25,546,Infomaniak Genève Volley,Nowak Natalia,natalia nowak,OH,Wing Spiker
-72,2024-25,546,Infomaniak Genève Volley,Mc Bride Francesca Annette Marie,annette bride francesca marie mc,OH,Wing Spiker
-72,2024-25,546,Infomaniak Genève Volley,Shields Shannon,shannon shields,S,Setter
-72,2024-25,546,Infomaniak Genève Volley,De Jesus Sharlissa,de jesus sharlissa,OH,Wing Spiker
-72,2024-25,546,Infomaniak Genève Volley,KNUTTI Flavia,flavia knutti,L,Libero
-72,2024-25,546,Infomaniak Genève Volley,Biermann Sally,biermann sally,MB,Middle Blocker
-72,2024-25,546,Infomaniak Genève Volley,Koch Martina,koch martina,MB,Middle Blocker
-72,2024-25,546,Infomaniak Genève Volley,Vrankovic Bruna Ana,ana bruna vrankovic,OPP,Opposite
-72,2024-25,546,Infomaniak Genève Volley,Clayton Hannah,clayton hannah,MB,Middle Blocker
+72,2024-25,531,Team 531,Betz Leslie Tanja Ends,betz ends leslie tanja,,at
+72,2024-25,531,Team 531,Häseli Catrina Ends,catrina ends haseli,,at
+72,2024-25,531,Team 531,Hinder Corina Ends,corina ends hinder,,at
+72,2024-25,531,Team 531,Ishikawa Mana Ends,ends ishikawa mana,,at
+72,2024-25,531,Team 531,Prskalo Gabrijela Ends,ends gabrijela prskalo,,at
+72,2024-25,531,Team 531,Reiser Miriam Ends,ends miriam reiser,,at
+72,2024-25,531,Team 531,Werfeli Lea Ends,ends lea werfeli,,at
+72,2024-25,531,Team 531,Spiess Vera Ends,ends spiess vera,,at
+72,2024-25,531,Team 531,Henderson Kortlyn Ends,ends henderson kortlyn,,at
+72,2024-25,531,Team 531,Petris Luana Ends,ends luana petris,,at
+72,2024-25,531,Team 531,Lewis Cara Ends,cara ends lewis,,at
+72,2024-25,531,Team 531,Suriano Elisa Ends,elisa ends suriano,,at
+72,2024-25,531,Team 531,Ilic Mia Ends,ends ilic mia,,at
+72,2024-25,531,Team 531,Payano Julibeth Ends,ends julibeth payano,,at
+72,2024-25,533,Volleyball Academy,Amann Leana Ends,amann ends leana,,at
+72,2024-25,533,Volleyball Academy,Baumann Anna Fatoumata Ends,anna baumann ends fatoumata,,at
+72,2024-25,533,Volleyball Academy,Burger Nora Ends,burger ends nora,,at
+72,2024-25,533,Volleyball Academy,Konatar Jana Ends,ends jana konatar,,at
+72,2024-25,533,Volleyball Academy,Loretan Anne-Sophie Ends,anne ends loretan sophie,,at
+72,2024-25,533,Volleyball Academy,Sigrist Liv Ends,ends liv sigrist,,at
+72,2024-25,533,Volleyball Academy,Licka Fiona Ends,ends fiona licka,,at
+72,2024-25,533,Volleyball Academy,Hindgren Gun Ends,ends gun hindgren,,at
+72,2024-25,533,Volleyball Academy,Kellenberger Simone Ends,ends kellenberger simone,,at
+72,2024-25,533,Volleyball Academy,Zuvic Leana Ends,ends leana zuvic,,at
+72,2024-25,533,Volleyball Academy,Kuch Jasmin Tian yi,jasmin kuch tian yi,,at
+72,2024-25,533,Volleyball Academy,Morandi Alina Ends,alina ends morandi,,at
+72,2024-25,534,VC Kanti Schaffhausen,Schmit Dana Ends,dana ends schmit,,at
+72,2024-25,534,VC Kanti Schaffhausen,Popić Astrid Ends,astrid ends popic,,at
+72,2024-25,534,VC Kanti Schaffhausen,Capraro Lia Ends,capraro ends lia,,at
+72,2024-25,534,VC Kanti Schaffhausen,Botkin Brooke Ann Ends,ann botkin brooke ends,,at
+72,2024-25,534,VC Kanti Schaffhausen,Lieb Lina-Marie Ends,ends lieb lina marie,,at
+72,2024-25,534,VC Kanti Schaffhausen,Russell Jordan Tylar Ends,ends jordan russell tylar,,at
+72,2024-25,534,VC Kanti Schaffhausen,Guyer Vivian Ends,ends guyer vivian,,at
+72,2024-25,534,VC Kanti Schaffhausen,Petrenkó Brigitta Ends,brigitta ends petrenko,,at
+72,2024-25,534,VC Kanti Schaffhausen,Ambrosius Lea Ends,ambrosius ends lea,,at
+72,2024-25,535,VBC Cheseaux,Fréchelin Aurélie Ends,aurelie ends frechelin,,at
+72,2024-25,535,VBC Cheseaux,Guyot Léonor Ends,ends guyot leonor,,at
+72,2024-25,535,VBC Cheseaux,Parker-Robinson Nia Ends,ends nia parker robinson,,at
+72,2024-25,535,VBC Cheseaux,Simic Pauline Ends,ends pauline simic,,at
+72,2024-25,535,VBC Cheseaux,Trösch Sarah Ends,ends sarah trosch,,at
+72,2024-25,535,VBC Cheseaux,Petitat Chiara Ends,chiara ends petitat,,at
+72,2024-25,535,VBC Cheseaux,Attieh Gabrielle Ends,attieh ends gabrielle,,at
+72,2024-25,535,VBC Cheseaux,De Rham Luce Ends,de ends luce rham,,at
+72,2024-25,535,VBC Cheseaux,Gros Naya Ends,ends gros naya,,at
+72,2024-25,535,VBC Cheseaux,Herzog Wanda Ends,ends herzog wanda,,at
+72,2024-25,536,Team 536,Hill Samarah Christine Ends,christine ends hill samarah,,at
+72,2024-25,536,Team 536,Firmino Soares Jaqueline Ends,ends firmino jaqueline soares,,at
+72,2024-25,536,Team 536,Wieland Sarina Ends,ends sarina wieland,,at
+72,2024-25,536,Team 536,Erni Annouk Ends,annouk ends erni,,at
+72,2024-25,536,Team 536,Nevot Marie Louise Ends,ends louise marie nevot,,at
+72,2024-25,536,Team 536,Vondran Josephine Louise Ends,ends josephine louise vondran,,at
+72,2024-25,536,Team 536,Sacher Diana Alexandra Ends,alexandra diana ends sacher,,at
+72,2024-25,536,Team 536,Staffelbach Xenia Alissa Ends,alissa ends staffelbach xenia,,at
+72,2024-25,537,Sm'Aesch Pfeffingen,Kölürbasi Mélissa Ends,ends kolurbasi melissa,,at
+72,2024-25,537,Sm'Aesch Pfeffingen,LARSON Jody Ends,ends jody larson,,at
+72,2024-25,537,Sm'Aesch Pfeffingen,Wetzstein Rahel Ends,ends rahel wetzstein,,at
+72,2024-25,537,Sm'Aesch Pfeffingen,Reinhard Debora Lynn Ends,debora ends lynn reinhard,,at
+72,2024-25,537,Sm'Aesch Pfeffingen,Cudworth Alli Ends,alli cudworth ends,,at
+72,2024-25,537,Sm'Aesch Pfeffingen,Campos Batista Fernanda Angelica,angelica batista campos fernanda,,at
+72,2024-25,537,Sm'Aesch Pfeffingen,Schenker Noelle Lisa Ends,ends lisa noelle schenker,,at
+72,2024-25,538,Viteos NUC,Bovet Julie Ends,bovet ends julie,,at
+72,2024-25,538,Viteos NUC,Dvoracek Maia Ends,dvoracek ends maia,,at
+72,2024-25,538,Viteos NUC,Chase Raeven Ends,chase ends raeven,,at
+72,2024-25,538,Viteos NUC,Doyat Noa Ends,doyat ends noa,,at
+72,2024-25,538,Viteos NUC,Waeber Anaïs Ends,anais ends waeber,,at
+72,2024-25,538,Viteos NUC,Meuth Caroline Ends,caroline ends meuth,,at
+72,2024-25,538,Viteos NUC,Mico Sindi Ends,ends mico sindi,,at
+72,2024-25,538,Viteos NUC,Mutiri Gloria Ends,ends gloria mutiri,,at
+72,2024-25,539,BIWI VFM,Broekstra Laura Ends,broekstra ends laura,,at
+72,2024-25,539,BIWI VFM,Galvão Ana Flávia Ends,ana ends flavia galvao,,at
+72,2024-25,539,BIWI VFM,Giroud Sandrine Ends,ends giroud sandrine,,at
+72,2024-25,539,BIWI VFM,Lindner Nadia Ends,ends lindner nadia,,at
+72,2024-25,539,BIWI VFM,Steiner Sarah Ends,ends sarah steiner,,at
+72,2024-25,543,Team 543,Hayward Natalie Olivia Ends,ends hayward natalie olivia,,at
+72,2024-25,543,Team 543,Cveticanin Aleksandra Ends,aleksandra cveticanin ends,,at
+72,2024-25,543,Team 543,Garovi Julia Ends,ends garovi julia,,at
+72,2024-25,543,Team 543,Leban Selena Ends,ends leban selena,,at
+72,2024-25,543,Team 543,Payá Fabienne Cristina Ends,cristina ends fabienne paya,,at
+72,2024-25,543,Team 543,Kovačić Isabel Ends,ends isabel kovacic,,at
+72,2024-25,543,Team 543,Sordo Alessia Ends,alessia ends sordo,,at
+72,2024-25,543,Team 543,Mortati Arianna Ends,arianna ends mortati,,at
+72,2024-25,543,Team 543,Kjosås Mille Solvik Ends,ends kjosas mille solvik,,at
+72,2024-25,543,Team 543,Rè Victoria Ends,ends re victoria,,at
+72,2024-25,543,Team 543,Sacher Nora Ends,ends nora sacher,,at
+72,2024-25,543,Team 543,Armer Jacque Lynn Ends,armer ends jacque lynn,,at
+72,2024-25,543,Team 543,Zanetti Seline Ends,ends seline zanetti,,at
+72,2024-25,546,Infomaniak Genève Volley,Matul Magda Ends,ends magda matul,,at
+72,2024-25,546,Infomaniak Genève Volley,Sager Leila Helena Ends,ends helena leila sager,,at
+72,2024-25,546,Infomaniak Genève Volley,Boonstra Famke Ends,boonstra ends famke,,at
+72,2024-25,546,Infomaniak Genève Volley,Famke Boonstra Ends,boonstra ends famke,,at
+72,2024-25,546,Infomaniak Genève Volley,Nowak Natalia Ends,ends natalia nowak,,at
+72,2024-25,546,Infomaniak Genève Volley,Mc Bride Francesca Annette,annette bride francesca mc,,at
+72,2024-25,546,Infomaniak Genève Volley,Shields Shannon Ends,ends shannon shields,,at
+72,2024-25,546,Infomaniak Genève Volley,De Jesus Sharlissa Ends,de ends jesus sharlissa,,at
+72,2024-25,546,Infomaniak Genève Volley,KNUTTI Flavia Ends,ends flavia knutti,,at
+72,2024-25,546,Infomaniak Genève Volley,Biermann Sally Ends,biermann ends sally,,at
+72,2024-25,546,Infomaniak Genève Volley,Koch Martina Ends,ends koch martina,,at
+72,2024-25,546,Infomaniak Genève Volley,Vrankovic Bruna Ana Ends,ana bruna ends vrankovic,,at
+72,2024-25,546,Infomaniak Genève Volley,Clayton Hannah Ends,clayton ends hannah,,at
+72,2024-25,565,VBC Glaronia,Addiechi Camila Ends,addiechi camila ends,,at
+72,2024-25,565,VBC Glaronia,Behluli Luana Ends,behluli ends luana,,at
+72,2024-25,565,VBC Glaronia,Heer Elina Ends,elina ends heer,,at
+72,2024-25,565,VBC Glaronia,Helm Noelani Ends,ends helm noelani,,at
+72,2024-25,565,VBC Glaronia,Murati Marigona Ends,ends marigona murati,,at
+72,2024-25,565,VBC Glaronia,Wilhite Peyton Ends,ends peyton wilhite,,at

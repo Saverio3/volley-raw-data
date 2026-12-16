@@ -1,24 +1,165 @@
 cid,season,teamid,team,player,nkey,pos,role_raw
-19,2015-16,121,COP Nitra,Jaščurová Jana Koniec . .,jana jascurova koniec,L,Libero
-19,2015-16,121,COP Nitra,Pállová Michaela Koniec . .,koniec michaela pallova,L,Libero
-19,2015-16,121,COP Nitra,Pisarčíková Terézia Koniec . .,koniec pisarcikova terezia,L,Libero
-19,2015-16,121,COP Nitra,Bojňanská Tatiana Koniec . .,bojnanska koniec tatiana,L,Libero
-19,2015-16,122,KV MŠK Oktan Kežmarok,Gajdušková Michaela Koniec . .,gajduskova koniec michaela,L,Libero
-19,2015-16,122,KV MŠK Oktan Kežmarok,Jagodzińska Michalina Koniec . .,jagodzinska koniec michalina,L,Libero
-19,2015-16,123,VTC Pezinok,Toporová Karolína Koniec . .,karolina koniec toporova,L,Libero
-19,2015-16,124,1. Bratislavský volejbalový klub,Viestová Barbora Koniec . .,barbora koniec viestova,L,Libero
-19,2015-16,124,1. Bratislavský volejbalový klub,Plančíková Stela Koniec . .,koniec plancikova stela,L,Libero
-19,2015-16,125,VK Slávia EU Bratislava,Doležajová Monika Koniec . .,dolezajova koniec monika,L,Libero
-19,2015-16,125,VK Slávia EU Bratislava,Widerman Terézia Koniec . .,koniec terezia widerman,L,Libero
-19,2015-16,125,VK Slávia EU Bratislava,Sikelová Valentína Koniec . .,koniec sikelova valentina,L,Libero
-19,2015-16,127,Team 127,Búzková Lenka Koniec . .,buzkova koniec lenka,L,Libero
-19,2015-16,127,Team 127,Ružbaská Alena Koniec . .,alena koniec ruzbaska,L,Libero
-19,2015-16,127,Team 127,Hradecká Lenka Koniec . .,hradecka koniec lenka,L,Libero
-19,2015-16,132,SVK DDK-LED Senica,Michalovičová Michaela Koniec . .,koniec michaela michalovicova,L,Libero
-19,2015-16,133,Dobré zo Slovenska - Prešov,Görcsösová Andrea Koniec . .,andrea gorcsosova koniec,L,Libero
-19,2015-16,133,Dobré zo Slovenska - Prešov,Olejníková Ivana Koniec . .,ivana koniec olejnikova,L,Libero
-19,2015-16,133,Dobré zo Slovenska - Prešov,Obermanová Petra Koniec . .,koniec obermanova petra,L,Libero
-19,2015-16,133,Dobré zo Slovenska - Prešov,Štieberová Tereza Koniec . .,koniec stieberova tereza,L,Libero
-19,2015-16,136,TJ Slávia TU Zvolen,Moravčíková Patrícia Koniec . .,koniec moravcikova patricia,L,Libero
-19,2015-16,136,TJ Slávia TU Zvolen,Trnavská Lucia Koniec . .,koniec lucia trnavska,L,Libero
-19,2015-16,136,TJ Slávia TU Zvolen,Hríbiková Martina Koniec . .,hribikova koniec martina,L,Libero
+19,2015-16,121,COP Nitra,Balcová Natália,balcova natalia,,Koniec
+19,2015-16,121,COP Nitra,Magdinová Ema,ema magdinova,,Koniec
+19,2015-16,121,COP Nitra,Žúdelová Bianka,bianka zudelova,,Koniec
+19,2015-16,121,COP Nitra,Jaščurová Jana,jana jascurova,,Koniec
+19,2015-16,121,COP Nitra,Vasková Nina,nina vaskova,,Koniec
+19,2015-16,121,COP Nitra,Veliká Viktória,velika viktoria,,Koniec
+19,2015-16,121,COP Nitra,Kočišová Diana,diana kocisova,,Koniec
+19,2015-16,121,COP Nitra,Stümpelová Monika,monika stumpelova,,Koniec
+19,2015-16,121,COP Nitra,Šunderlíková Karin,karin sunderlikova,,Koniec
+19,2015-16,121,COP Nitra,Pállová Michaela,michaela pallova,,Koniec
+19,2015-16,121,COP Nitra,Salamonová Slávka,salamonova slavka,,Koniec
+19,2015-16,121,COP Nitra,Halušková Zuzana,haluskova zuzana,,Koniec
+19,2015-16,121,COP Nitra,Pisarčíková Terézia,pisarcikova terezia,,Koniec
+19,2015-16,121,COP Nitra,Jurášová Tamara,jurasova tamara,,Koniec
+19,2015-16,121,COP Nitra,Šimková Monika,monika simkova,,Koniec
+19,2015-16,121,COP Nitra,Romancová Barbora,barbora romancova,,Koniec
+19,2015-16,121,COP Nitra,Fartelová Marta,fartelova marta,,Koniec
+19,2015-16,121,COP Nitra,Körmendyová Katarína,katarina kormendyova,,Koniec
+19,2015-16,121,COP Nitra,Zimová Vanda,vanda zimova,,Koniec
+19,2015-16,121,COP Nitra,Písečná Zuzana,pisecna zuzana,,Koniec
+19,2015-16,121,COP Nitra,Kupčiová Barbora,barbora kupciova,,Koniec
+19,2015-16,121,COP Nitra,Polakovičová Patrícia,patricia polakovicova,,Koniec
+19,2015-16,121,COP Nitra,Sedláčková Lucia,lucia sedlackova,,Koniec
+19,2015-16,121,COP Nitra,Kubová Nicol,kubova nicol,,Koniec
+19,2015-16,121,COP Nitra,Bojňanská Tatiana,bojnanska tatiana,,Koniec
+19,2015-16,121,COP Nitra,Ráchelová Kristína,kristina rachelova,,Koniec
+19,2015-16,122,KV MŠK Oktan Kežmarok,Jakušová Katarína,jakusova katarina,,Koniec
+19,2015-16,122,KV MŠK Oktan Kežmarok,Budrovic Jadranka,budrovic jadranka,,Koniec
+19,2015-16,122,KV MŠK Oktan Kežmarok,Gajdušková Michaela,gajduskova michaela,,Koniec
+19,2015-16,122,KV MŠK Oktan Kežmarok,Harčárová Alexandra,alexandra harcarova,,Koniec
+19,2015-16,122,KV MŠK Oktan Kežmarok,Vrabcová Natália,natalia vrabcova,,Koniec
+19,2015-16,122,KV MŠK Oktan Kežmarok,Kaplanová Lucia,kaplanova lucia,,Koniec
+19,2015-16,122,KV MŠK Oktan Kežmarok,Krajčiová Dominika,dominika krajciova,,Koniec
+19,2015-16,122,KV MŠK Oktan Kežmarok,Kredátusová Zuzana,kredatusova zuzana,,Koniec
+19,2015-16,122,KV MŠK Oktan Kežmarok,Labudová Lýdia,labudova lydia,,Koniec
+19,2015-16,122,KV MŠK Oktan Kežmarok,Kuraková Zuzana,kurakova zuzana,,Koniec
+19,2015-16,122,KV MŠK Oktan Kežmarok,Dragašeková Tatiana,dragasekova tatiana,,Koniec
+19,2015-16,122,KV MŠK Oktan Kežmarok,Becková Anna,anna beckova,,Koniec
+19,2015-16,122,KV MŠK Oktan Kežmarok,Zatrochová Paula,paula zatrochova,,Koniec
+19,2015-16,122,KV MŠK Oktan Kežmarok,Skupinová Veronika,skupinova veronika,,Koniec
+19,2015-16,122,KV MŠK Oktan Kežmarok,Smák Monika,monika smak,,Koniec
+19,2015-16,122,KV MŠK Oktan Kežmarok,Jagodzińska Michalina,jagodzinska michalina,,Koniec
+19,2015-16,122,KV MŠK Oktan Kežmarok,Toporcerová Linda,linda toporcerova,,Koniec
+19,2015-16,122,KV MŠK Oktan Kežmarok,Šurabová Zuzana,surabova zuzana,,Koniec
+19,2015-16,122,KV MŠK Oktan Kežmarok,Kapolková Martina,kapolkova martina,,Koniec
+19,2015-16,122,KV MŠK Oktan Kežmarok,Šipošová Ľubica,lubica siposova,,Koniec
+19,2015-16,123,VTC Pezinok,Marková Emília,emilia markova,,Koniec
+19,2015-16,123,VTC Pezinok,Spevár Lucia,lucia spevar,,Koniec
+19,2015-16,123,VTC Pezinok,Halmová Michala,halmova michala,,Koniec
+19,2015-16,123,VTC Pezinok,Toporová Karolína,karolina toporova,,Koniec
+19,2015-16,123,VTC Pezinok,Žernovič Mária,maria zernovic,,Koniec
+19,2015-16,123,VTC Pezinok,Grolmusová Adela,adela grolmusova,,Koniec
+19,2015-16,123,VTC Pezinok,Cagáňová Hana,caganova hana,,Koniec
+19,2015-16,123,VTC Pezinok,Jakubovičová Dominika,dominika jakubovicova,,Koniec
+19,2015-16,123,VTC Pezinok,Glóriková Valéria,glorikova valeria,,Koniec
+19,2015-16,123,VTC Pezinok,Patschová Miroslava,miroslava patschova,,Koniec
+19,2015-16,123,VTC Pezinok,Marjenková Adriana,adriana marjenkova,,Koniec
+19,2015-16,123,VTC Pezinok,Turčíková Mária,maria turcikova,,Koniec
+19,2015-16,123,VTC Pezinok,Opatovská Hana,hana opatovska,,Koniec
+19,2015-16,124,1. Bratislavský volejbalový klub,Čuvanová Alexandra,alexandra cuvanova,,Koniec
+19,2015-16,124,1. Bratislavský volejbalový klub,Trach Anastasiia,anastasiia trach,,Koniec
+19,2015-16,124,1. Bratislavský volejbalový klub,Ramajová Dominika,dominika ramajova,,Koniec
+19,2015-16,124,1. Bratislavský volejbalový klub,Poláčiková Lucia,lucia polacikova,,Koniec
+19,2015-16,124,1. Bratislavský volejbalový klub,Jánošová Dominika,dominika janosova,,Koniec
+19,2015-16,124,1. Bratislavský volejbalový klub,Viestová Barbora,barbora viestova,,Koniec
+19,2015-16,124,1. Bratislavský volejbalový klub,Babjaková Soňa,babjakova sona,,Koniec
+19,2015-16,124,1. Bratislavský volejbalový klub,Terzic Milica,milica terzic,,Koniec
+19,2015-16,124,1. Bratislavský volejbalový klub,Plančíková Stela,plancikova stela,,Koniec
+19,2015-16,124,1. Bratislavský volejbalový klub,Andrišinová Alexandra,alexandra andrisinova,,Koniec
+19,2015-16,124,1. Bratislavský volejbalový klub,Bujdošová Ivana,bujdosova ivana,,Koniec
+19,2015-16,124,1. Bratislavský volejbalový klub,Chárová Kristína,charova kristina,,Koniec
+19,2015-16,124,1. Bratislavský volejbalový klub,Ovečková Lenka,lenka oveckova,,Koniec
+19,2015-16,124,1. Bratislavský volejbalový klub,Kemper Sydney,kemper sydney,,Koniec
+19,2015-16,124,1. Bratislavský volejbalový klub,Šimeková Simona,simekova simona,,Koniec
+19,2015-16,124,1. Bratislavský volejbalový klub,Maštalírová Kristína,kristina mastalirova,,Koniec
+19,2015-16,124,1. Bratislavský volejbalový klub,Cigániková Simona,ciganikova simona,,Koniec
+19,2015-16,125,VK Slávia EU Bratislava,Fričová Karolína,fricova karolina,,Koniec
+19,2015-16,125,VK Slávia EU Bratislava,Šepeľová Zuzana,sepelova zuzana,,Koniec
+19,2015-16,125,VK Slávia EU Bratislava,Hudecová Romana,hudecova romana,,Koniec
+19,2015-16,125,VK Slávia EU Bratislava,Balberčáková Miriama,balbercakova miriama,,Koniec
+19,2015-16,125,VK Slávia EU Bratislava,Rešutíková Erika,erika resutikova,,Koniec
+19,2015-16,125,VK Slávia EU Bratislava,Koseková Barbora,barbora kosekova,,Koniec
+19,2015-16,125,VK Slávia EU Bratislava,Candráková Michaela,candrakova michaela,,Koniec
+19,2015-16,125,VK Slávia EU Bratislava,Doležajová Monika,dolezajova monika,,Koniec
+19,2015-16,125,VK Slávia EU Bratislava,Widerman Terézia,terezia widerman,,Koniec
+19,2015-16,125,VK Slávia EU Bratislava,Zamecová Monika,monika zamecova,,Koniec
+19,2015-16,125,VK Slávia EU Bratislava,Sikelová Valentína,sikelova valentina,,Koniec
+19,2015-16,125,VK Slávia EU Bratislava,Mikšíková Lucia,lucia miksikova,,Koniec
+19,2015-16,125,VK Slávia EU Bratislava,Szabóová Sandra,sandra szaboova,,Koniec
+19,2015-16,125,VK Slávia EU Bratislava,Pištěláková Nikola,nikola pistelakova,,Koniec
+19,2015-16,125,VK Slávia EU Bratislava,Reháková Miroslava,miroslava rehakova,,Koniec
+19,2015-16,125,VK Slávia EU Bratislava,Moravčíková Laura,laura moravcikova,,Koniec
+19,2015-16,125,VK Slávia EU Bratislava,Adamovičová Petra,adamovicova petra,,Koniec
+19,2015-16,127,Team 127,Hradecká Daniela,daniela hradecka,,Koniec
+19,2015-16,127,Team 127,Chalupková Anna,anna chalupkova,,Koniec
+19,2015-16,127,Team 127,Frindtová Monika,frindtova monika,,Koniec
+19,2015-16,127,Team 127,Búzková Lenka,buzkova lenka,,Koniec
+19,2015-16,127,Team 127,Pomothy Lucia,lucia pomothy,,Koniec
+19,2015-16,127,Team 127,Jakábová Veronika,jakabova veronika,,Koniec
+19,2015-16,127,Team 127,Skydan Hanna,hanna skydan,,Koniec
+19,2015-16,127,Team 127,Stümpelová Nikola,nikola stumpelova,,Koniec
+19,2015-16,127,Team 127,Richweissová Veronika,richweissova veronika,,Koniec
+19,2015-16,127,Team 127,Grulišová Ria,grulisova ria,,Koniec
+19,2015-16,127,Team 127,Budáčová Lenka,budacova lenka,,Koniec
+19,2015-16,127,Team 127,Ružbaská Alena,alena ruzbaska,,Koniec
+19,2015-16,127,Team 127,Vlk Malgorzata,malgorzata vlk,,Koniec
+19,2015-16,127,Team 127,Povrazníková Ivana,ivana povraznikova,,Koniec
+19,2015-16,127,Team 127,Hradecká Lenka,hradecka lenka,,Koniec
+19,2015-16,127,Team 127,Samašová Simona,samasova simona,,Koniec
+19,2015-16,127,Team 127,Rajčanová Silvia,rajcanova silvia,,Koniec
+19,2015-16,132,SVK DDK-LED Senica,Svatošová Barbora,barbora svatosova,,Koniec
+19,2015-16,132,SVK DDK-LED Senica,Lajčáková Tatiana,lajcakova tatiana,,Koniec
+19,2015-16,132,SVK DDK-LED Senica,Mihaliková Bianka,bianka mihalikova,,Koniec
+19,2015-16,132,SVK DDK-LED Senica,Rosinská Michaela,michaela rosinska,,Koniec
+19,2015-16,132,SVK DDK-LED Senica,Drinková Denisa,denisa drinkova,,Koniec
+19,2015-16,132,SVK DDK-LED Senica,Nemcová Veronika,nemcova veronika,,Koniec
+19,2015-16,132,SVK DDK-LED Senica,Gőrfőlová Jesika,gorfolova jesika,,Koniec
+19,2015-16,132,SVK DDK-LED Senica,Kovačovičová Oľga,kovacovicova olga,,Koniec
+19,2015-16,132,SVK DDK-LED Senica,Michalovičová Michaela,michaela michalovicova,,Koniec
+19,2015-16,132,SVK DDK-LED Senica,Harmanová Kristína,harmanova kristina,,Koniec
+19,2015-16,132,SVK DDK-LED Senica,Murčinková Lea,lea murcinkova,,Koniec
+19,2015-16,132,SVK DDK-LED Senica,Holičová Petra,holicova petra,,Koniec
+19,2015-16,132,SVK DDK-LED Senica,Sivičeková Veronika,sivicekova veronika,,Koniec
+19,2015-16,132,SVK DDK-LED Senica,Nemcová Dominika,dominika nemcova,,Koniec
+19,2015-16,132,SVK DDK-LED Senica,Grimmová Natália,grimmova natalia,,Koniec
+19,2015-16,132,SVK DDK-LED Senica,Rybnikárová Viktória,rybnikarova viktoria,,Koniec
+19,2015-16,132,SVK DDK-LED Senica,Deáková Ľubomíra,deakova lubomira,,Koniec
+19,2015-16,133,Dobré zo Slovenska - Prešov,Kerpčarová Barbora,barbora kerpcarova,,Koniec
+19,2015-16,133,Dobré zo Slovenska - Prešov,Görcsösová Andrea,andrea gorcsosova,,Koniec
+19,2015-16,133,Dobré zo Slovenska - Prešov,Olejníková Ivana,ivana olejnikova,,Koniec
+19,2015-16,133,Dobré zo Slovenska - Prešov,Salamonová Slávka,salamonova slavka,,Koniec
+19,2015-16,133,Dobré zo Slovenska - Prešov,Kisidayová Zuzana,kisidayova zuzana,,Koniec
+19,2015-16,133,Dobré zo Slovenska - Prešov,Mitrová Klaudia,klaudia mitrova,,Koniec
+19,2015-16,133,Dobré zo Slovenska - Prešov,Nagyová Patrícia,nagyova patricia,,Koniec
+19,2015-16,133,Dobré zo Slovenska - Prešov,Michaliková Simona,michalikova simona,,Koniec
+19,2015-16,133,Dobré zo Slovenska - Prešov,Čepová Agáta,agata cepova,,Koniec
+19,2015-16,133,Dobré zo Slovenska - Prešov,Obermanová Petra,obermanova petra,,Koniec
+19,2015-16,133,Dobré zo Slovenska - Prešov,Jacková Marta,jackova marta,,Koniec
+19,2015-16,133,Dobré zo Slovenska - Prešov,Srncová Martina,martina srncova,,Koniec
+19,2015-16,133,Dobré zo Slovenska - Prešov,Schniererová Michaela,michaela schniererova,,Koniec
+19,2015-16,133,Dobré zo Slovenska - Prešov,Kopilcová Alžbeta,alzbeta kopilcova,,Koniec
+19,2015-16,133,Dobré zo Slovenska - Prešov,Fusek Tatiana,fusek tatiana,,Koniec
+19,2015-16,133,Dobré zo Slovenska - Prešov,Nováková Veronika,novakova veronika,,Koniec
+19,2015-16,133,Dobré zo Slovenska - Prešov,Štieberová Tereza,stieberova tereza,,Koniec
+19,2015-16,133,Dobré zo Slovenska - Prešov,Hnátová Viktória,hnatova viktoria,,Koniec
+19,2015-16,133,Dobré zo Slovenska - Prešov,Lúchavová Radka,luchavova radka,,Koniec
+19,2015-16,136,TJ Slávia TU Zvolen,Nociarová Magdaléna,magdalena nociarova,,Koniec
+19,2015-16,136,TJ Slávia TU Zvolen,Luptáková Eva,eva luptakova,,Koniec
+19,2015-16,136,TJ Slávia TU Zvolen,Moravčíková Patrícia,moravcikova patricia,,Koniec
+19,2015-16,136,TJ Slávia TU Zvolen,Trnavská Lucia,lucia trnavska,,Koniec
+19,2015-16,136,TJ Slávia TU Zvolen,Poláčiková Lucia,lucia polacikova,,Koniec
+19,2015-16,136,TJ Slávia TU Zvolen,Sásiková Paulína,paulina sasikova,,Koniec
+19,2015-16,136,TJ Slávia TU Zvolen,Tužinská Jana,jana tuzinska,,Koniec
+19,2015-16,136,TJ Slávia TU Zvolen,Seidlová Karolína,karolina seidlova,,Koniec
+19,2015-16,136,TJ Slávia TU Zvolen,Fekiačová Dominika,dominika fekiacova,,Koniec
+19,2015-16,136,TJ Slávia TU Zvolen,Hlaváčová Darina,darina hlavacova,,Koniec
+19,2015-16,136,TJ Slávia TU Zvolen,Danková Eva,dankova eva,,Koniec
+19,2015-16,136,TJ Slávia TU Zvolen,Hešková Juliána,heskova juliana,,Koniec
+19,2015-16,136,TJ Slávia TU Zvolen,Hríbiková Martina,hribikova martina,,Koniec
+19,2015-16,136,TJ Slávia TU Zvolen,Boháčiková Zuzana,bohacikova zuzana,,Koniec
+19,2015-16,136,TJ Slávia TU Zvolen,Tomašeková Zuzana,tomasekova zuzana,,Koniec
+19,2015-16,136,TJ Slávia TU Zvolen,Osvaldová Mária,maria osvaldova,,Koniec
+19,2015-16,136,TJ Slávia TU Zvolen,Bronďošová Ivona,brondosova ivona,,Koniec
+19,2015-16,136,TJ Slávia TU Zvolen,Eleková Eva,elekova eva,,Koniec

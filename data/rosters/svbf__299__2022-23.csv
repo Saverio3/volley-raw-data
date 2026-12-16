@@ -1,103 +1,175 @@
 cid,season,teamid,team,player,nkey,pos,role_raw
-299,2022-23,1656,Engelholm,Stivers Jamie Till och med - - Vänster,jamie med och stivers till vanster,OH,spiker
-299,2022-23,1656,Engelholm,Malm Cecilia Till och med - - Vänster,cecilia malm med och till vanster,OH,spiker
-299,2022-23,1656,Engelholm,Åström Daniella Till och med - - Vänster,astrom daniella med och till vanster,OH,spiker
-299,2022-23,1656,Engelholm,Larsson Thea Till och med - - Vänster,larsson med och thea till vanster,OH,spiker
-299,2022-23,1656,Engelholm,Klarin Ekholm Matilda Till och med - - Vänster,ekholm klarin matilda med och till vanster,OH,spiker
-299,2022-23,1656,Engelholm,Brink Filippa Till och med - -,brink filippa med och till,L,Libero
-299,2022-23,1656,Engelholm,Omilaniuk Aleksandra Till och med - - Höger,aleksandra hoger med och omilaniuk till,OH,spiker
-299,2022-23,1656,Engelholm,Olsson Louise Till och med - -,louise med och olsson till,L,Libero
-299,2022-23,1656,Engelholm,Henriksson Maja Till och med - - Vänster,henriksson maja med och till vanster,OH,spiker
-299,2022-23,1657,Gislaved,Hamidovic Belma Till och med - -,belma hamidovic med och till,L,Libero
-299,2022-23,1657,Gislaved,Karlsson Alva Till och med - -,alva karlsson med och till,L,Libero
-299,2022-23,1657,Gislaved,Åqvist Ellie Till och med - - Vänster,aqvist ellie med och till vanster,OH,spiker
-299,2022-23,1657,Gislaved,Åberg Felicia Till och med - -,aberg felicia med och till,L,Libero
-299,2022-23,1657,Gislaved,Lundberg Wilma Till och med - - Höger,hoger lundberg med och till wilma,OH,spiker
-299,2022-23,1657,Gislaved,Tomovic Marina Till och med - - Vänster,marina med och till tomovic vanster,OH,spiker
-299,2022-23,1657,Gislaved,Marshall Felicia Till och med - - Vänster,felicia marshall med och till vanster,OH,spiker
-299,2022-23,1657,Gislaved,Petra Neciporuka Till och med - - Vänster,med neciporuka och petra till vanster,OH,spiker
-299,2022-23,1657,Gislaved,Alyssa Ballenger Till och med - - Vänster,alyssa ballenger med och till vanster,OH,spiker
-299,2022-23,1657,Gislaved,Burk Crystal Till och med - - Vänster,burk crystal med och till vanster,OH,spiker
-299,2022-23,1658,Göteborg,Tivefälth Josefine Till och med - -,josefine med och till tivefalth,L,Libero
-299,2022-23,1658,Göteborg,Granberg Mathilda Till och med - -,granberg mathilda med och till,L,Libero
-299,2022-23,1658,Göteborg,Blume Hanah Till och med - - Vänster,blume hanah med och till vanster,OH,spiker
-299,2022-23,1658,Göteborg,De Oliveira Guerra Ana Gabriela Till och med - - Höger,ana de gabriela guerra hoger med och oliveira till,OH,spiker
-299,2022-23,1658,Göteborg,Dascola Lucia Till och med - - Höger,dascola hoger lucia med och till,OH,spiker
-299,2022-23,1658,Göteborg,Olsson Nora Till och med - - Vänster,med nora och olsson till vanster,OH,spiker
-299,2022-23,1658,Göteborg,Turner Whitney Till och med - - Vänster,med och till turner vanster whitney,OH,spiker
-299,2022-23,1658,Göteborg,Simonsson Sigrid Till och med - - Vänster,med och sigrid simonsson till vanster,OH,spiker
-299,2022-23,1658,Göteborg,Bendiksen Sofia Till och med - - Vänster,bendiksen med och sofia till vanster,OH,spiker
-299,2022-23,1658,Göteborg,Serneke Wolmebrant Cornelia Till och med - - Vänster,cornelia med och serneke till vanster wolmebrant,OH,spiker
-299,2022-23,1659,Hylte Halmstad,Vigfusdottir Jona Till och med - - Höger,hoger jona med och till vigfusdottir,OH,spiker
-299,2022-23,1659,Hylte Halmstad,Julevik Klara Till och med - -,julevik klara med och till,L,Libero
-299,2022-23,1659,Hylte Halmstad,Alexakou Efrosini Till och med - - Vänster,alexakou efrosini med och till vanster,OH,spiker
-299,2022-23,1659,Hylte Halmstad,Andric Tea Till och med - - Vänster,andric med och tea till vanster,OH,spiker
-299,2022-23,1659,Hylte Halmstad,Toll Amanda Till och med - - Vänster,amanda med och till toll vanster,OH,spiker
-299,2022-23,1659,Hylte Halmstad,Andersson Ida Till och med - - Vänster,andersson ida med och till vanster,OH,spiker
-299,2022-23,1659,Hylte Halmstad,Grétarsdóttir Thelma Till och med - - Höger,gretarsdottir hoger med och thelma till,OH,spiker
-299,2022-23,1659,Hylte Halmstad,Backström Karin Till och med - - Vänster,backstrom karin med och till vanster,OH,spiker
-299,2022-23,1659,Hylte Halmstad,Andersson Emmy Till och med - -,andersson emmy med och till,L,Libero
-299,2022-23,1659,Hylte Halmstad,Pettersson David Malvina Till och med - - Höger,david hoger malvina med och pettersson till,OH,spiker
-299,2022-23,1659,Hylte Halmstad,Stekovic Jovana Till och med - - Vänster,jovana med och stekovic till vanster,OH,spiker
-299,2022-23,1660,IKSU,Georgsson Ida Till och med - - Höger,georgsson hoger ida med och till,OH,spiker
-299,2022-23,1660,IKSU,Källströmer Ellen Till och med - - Vänster,ellen kallstromer med och till vanster,OH,spiker
-299,2022-23,1660,IKSU,Björkbacka Moa Till och med - -,bjorkbacka med moa och till,L,Libero
-299,2022-23,1660,IKSU,Hjelte Sandra Till och med - -,hjelte med och sandra till,L,Libero
-299,2022-23,1660,IKSU,Derkintyte Juste Till och med - - Vänster,derkintyte juste med och till vanster,OH,spiker
-299,2022-23,1660,IKSU,Dauer Hannah Till och med - -,dauer hannah med och till,L,Libero
-299,2022-23,1660,IKSU,Ögren Smith Fia Till och med - - Vänster,fia med och ogren smith till vanster,OH,spiker
-299,2022-23,1660,IKSU,Stenlund Hanna Till och med - - Vänster,hanna med och stenlund till vanster,OH,spiker
-299,2022-23,1660,IKSU,Granberg Felicia Till och med - - Vänster,felicia granberg med och till vanster,OH,spiker
-299,2022-23,1661,Linköpings VC,Filipsson Felicia Till och med - - Vänster,felicia filipsson med och till vanster,OH,spiker
-299,2022-23,1661,Linköpings VC,Eldh Karin Till och med - - Vänster,eldh karin med och till vanster,OH,spiker
-299,2022-23,1661,Linköpings VC,Waser Karin Till och med - -,karin med och till waser,L,Libero
-299,2022-23,1661,Linköpings VC,Andersson Poaa Till och med - - Vänster,andersson med och poaa till vanster,OH,spiker
-299,2022-23,1661,Linköpings VC,Redgen Rebecca Till och med - - Vänster,med och rebecca redgen till vanster,OH,spiker
-299,2022-23,1661,Linköpings VC,Milton Cornelia Till och med - -,cornelia med milton och till,L,Libero
-299,2022-23,1661,Linköpings VC,Karlsson Linn Till och med - - Vänster,karlsson linn med och till vanster,OH,spiker
-299,2022-23,1661,Linköpings VC,Tipping Caitlin Till och med - - Höger,caitlin hoger med och till tipping,OH,spiker
-299,2022-23,1662,Lund,Morency Moa Till och med - -,med moa morency och till,L,Libero
-299,2022-23,1662,Lund,Brink Evelina Till och med - -,brink evelina med och till,L,Libero
-299,2022-23,1662,Lund,Hellgren Tilda Till och med - - Höger,hellgren hoger med och tilda till,OH,spiker
-299,2022-23,1662,Lund,Gillson Harriet Till och med - - Vänster,gillson harriet med och till vanster,OH,spiker
-299,2022-23,1662,Lund,Evans Esther Till och med - - Vänster,esther evans med och till vanster,OH,spiker
-299,2022-23,1662,Lund,Hellichius Beatrice Till och med - -,beatrice hellichius med och till,L,Libero
-299,2022-23,1662,Lund,Garton-Dodd Khiani Till och med - - Vänster,dodd garton khiani med och till vanster,OH,spiker
-299,2022-23,1662,Lund,Gudenkauf Thea Till och med - - Höger,gudenkauf hoger med och thea till,OH,spiker
-299,2022-23,1662,Lund,Vives Escola Mar Till och med - -,escola mar med och till vives,L,Libero
-299,2022-23,1663,Örebro,Forastieri Ludovica Till och med - - Vänster,forastieri ludovica med och till vanster,OH,spiker
-299,2022-23,1663,Örebro,Sjöberg Sofie Till och med - -,med och sjoberg sofie till,L,Libero
-299,2022-23,1663,Örebro,Cooper Catarina Till och med - -,catarina cooper med och till,L,Libero
-299,2022-23,1663,Örebro,Hedén Maja Till och med - - Vänster,heden maja med och till vanster,OH,spiker
-299,2022-23,1663,Örebro,Ammerman Hannah Till och med - - Vänster,ammerman hannah med och till vanster,OH,spiker
-299,2022-23,1663,Örebro,Murto Iida Till och med - - Vänster,iida med murto och till vanster,OH,spiker
-299,2022-23,1663,Örebro,Lindbom Diana Till och med - - Vänster,diana lindbom med och till vanster,OH,spiker
-299,2022-23,1663,Örebro,Phinizy Sabrina Till och med - - Höger,hoger med och phinizy sabrina till,OH,spiker
-299,2022-23,1663,Örebro,Lindberg Paulina Till och med - - Höger,hoger lindberg med och paulina till,OH,spiker
-299,2022-23,1663,Örebro,Bielova Iryna Till och med - - Höger,bielova hoger iryna med och till,OH,spiker
-299,2022-23,1664,RIG Falköping,Edlund Martha Till och med - - Höger,edlund hoger martha med och till,OH,spiker
-299,2022-23,1664,RIG Falköping,Saxne Emilia Till och med - - Vänster,emilia med och saxne till vanster,OH,spiker
-299,2022-23,1664,RIG Falköping,Engström Siri Till och med - - Vänster,engstrom med och siri till vanster,OH,spiker
-299,2022-23,1664,RIG Falköping,Jedrycha Alexandra Till och med - -,alexandra jedrycha med och till,L,Libero
-299,2022-23,1664,RIG Falköping,Junelind Ellen Till och med - - Vänster,ellen junelind med och till vanster,OH,spiker
-299,2022-23,1664,RIG Falköping,Lund Leia Till och med - - Vänster,leia lund med och till vanster,OH,spiker
-299,2022-23,1664,RIG Falköping,Österdahl Sofia Till och med - - Vänster,med och osterdahl sofia till vanster,OH,spiker
-299,2022-23,1664,RIG Falköping,Almkvist Ida Till och med - - Vänster,almkvist ida med och till vanster,OH,spiker
-299,2022-23,1664,RIG Falköping,Arvidson Emilia Till och med - - Vänster,arvidson emilia med och till vanster,OH,spiker
-299,2022-23,1665,Sollentuna,Persson Maya Till och med - -,maya med och persson till,L,Libero
-299,2022-23,1665,Sollentuna,Andersson Nora Till och med - - Vänster,andersson med nora och till vanster,OH,spiker
-299,2022-23,1665,Sollentuna,Blomgren Ulrika Till och med - - Vänster,blomgren med och till ulrika vanster,OH,spiker
-299,2022-23,1665,Sollentuna,Arndorw Linnea Till och med - - Vänster,arndorw linnea med och till vanster,OH,spiker
-299,2022-23,1665,Sollentuna,Jobe Alicia Till och med - - Vänster,alicia jobe med och till vanster,OH,spiker
-299,2022-23,1665,Sollentuna,Wolf-Watz Kerstin Till och med - - Höger,hoger kerstin med och till watz wolf,OH,spiker
-299,2022-23,1665,Sollentuna,Ahlengärd Pia Till och med - - Vänster,ahlengard med och pia till vanster,OH,spiker
-299,2022-23,1665,Sollentuna,Falck Isabelle Till och med - - Höger,falck hoger isabelle med och till,OH,spiker
-299,2022-23,1665,Sollentuna,Larsson Ida Till och med - - Vänster,ida larsson med och till vanster,OH,spiker
-299,2022-23,1666,Värnamo,Larsson Ester Till och med - - Vänster,ester larsson med och till vanster,OH,spiker
-299,2022-23,1666,Värnamo,Bogenroth Julia Till och med - -,bogenroth julia med och till,L,Libero
-299,2022-23,1666,Värnamo,Florqvist Sofia Till och med - -,florqvist med och sofia till,L,Libero
-299,2022-23,1666,Värnamo,Samuelsson Amanda Till och med - - Vänster,amanda med och samuelsson till vanster,OH,spiker
-299,2022-23,1666,Värnamo,Ekblad Ebba Till och med - - Vänster,ebba ekblad med och till vanster,OH,spiker
-299,2022-23,1666,Värnamo,Johansson Frida Till och med - - Vänster,frida johansson med och till vanster,OH,spiker
-299,2022-23,1666,Värnamo,Nilsson Saga Till och med - - Vänster,med nilsson och saga till vanster,OH,spiker
-299,2022-23,1666,Värnamo,Adinger Maja Till och med - - Höger,adinger hoger maja med och till,OH,spiker
+299,2022-23,1656,Engelholm,Arvidsson Hanna Till och,arvidsson hanna och till,,med
+299,2022-23,1656,Engelholm,Stivers Jamie Till och,jamie och stivers till,,med
+299,2022-23,1656,Engelholm,Malm Cecilia Till och,cecilia malm och till,,med
+299,2022-23,1656,Engelholm,Åström Daniella Till och,astrom daniella och till,,med
+299,2022-23,1656,Engelholm,Larsson Thea Till och,larsson och thea till,,med
+299,2022-23,1656,Engelholm,Klarin Ekholm Matilda Till,ekholm klarin matilda till,,med
+299,2022-23,1656,Engelholm,Brink Filippa Till och,brink filippa och till,,med
+299,2022-23,1656,Engelholm,Nilsson Julia Till och,julia nilsson och till,,med
+299,2022-23,1656,Engelholm,Malengård Filippa Till och,filippa malengard och till,,med
+299,2022-23,1656,Engelholm,Omilaniuk Aleksandra Till och,aleksandra och omilaniuk till,,med
+299,2022-23,1656,Engelholm,Olsson Louise Till och,louise och olsson till,,med
+299,2022-23,1656,Engelholm,Kindbom Frida Till och,frida kindbom och till,,med
+299,2022-23,1656,Engelholm,Olofsson Elma Till och,elma och olofsson till,,med
+299,2022-23,1656,Engelholm,Goes Viviane Till och,goes och till viviane,,med
+299,2022-23,1656,Engelholm,Henriksson Maja Till och,henriksson maja och till,,med
+299,2022-23,1657,Gislaved,Åberg Maja Till och,aberg maja och till,,med
+299,2022-23,1657,Gislaved,Djenadija Ranka Till och,djenadija och ranka till,,med
+299,2022-23,1657,Gislaved,Hamidovic Belma Till och,belma hamidovic och till,,med
+299,2022-23,1657,Gislaved,Fredriksson Elin Till och,elin fredriksson och till,,med
+299,2022-23,1657,Gislaved,Karlsson Alva Till och,alva karlsson och till,,med
+299,2022-23,1657,Gislaved,Åqvist Ellie Till och,aqvist ellie och till,,med
+299,2022-23,1657,Gislaved,Åberg Felicia Till och,aberg felicia och till,,med
+299,2022-23,1657,Gislaved,Algerbo Maja Till och,algerbo maja och till,,med
+299,2022-23,1657,Gislaved,Andric Rebecka Till och,andric och rebecka till,,med
+299,2022-23,1657,Gislaved,Hamidovic Erna Till och,erna hamidovic och till,,med
+299,2022-23,1657,Gislaved,Lundberg Wilma Till och,lundberg och till wilma,,med
+299,2022-23,1657,Gislaved,Törnqvist Asta Till och,asta och till tornqvist,,med
+299,2022-23,1657,Gislaved,Tomovic Marina Till och,marina och till tomovic,,med
+299,2022-23,1657,Gislaved,Andersson Lisa Till och,andersson lisa och till,,med
+299,2022-23,1657,Gislaved,Garrison Krysten Till och,garrison krysten och till,,med
+299,2022-23,1657,Gislaved,Madelyn Halteman Till och,halteman madelyn och till,,med
+299,2022-23,1657,Gislaved,Marshall Felicia Till och,felicia marshall och till,,med
+299,2022-23,1657,Gislaved,Petra Neciporuka Till och,neciporuka och petra till,,med
+299,2022-23,1657,Gislaved,Alyssa Ballenger Till och,alyssa ballenger och till,,med
+299,2022-23,1657,Gislaved,Burk Crystal Till och,burk crystal och till,,med
+299,2022-23,1658,Göteborg,Tivefälth Josefine Till och,josefine och till tivefalth,,med
+299,2022-23,1658,Göteborg,Granberg Mathilda Till och,granberg mathilda och till,,med
+299,2022-23,1658,Göteborg,Blume Hanah Till och,blume hanah och till,,med
+299,2022-23,1658,Göteborg,De Oliveira Guerra Ana,ana de guerra oliveira,,med
+299,2022-23,1658,Göteborg,Dascola Lucia Till och,dascola lucia och till,,med
+299,2022-23,1658,Göteborg,Stenfelt Filippa Till och,filippa och stenfelt till,,med
+299,2022-23,1658,Göteborg,Bruns Taylor Till och,bruns och taylor till,,med
+299,2022-23,1658,Göteborg,Bosno Emina Till och,bosno emina och till,,med
+299,2022-23,1658,Göteborg,Westin Elin Till och,elin och till westin,,med
+299,2022-23,1658,Göteborg,Olsson Nora Till och,nora och olsson till,,med
+299,2022-23,1658,Göteborg,Tsoukalaa Anna Till och,anna och till tsoukalaa,,med
+299,2022-23,1658,Göteborg,Monrose Mélissa Till och,melissa monrose och till,,med
+299,2022-23,1658,Göteborg,Turner Whitney Till och,och till turner whitney,,med
+299,2022-23,1658,Göteborg,Simonsson Sigrid Till och,och sigrid simonsson till,,med
+299,2022-23,1658,Göteborg,Bendiksen Sofia Till och,bendiksen och sofia till,,med
+299,2022-23,1658,Göteborg,Serneke Wolmebrant Cornelia Till,cornelia serneke till wolmebrant,,med
+299,2022-23,1659,Hylte Halmstad,Vigfusdottir Jona Till och,jona och till vigfusdottir,,med
+299,2022-23,1659,Hylte Halmstad,Julevik Klara Till och,julevik klara och till,,med
+299,2022-23,1659,Hylte Halmstad,Lazurenko Yelyzaveta Till och,lazurenko och till yelyzaveta,,med
+299,2022-23,1659,Hylte Halmstad,Alexakou Efrosini Till och,alexakou efrosini och till,,med
+299,2022-23,1659,Hylte Halmstad,Andric Tea Till och,andric och tea till,,med
+299,2022-23,1659,Hylte Halmstad,Toll Amanda Till och,amanda och till toll,,med
+299,2022-23,1659,Hylte Halmstad,Andersson Ida Till och,andersson ida och till,,med
+299,2022-23,1659,Hylte Halmstad,Groninger Lotte Till och,groninger lotte och till,,med
+299,2022-23,1659,Hylte Halmstad,Eriksson Evelina Till och,eriksson evelina och till,,med
+299,2022-23,1659,Hylte Halmstad,Grétarsdóttir Thelma Till och,gretarsdottir och thelma till,,med
+299,2022-23,1659,Hylte Halmstad,Wasserfaller Jonna Till och,jonna och till wasserfaller,,med
+299,2022-23,1659,Hylte Halmstad,Backström Karin Till och,backstrom karin och till,,med
+299,2022-23,1659,Hylte Halmstad,Andersson Emmy Till och,andersson emmy och till,,med
+299,2022-23,1659,Hylte Halmstad,Kamara Zeinab Till och,kamara och till zeinab,,med
+299,2022-23,1659,Hylte Halmstad,Pettersson David Malvina Till,david malvina pettersson till,,med
+299,2022-23,1659,Hylte Halmstad,Stekovic Jovana Till och,jovana och stekovic till,,med
+299,2022-23,1660,IKSU,Hjelte Frida Till och,frida hjelte och till,,med
+299,2022-23,1660,IKSU,Hindgren Gun Till och,gun hindgren och till,,med
+299,2022-23,1660,IKSU,Eklund Sophia Till och,eklund och sophia till,,med
+299,2022-23,1660,IKSU,Georgsson Ida Till och,georgsson ida och till,,med
+299,2022-23,1660,IKSU,Källströmer Ellen Till och,ellen kallstromer och till,,med
+299,2022-23,1660,IKSU,Björkbacka Moa Till och,bjorkbacka moa och till,,med
+299,2022-23,1660,IKSU,Hjelte Sandra Till och,hjelte och sandra till,,med
+299,2022-23,1660,IKSU,Derkintyte Juste Till och,derkintyte juste och till,,med
+299,2022-23,1660,IKSU,Lindström Ella Till och,ella lindstrom och till,,med
+299,2022-23,1660,IKSU,Hedman Ebba Till och,ebba hedman och till,,med
+299,2022-23,1660,IKSU,Magnusson Emilia Till och,emilia magnusson och till,,med
+299,2022-23,1660,IKSU,Dauer Hannah Till och,dauer hannah och till,,med
+299,2022-23,1660,IKSU,Granberg Frida Till och,frida granberg och till,,med
+299,2022-23,1660,IKSU,Ögren Smith Fia Till,fia ogren smith till,,med
+299,2022-23,1660,IKSU,Larsson Linnea Till och,larsson linnea och till,,med
+299,2022-23,1660,IKSU,Stenlund Hanna Till och,hanna och stenlund till,,med
+299,2022-23,1660,IKSU,Granberg Felicia Till och,felicia granberg och till,,med
+299,2022-23,1661,Linköpings VC,Filipsson Felicia Till och,felicia filipsson och till,,med
+299,2022-23,1661,Linköpings VC,Juneholm Klara Till och,juneholm klara och till,,med
+299,2022-23,1661,Linköpings VC,Juneholm Hedda Till och,hedda juneholm och till,,med
+299,2022-23,1661,Linköpings VC,Arvidson Nathalie Till och,arvidson nathalie och till,,med
+299,2022-23,1661,Linköpings VC,Eldh Karin Till och,eldh karin och till,,med
+299,2022-23,1661,Linköpings VC,Waser Karin Till och,karin och till waser,,med
+299,2022-23,1661,Linköpings VC,Ask Elise Till och,ask elise och till,,med
+299,2022-23,1661,Linköpings VC,Andersson Poaa Till och,andersson och poaa till,,med
+299,2022-23,1661,Linköpings VC,Redgen Rebecca Till och,och rebecca redgen till,,med
+299,2022-23,1661,Linköpings VC,Stevens Mikaela Till och,mikaela och stevens till,,med
+299,2022-23,1661,Linköpings VC,Milton Cornelia Till och,cornelia milton och till,,med
+299,2022-23,1661,Linköpings VC,Karlsson Linn Till och,karlsson linn och till,,med
+299,2022-23,1661,Linköpings VC,Tipping Caitlin Till och,caitlin och till tipping,,med
+299,2022-23,1661,Linköpings VC,Arnerdal Elin Till och,arnerdal elin och till,,med
+299,2022-23,1661,Linköpings VC,Sundqvist Lovisa Till och,lovisa och sundqvist till,,med
+299,2022-23,1662,Lund,Morency Moa Till och,moa morency och till,,med
+299,2022-23,1662,Lund,Jepson Maja Till och,jepson maja och till,,med
+299,2022-23,1662,Lund,Brink Evelina Till och,brink evelina och till,,med
+299,2022-23,1662,Lund,Hellgren Tilda Till och,hellgren och tilda till,,med
+299,2022-23,1662,Lund,Skogsberg Linnea Till och,linnea och skogsberg till,,med
+299,2022-23,1662,Lund,Gillson Harriet Till och,gillson harriet och till,,med
+299,2022-23,1662,Lund,Evans Esther Till och,esther evans och till,,med
+299,2022-23,1662,Lund,Nuraldin Melek Till och,melek nuraldin och till,,med
+299,2022-23,1662,Lund,Hellichius Beatrice Till och,beatrice hellichius och till,,med
+299,2022-23,1662,Lund,Garton-Dodd Khiani Till och,dodd garton khiani och till,,med
+299,2022-23,1662,Lund,Jepson Tilda Till och,jepson och tilda till,,med
+299,2022-23,1662,Lund,Gudenkauf Thea Till och,gudenkauf och thea till,,med
+299,2022-23,1662,Lund,Holmkvist Elsa Till och,elsa holmkvist och till,,med
+299,2022-23,1662,Lund,Vives Escola Mar Till,escola mar till vives,,med
+299,2022-23,1662,Lund,Hansson Filippa Till och,filippa hansson och till,,med
+299,2022-23,1662,Lund,Johansson Ida Till och,ida johansson och till,,med
+299,2022-23,1663,Örebro,Forastieri Ludovica Till och,forastieri ludovica och till,,med
+299,2022-23,1663,Örebro,Andersson Sofia Till och,andersson och sofia till,,med
+299,2022-23,1663,Örebro,Nilsson Jonna Till och,jonna nilsson och till,,med
+299,2022-23,1663,Örebro,Broberg Hedda Till och,broberg hedda och till,,med
+299,2022-23,1663,Örebro,Sjöberg Sofie Till och,och sjoberg sofie till,,med
+299,2022-23,1663,Örebro,Cooper Catarina Till och,catarina cooper och till,,med
+299,2022-23,1663,Örebro,Tegenfalk Josephine Till och,josephine och tegenfalk till,,med
+299,2022-23,1663,Örebro,Arrestad Elsa Till och,arrestad elsa och till,,med
+299,2022-23,1663,Örebro,Hedén Maja Till och,heden maja och till,,med
+299,2022-23,1663,Örebro,Ammerman Hannah Till och,ammerman hannah och till,,med
+299,2022-23,1663,Örebro,Murto Iida Till och,iida murto och till,,med
+299,2022-23,1663,Örebro,Lindbom Diana Till och,diana lindbom och till,,med
+299,2022-23,1663,Örebro,Phinizy Sabrina Till och,och phinizy sabrina till,,med
+299,2022-23,1663,Örebro,Lindberg Paulina Till och,lindberg och paulina till,,med
+299,2022-23,1663,Örebro,Bielova Iryna Till och,bielova iryna och till,,med
+299,2022-23,1664,RIG Falköping,Edlund Martha Till och,edlund martha och till,,med
+299,2022-23,1664,RIG Falköping,Saxne Emilia Till och,emilia och saxne till,,med
+299,2022-23,1664,RIG Falköping,Engström Siri Till och,engstrom och siri till,,med
+299,2022-23,1664,RIG Falköping,Grahn Sonja Till och,grahn och sonja till,,med
+299,2022-23,1664,RIG Falköping,Gustafsson Emmy Till och,emmy gustafsson och till,,med
+299,2022-23,1664,RIG Falköping,Hegardt Agnes Till och,agnes hegardt och till,,med
+299,2022-23,1664,RIG Falköping,Jedrycha Alexandra Till och,alexandra jedrycha och till,,med
+299,2022-23,1664,RIG Falköping,Junelind Ellen Till och,ellen junelind och till,,med
+299,2022-23,1664,RIG Falköping,Lund Leia Till och,leia lund och till,,med
+299,2022-23,1664,RIG Falköping,Österdahl Sofia Till och,och osterdahl sofia till,,med
+299,2022-23,1664,RIG Falköping,Almkvist Ida Till och,almkvist ida och till,,med
+299,2022-23,1664,RIG Falköping,Arvidson Emilia Till och,arvidson emilia och till,,med
+299,2022-23,1664,RIG Falköping,Philipsson Clara Till och,clara och philipsson till,,med
+299,2022-23,1664,RIG Falköping,Tinnert Philippa Till och,och philippa till tinnert,,med
+299,2022-23,1665,Sollentuna,Persson Maya Till och,maya och persson till,,med
+299,2022-23,1665,Sollentuna,Lidgren Ebbalisa Till och,ebbalisa lidgren och till,,med
+299,2022-23,1665,Sollentuna,Blomgren Fanny Till och,blomgren fanny och till,,med
+299,2022-23,1665,Sollentuna,Andersson Nora Till och,andersson nora och till,,med
+299,2022-23,1665,Sollentuna,Blomgren Ulrika Till och,blomgren och till ulrika,,med
+299,2022-23,1665,Sollentuna,Nordmark Alma Till och,alma nordmark och till,,med
+299,2022-23,1665,Sollentuna,Arndorw Linnea Till och,arndorw linnea och till,,med
+299,2022-23,1665,Sollentuna,Jobe Alicia Till och,alicia jobe och till,,med
+299,2022-23,1665,Sollentuna,Vigren Hedda Till och,hedda och till vigren,,med
+299,2022-23,1665,Sollentuna,Rahm Linnea Till och,linnea och rahm till,,med
+299,2022-23,1665,Sollentuna,Nolsjö Anita Till och,anita nolsjo och till,,med
+299,2022-23,1665,Sollentuna,Engel Eva Till och,engel eva och till,,med
+299,2022-23,1665,Sollentuna,Wolf-Watz Kerstin Till och,kerstin och till watz wolf,,med
+299,2022-23,1665,Sollentuna,Ahlengärd Pia Till och,ahlengard och pia till,,med
+299,2022-23,1665,Sollentuna,Falck Isabelle Till och,falck isabelle och till,,med
+299,2022-23,1665,Sollentuna,Larsson Ida Till och,ida larsson och till,,med
+299,2022-23,1665,Sollentuna,McGovern Georgia Till och,georgia mcgovern och till,,med
+299,2022-23,1666,Värnamo,Sandberg Ella Till och,ella och sandberg till,,med
+299,2022-23,1666,Värnamo,Jonsson Maja Till och,jonsson maja och till,,med
+299,2022-23,1666,Värnamo,Larsson Ester Till och,ester larsson och till,,med
+299,2022-23,1666,Värnamo,Bogenroth Julia Till och,bogenroth julia och till,,med
+299,2022-23,1666,Värnamo,Johansson Alicia Till och,alicia johansson och till,,med
+299,2022-23,1666,Värnamo,Florqvist Sofia Till och,florqvist och sofia till,,med
+299,2022-23,1666,Värnamo,Samuelsson Amanda Till och,amanda och samuelsson till,,med
+299,2022-23,1666,Värnamo,Johansson Andrea Till och,andrea johansson och till,,med
+299,2022-23,1666,Värnamo,Hjelm Sara Till och,hjelm och sara till,,med
+299,2022-23,1666,Värnamo,Ekblad Ebba Till och,ebba ekblad och till,,med
+299,2022-23,1666,Värnamo,Johansson Frida Till och,frida johansson och till,,med
+299,2022-23,1666,Värnamo,Nilsson Saga Till och,nilsson och saga till,,med
+299,2022-23,1666,Värnamo,Adinger Maja Till och,adinger maja och till,,med

@@ -1,25 +1,137 @@
 cid,season,teamid,team,player,nkey,pos,role_raw
-141,2025-26,682,LP Kangasala,Karjanlahti Elsi Loppunut . .,elsi karjanlahti loppunut,L,Libero
-141,2025-26,682,LP Kangasala,Penttilä Laura Loppunut . .,laura loppunut penttila,L,Libero
-141,2025-26,682,LP Kangasala,Kukkohovi Jade Loppunut . .,jade kukkohovi loppunut,L,Libero
-141,2025-26,682,LP Kangasala,Nieminen Juuli Loppunut . .,juuli loppunut nieminen,L,Libero
-141,2025-26,682,LP Kangasala,Liikanen Laura Loppunut . .,laura liikanen loppunut,L,Libero
-141,2025-26,684,LP Viesti,Jäppinen Juulia Loppunut . .,jappinen juulia loppunut,L,Libero
-141,2025-26,684,LP Viesti,Rissanen Elle Loppunut . .,elle loppunut rissanen,L,Libero
-141,2025-26,684,LP Viesti,Syrjälä Anna Loppunut . .,anna loppunut syrjala,L,Libero
-141,2025-26,684,LP Viesti,Riikilä Emmi Loppunut . .,emmi loppunut riikila,L,Libero
-141,2025-26,685,Oriveden Ponnistus,Minkkinen Henna Loppunut . .,henna loppunut minkkinen,L,Libero
-141,2025-26,685,Oriveden Ponnistus,Strengell Henna Loppunut . .,henna loppunut strengell,L,Libero
-141,2025-26,686,Arctic Volley,Luodes Neea Loppunut . .,loppunut luodes neea,L,Libero
-141,2025-26,686,Arctic Volley,Isokääntä Larissa Loppunut . .,isokaanta larissa loppunut,L,Libero
-141,2025-26,687,LiigaPloki,Korhonen Nitta Loppunut . .,korhonen loppunut nitta,L,Libero
-141,2025-26,687,LiigaPloki,Storck Jasmin Loppunut . .,jasmin loppunut storck,L,Libero
-141,2025-26,688,Pölkky Kuusamo,Pirinen Venla Loppunut . .,loppunut pirinen venla,L,Libero
-141,2025-26,688,Pölkky Kuusamo,Laaksonen Netta Loppunut . .,laaksonen loppunut netta,L,Libero
-141,2025-26,689,LP-Vampula,Etelä Elli-Saara Loppunut . .,elli etela loppunut saara,L,Libero
-141,2025-26,689,LP-Vampula,Uusitalo Meea Loppunut . .,loppunut meea uusitalo,L,Libero
-141,2025-26,691,JymyVolley,Somppi Pinja Loppunut . .,loppunut pinja somppi,L,Libero
-141,2025-26,691,JymyVolley,Lehtonen Ellanoora Loppunut . .,ellanoora lehtonen loppunut,L,Libero
-141,2025-26,691,JymyVolley,Mäkinen Marleene Loppunut . .,loppunut makinen marleene,L,Libero
-141,2025-26,694,Puijo Wolley,Help Veera Loppunut . .,help loppunut veera,L,Libero
-141,2025-26,694,Puijo Wolley,Tolvanen Netta Loppunut . .,loppunut netta tolvanen,L,Libero
+141,2025-26,682,LP Kangasala,Vainikka Assi,assi vainikka,,Loppunut
+141,2025-26,682,LP Kangasala,Karjanlahti Elsi,elsi karjanlahti,,Loppunut
+141,2025-26,682,LP Kangasala,Rautio Roosa,rautio roosa,,Loppunut
+141,2025-26,682,LP Kangasala,Peura Ada,ada peura,,Loppunut
+141,2025-26,682,LP Kangasala,Kähkölä Aliisa,aliisa kahkola,,Loppunut
+141,2025-26,682,LP Kangasala,Penttilä Laura,laura penttila,,Loppunut
+141,2025-26,682,LP Kangasala,Pöllänen Iida,iida pollanen,,Loppunut
+141,2025-26,682,LP Kangasala,Siika-aho Sanni,aho sanni siika,,Loppunut
+141,2025-26,682,LP Kangasala,Koivuniemi Annika,annika koivuniemi,,Loppunut
+141,2025-26,682,LP Kangasala,Lipand Mariliis,lipand mariliis,,Loppunut
+141,2025-26,682,LP Kangasala,Saloranta Veera,saloranta veera,,Loppunut
+141,2025-26,682,LP Kangasala,Tyrkkö Saara,saara tyrkko,,Loppunut
+141,2025-26,682,LP Kangasala,Lehmus Eevi,eevi lehmus,,Loppunut
+141,2025-26,682,LP Kangasala,Kukkohovi Jade,jade kukkohovi,,Loppunut
+141,2025-26,682,LP Kangasala,Nieminen Juuli,juuli nieminen,,Loppunut
+141,2025-26,682,LP Kangasala,Liikanen Laura,laura liikanen,,Loppunut
+141,2025-26,682,LP Kangasala,Johtela Anna,anna johtela,,Loppunut
+141,2025-26,684,LP Viesti,Jäppinen Juulia,jappinen juulia,,Loppunut
+141,2025-26,684,LP Viesti,Autere Ella,autere ella,,Loppunut
+141,2025-26,684,LP Viesti,Mäki-Kojola Emmi,emmi kojola maki,,Loppunut
+141,2025-26,684,LP Viesti,Rissanen Elle,elle rissanen,,Loppunut
+141,2025-26,684,LP Viesti,Syrjälä Anna,anna syrjala,,Loppunut
+141,2025-26,684,LP Viesti,Helminen Muusa,helminen muusa,,Loppunut
+141,2025-26,684,LP Viesti,Czakan Anna,anna czakan,,Loppunut
+141,2025-26,684,LP Viesti,Riikilä Emmi,emmi riikila,,Loppunut
+141,2025-26,684,LP Viesti,Kantokoski Aino,aino kantokoski,,Loppunut
+141,2025-26,684,LP Viesti,Mäkikyrö Miia-Maria,makikyro maria miia,,Loppunut
+141,2025-26,684,LP Viesti,Nikkanen Selma,nikkanen selma,,Loppunut
+141,2025-26,684,LP Viesti,Laustola Helmi,helmi laustola,,Loppunut
+141,2025-26,684,LP Viesti,Pyhäjärvi Viivi,pyhajarvi viivi,,Loppunut
+141,2025-26,684,LP Viesti,Alapuranen Laura,alapuranen laura,,Loppunut
+141,2025-26,684,LP Viesti,Mikkonen Iida,iida mikkonen,,Loppunut
+141,2025-26,684,LP Viesti,Tuominen Kiira,kiira tuominen,,Loppunut
+141,2025-26,684,LP Viesti,Kaikkonen Iina-Reeta,iina kaikkonen reeta,,Loppunut
+141,2025-26,684,LP Viesti,Napalkova Olena,napalkova olena,,Loppunut
+141,2025-26,685,Oriveden Ponnistus,Minkkinen Henna,henna minkkinen,,Loppunut
+141,2025-26,685,Oriveden Ponnistus,Kämppi Krista,kamppi krista,,Loppunut
+141,2025-26,685,Oriveden Ponnistus,Etelä Aino-Kaisa,aino etela kaisa,,Loppunut
+141,2025-26,685,Oriveden Ponnistus,Strengell Henna,henna strengell,,Loppunut
+141,2025-26,685,Oriveden Ponnistus,Huoman Venla,huoman venla,,Loppunut
+141,2025-26,685,Oriveden Ponnistus,Vartiainen Venla,vartiainen venla,,Loppunut
+141,2025-26,685,Oriveden Ponnistus,Puputti Moona-Maria,maria moona puputti,,Loppunut
+141,2025-26,685,Oriveden Ponnistus,Ahvenjärvi Siiri,ahvenjarvi siiri,,Loppunut
+141,2025-26,685,Oriveden Ponnistus,Hujanen Hilkka,hilkka hujanen,,Loppunut
+141,2025-26,685,Oriveden Ponnistus,Haapaniemi Milla,haapaniemi milla,,Loppunut
+141,2025-26,685,Oriveden Ponnistus,Kovanen Heini,heini kovanen,,Loppunut
+141,2025-26,685,Oriveden Ponnistus,Syvänen Alina,alina syvanen,,Loppunut
+141,2025-26,685,Oriveden Ponnistus,Mursula Jessika,jessika mursula,,Loppunut
+141,2025-26,685,Oriveden Ponnistus,Sarajärvi Laura,laura sarajarvi,,Loppunut
+141,2025-26,685,Oriveden Ponnistus,Suoranta Sohvi,sohvi suoranta,,Loppunut
+141,2025-26,686,Arctic Volley,Tasala Neea,neea tasala,,Loppunut
+141,2025-26,686,Arctic Volley,Aalto Ella,aalto ella,,Loppunut
+141,2025-26,686,Arctic Volley,Luodes Neea,luodes neea,,Loppunut
+141,2025-26,686,Arctic Volley,Isokääntä Larissa,isokaanta larissa,,Loppunut
+141,2025-26,686,Arctic Volley,Isometsä Vilma,isometsa vilma,,Loppunut
+141,2025-26,686,Arctic Volley,Jantunen Jenni,jantunen jenni,,Loppunut
+141,2025-26,686,Arctic Volley,Dowler Sydney,dowler sydney,,Loppunut
+141,2025-26,686,Arctic Volley,Rasinperä Oona,oona rasinpera,,Loppunut
+141,2025-26,686,Arctic Volley,Kallinen Noora,kallinen noora,,Loppunut
+141,2025-26,686,Arctic Volley,Smolander Eveliina,eveliina smolander,,Loppunut
+141,2025-26,686,Arctic Volley,Malinen Linnea,linnea malinen,,Loppunut
+141,2025-26,686,Arctic Volley,Hutchinson Latoya,hutchinson latoya,,Loppunut
+141,2025-26,686,Arctic Volley,Mikkonen Iida,iida mikkonen,,Loppunut
+141,2025-26,687,LiigaPloki,Lass Marily,lass marily,,Loppunut
+141,2025-26,687,LiigaPloki,Korhonen Nitta,korhonen nitta,,Loppunut
+141,2025-26,687,LiigaPloki,Rantakangas Ella,ella rantakangas,,Loppunut
+141,2025-26,687,LiigaPloki,Törmä Meri,meri torma,,Loppunut
+141,2025-26,687,LiigaPloki,Storck Jasmin,jasmin storck,,Loppunut
+141,2025-26,687,LiigaPloki,Loijas Tara,loijas tara,,Loppunut
+141,2025-26,687,LiigaPloki,Godey Alexandra,alexandra godey,,Loppunut
+141,2025-26,687,LiigaPloki,Boricheva Anastasia,anastasia boricheva,,Loppunut
+141,2025-26,687,LiigaPloki,Harris Jayde,harris jayde,,Loppunut
+141,2025-26,687,LiigaPloki,Vasarainen Ella,ella vasarainen,,Loppunut
+141,2025-26,687,LiigaPloki,Sharp Mariana,mariana sharp,,Loppunut
+141,2025-26,687,LiigaPloki,Abdul-Rahim Zyare,abdul rahim zyare,,Loppunut
+141,2025-26,687,LiigaPloki,Rogers-Hurtado Dakota,dakota hurtado rogers,,Loppunut
+141,2025-26,688,Pölkky Kuusamo,Pirinen Venla,pirinen venla,,Loppunut
+141,2025-26,688,Pölkky Kuusamo,Carter Aliyah,aliyah carter,,Loppunut
+141,2025-26,688,Pölkky Kuusamo,Haatainen Nella,haatainen nella,,Loppunut
+141,2025-26,688,Pölkky Kuusamo,Koramo Sara,koramo sara,,Loppunut
+141,2025-26,688,Pölkky Kuusamo,Laaksonen Netta,laaksonen netta,,Loppunut
+141,2025-26,688,Pölkky Kuusamo,Smith Bridgette,bridgette smith,,Loppunut
+141,2025-26,688,Pölkky Kuusamo,Gashi Ilba,gashi ilba,,Loppunut
+141,2025-26,688,Pölkky Kuusamo,Muukkonen Elisa,elisa muukkonen,,Loppunut
+141,2025-26,688,Pölkky Kuusamo,Cholet Jade,cholet jade,,Loppunut
+141,2025-26,688,Pölkky Kuusamo,Zydlo Jenna,jenna zydlo,,Loppunut
+141,2025-26,688,Pölkky Kuusamo,Tuileta Nive,nive tuileta,,Loppunut
+141,2025-26,688,Pölkky Kuusamo,Cooke Annie,annie cooke,,Loppunut
+141,2025-26,688,Pölkky Kuusamo,Kinnunen Nelly,kinnunen nelly,,Loppunut
+141,2025-26,688,Pölkky Kuusamo,Dambrehte Megija,dambrehte megija,,Loppunut
+141,2025-26,689,LP-Vampula,Bozovic Kristina,bozovic kristina,,Loppunut
+141,2025-26,689,LP-Vampula,Rajala Saara,rajala saara,,Loppunut
+141,2025-26,689,LP-Vampula,Rajaniemi Ella,ella rajaniemi,,Loppunut
+141,2025-26,689,LP-Vampula,Ala-Viikari Selma,ala selma viikari,,Loppunut
+141,2025-26,689,LP-Vampula,Mattila Niina,mattila niina,,Loppunut
+141,2025-26,689,LP-Vampula,Etelä Elli-Saara,elli etela saara,,Loppunut
+141,2025-26,689,LP-Vampula,Uusitalo Meea,meea uusitalo,,Loppunut
+141,2025-26,689,LP-Vampula,Talvitie Nanna,nanna talvitie,,Loppunut
+141,2025-26,689,LP-Vampula,Kuusela Linnea,kuusela linnea,,Loppunut
+141,2025-26,689,LP-Vampula,Vuorentausta Riikka,riikka vuorentausta,,Loppunut
+141,2025-26,689,LP-Vampula,Demps Jade,demps jade,,Loppunut
+141,2025-26,689,LP-Vampula,Hantula Saana,hantula saana,,Loppunut
+141,2025-26,689,LP-Vampula,Glibic Sara,glibic sara,,Loppunut
+141,2025-26,689,LP-Vampula,Seikkula Milja,milja seikkula,,Loppunut
+141,2025-26,689,LP-Vampula,Lehikoinen Ella,ella lehikoinen,,Loppunut
+141,2025-26,689,LP-Vampula,Kannisto Siiri,kannisto siiri,,Loppunut
+141,2025-26,691,JymyVolley,Somppi Pinja,pinja somppi,,Loppunut
+141,2025-26,691,JymyVolley,Hautakangas Neea,hautakangas neea,,Loppunut
+141,2025-26,691,JymyVolley,Haapoja Eveliina,eveliina haapoja,,Loppunut
+141,2025-26,691,JymyVolley,Tyynismaa Emilia,emilia tyynismaa,,Loppunut
+141,2025-26,691,JymyVolley,Hautala Sandra,hautala sandra,,Loppunut
+141,2025-26,691,JymyVolley,Rajala Roosa,rajala roosa,,Loppunut
+141,2025-26,691,JymyVolley,Rasinperä Noora,noora rasinpera,,Loppunut
+141,2025-26,691,JymyVolley,Sandell Henna,henna sandell,,Loppunut
+141,2025-26,691,JymyVolley,Kattelus Emma,emma kattelus,,Loppunut
+141,2025-26,691,JymyVolley,Lehtonen Ellanoora,ellanoora lehtonen,,Loppunut
+141,2025-26,691,JymyVolley,Rajamäki Iiris,iiris rajamaki,,Loppunut
+141,2025-26,691,JymyVolley,Päykkönen Sofia,paykkonen sofia,,Loppunut
+141,2025-26,691,JymyVolley,Mansikka-aho Alisa,aho alisa mansikka,,Loppunut
+141,2025-26,691,JymyVolley,Kohutova Anna,anna kohutova,,Loppunut
+141,2025-26,691,JymyVolley,Navratova Diana,diana navratova,,Loppunut
+141,2025-26,691,JymyVolley,Mäkinen Marleene,makinen marleene,,Loppunut
+141,2025-26,694,Puijo Wolley,Päykkönen Noora,noora paykkonen,,Loppunut
+141,2025-26,694,Puijo Wolley,Kilpinen Kerttu,kerttu kilpinen,,Loppunut
+141,2025-26,694,Puijo Wolley,Help Veera,help veera,,Loppunut
+141,2025-26,694,Puijo Wolley,Aronen Ada,ada aronen,,Loppunut
+141,2025-26,694,Puijo Wolley,Vuorenmaa Teija,teija vuorenmaa,,Loppunut
+141,2025-26,694,Puijo Wolley,Korhonen Katariina,katariina korhonen,,Loppunut
+141,2025-26,694,Puijo Wolley,Subotic Nea,nea subotic,,Loppunut
+141,2025-26,694,Puijo Wolley,Peltomaa Ella,ella peltomaa,,Loppunut
+141,2025-26,694,Puijo Wolley,Räty Liina,liina raty,,Loppunut
+141,2025-26,694,Puijo Wolley,Kallinen Joanna,joanna kallinen,,Loppunut
+141,2025-26,694,Puijo Wolley,Tikka Taija,taija tikka,,Loppunut
+141,2025-26,694,Puijo Wolley,Tolvanen Netta,netta tolvanen,,Loppunut
+141,2025-26,694,Puijo Wolley,Jeger Naomie,jeger naomie,,Loppunut
+141,2025-26,694,Puijo Wolley,Räsänen Selma,rasanen selma,,Loppunut

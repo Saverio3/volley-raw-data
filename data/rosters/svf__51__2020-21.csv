@@ -1,26 +1,163 @@
 cid,season,teamid,team,player,nkey,pos,role_raw
-51,2020-21,346,Strabag VC Bilíkova Pezinok,Jančová Skarleta Koniec . .,jancova koniec skarleta,L,Libero
-51,2020-21,346,Strabag VC Bilíkova Pezinok,Kováčová Viktória Koniec . .,koniec kovacova viktoria,L,Libero
-51,2020-21,347,VK Slávia EU Bratislava,Košíková Paulína Koniec . .,koniec kosikova paulina,L,Libero
-51,2020-21,347,VK Slávia EU Bratislava,Magdinová Ema Koniec . .,ema koniec magdinova,L,Libero
-51,2020-21,347,VK Slávia EU Bratislava,Harajdičová Jana Koniec . .,harajdicova jana koniec,L,Libero
-51,2020-21,348,Team 348,Pállová Michaela Koniec . .,koniec michaela pallova,L,Libero
-51,2020-21,348,Team 348,Shendryk Natalia Koniec . .,koniec natalia shendryk,L,Libero
-51,2020-21,348,Team 348,Karasová Natália Koniec . .,karasova koniec natalia,L,Libero
-51,2020-21,348,Team 348,Žúdelová Bianka Koniec . .,bianka koniec zudelova,L,Libero
-51,2020-21,348,Team 348,Budáčová Lenka Koniec . .,budacova koniec lenka,L,Libero
-51,2020-21,351,VK Prešov,Nehilová Soňa Koniec . .,koniec nehilova sona,L,Libero
-51,2020-21,351,VK Prešov,Olejníková Ivana Koniec . .,ivana koniec olejnikova,L,Libero
-51,2020-21,351,VK Prešov,Šromovská Lívia Koniec . .,koniec livia sromovska,L,Libero
-51,2020-21,352,Hit UCM Trnava,Magulová Michaela Koniec . .,koniec magulova michaela,L,Libero
-51,2020-21,352,Hit UCM Trnava,Sedlářová Sarah Koniec . .,koniec sarah sedlarova,L,Libero
-51,2020-21,355,VK Pirane Brusno,Kajdová Ľubica Koniec . .,kajdova koniec lubica,L,Libero
-51,2020-21,355,VK Pirane Brusno,Sujová Tímea Koniec . .,koniec sujova timea,L,Libero
-51,2020-21,355,VK Pirane Brusno,Patáková Beáta Koniec . .,beata koniec patakova,L,Libero
-51,2020-21,357,VK Nové Mesto nad Váhom,Vojtechová Monika Koniec . .,koniec monika vojtechova,L,Libero
-51,2020-21,357,VK Nové Mesto nad Váhom,Taščicová Andrea Koniec . .,andrea koniec tascicova,L,Libero
-51,2020-21,360,Projekt RD SVF,Miková Natália Koniec . .,koniec mikova natalia,L,Libero
-51,2020-21,360,Projekt RD SVF,Justhová Zuzana Koniec . .,justhova koniec zuzana,L,Libero
-51,2020-21,360,Projekt RD SVF,Petrášová Veronika Koniec . .,koniec petrasova veronika,L,Libero
-51,2020-21,360,Projekt RD SVF,Pavlíková Jasmína Koniec . .,jasmina koniec pavlikova,L,Libero
-51,2020-21,360,Projekt RD SVF,Šuleková Diana Koniec . .,diana koniec sulekova,L,Libero
+51,2020-21,346,Strabag VC Bilíkova Pezinok,Marušinová Lucia,lucia marusinova,,Koniec
+51,2020-21,346,Strabag VC Bilíkova Pezinok,Hronská Kručovská Lívia,hronska krucovska livia,,Koniec
+51,2020-21,346,Strabag VC Bilíkova Pezinok,Hrušecká Tereza,hrusecka tereza,,Koniec
+51,2020-21,346,Strabag VC Bilíkova Pezinok,Jančová Skarleta,jancova skarleta,,Koniec
+51,2020-21,346,Strabag VC Bilíkova Pezinok,Vajdová Martina,martina vajdova,,Koniec
+51,2020-21,346,Strabag VC Bilíkova Pezinok,Kováčová Viktória,kovacova viktoria,,Koniec
+51,2020-21,346,Strabag VC Bilíkova Pezinok,Kucserová Karolína,karolina kucserova,,Koniec
+51,2020-21,346,Strabag VC Bilíkova Pezinok,Laučíková Kristína,kristina laucikova,,Koniec
+51,2020-21,346,Strabag VC Bilíkova Pezinok,Mattová Michaela,mattova michaela,,Koniec
+51,2020-21,346,Strabag VC Bilíkova Pezinok,Návratová Diana,diana navratova,,Koniec
+51,2020-21,346,Strabag VC Bilíkova Pezinok,Písečná Zuzana,pisecna zuzana,,Koniec
+51,2020-21,346,Strabag VC Bilíkova Pezinok,Ráchelová Kristína,kristina rachelova,,Koniec
+51,2020-21,346,Strabag VC Bilíkova Pezinok,Sedláčková Lucia,lucia sedlackova,,Koniec
+51,2020-21,346,Strabag VC Bilíkova Pezinok,Kerpčarová Tereza,kerpcarova tereza,,Koniec
+51,2020-21,346,Strabag VC Bilíkova Pezinok,Smiešková Ema,ema smieskova,,Koniec
+51,2020-21,346,Strabag VC Bilíkova Pezinok,Boledovičová Nina,boledovicova nina,,Koniec
+51,2020-21,346,Strabag VC Bilíkova Pezinok,Soria Agostina,agostina soria,,Koniec
+51,2020-21,346,Strabag VC Bilíkova Pezinok,Trach Anastasiia,anastasiia trach,,Koniec
+51,2020-21,346,Strabag VC Bilíkova Pezinok,Kohútová Anna,anna kohutova,,Koniec
+51,2020-21,347,VK Slávia EU Bratislava,Snopková Andrea,andrea snopkova,,Koniec
+51,2020-21,347,VK Slávia EU Bratislava,Šepeľová Zuzana,sepelova zuzana,,Koniec
+51,2020-21,347,VK Slávia EU Bratislava,Palkovičová Ema,ema palkovicova,,Koniec
+51,2020-21,347,VK Slávia EU Bratislava,Jelínková Simona,jelinkova simona,,Koniec
+51,2020-21,347,VK Slávia EU Bratislava,Doluda Darja,darja doluda,,Koniec
+51,2020-21,347,VK Slávia EU Bratislava,Caixeta Costa Bruna,bruna caixeta costa,,Koniec
+51,2020-21,347,VK Slávia EU Bratislava,Löff da Silva Raquel,da loff raquel silva,,Koniec
+51,2020-21,347,VK Slávia EU Bratislava,Páneková Michaela,michaela panekova,,Koniec
+51,2020-21,347,VK Slávia EU Bratislava,Bátovská Valentína,batovska valentina,,Koniec
+51,2020-21,347,VK Slávia EU Bratislava,Körmendyová Katarína,katarina kormendyova,,Koniec
+51,2020-21,347,VK Slávia EU Bratislava,Erteltová Ella,ella erteltova,,Koniec
+51,2020-21,347,VK Slávia EU Bratislava,Košíková Paulína,kosikova paulina,,Koniec
+51,2020-21,347,VK Slávia EU Bratislava,Fričová Alexandra,alexandra fricova,,Koniec
+51,2020-21,347,VK Slávia EU Bratislava,Hašková Radka,haskova radka,,Koniec
+51,2020-21,347,VK Slávia EU Bratislava,Magdinová Ema,ema magdinova,,Koniec
+51,2020-21,347,VK Slávia EU Bratislava,Smutná Rebecca,rebecca smutna,,Koniec
+51,2020-21,347,VK Slávia EU Bratislava,Čarvagová Viktória,carvagova viktoria,,Koniec
+51,2020-21,347,VK Slávia EU Bratislava,Halušková Zuzana,haluskova zuzana,,Koniec
+51,2020-21,347,VK Slávia EU Bratislava,Harajdičová Jana,harajdicova jana,,Koniec
+51,2020-21,347,VK Slávia EU Bratislava,Bérešová Nina,beresova nina,,Koniec
+51,2020-21,347,VK Slávia EU Bratislava,Bobáňová Klára,bobanova klara,,Koniec
+51,2020-21,347,VK Slávia EU Bratislava,Furdová Nikola,furdova nikola,,Koniec
+51,2020-21,347,VK Slávia EU Bratislava,Ozaniaková Nikola,nikola ozaniakova,,Koniec
+51,2020-21,347,VK Slávia EU Bratislava,Klučková Vanesa,kluckova vanesa,,Koniec
+51,2020-21,347,VK Slávia EU Bratislava,Pelcová Pavlína,pavlina pelcova,,Koniec
+51,2020-21,347,VK Slávia EU Bratislava,Sobolovská Rebeca,rebeca sobolovska,,Koniec
+51,2020-21,347,VK Slávia EU Bratislava,Zeleňáková Ivana,ivana zelenakova,,Koniec
+51,2020-21,347,VK Slávia EU Bratislava,Cibulová Karolína,cibulova karolina,,Koniec
+51,2020-21,347,VK Slávia EU Bratislava,Dreisigová Nina,dreisigova nina,,Koniec
+51,2020-21,348,Team 348,Pállová Michaela,michaela pallova,,Koniec
+51,2020-21,348,Team 348,Shendryk Natalia,natalia shendryk,,Koniec
+51,2020-21,348,Team 348,Kubová Nicol,kubova nicol,,Koniec
+51,2020-21,348,Team 348,Krajčírová Viktória,krajcirova viktoria,,Koniec
+51,2020-21,348,Team 348,Bočkay Erika,bockay erika,,Koniec
+51,2020-21,348,Team 348,Karasová Natália,karasova natalia,,Koniec
+51,2020-21,348,Team 348,Žúdelová Bianka,bianka zudelova,,Koniec
+51,2020-21,348,Team 348,Pomothy Lucia,lucia pomothy,,Koniec
+51,2020-21,348,Team 348,Veliká Viktória,velika viktoria,,Koniec
+51,2020-21,348,Team 348,Bodnárová Bianka,bianka bodnarova,,Koniec
+51,2020-21,348,Team 348,Dias Godoi Caroline,caroline dias godoi,,Koniec
+51,2020-21,348,Team 348,Ramajová Dominika,dominika ramajova,,Koniec
+51,2020-21,348,Team 348,Budáčová Lenka,budacova lenka,,Koniec
+51,2020-21,348,Team 348,Kupčiová Barbora,barbora kupciova,,Koniec
+51,2020-21,348,Team 348,Silva Vanessa,silva vanessa,,Koniec
+51,2020-21,348,Team 348,Peťková Bibiana,bibiana petkova,,Koniec
+51,2020-21,348,Team 348,Bezáková Barbora,barbora bezakova,,Koniec
+51,2020-21,351,VK Prešov,Čermáková Kristýna,cermakova kristyna,,Koniec
+51,2020-21,351,VK Prešov,Chalupková Anna,anna chalupkova,,Koniec
+51,2020-21,351,VK Prešov,Gécziová Eszter,eszter gecziova,,Koniec
+51,2020-21,351,VK Prešov,Grocká Lenka,grocka lenka,,Koniec
+51,2020-21,351,VK Prešov,Kotuličová Róberta,kotulicova roberta,,Koniec
+51,2020-21,351,VK Prešov,Lukáčová Katarína,katarina lukacova,,Koniec
+51,2020-21,351,VK Prešov,Nehilová Soňa,nehilova sona,,Koniec
+51,2020-21,351,VK Prešov,Novotná Viktória,novotna viktoria,,Koniec
+51,2020-21,351,VK Prešov,Olejníková Ivana,ivana olejnikova,,Koniec
+51,2020-21,351,VK Prešov,Paulínyová Katarína,katarina paulinyova,,Koniec
+51,2020-21,351,VK Prešov,Pisarčíková Sára,pisarcikova sara,,Koniec
+51,2020-21,351,VK Prešov,Sviteková Sophie,sophie svitekova,,Koniec
+51,2020-21,351,VK Prešov,Šromovská Lívia,livia sromovska,,Koniec
+51,2020-21,351,VK Prešov,Fusek Tatiana,fusek tatiana,,Koniec
+51,2020-21,351,VK Prešov,Dúbravcová Dominika,dominika dubravcova,,Koniec
+51,2020-21,351,VK Prešov,Kubová Paula,kubova paula,,Koniec
+51,2020-21,351,VK Prešov,Zubková Karolína,karolina zubkova,,Koniec
+51,2020-21,351,VK Prešov,Drobňáková Dominika,dominika drobnakova,,Koniec
+51,2020-21,352,Hit UCM Trnava,Behúnová Lucia,behunova lucia,,Koniec
+51,2020-21,352,Hit UCM Trnava,Bilčík Grófová Tatiana,bilcik grofova tatiana,,Koniec
+51,2020-21,352,Hit UCM Trnava,Jakábová Veronika,jakabova veronika,,Koniec
+51,2020-21,352,Hit UCM Trnava,Konárová Zuzana,konarova zuzana,,Koniec
+51,2020-21,352,Hit UCM Trnava,Límová Adriána,adriana limova,,Koniec
+51,2020-21,352,Hit UCM Trnava,Magulová Michaela,magulova michaela,,Koniec
+51,2020-21,352,Hit UCM Trnava,Ondrejková Sarah,ondrejkova sarah,,Koniec
+51,2020-21,352,Hit UCM Trnava,Povrazníková Ivana,ivana povraznikova,,Koniec
+51,2020-21,352,Hit UCM Trnava,Ritterová Petra,petra ritterova,,Koniec
+51,2020-21,352,Hit UCM Trnava,Sedlářová Sarah,sarah sedlarova,,Koniec
+51,2020-21,352,Hit UCM Trnava,Sivičeková Sofia,sivicekova sofia,,Koniec
+51,2020-21,352,Hit UCM Trnava,Sukovská Vanesa,sukovska vanesa,,Koniec
+51,2020-21,352,Hit UCM Trnava,Tomčíková Martina,martina tomcikova,,Koniec
+51,2020-21,352,Hit UCM Trnava,Vasková Nina,nina vaskova,,Koniec
+51,2020-21,352,Hit UCM Trnava,Vojtechová Renáta,renata vojtechova,,Koniec
+51,2020-21,352,Hit UCM Trnava,Stieranková Simona,simona stierankova,,Koniec
+51,2020-21,355,VK Pirane Brusno,Sanay Sashiko,sanay sashiko,,Koniec
+51,2020-21,355,VK Pirane Brusno,Dlhošová Sára,dlhosova sara,,Koniec
+51,2020-21,355,VK Pirane Brusno,Kajdová Ľubica,kajdova lubica,,Koniec
+51,2020-21,355,VK Pirane Brusno,Vrabcová Natália,natalia vrabcova,,Koniec
+51,2020-21,355,VK Pirane Brusno,Kánová Michaela,kanova michaela,,Koniec
+51,2020-21,355,VK Pirane Brusno,Šmídová Silvia,silvia smidova,,Koniec
+51,2020-21,355,VK Pirane Brusno,Sujová Tímea,sujova timea,,Koniec
+51,2020-21,355,VK Pirane Brusno,Tomková Ema,ema tomkova,,Koniec
+51,2020-21,355,VK Pirane Brusno,Adamcová Jaroslava,adamcova jaroslava,,Koniec
+51,2020-21,355,VK Pirane Brusno,Belisario Zamora Johenlis Maylin,belisario johenlis maylin zamora,,Koniec
+51,2020-21,355,VK Pirane Brusno,Kvasnová Lenka,kvasnova lenka,,Koniec
+51,2020-21,355,VK Pirane Brusno,Da Cunha Carvalho Rafaela,carvalho cunha da rafaela,,Koniec
+51,2020-21,355,VK Pirane Brusno,Nikic Danijela,danijela nikic,,Koniec
+51,2020-21,355,VK Pirane Brusno,De Lima Nunes Ana,ana de lima nunes,,Koniec
+51,2020-21,355,VK Pirane Brusno,Patáková Beáta,beata patakova,,Koniec
+51,2020-21,355,VK Pirane Brusno,Podhradská Tereza,podhradska tereza,,Koniec
+51,2020-21,357,VK Nové Mesto nad Váhom,Richweissová Veronika,richweissova veronika,,Koniec
+51,2020-21,357,VK Nové Mesto nad Váhom,Martáková Denisa,denisa martakova,,Koniec
+51,2020-21,357,VK Nové Mesto nad Váhom,Vassová Lívia,livia vassova,,Koniec
+51,2020-21,357,VK Nové Mesto nad Váhom,Čierna Kristína,cierna kristina,,Koniec
+51,2020-21,357,VK Nové Mesto nad Váhom,Kuželová Sára,kuzelova sara,,Koniec
+51,2020-21,357,VK Nové Mesto nad Váhom,Viedenská Mária,maria viedenska,,Koniec
+51,2020-21,357,VK Nové Mesto nad Váhom,Vojtechová Monika,monika vojtechova,,Koniec
+51,2020-21,357,VK Nové Mesto nad Váhom,Taščicová Andrea,andrea tascicova,,Koniec
+51,2020-21,357,VK Nové Mesto nad Váhom,Šimeková Simona,simekova simona,,Koniec
+51,2020-21,357,VK Nové Mesto nad Váhom,Balberčáková Miriama,balbercakova miriama,,Koniec
+51,2020-21,357,VK Nové Mesto nad Váhom,Martinka Yelizaveta,martinka yelizaveta,,Koniec
+51,2020-21,357,VK Nové Mesto nad Váhom,Šušlíková Michaela,michaela suslikova,,Koniec
+51,2020-21,357,VK Nové Mesto nad Váhom,Blizmanová Natália,blizmanova natalia,,Koniec
+51,2020-21,357,VK Nové Mesto nad Váhom,Rosinská Michaela,michaela rosinska,,Koniec
+51,2020-21,357,VK Nové Mesto nad Váhom,Rešutíková Erika,erika resutikova,,Koniec
+51,2020-21,357,VK Nové Mesto nad Váhom,Hradecká Daniela,daniela hradecka,,Koniec
+51,2020-21,357,VK Nové Mesto nad Váhom,Poláčiková Lucia,lucia polacikova,,Koniec
+51,2020-21,357,VK Nové Mesto nad Váhom,Melicherová Martina,martina melicherova,,Koniec
+51,2020-21,360,Projekt RD SVF,Baráthová Barbora,barathova barbora,,Koniec
+51,2020-21,360,Projekt RD SVF,Vassová Lívia,livia vassova,,Koniec
+51,2020-21,360,Projekt RD SVF,Kartíková Kristína,kartikova kristina,,Koniec
+51,2020-21,360,Projekt RD SVF,Hrušecká Tamara,hrusecka tamara,,Koniec
+51,2020-21,360,Projekt RD SVF,Valentová Deana,deana valentova,,Koniec
+51,2020-21,360,Projekt RD SVF,Hašková Radka,haskova radka,,Koniec
+51,2020-21,360,Projekt RD SVF,Hvozdová Zdenka,hvozdova zdenka,,Koniec
+51,2020-21,360,Projekt RD SVF,Smutná Rebecca,rebecca smutna,,Koniec
+51,2020-21,360,Projekt RD SVF,Miková Natália,mikova natalia,,Koniec
+51,2020-21,360,Projekt RD SVF,Fričová Alexandra,alexandra fricova,,Koniec
+51,2020-21,360,Projekt RD SVF,Slivková Kamila,kamila slivkova,,Koniec
+51,2020-21,360,Projekt RD SVF,Boledovičová Nina,boledovicova nina,,Koniec
+51,2020-21,360,Projekt RD SVF,Jozeková Klára,jozekova klara,,Koniec
+51,2020-21,360,Projekt RD SVF,Čilijaková Patrícia,cilijakova patricia,,Koniec
+51,2020-21,360,Projekt RD SVF,Justhová Zuzana,justhova zuzana,,Koniec
+51,2020-21,360,Projekt RD SVF,Slivková Simona,simona slivkova,,Koniec
+51,2020-21,360,Projekt RD SVF,Štermenská Ema,ema stermenska,,Koniec
+51,2020-21,360,Projekt RD SVF,Siládiová Marína,marina siladiova,,Koniec
+51,2020-21,360,Projekt RD SVF,Skopalová Ivana,ivana skopalova,,Koniec
+51,2020-21,360,Projekt RD SVF,Bobáňová Klára,bobanova klara,,Koniec
+51,2020-21,360,Projekt RD SVF,Petrášová Veronika,petrasova veronika,,Koniec
+51,2020-21,360,Projekt RD SVF,Ondrejková Viktória,ondrejkova viktoria,,Koniec
+51,2020-21,360,Projekt RD SVF,Žilavá Dominika,dominika zilava,,Koniec
+51,2020-21,360,Projekt RD SVF,Dreisigová Nina,dreisigova nina,,Koniec
+51,2020-21,360,Projekt RD SVF,Boldocká Hana,boldocka hana,,Koniec
+51,2020-21,360,Projekt RD SVF,Černá Patrícia,cerna patricia,,Koniec
+51,2020-21,360,Projekt RD SVF,Pavlíková Jasmína,jasmina pavlikova,,Koniec
+51,2020-21,360,Projekt RD SVF,Stieranková Simona,simona stierankova,,Koniec
+51,2020-21,360,Projekt RD SVF,Šuleková Diana,diana sulekova,,Koniec

@@ -1,26 +1,229 @@
 cid,season,teamid,team,player,nkey,pos,role_raw
-27,2017-18,175,COP Nitra,Bojňanská Tatiana Koniec . .,bojnanska koniec tatiana,L,Libero
-27,2017-18,175,COP Nitra,Žúdelová Bianka Koniec . .,bianka koniec zudelova,L,Libero
-27,2017-18,176,KV MŠK Oktan Kežmarok,Plančíková Stela Koniec . .,koniec plancikova stela,L,Libero
-27,2017-18,176,KV MŠK Oktan Kežmarok,Šromovská Lívia Koniec . .,koniec livia sromovska,L,Libero
-27,2017-18,176,KV MŠK Oktan Kežmarok,Trnavská Lucia Koniec . .,koniec lucia trnavska,L,Libero
-27,2017-18,177,VTC Pezinok - Bilíkova,Kačerjaková Diana Koniec . .,diana kacerjakova koniec,L,Libero
-27,2017-18,177,VTC Pezinok - Bilíkova,Nechojdomová Michaela Koniec . .,koniec michaela nechojdomova,L,Libero
-27,2017-18,178,STRABAG Volleyball Club FTVŠ UK Bratislava,Jankovičová Karolína Koniec . .,jankovicova karolina koniec,L,Libero
-27,2017-18,178,STRABAG Volleyball Club FTVŠ UK Bratislava,Nikmonová Lucia Koniec . .,koniec lucia nikmonova,L,Libero
-27,2017-18,178,STRABAG Volleyball Club FTVŠ UK Bratislava,Jančová Skarleta Koniec . .,jancova koniec skarleta,L,Libero
-27,2017-18,179,VK Slávia EU Bratislava,Valachová Dominika Koniec . .,dominika koniec valachova,L,Libero
-27,2017-18,179,VK Slávia EU Bratislava,Grambličková Kristína Koniec . .,gramblickova koniec kristina,L,Libero
-27,2017-18,179,VK Slávia EU Bratislava,Harajdičová Jana Koniec . .,harajdicova jana koniec,L,Libero
-27,2017-18,180,Team 180,Pállová Michaela Koniec . .,koniec michaela pallova,L,Libero
-27,2017-18,180,Team 180,Krajčíková Barbora Koniec . .,barbora koniec krajcikova,L,Libero
-27,2017-18,185,VK EPERIA Prešov,Olejníková Ivana Koniec . .,ivana koniec olejnikova,L,Libero
-27,2017-18,185,VK EPERIA Prešov,Nehilová Soňa Koniec . .,koniec nehilova sona,L,Libero
-27,2017-18,187,Hit UCM Trnava,Gondeková Diana Koniec . .,diana gondekova koniec,L,Libero
-27,2017-18,187,Hit UCM Trnava,Slezáková Lesia Koniec . .,koniec lesia slezakova,L,Libero
-27,2017-18,187,Hit UCM Trnava,Duchoňová Paulína Koniec . .,duchonova koniec paulina,L,Libero
-27,2017-18,188,BK97 Stova Spišská Nová Ves,Ďurišková Petra Koniec . .,duriskova koniec petra,L,Libero
-27,2017-18,188,BK97 Stova Spišská Nová Ves,Želonková Ivana Koniec . .,ivana koniec zelonkova,L,Libero
-27,2017-18,189,VK Nové Mesto nad Váhom,Vojtechová Monika Koniec . .,koniec monika vojtechova,L,Libero
-27,2017-18,189,VK Nové Mesto nad Váhom,Hagarová Ema Koniec . .,ema hagarova koniec,L,Libero
-27,2017-18,189,VK Nové Mesto nad Váhom,Jančovičová Ema Koniec . .,ema jancovicova koniec,L,Libero
+27,2017-18,175,COP Nitra,Balážová Sára,balazova sara,,Koniec
+27,2017-18,175,COP Nitra,Sukovská Vanesa,sukovska vanesa,,Koniec
+27,2017-18,175,COP Nitra,Krajčírová Viktória,krajcirova viktoria,,Koniec
+27,2017-18,175,COP Nitra,Magdinová Ema,ema magdinova,,Koniec
+27,2017-18,175,COP Nitra,Bojňanská Tatiana,bojnanska tatiana,,Koniec
+27,2017-18,175,COP Nitra,Žúdelová Bianka,bianka zudelova,,Koniec
+27,2017-18,175,COP Nitra,Kubová Nicol,kubova nicol,,Koniec
+27,2017-18,175,COP Nitra,Halušková Zuzana,haluskova zuzana,,Koniec
+27,2017-18,175,COP Nitra,Vasková Nina,nina vaskova,,Koniec
+27,2017-18,175,COP Nitra,Romancová Barbora,barbora romancova,,Koniec
+27,2017-18,175,COP Nitra,Stümpelová Monika,monika stumpelova,,Koniec
+27,2017-18,175,COP Nitra,Daňková Paulína,dankova paulina,,Koniec
+27,2017-18,175,COP Nitra,Sivičeková Sofia,sivicekova sofia,,Koniec
+27,2017-18,175,COP Nitra,Körmendyová Katarína,katarina kormendyova,,Koniec
+27,2017-18,175,COP Nitra,Zimová Vanda,vanda zimova,,Koniec
+27,2017-18,175,COP Nitra,Jurášová Tamara,jurasova tamara,,Koniec
+27,2017-18,175,COP Nitra,Kupčiová Barbora,barbora kupciova,,Koniec
+27,2017-18,175,COP Nitra,Konárová Zuzana,konarova zuzana,,Koniec
+27,2017-18,175,COP Nitra,Kucserová Karolína,karolina kucserova,,Koniec
+27,2017-18,175,COP Nitra,Peťková Bibiana,bibiana petkova,,Koniec
+27,2017-18,175,COP Nitra,Šuleková Diana,diana sulekova,,Koniec
+27,2017-18,175,COP Nitra,Taščicová Andrea,andrea tascicova,,Koniec
+27,2017-18,176,KV MŠK Oktan Kežmarok,Jakušová Katarína,jakusova katarina,,Koniec
+27,2017-18,176,KV MŠK Oktan Kežmarok,Klisura Sonja,klisura sonja,,Koniec
+27,2017-18,176,KV MŠK Oktan Kežmarok,Plančíková Stela,plancikova stela,,Koniec
+27,2017-18,176,KV MŠK Oktan Kežmarok,Kredátusová Zuzana,kredatusova zuzana,,Koniec
+27,2017-18,176,KV MŠK Oktan Kežmarok,Šromovská Lívia,livia sromovska,,Koniec
+27,2017-18,176,KV MŠK Oktan Kežmarok,Gemzová Ivana,gemzova ivana,,Koniec
+27,2017-18,176,KV MŠK Oktan Kežmarok,Richardson Capri,capri richardson,,Koniec
+27,2017-18,176,KV MŠK Oktan Kežmarok,Trcková Mária,maria trckova,,Koniec
+27,2017-18,176,KV MŠK Oktan Kežmarok,Labudová Lýdia,labudova lydia,,Koniec
+27,2017-18,176,KV MŠK Oktan Kežmarok,Sandtnerová Nina,nina sandtnerova,,Koniec
+27,2017-18,176,KV MŠK Oktan Kežmarok,Dragašeková Tatiana,dragasekova tatiana,,Koniec
+27,2017-18,176,KV MŠK Oktan Kežmarok,Pisarčíková Sára,pisarcikova sara,,Koniec
+27,2017-18,176,KV MŠK Oktan Kežmarok,Zatrochová Paula,paula zatrochova,,Koniec
+27,2017-18,176,KV MŠK Oktan Kežmarok,Karašová Karin,karasova karin,,Koniec
+27,2017-18,176,KV MŠK Oktan Kežmarok,Trnavská Lucia,lucia trnavska,,Koniec
+27,2017-18,176,KV MŠK Oktan Kežmarok,Smák Monika,monika smak,,Koniec
+27,2017-18,176,KV MŠK Oktan Kežmarok,Morihladková Ivana,ivana morihladkova,,Koniec
+27,2017-18,176,KV MŠK Oktan Kežmarok,Špaková Blanka,blanka spakova,,Koniec
+27,2017-18,177,VTC Pezinok - Bilíkova,Beneková Laura,benekova laura,,Koniec
+27,2017-18,177,VTC Pezinok - Bilíkova,Masaryková Tereza,masarykova tereza,,Koniec
+27,2017-18,177,VTC Pezinok - Bilíkova,Maštalírová Kristína,kristina mastalirova,,Koniec
+27,2017-18,177,VTC Pezinok - Bilíkova,Kačerjaková Diana,diana kacerjakova,,Koniec
+27,2017-18,177,VTC Pezinok - Bilíkova,Jelínková Simona,jelinkova simona,,Koniec
+27,2017-18,177,VTC Pezinok - Bilíkova,Keszeghová Dáša,dasa keszeghova,,Koniec
+27,2017-18,177,VTC Pezinok - Bilíkova,Erteltová Ella,ella erteltova,,Koniec
+27,2017-18,177,VTC Pezinok - Bilíkova,Grolmusová Adela,adela grolmusova,,Koniec
+27,2017-18,177,VTC Pezinok - Bilíkova,Rusová Jana,jana rusova,,Koniec
+27,2017-18,177,VTC Pezinok - Bilíkova,Andrišinová Alexandra,alexandra andrisinova,,Koniec
+27,2017-18,177,VTC Pezinok - Bilíkova,Fartelová Marta,fartelova marta,,Koniec
+27,2017-18,177,VTC Pezinok - Bilíkova,Vajdová Martina,martina vajdova,,Koniec
+27,2017-18,177,VTC Pezinok - Bilíkova,Nemcová Martina,martina nemcova,,Koniec
+27,2017-18,177,VTC Pezinok - Bilíkova,Mitrengová Lucia Michaela,lucia michaela mitrengova,,Koniec
+27,2017-18,177,VTC Pezinok - Bilíkova,Marjenková Adriana,adriana marjenkova,,Koniec
+27,2017-18,177,VTC Pezinok - Bilíkova,Šipošová Ľubica,lubica siposova,,Koniec
+27,2017-18,177,VTC Pezinok - Bilíkova,Kováčová Viktória,kovacova viktoria,,Koniec
+27,2017-18,177,VTC Pezinok - Bilíkova,Havelková Miriam,havelkova miriam,,Koniec
+27,2017-18,177,VTC Pezinok - Bilíkova,Hrušecká Tereza,hrusecka tereza,,Koniec
+27,2017-18,177,VTC Pezinok - Bilíkova,Erteltová Emma,emma erteltova,,Koniec
+27,2017-18,177,VTC Pezinok - Bilíkova,Nechojdomová Michaela,michaela nechojdomova,,Koniec
+27,2017-18,177,VTC Pezinok - Bilíkova,Kropáčová Viktória,kropacova viktoria,,Koniec
+27,2017-18,177,VTC Pezinok - Bilíkova,Žilinská Natália,natalia zilinska,,Koniec
+27,2017-18,177,VTC Pezinok - Bilíkova,Marušinová Lucia,lucia marusinova,,Koniec
+27,2017-18,178,STRABAG Volleyball Club FTVŠ UK Bratislava,Babjaková Soňa,babjakova sona,,Koniec
+27,2017-18,178,STRABAG Volleyball Club FTVŠ UK Bratislava,Jankovičová Karolína,jankovicova karolina,,Koniec
+27,2017-18,178,STRABAG Volleyball Club FTVŠ UK Bratislava,Nikmonová Lucia,lucia nikmonova,,Koniec
+27,2017-18,178,STRABAG Volleyball Club FTVŠ UK Bratislava,Hudecová Romana,hudecova romana,,Koniec
+27,2017-18,178,STRABAG Volleyball Club FTVŠ UK Bratislava,Hronská Kručovská Lívia,hronska krucovska livia,,Koniec
+27,2017-18,178,STRABAG Volleyball Club FTVŠ UK Bratislava,Bočkay Erika,bockay erika,,Koniec
+27,2017-18,178,STRABAG Volleyball Club FTVŠ UK Bratislava,Candráková Michaela,candrakova michaela,,Koniec
+27,2017-18,178,STRABAG Volleyball Club FTVŠ UK Bratislava,Polakovičová Andrea,andrea polakovicova,,Koniec
+27,2017-18,178,STRABAG Volleyball Club FTVŠ UK Bratislava,Radonjic Ivana,ivana radonjic,,Koniec
+27,2017-18,178,STRABAG Volleyball Club FTVŠ UK Bratislava,Jančová Skarleta,jancova skarleta,,Koniec
+27,2017-18,178,STRABAG Volleyball Club FTVŠ UK Bratislava,Marcineková Tereza,marcinekova tereza,,Koniec
+27,2017-18,178,STRABAG Volleyball Club FTVŠ UK Bratislava,Sevarika Natasa,natasa sevarika,,Koniec
+27,2017-18,178,STRABAG Volleyball Club FTVŠ UK Bratislava,Ramajová Dominika,dominika ramajova,,Koniec
+27,2017-18,178,STRABAG Volleyball Club FTVŠ UK Bratislava,Ovečková Lenka,lenka oveckova,,Koniec
+27,2017-18,178,STRABAG Volleyball Club FTVŠ UK Bratislava,Polónyová Patrícia,patricia polonyova,,Koniec
+27,2017-18,178,STRABAG Volleyball Club FTVŠ UK Bratislava,Šimeková Simona,simekova simona,,Koniec
+27,2017-18,178,STRABAG Volleyball Club FTVŠ UK Bratislava,Písečná Zuzana,pisecna zuzana,,Koniec
+27,2017-18,178,STRABAG Volleyball Club FTVŠ UK Bratislava,Frolová Katarína,frolova katarina,,Koniec
+27,2017-18,178,STRABAG Volleyball Club FTVŠ UK Bratislava,Cigániková Simona,ciganikova simona,,Koniec
+27,2017-18,178,STRABAG Volleyball Club FTVŠ UK Bratislava,Maczeková Simona,maczekova simona,,Koniec
+27,2017-18,178,STRABAG Volleyball Club FTVŠ UK Bratislava,Bujdošová Ivana,bujdosova ivana,,Koniec
+27,2017-18,178,STRABAG Volleyball Club FTVŠ UK Bratislava,Turčíková Mária,maria turcikova,,Koniec
+27,2017-18,178,STRABAG Volleyball Club FTVŠ UK Bratislava,Maštalírová Kristína,kristina mastalirova,,Koniec
+27,2017-18,179,VK Slávia EU Bratislava,Fričová Karolína,fricova karolina,,Koniec
+27,2017-18,179,VK Slávia EU Bratislava,Šepeľová Zuzana,sepelova zuzana,,Koniec
+27,2017-18,179,VK Slávia EU Bratislava,Herdová Lucia,herdova lucia,,Koniec
+27,2017-18,179,VK Slávia EU Bratislava,Widerman Terézia,terezia widerman,,Koniec
+27,2017-18,179,VK Slávia EU Bratislava,Adamovičová Petra,adamovicova petra,,Koniec
+27,2017-18,179,VK Slávia EU Bratislava,Šunderlíková Karin,karin sunderlikova,,Koniec
+27,2017-18,179,VK Slávia EU Bratislava,Sedláčková Lucia,lucia sedlackova,,Koniec
+27,2017-18,179,VK Slávia EU Bratislava,Szabóová Sandra,sandra szaboova,,Koniec
+27,2017-18,179,VK Slávia EU Bratislava,Reháková Miroslava,miroslava rehakova,,Koniec
+27,2017-18,179,VK Slávia EU Bratislava,Valachová Dominika,dominika valachova,,Koniec
+27,2017-18,179,VK Slávia EU Bratislava,Kuciaková Miroslava,kuciakova miroslava,,Koniec
+27,2017-18,179,VK Slávia EU Bratislava,Tőrőková Lucia,lucia torokova,,Koniec
+27,2017-18,179,VK Slávia EU Bratislava,Grambličková Kristína,gramblickova kristina,,Koniec
+27,2017-18,179,VK Slávia EU Bratislava,Harajdičová Jana,harajdicova jana,,Koniec
+27,2017-18,179,VK Slávia EU Bratislava,Kvasnová Lenka,kvasnova lenka,,Koniec
+27,2017-18,179,VK Slávia EU Bratislava,Marečková Marcela,marcela mareckova,,Koniec
+27,2017-18,179,VK Slávia EU Bratislava,Palkovičová Ema,ema palkovicova,,Koniec
+27,2017-18,179,VK Slávia EU Bratislava,Strýčková Viktória,stryckova viktoria,,Koniec
+27,2017-18,180,Team 180,Pállová Michaela,michaela pallova,,Koniec
+27,2017-18,180,Team 180,Trebichavská Katrin,katrin trebichavska,,Koniec
+27,2017-18,180,Team 180,Hradecká Daniela,daniela hradecka,,Koniec
+27,2017-18,180,Team 180,Müller Sabrina,muller sabrina,,Koniec
+27,2017-18,180,Team 180,Frindtová Monika,frindtova monika,,Koniec
+27,2017-18,180,Team 180,Krajčíková Barbora,barbora krajcikova,,Koniec
+27,2017-18,180,Team 180,Pomothy Lucia,lucia pomothy,,Koniec
+27,2017-18,180,Team 180,Konečná Martina,konecna martina,,Koniec
+27,2017-18,180,Team 180,Ondrejková Sarah,ondrejkova sarah,,Koniec
+27,2017-18,180,Team 180,Stümpelová Nikola,nikola stumpelova,,Koniec
+27,2017-18,180,Team 180,Richweissová Veronika,richweissova veronika,,Koniec
+27,2017-18,180,Team 180,Do Monte Gracieli,do gracieli monte,,Koniec
+27,2017-18,180,Team 180,Lukovič Ivana,ivana lukovic,,Koniec
+27,2017-18,180,Team 180,Kafková Júlia,julia kafkova,,Koniec
+27,2017-18,180,Team 180,Vojtechová Renáta,renata vojtechova,,Koniec
+27,2017-18,180,Team 180,Fernandes de Paula Yslany,de fernandes paula yslany,,Koniec
+27,2017-18,180,Team 180,Čierna Kristína,cierna kristina,,Koniec
+27,2017-18,180,Team 180,Stankovianska Monika,monika stankovianska,,Koniec
+27,2017-18,185,VK EPERIA Prešov,Olejníková Ivana,ivana olejnikova,,Koniec
+27,2017-18,185,VK EPERIA Prešov,Kerpčarová Barbora,barbora kerpcarova,,Koniec
+27,2017-18,185,VK EPERIA Prešov,Markarashvili Gvantsa,gvantsa markarashvili,,Koniec
+27,2017-18,185,VK EPERIA Prešov,Nehilová Soňa,nehilova sona,,Koniec
+27,2017-18,185,VK EPERIA Prešov,Vrabcová Natália,natalia vrabcova,,Koniec
+27,2017-18,185,VK EPERIA Prešov,Kotuličová Róberta,kotulicova roberta,,Koniec
+27,2017-18,185,VK EPERIA Prešov,Obermanová Petra,obermanova petra,,Koniec
+27,2017-18,185,VK EPERIA Prešov,Kopilcová Alžbeta,alzbeta kopilcova,,Koniec
+27,2017-18,185,VK EPERIA Prešov,Jakábová Veronika,jakabova veronika,,Koniec
+27,2017-18,185,VK EPERIA Prešov,Bodnárová Bianka,bianka bodnarova,,Koniec
+27,2017-18,185,VK EPERIA Prešov,Sokolov Alica,alica sokolov,,Koniec
+27,2017-18,185,VK EPERIA Prešov,Schniererová Michaela,michaela schniererova,,Koniec
+27,2017-18,185,VK EPERIA Prešov,Fusek Tatiana,fusek tatiana,,Koniec
+27,2017-18,185,VK EPERIA Prešov,Pitoňáková Zuzana,pitonakova zuzana,,Koniec
+27,2017-18,185,VK EPERIA Prešov,Povrazníková Ivana,ivana povraznikova,,Koniec
+27,2017-18,185,VK EPERIA Prešov,Jurkovičová Anna,anna jurkovicova,,Koniec
+27,2017-18,187,Hit UCM Trnava,Kostelanská Simona,kostelanska simona,,Koniec
+27,2017-18,187,Hit UCM Trnava,Pavlačková Adriana,adriana pavlackova,,Koniec
+27,2017-18,187,Hit UCM Trnava,Gondeková Diana,diana gondekova,,Koniec
+27,2017-18,187,Hit UCM Trnava,Límová Adriána,adriana limova,,Koniec
+27,2017-18,187,Hit UCM Trnava,Kočišová Diana,diana kocisova,,Koniec
+27,2017-18,187,Hit UCM Trnava,Lukáčová Simona,lukacova simona,,Koniec
+27,2017-18,187,Hit UCM Trnava,Doluda Darja,darja doluda,,Koniec
+27,2017-18,187,Hit UCM Trnava,Šavoltová Lenka,lenka savoltova,,Koniec
+27,2017-18,187,Hit UCM Trnava,Grulišová Ria,grulisova ria,,Koniec
+27,2017-18,187,Hit UCM Trnava,Melišová Viktória,melisova viktoria,,Koniec
+27,2017-18,187,Hit UCM Trnava,Slezáková Lesia,lesia slezakova,,Koniec
+27,2017-18,187,Hit UCM Trnava,Duchoňová Paulína,duchonova paulina,,Koniec
+27,2017-18,187,Hit UCM Trnava,Schvábová Silvia,schvabova silvia,,Koniec
+27,2017-18,187,Hit UCM Trnava,Vasková Nina,nina vaskova,,Koniec
+27,2017-18,187,Hit UCM Trnava,Behúnová Lucia,behunova lucia,,Koniec
+27,2017-18,187,Hit UCM Trnava,Vríčanová Lucia,lucia vricanova,,Koniec
+27,2017-18,188,BK97 Stova Spišská Nová Ves,Zaťková Kamila,kamila zatkova,,Koniec
+27,2017-18,188,BK97 Stova Spišská Nová Ves,Ravasová Ema,ema ravasova,,Koniec
+27,2017-18,188,BK97 Stova Spišská Nová Ves,Auramchyk Darya,auramchyk darya,,Koniec
+27,2017-18,188,BK97 Stova Spišská Nová Ves,Ďurišková Petra,duriskova petra,,Koniec
+27,2017-18,188,BK97 Stova Spišská Nová Ves,Kubičárová Ema,ema kubicarova,,Koniec
+27,2017-18,188,BK97 Stova Spišská Nová Ves,Želonková Ivana,ivana zelonkova,,Koniec
+27,2017-18,188,BK97 Stova Spišská Nová Ves,Olejníková Katarína,katarina olejnikova,,Koniec
+27,2017-18,188,BK97 Stova Spišská Nová Ves,Vikartovská Vladimíra,vikartovska vladimira,,Koniec
+27,2017-18,188,BK97 Stova Spišská Nová Ves,Denešová Simona,denesova simona,,Koniec
+27,2017-18,188,BK97 Stova Spišská Nová Ves,Dulíková Adriana,adriana dulikova,,Koniec
+27,2017-18,188,BK97 Stova Spišská Nová Ves,Nováková Veronika,novakova veronika,,Koniec
+27,2017-18,188,BK97 Stova Spišská Nová Ves,Thaka Sava,sava thaka,,Koniec
+27,2017-18,188,BK97 Stova Spišská Nová Ves,Karasová Lucia,karasova lucia,,Koniec
+27,2017-18,188,BK97 Stova Spišská Nová Ves,Ružbaská Alena,alena ruzbaska,,Koniec
+27,2017-18,189,VK Nové Mesto nad Váhom,Melicherová Martina,martina melicherova,,Koniec
+27,2017-18,189,VK Nové Mesto nad Váhom,Martáková Denisa,denisa martakova,,Koniec
+27,2017-18,189,VK Nové Mesto nad Váhom,Tokošová Barbora,barbora tokosova,,Koniec
+27,2017-18,189,VK Nové Mesto nad Váhom,Šaturová Kristína,kristina saturova,,Koniec
+27,2017-18,189,VK Nové Mesto nad Váhom,Rešutíková Erika,erika resutikova,,Koniec
+27,2017-18,189,VK Nové Mesto nad Váhom,Ráchelová Kristína,kristina rachelova,,Koniec
+27,2017-18,189,VK Nové Mesto nad Váhom,Vojtechová Monika,monika vojtechova,,Koniec
+27,2017-18,189,VK Nové Mesto nad Váhom,Turčíková Mária,maria turcikova,,Koniec
+27,2017-18,189,VK Nové Mesto nad Váhom,Hagarová Ema,ema hagarova,,Koniec
+27,2017-18,189,VK Nové Mesto nad Váhom,Balberčáková Miriama,balbercakova miriama,,Koniec
+27,2017-18,189,VK Nové Mesto nad Váhom,Chárová Kristína,charova kristina,,Koniec
+27,2017-18,189,VK Nové Mesto nad Váhom,Blizmanová Natália,blizmanova natalia,,Koniec
+27,2017-18,189,VK Nové Mesto nad Váhom,Magyarová Veronika,magyarova veronika,,Koniec
+27,2017-18,189,VK Nové Mesto nad Váhom,Jančovičová Ema,ema jancovicova,,Koniec
+27,2017-18,189,VK Nové Mesto nad Váhom,Kubišová Simona,kubisova simona,,Koniec
+27,2017-18,189,VK Nové Mesto nad Váhom,Benková Ema,benkova ema,,Koniec
+27,2017-18,189,VK Nové Mesto nad Váhom,Mihaliková Bianka,bianka mihalikova,,Koniec
+27,2017-18,189,VK Nové Mesto nad Váhom,Ferová Andrea,andrea ferova,,Koniec
+27,2017-18,189,VK Nové Mesto nad Váhom,Kobelárová Naďa,kobelarova nada,,Koniec
+27,2017-18,200,TJ Sokol Giraltovce,Desiatniková Ľubomíra,desiatnikova lubomira,,Koniec
+27,2017-18,200,TJ Sokol Giraltovce,Drábiková Tímea,drabikova timea,,Koniec
+27,2017-18,200,TJ Sokol Giraltovce,Harčárová Alexandra,alexandra harcarova,,Koniec
+27,2017-18,200,TJ Sokol Giraltovce,Chymičová Tatiana,chymicova tatiana,,Koniec
+27,2017-18,200,TJ Sokol Giraltovce,Chymičová Dáša,chymicova dasa,,Koniec
+27,2017-18,200,TJ Sokol Giraltovce,Keselicová Martina,keselicova martina,,Koniec
+27,2017-18,200,TJ Sokol Giraltovce,Labiková Zuzana,labikova zuzana,,Koniec
+27,2017-18,200,TJ Sokol Giraltovce,Lechmanová Dominika,dominika lechmanova,,Koniec
+27,2017-18,200,TJ Sokol Giraltovce,Mitaľová Tatiana,mitalova tatiana,,Koniec
+27,2017-18,200,TJ Sokol Giraltovce,Mitrová Klaudia,klaudia mitrova,,Koniec
+27,2017-18,200,TJ Sokol Giraltovce,Murínová Silvia,murinova silvia,,Koniec
+27,2017-18,200,TJ Sokol Giraltovce,Ondovová Kristína,kristina ondovova,,Koniec
+27,2017-18,200,TJ Sokol Giraltovce,Oravcová Martina,martina oravcova,,Koniec
+27,2017-18,200,TJ Sokol Giraltovce,Paľová Viktória,palova viktoria,,Koniec
+27,2017-18,200,TJ Sokol Giraltovce,Paňková Eva,eva pankova,,Koniec
+27,2017-18,200,TJ Sokol Giraltovce,Ružbaská Dominika,dominika ruzbaska,,Koniec
+27,2017-18,200,TJ Sokol Giraltovce,Salamonová Slávka,salamonova slavka,,Koniec
+27,2017-18,200,TJ Sokol Giraltovce,Vasičková Slávka,slavka vasickova,,Koniec
+27,2017-18,201,VK TAMI STU Bratislava,Barancová Lina,barancova lina,,Koniec
+27,2017-18,201,VK TAMI STU Bratislava,Bronďošová Ivona,brondosova ivona,,Koniec
+27,2017-18,201,VK TAMI STU Bratislava,Hantšoková Petra,hantsokova petra,,Koniec
+27,2017-18,201,VK TAMI STU Bratislava,Janotová Katarína,janotova katarina,,Koniec
+27,2017-18,201,VK TAMI STU Bratislava,Kališíková Marianna,kalisikova marianna,,Koniec
+27,2017-18,201,VK TAMI STU Bratislava,Kubaliaková Radka,kubaliakova radka,,Koniec
+27,2017-18,201,VK TAMI STU Bratislava,Kovačovičová Michaela,kovacovicova michaela,,Koniec
+27,2017-18,201,VK TAMI STU Bratislava,Krajčiová Dominika,dominika krajciova,,Koniec
+27,2017-18,201,VK TAMI STU Bratislava,Laluhová Veronika,laluhova veronika,,Koniec
+27,2017-18,201,VK TAMI STU Bratislava,Laluhová Martina,laluhova martina,,Koniec
+27,2017-18,201,VK TAMI STU Bratislava,Maťašová Veronika,matasova veronika,,Koniec
+27,2017-18,201,VK TAMI STU Bratislava,Mečírová Ľubica,lubica mecirova,,Koniec
+27,2017-18,201,VK TAMI STU Bratislava,Mikšíková Eva,eva miksikova,,Koniec
+27,2017-18,201,VK TAMI STU Bratislava,Ondrúšková Denisa,denisa ondruskova,,Koniec
+27,2017-18,201,VK TAMI STU Bratislava,Ondrušková Natália,natalia ondruskova,,Koniec
+27,2017-18,201,VK TAMI STU Bratislava,Kubaliaková Jana,jana kubaliakova,,Koniec
+27,2017-18,201,VK TAMI STU Bratislava,Petrinová Nicole,nicole petrinova,,Koniec
+27,2017-18,201,VK TAMI STU Bratislava,Prašková Dominika,dominika praskova,,Koniec
+27,2017-18,201,VK TAMI STU Bratislava,Rybáková Xénia,rybakova xenia,,Koniec
+27,2017-18,201,VK TAMI STU Bratislava,Snopková Zuzana,snopkova zuzana,,Koniec
+27,2017-18,201,VK TAMI STU Bratislava,Štepanovská Barbora,barbora stepanovska,,Koniec
+27,2017-18,201,VK TAMI STU Bratislava,Vrlíková Luciána,luciana vrlikova,,Koniec

@@ -1,17 +1,149 @@
 cid,season,teamid,team,player,nkey,pos,role_raw
-31,2018-19,209,KV MŠK Oktan Kežmarok,Šromovská Lívia Koniec . .,koniec livia sromovska,L,Libero
-31,2018-19,209,KV MŠK Oktan Kežmarok,Jagodzińska Michalina Koniec . .,jagodzinska koniec michalina,L,Libero
-31,2018-19,210,VTC Pezinok - Bilíkova,Nikmonová Lucia Koniec . .,koniec lucia nikmonova,L,Libero
-31,2018-19,210,VTC Pezinok - Bilíkova,Kačerjaková Diana Koniec . .,diana kacerjakova koniec,L,Libero
-31,2018-19,211,STRABAG Volleyball Club Bratislava,Pállová Michaela Koniec . .,koniec michaela pallova,L,Libero
-31,2018-19,211,STRABAG Volleyball Club Bratislava,Jančová Skarleta Koniec . .,jancova koniec skarleta,L,Libero
-31,2018-19,212,VK Slávia EU Bratislava,Bojňanská Tatiana Koniec . .,bojnanska koniec tatiana,L,Libero
-31,2018-19,212,VK Slávia EU Bratislava,Magdinová Ema Koniec . .,ema koniec magdinova,L,Libero
-31,2018-19,213,Team 213,Bojňanská Tatiana Koniec . .,bojnanska koniec tatiana,L,Libero
-31,2018-19,213,Team 213,Žúdelová Bianka Koniec . .,bianka koniec zudelova,L,Libero
-31,2018-19,216,VK Prešov,Nehilová Soňa Koniec . .,koniec nehilova sona,L,Libero
-31,2018-19,217,Hit UCM Trnava,Gondeková Diana Koniec . .,diana gondekova koniec,L,Libero
-31,2018-19,217,Hit UCM Trnava,Slezáková Lesia Koniec . .,koniec lesia slezakova,L,Libero
-31,2018-19,219,VK Nové Mesto nad Váhom,Vojtechová Monika Koniec . .,koniec monika vojtechova,L,Libero
-31,2018-19,219,VK Nové Mesto nad Váhom,Jančovičová Ema Koniec . .,ema jancovicova koniec,L,Libero
-31,2018-19,227,VK Kúpele Brusno,Patáková Beáta Koniec . .,beata koniec patakova,L,Libero
+31,2018-19,209,KV MŠK Oktan Kežmarok,Jakušová Katarína,jakusova katarina,,Koniec
+31,2018-19,209,KV MŠK Oktan Kežmarok,Harčárová Alexandra,alexandra harcarova,,Koniec
+31,2018-19,209,KV MŠK Oktan Kežmarok,Becková Anna,anna beckova,,Koniec
+31,2018-19,209,KV MŠK Oktan Kežmarok,Šromovská Lívia,livia sromovska,,Koniec
+31,2018-19,209,KV MŠK Oktan Kežmarok,Karašová Karin,karasova karin,,Koniec
+31,2018-19,209,KV MŠK Oktan Kežmarok,Kubová Paula,kubova paula,,Koniec
+31,2018-19,209,KV MŠK Oktan Kežmarok,Nováková Veronika,novakova veronika,,Koniec
+31,2018-19,209,KV MŠK Oktan Kežmarok,Jakábová Veronika,jakabova veronika,,Koniec
+31,2018-19,209,KV MŠK Oktan Kežmarok,Kubičárová Ema,ema kubicarova,,Koniec
+31,2018-19,209,KV MŠK Oktan Kežmarok,Pisarčíková Sára,pisarcikova sara,,Koniec
+31,2018-19,209,KV MŠK Oktan Kežmarok,Jagodzińska Michalina,jagodzinska michalina,,Koniec
+31,2018-19,209,KV MŠK Oktan Kežmarok,Zaťková Kamila,kamila zatkova,,Koniec
+31,2018-19,209,KV MŠK Oktan Kežmarok,Smák Monika,monika smak,,Koniec
+31,2018-19,209,KV MŠK Oktan Kežmarok,Morihladková Ivana,ivana morihladkova,,Koniec
+31,2018-19,209,KV MŠK Oktan Kežmarok,Krompaščíková Emma,emma krompascikova,,Koniec
+31,2018-19,209,KV MŠK Oktan Kežmarok,Semaňáková Paulína,paulina semanakova,,Koniec
+31,2018-19,209,KV MŠK Oktan Kežmarok,Janošková Slávka,janoskova slavka,,Koniec
+31,2018-19,209,KV MŠK Oktan Kežmarok,Novotná Viktória,novotna viktoria,,Koniec
+31,2018-19,209,KV MŠK Oktan Kežmarok,Kruliacová Lucia,kruliacova lucia,,Koniec
+31,2018-19,210,VTC Pezinok - Bilíkova,Nemcová Martina,martina nemcova,,Koniec
+31,2018-19,210,VTC Pezinok - Bilíkova,Nikmonová Lucia,lucia nikmonova,,Koniec
+31,2018-19,210,VTC Pezinok - Bilíkova,Vajdová Martina,martina vajdova,,Koniec
+31,2018-19,210,VTC Pezinok - Bilíkova,Kačerjaková Diana,diana kacerjakova,,Koniec
+31,2018-19,210,VTC Pezinok - Bilíkova,Jelínková Simona,jelinkova simona,,Koniec
+31,2018-19,210,VTC Pezinok - Bilíkova,Erteltová Ella,ella erteltova,,Koniec
+31,2018-19,210,VTC Pezinok - Bilíkova,Koseková Barbora,barbora kosekova,,Koniec
+31,2018-19,210,VTC Pezinok - Bilíkova,Beneková Laura,benekova laura,,Koniec
+31,2018-19,210,VTC Pezinok - Bilíkova,Šipošová Ľubica,lubica siposova,,Koniec
+31,2018-19,210,VTC Pezinok - Bilíkova,Fartelová Marta,fartelova marta,,Koniec
+31,2018-19,210,VTC Pezinok - Bilíkova,Sedláčková Lucia,lucia sedlackova,,Koniec
+31,2018-19,210,VTC Pezinok - Bilíkova,Frindtová Monika,frindtova monika,,Koniec
+31,2018-19,210,VTC Pezinok - Bilíkova,Hrušecká Tereza,hrusecka tereza,,Koniec
+31,2018-19,210,VTC Pezinok - Bilíkova,Písečná Zuzana,pisecna zuzana,,Koniec
+31,2018-19,210,VTC Pezinok - Bilíkova,Maštalírová Kristína,kristina mastalirova,,Koniec
+31,2018-19,211,STRABAG Volleyball Club Bratislava,Kmezic Tamara,kmezic tamara,,Koniec
+31,2018-19,211,STRABAG Volleyball Club Bratislava,Šimeková Simona,simekova simona,,Koniec
+31,2018-19,211,STRABAG Volleyball Club Bratislava,Stümpelová Nikola,nikola stumpelova,,Koniec
+31,2018-19,211,STRABAG Volleyball Club Bratislava,Hudecová Romana,hudecova romana,,Koniec
+31,2018-19,211,STRABAG Volleyball Club Bratislava,Hronská Kručovská Lívia,hronska krucovska livia,,Koniec
+31,2018-19,211,STRABAG Volleyball Club Bratislava,Frolová Katarína,frolova katarina,,Koniec
+31,2018-19,211,STRABAG Volleyball Club Bratislava,Turčíková Mária,maria turcikova,,Koniec
+31,2018-19,211,STRABAG Volleyball Club Bratislava,Pállová Michaela,michaela pallova,,Koniec
+31,2018-19,211,STRABAG Volleyball Club Bratislava,Yaneva Eva,eva yaneva,,Koniec
+31,2018-19,211,STRABAG Volleyball Club Bratislava,Jančová Skarleta,jancova skarleta,,Koniec
+31,2018-19,211,STRABAG Volleyball Club Bratislava,Sevarika Natasa,natasa sevarika,,Koniec
+31,2018-19,211,STRABAG Volleyball Club Bratislava,Ramajová Dominika,dominika ramajova,,Koniec
+31,2018-19,211,STRABAG Volleyball Club Bratislava,Ovečková Lenka,lenka oveckova,,Koniec
+31,2018-19,211,STRABAG Volleyball Club Bratislava,Trebichavská Katrin,katrin trebichavska,,Koniec
+31,2018-19,211,STRABAG Volleyball Club Bratislava,Denysova Karyna,denysova karyna,,Koniec
+31,2018-19,211,STRABAG Volleyball Club Bratislava,Pavlovic Sara,pavlovic sara,,Koniec
+31,2018-19,211,STRABAG Volleyball Club Bratislava,Hrončeková Veronika,hroncekova veronika,,Koniec
+31,2018-19,212,VK Slávia EU Bratislava,Fričová Karolína,fricova karolina,,Koniec
+31,2018-19,212,VK Slávia EU Bratislava,Šepeľová Zuzana,sepelova zuzana,,Koniec
+31,2018-19,212,VK Slávia EU Bratislava,Nelson Taylor,nelson taylor,,Koniec
+31,2018-19,212,VK Slávia EU Bratislava,Herdová Lucia,herdova lucia,,Koniec
+31,2018-19,212,VK Slávia EU Bratislava,Palkovičová Ema,ema palkovicova,,Koniec
+31,2018-19,212,VK Slávia EU Bratislava,Čarvagová Viktória,carvagova viktoria,,Koniec
+31,2018-19,212,VK Slávia EU Bratislava,Slezáková Lesia,lesia slezakova,,Koniec
+31,2018-19,212,VK Slávia EU Bratislava,Kvasnová Lenka,kvasnova lenka,,Koniec
+31,2018-19,212,VK Slávia EU Bratislava,Adamovičová Petra,adamovicova petra,,Koniec
+31,2018-19,212,VK Slávia EU Bratislava,Škrlecová Ema,ema skrlecova,,Koniec
+31,2018-19,212,VK Slávia EU Bratislava,Körmendyová Katarína,katarina kormendyova,,Koniec
+31,2018-19,212,VK Slávia EU Bratislava,Marečková Marcela,marcela mareckova,,Koniec
+31,2018-19,212,VK Slávia EU Bratislava,Bojňanská Tatiana,bojnanska tatiana,,Koniec
+31,2018-19,212,VK Slávia EU Bratislava,Reháková Miroslava,miroslava rehakova,,Koniec
+31,2018-19,212,VK Slávia EU Bratislava,O'Neill Kelsey,kelsey neill o,,Koniec
+31,2018-19,212,VK Slávia EU Bratislava,Magdinová Ema,ema magdinova,,Koniec
+31,2018-19,212,VK Slávia EU Bratislava,Fričová Alexandra,alexandra fricova,,Koniec
+31,2018-19,213,Team 213,Budáčová Lenka,budacova lenka,,Koniec
+31,2018-19,213,Team 213,Drábiková Tímea,drabikova timea,,Koniec
+31,2018-19,213,Team 213,Esterková Naďa,esterkova nada,,Koniec
+31,2018-19,213,Team 213,Mishonova Irena,irena mishonova,,Koniec
+31,2018-19,213,Team 213,Balcová Natália,balcova natalia,,Koniec
+31,2018-19,213,Team 213,Bojňanská Tatiana,bojnanska tatiana,,Koniec
+31,2018-19,213,Team 213,Kočišová Diana,diana kocisova,,Koniec
+31,2018-19,213,Team 213,Žúdelová Bianka,bianka zudelova,,Koniec
+31,2018-19,213,Team 213,Pomothy Lucia,lucia pomothy,,Koniec
+31,2018-19,213,Team 213,Konečná Martina,konecna martina,,Koniec
+31,2018-19,213,Team 213,Bezáková Barbora,barbora bezakova,,Koniec
+31,2018-19,213,Team 213,Konárová Zuzana,konarova zuzana,,Koniec
+31,2018-19,213,Team 213,Whitaker Ayana,ayana whitaker,,Koniec
+31,2018-19,213,Team 213,Stankovianska Monika,monika stankovianska,,Koniec
+31,2018-19,213,Team 213,Grétarsdóttir Thelma,gretarsdottir thelma,,Koniec
+31,2018-19,213,Team 213,Kupčiová Barbora,barbora kupciova,,Koniec
+31,2018-19,213,Team 213,Peťková Bibiana,bibiana petkova,,Koniec
+31,2018-19,213,Team 213,Kubová Nicol,kubova nicol,,Koniec
+31,2018-19,213,Team 213,Halušková Zuzana,haluskova zuzana,,Koniec
+31,2018-19,213,Team 213,Tőrőková Lucia,lucia torokova,,Koniec
+31,2018-19,216,VK Prešov,Babjaková Soňa,babjakova sona,,Koniec
+31,2018-19,216,VK Prešov,Markarashvili Gvantsa,gvantsa markarashvili,,Koniec
+31,2018-19,216,VK Prešov,Nehilová Soňa,nehilova sona,,Koniec
+31,2018-19,216,VK Prešov,Kotuličová Róberta,kotulicova roberta,,Koniec
+31,2018-19,216,VK Prešov,Kupčiová Barbora,barbora kupciova,,Koniec
+31,2018-19,216,VK Prešov,Karabinovich Aliaksandra,aliaksandra karabinovich,,Koniec
+31,2018-19,216,VK Prešov,Lukáčová Katarína,katarina lukacova,,Koniec
+31,2018-19,216,VK Prešov,Jurkovičová Anna,anna jurkovicova,,Koniec
+31,2018-19,216,VK Prešov,Bodnárová Bianka,bianka bodnarova,,Koniec
+31,2018-19,216,VK Prešov,Schniererová Michaela,michaela schniererova,,Koniec
+31,2018-19,216,VK Prešov,Vikartovská Vladimíra,vikartovska vladimira,,Koniec
+31,2018-19,216,VK Prešov,Fusek Tatiana,fusek tatiana,,Koniec
+31,2018-19,216,VK Prešov,Povrazníková Ivana,ivana povraznikova,,Koniec
+31,2018-19,217,Hit UCM Trnava,Behúnová Lucia,behunova lucia,,Koniec
+31,2018-19,217,Hit UCM Trnava,Beňová Terézia,benova terezia,,Koniec
+31,2018-19,217,Hit UCM Trnava,Doluda Darja,darja doluda,,Koniec
+31,2018-19,217,Hit UCM Trnava,Eleková Eva,elekova eva,,Koniec
+31,2018-19,217,Hit UCM Trnava,Gondeková Diana,diana gondekova,,Koniec
+31,2018-19,217,Hit UCM Trnava,Kubová Nicol,kubova nicol,,Koniec
+31,2018-19,217,Hit UCM Trnava,Bilčík Grófová Tatiana,bilcik grofova tatiana,,Koniec
+31,2018-19,217,Hit UCM Trnava,Kočišová Diana,diana kocisova,,Koniec
+31,2018-19,217,Hit UCM Trnava,Límová Adriána,adriana limova,,Koniec
+31,2018-19,217,Hit UCM Trnava,Šavoltová Lenka,lenka savoltova,,Koniec
+31,2018-19,217,Hit UCM Trnava,Rihová Terézia,rihova terezia,,Koniec
+31,2018-19,217,Hit UCM Trnava,Slezáková Lesia,lesia slezakova,,Koniec
+31,2018-19,217,Hit UCM Trnava,Vasková Nina,nina vaskova,,Koniec
+31,2018-19,217,Hit UCM Trnava,Vríčanová Lucia,lucia vricanova,,Koniec
+31,2018-19,217,Hit UCM Trnava,Zatrochová Paula,paula zatrochova,,Koniec
+31,2018-19,217,Hit UCM Trnava,Filípková Viktória,filipkova viktoria,,Koniec
+31,2018-19,217,Hit UCM Trnava,Homolová Paulína,homolova paulina,,Koniec
+31,2018-19,217,Hit UCM Trnava,Vojtechová Renáta,renata vojtechova,,Koniec
+31,2018-19,217,Hit UCM Trnava,Šimková Monika,monika simkova,,Koniec
+31,2018-19,219,VK Nové Mesto nad Váhom,Chárová Kristína,charova kristina,,Koniec
+31,2018-19,219,VK Nové Mesto nad Váhom,Melicherová Martina,martina melicherova,,Koniec
+31,2018-19,219,VK Nové Mesto nad Váhom,Martáková Denisa,denisa martakova,,Koniec
+31,2018-19,219,VK Nové Mesto nad Váhom,Hradecká Daniela,daniela hradecka,,Koniec
+31,2018-19,219,VK Nové Mesto nad Váhom,Tokošová Barbora,barbora tokosova,,Koniec
+31,2018-19,219,VK Nové Mesto nad Váhom,Rešutíková Erika,erika resutikova,,Koniec
+31,2018-19,219,VK Nové Mesto nad Váhom,Ráchelová Kristína,kristina rachelova,,Koniec
+31,2018-19,219,VK Nové Mesto nad Váhom,Vojtechová Monika,monika vojtechova,,Koniec
+31,2018-19,219,VK Nové Mesto nad Váhom,Balberčáková Miriama,balbercakova miriama,,Koniec
+31,2018-19,219,VK Nové Mesto nad Váhom,Richweissová Veronika,richweissova veronika,,Koniec
+31,2018-19,219,VK Nové Mesto nad Váhom,Ferová Andrea,andrea ferova,,Koniec
+31,2018-19,219,VK Nové Mesto nad Váhom,Blizmanová Natália,blizmanova natalia,,Koniec
+31,2018-19,219,VK Nové Mesto nad Váhom,Magyarová Veronika,magyarova veronika,,Koniec
+31,2018-19,219,VK Nové Mesto nad Váhom,Jančovičová Ema,ema jancovicova,,Koniec
+31,2018-19,227,VK Kúpele Brusno,Krajčírová Viktória,krajcirova viktoria,,Koniec
+31,2018-19,227,VK Kúpele Brusno,Dlhošová Sára,dlhosova sara,,Koniec
+31,2018-19,227,VK Kúpele Brusno,Gašperíková Gabriela,gabriela gasperikova,,Koniec
+31,2018-19,227,VK Kúpele Brusno,Štefániková Tereza,stefanikova tereza,,Koniec
+31,2018-19,227,VK Kúpele Brusno,Kajdová Ľubica,kajdova lubica,,Koniec
+31,2018-19,227,VK Kúpele Brusno,Kollárová Veronika,kollarova veronika,,Koniec
+31,2018-19,227,VK Kúpele Brusno,Hrončeková Kristína,hroncekova kristina,,Koniec
+31,2018-19,227,VK Kúpele Brusno,Tomková Ema,ema tomkova,,Koniec
+31,2018-19,227,VK Kúpele Brusno,Šmídová Silvia,silvia smidova,,Koniec
+31,2018-19,227,VK Kúpele Brusno,Homolová Karin,homolova karin,,Koniec
+31,2018-19,227,VK Kúpele Brusno,Štubniaková Diana,diana stubniakova,,Koniec
+31,2018-19,227,VK Kúpele Brusno,Ondreičková Denisa,denisa ondreickova,,Koniec
+31,2018-19,227,VK Kúpele Brusno,Patáková Beáta,beata patakova,,Koniec
+31,2018-19,227,VK Kúpele Brusno,Lipová Lívia,lipova livia,,Koniec

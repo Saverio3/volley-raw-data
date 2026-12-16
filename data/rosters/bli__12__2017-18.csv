@@ -1,100 +1,112 @@
 cid,season,teamid,team,player,nkey,pos,role_raw
-12,2017-18,53,Þróttur R,Erla Bjarný Gunnarsdóttir Endar . .,bjarny endar erla gunnarsdottir,L,Libero
-12,2017-18,53,Þróttur R,Eldey Hrafnsdóttir Endar . .,eldey endar hrafnsdottir,OPP,Opposite
-12,2017-18,53,Þróttur R,María Gunnarsdóttir Endar . .,endar gunnarsdottir maria,OH,Wing-spiker
-12,2017-18,53,Þróttur R,Sunna Þrastardóttir Endar . .,endar rastardottir sunna,S,Setter
-12,2017-18,53,Þróttur R,Tinna Sif Arnarsdóttir Endar . .,arnarsdottir endar sif tinna,S,Setter
-12,2017-18,53,Þróttur R,Katla Hrafnsdóttir Endar . .,endar hrafnsdottir katla,MB,Middle-blocker
-12,2017-18,53,Þróttur R,Brynja Guðjónsdóttir Endar . .,brynja endar gujonsdottir,OH,Wing-spiker
-12,2017-18,53,Þróttur R,Aníta Rakel Hauksdóttir Endar . .,anita endar hauksdottir rakel,MB,Middle-blocker
-12,2017-18,53,Þróttur R,Laufey Hjaltadóttir Endar . .,endar hjaltadottir laufey,L,Libero
-12,2017-18,53,Þróttur R,Nicole Hannah Johansen Endar . .,endar hannah johansen nicole,OH,Wing-spiker
-12,2017-18,54,Afturelding,Sigdís Lind Sigurðardóttir Endar . .,endar lind sigdis sigurardottir,MB,Middle-blocker
-12,2017-18,54,Afturelding,Steinunn Guðbrandsdóttir Endar . .,endar gubrandsdottir steinunn,MB,Middle-blocker
-12,2017-18,54,Afturelding,Velina Apostolova Endar . .,apostolova endar velina,OH,Wing-spiker
-12,2017-18,54,Afturelding,Kristina Apostolova Endar . .,apostolova endar kristina,L,Libero
-12,2017-18,54,Afturelding,Karitas Ýr Jakobsdóttir Endar . .,endar jakobsdottir karitas yr,S,Setter
-12,2017-18,54,Afturelding,María Rún Karlsdóttir Endar . .,endar karlsdottir maria run,OH,Wing-spiker
-12,2017-18,54,Afturelding,Dagrún Lóa Einarsdóttir Endar . .,dagrun einarsdottir endar loa,OH,Wing-spiker
-12,2017-18,54,Afturelding,Fjóla Rut Svavarsdóttir Endar . .,endar fjola rut svavarsdottir,MB,Middle-blocker
-12,2017-18,54,Afturelding,Mikayla Marie Derochie Endar . .,derochie endar marie mikayla,S,Setter
-12,2017-18,54,Afturelding,Filipova Zaharina Endar . .,endar filipova zaharina,MB,Middle-blocker
-12,2017-18,54,Afturelding,Kristín Fríða Sigurborgardóttir Endar . .,endar fria kristin sigurborgardottir,MB,Middle-blocker
-12,2017-18,54,Afturelding,Þórey Símonardóttir Endar . .,endar orey simonardottir,OH,Wing-spiker
-12,2017-18,54,Afturelding,Haley Rena Hampton Endar . .,endar haley hampton rena,OPP,Opposite
-12,2017-18,54,Afturelding,Hilma Jakobsdóttir Endar . .,endar hilma jakobsdottir,L,Libero
-12,2017-18,54,Afturelding,Kincade Ceannia Endar . .,ceannia endar kincade,OH,Wing-spiker
-12,2017-18,54,Afturelding,Aleksandra Agata Knasiak Endar . .,agata aleksandra endar knasiak,L,Libero
-12,2017-18,54,Afturelding,Rósborg Halldórsdóttir Endar . .,endar halldorsdottir rosborg,S,Setter
-12,2017-18,55,KA,Halldóra Margrét Bjarnadóttir Endar . .,bjarnadottir endar halldora margret,OH,Wing-spiker
-12,2017-18,55,KA,Heiðrún Júlía Gunnarsdóttir Endar . .,endar gunnarsdottir heirun julia,MB,Middle-blocker
-12,2017-18,55,KA,Eyrún Tanja Karlsdóttir Endar . .,endar eyrun karlsdottir tanja,S,Setter
-12,2017-18,55,KA,María Díaz Perez Endar . .,diaz endar maria perez,OH,Wing-spiker
-12,2017-18,55,KA,Ásta Lilja Harðardóttir Endar . .,asta endar harardottir lilja,MB,Middle-blocker
-12,2017-18,55,KA,Arnrún Eik Guðmundsdóttir Endar . .,arnrun eik endar gumundsdottir,OH,Wing-spiker
-12,2017-18,55,KA,Andrea Þorvaldsdóttir Endar . .,andrea endar orvaldsdottir,OH,Wing-spiker
-12,2017-18,55,KA,Hrönn Gunnarsdóttir Endar . .,endar gunnarsdottir hronn,L,Libero
-12,2017-18,55,KA,Helga Guðrún Magnúsdóttir Endar . .,endar gurun helga magnusdottir,L,Libero
-12,2017-18,55,KA,Ijeoma Moronu Endar . .,endar ijeoma moronu,S,Setter
-12,2017-18,55,KA,Ninna Rún Vésteinsdóttir Endar . .,endar ninna run vesteinsdottir,MB,Middle-blocker
-12,2017-18,55,KA,Rut Jónsdóttir Endar . .,endar jonsdottir rut,OH,Wing-spiker
-12,2017-18,55,KA,Jensen Barton Endar . .,barton endar jensen,S,Setter
-12,2017-18,55,KA,Amanda Caroline Martins Endar . .,amanda caroline endar martins,OH,Wing-spiker
-12,2017-18,56,Þróttur Nes,Kristrún Thanyaton Rodpitak Endar . .,endar kristrun rodpitak thanyaton,OH,Wing-spiker
-12,2017-18,56,Þróttur Nes,Vanda Jónasardóttir Endar . .,endar jonasardottir vanda,MB,Middle-blocker
-12,2017-18,56,Þróttur Nes,Hrafnhildur Ásta Njálsdóttir Endar . .,asta endar hrafnhildur njalsdottir,MB,Middle-blocker
-12,2017-18,56,Þróttur Nes,Paula Del Olmo Gomez Endar . .,del endar gomez olmo paula,OH,Wing-spiker
-12,2017-18,56,Þróttur Nes,Tinna Rut Þórarinsdóttir Endar . .,endar orarinsdottir rut tinna,OH,Wing-spiker
-12,2017-18,56,Þróttur Nes,Heiða Elísabet Gunnarsdóttir Endar . .,elisabet endar gunnarsdottir heia,OH,Wing-spiker
-12,2017-18,56,Þróttur Nes,Særún Birta Eiríksdóttir Endar . .,birta eiriksdottir endar srun,MB,Middle-blocker
-12,2017-18,56,Þróttur Nes,María Bóel Guðmundsdóttir Endar . .,boel endar gumundsdottir maria,OH,Wing-spiker
-12,2017-18,56,Þróttur Nes,Helena Kristín Gunnarsdóttir Endar . .,endar gunnarsdottir helena kristin,OH,Wing-spiker
-12,2017-18,56,Þróttur Nes,Ana Maria Vidal Bouza Endar . .,ana bouza endar maria vidal,S,Setter
-12,2017-18,56,Þróttur Nes,Valdís Kapitola Þorvarðardóttir Endar . .,endar kapitola orvarardottir valdis,L,Libero
-12,2017-18,56,Þróttur Nes,Ester Rún Jónsdóttir Endar . .,endar ester jonsdottir run,OH,Wing-spiker
-12,2017-18,56,Þróttur Nes,Anna Karen Marinósdóttir Endar . .,anna endar karen marinosdottir,S,Setter
-12,2017-18,56,Þróttur Nes,Alexandra Ýr Ingvarsdóttir Endar . .,alexandra endar ingvarsdottir yr,S,Setter
-12,2017-18,56,Þróttur Nes,Eyrún Arna Ingólfsdóttir Endar . .,arna endar eyrun ingolfsdottir,S,Setter
-12,2017-18,57,HK,Sara Ósk Stefánsdóttir Endar . .,endar osk sara stefansdottir,OPP,Opposite
-12,2017-18,57,HK,Hjördís Eiríksdóttir Endar . .,eiriksdottir endar hjordis,OH,Wing-spiker
-12,2017-18,57,HK,Matthildur Einarsdóttir Endar . .,einarsdottir endar matthildur,OH,Wing-spiker
-12,2017-18,57,HK,Edda Björk Ásgeirsdóttir Endar . .,asgeirsdottir bjork edda endar,S,Setter
-12,2017-18,57,HK,Hanna María Friðriksdóttir Endar . .,endar fririksdottir hanna maria,MB,Middle-blocker
-12,2017-18,57,HK,Arna Sólrún Heimisdóttir Endar . .,arna endar heimisdottir solrun,OH,Wing-spiker
-12,2017-18,57,HK,Sóley Sævarsdóttir Meyer Endar . .,endar meyer soley svarsdottir,MB,Middle-blocker
-12,2017-18,57,HK,Maria Pana Endar . .,endar maria pana,L,Libero
-12,2017-18,57,HK,Herborg Vera Leifsdóttir Endar . .,endar herborg leifsdottir vera,OPP,Opposite
-12,2017-18,57,HK,Laufey Björk Sigmundsdóttir Endar . .,bjork endar laufey sigmundsdottir,OPP,Opposite
-12,2017-18,57,HK,Sigríður Gísladóttir Endar . .,endar gisladottir sigriur,MB,Middle-blocker
-12,2017-18,57,HK,Líney Inga Guðmundsdóttir Endar . .,endar gumundsdottir inga liney,OH,Wing-spiker
-12,2017-18,57,HK,Elsa Sæný Valgeirsdóttir Endar . .,elsa endar sny valgeirsdottir,OH,Wing-spiker
-12,2017-18,57,HK,Birta Rós Þrastardóttir Endar . .,birta endar rastardottir ros,MB,Middle-blocker
-12,2017-18,57,HK,Steinunn Helga Björgólfsdóttir Endar . .,bjorgolfsdottir endar helga steinunn,L,Libero
-12,2017-18,58,Stjarnan,Brynja María Ólafsdóttir Endar . .,brynja endar maria olafsdottir,OH,Wing-spiker
-12,2017-18,58,Stjarnan,Dýrleif Hanna Sigmundsdóttir Endar . .,dyrleif endar hanna sigmundsdottir,MB,Middle-blocker
-12,2017-18,58,Stjarnan,Ragnheiður Tryggvadóttir Endar . .,endar ragnheiur tryggvadottir,OPP,Opposite
-12,2017-18,58,Stjarnan,Rosilyn Rae Cummings Endar . .,cummings endar rae rosilyn,OH,Wing-spiker
-12,2017-18,58,Stjarnan,Sofie Sjöberg Endar . .,endar sjoberg sofie,OH,Wing-spiker
-12,2017-18,58,Stjarnan,Ásthildur Gunnarsdóttir Endar . .,asthildur endar gunnarsdottir,MB,Middle-blocker
-12,2017-18,58,Stjarnan,Rósa Dögg Ægisdóttir Endar . .,dogg endar gisdottir rosa,S,Setter
-12,2017-18,58,Stjarnan,Guðrún Ása Kristleifsdóttir Endar . .,asa endar gurun kristleifsdottir,S,Setter
-12,2017-18,58,Stjarnan,Pálmey Kamilla Pálmadóttir Endar . .,endar kamilla palmadottir palmey,OH,Wing-spiker
-12,2017-18,58,Stjarnan,Sóley Berg Victorsdóttir Endar . .,berg endar soley victorsdottir,L,Libero
-12,2017-18,58,Stjarnan,Erla Rán Eiríksdóttir Endar . .,eiriksdottir endar erla ran,OPP,Opposite
-12,2017-18,58,Stjarnan,Heiðrún Ómarsdóttir Endar . .,endar heirun omarsdottir,MB,Middle-blocker
-12,2017-18,58,Stjarnan,Katrín Sara Reyes Endar . .,endar katrin reyes sara,OPP,Opposite
-12,2017-18,62,Völsungur,Arney Kjartansdóttir Endar . .,arney endar kjartansdottir,MB,Middle-blocker
-12,2017-18,62,Völsungur,Helga Jóna Jónasdóttir Endar . .,endar helga jona jonasdottir,L,Libero
-12,2017-18,62,Völsungur,Anna Karen Jónsdóttir Endar . .,anna endar jonsdottir karen,S,Setter
-12,2017-18,62,Völsungur,Ágústa Tryggvadóttir Endar . .,agusta endar tryggvadottir,OH,Wing-spiker
-12,2017-18,62,Völsungur,Ágústa Pálsdóttir Endar . .,agusta endar palsdottir,MB,Middle-blocker
-12,2017-18,62,Völsungur,Camilla Johansson Endar . .,camilla endar johansson,MB,Middle-blocker
-12,2017-18,62,Völsungur,Katrín Guðmundsdóttir Endar . .,endar gumundsdottir katrin,OPP,Opposite
-12,2017-18,62,Völsungur,Iðunn Bjarnadóttir Endar . .,bjarnadottir endar iunn,MB,Middle-blocker
-12,2017-18,62,Völsungur,Arna Védís Bjarnadóttir Endar . .,arna bjarnadottir endar vedis,OPP,Opposite
-12,2017-18,62,Völsungur,Berta María Hreinsdóttir Endar . .,berta endar hreinsdottir maria,OH,Wing-spiker
-12,2017-18,62,Völsungur,Jóna Björk Gunnarsdóttir Endar . .,bjork endar gunnarsdottir jona,S,Setter
-12,2017-18,62,Völsungur,Þórunn Harðardóttir Endar . .,endar harardottir orunn,MB,Middle-blocker
-12,2017-18,62,Völsungur,Dagbjört Erla Gunnarsdóttir Endar . .,dagbjort endar erla gunnarsdottir,L,Libero
-12,2017-18,62,Völsungur,Sladjana Smiljanic Endar . .,endar sladjana smiljanic,OH,Wing-spiker
-12,2017-18,62,Völsungur,Guðrún María Guðnadóttir Endar . .,endar gunadottir gurun maria,OH,Wing-spiker
+12,2017-18,53,Þróttur R,Erla Bjarný Gunnarsdóttir,bjarny erla gunnarsdottir,,Endar
+12,2017-18,53,Þróttur R,Eldey Hrafnsdóttir,eldey hrafnsdottir,,Endar
+12,2017-18,53,Þróttur R,María Gunnarsdóttir,gunnarsdottir maria,,Endar
+12,2017-18,53,Þróttur R,Sunna Þrastardóttir,rastardottir sunna,,Endar
+12,2017-18,53,Þróttur R,Hekla Hrafnsdóttir,hekla hrafnsdottir,,Endar
+12,2017-18,53,Þróttur R,Tinna Sif Arnarsdóttir,arnarsdottir sif tinna,,Endar
+12,2017-18,53,Þróttur R,Dana Gunnarsdóttir,dana gunnarsdottir,,Endar
+12,2017-18,53,Þróttur R,Elísabet Nhien Yen Huynh,elisabet huynh nhien yen,,Endar
+12,2017-18,53,Þróttur R,Katla Hrafnsdóttir,hrafnsdottir katla,,Endar
+12,2017-18,53,Þróttur R,Brynja Guðjónsdóttir,brynja gujonsdottir,,Endar
+12,2017-18,53,Þróttur R,Aníta Rakel Hauksdóttir,anita hauksdottir rakel,,Endar
+12,2017-18,53,Þróttur R,Gunnþóra Mist Björnsdóttir,bjornsdottir gunnora mist,,Endar
+12,2017-18,53,Þróttur R,Laufey Hjaltadóttir,hjaltadottir laufey,,Endar
+12,2017-18,53,Þróttur R,Nicole Hannah Johansen,hannah johansen nicole,,Endar
+12,2017-18,54,Afturelding,Sigdís Lind Sigurðardóttir,lind sigdis sigurardottir,,Endar
+12,2017-18,54,Afturelding,Steinunn Guðbrandsdóttir,gubrandsdottir steinunn,,Endar
+12,2017-18,54,Afturelding,Velina Apostolova,apostolova velina,,Endar
+12,2017-18,54,Afturelding,Kristina Apostolova,apostolova kristina,,Endar
+12,2017-18,54,Afturelding,Daníela Grétarsdóttir,daniela gretarsdottir,,Endar
+12,2017-18,54,Afturelding,Karitas Ýr Jakobsdóttir,jakobsdottir karitas yr,,Endar
+12,2017-18,54,Afturelding,María Rún Karlsdóttir,karlsdottir maria run,,Endar
+12,2017-18,54,Afturelding,Dagrún Lóa Einarsdóttir,dagrun einarsdottir loa,,Endar
+12,2017-18,54,Afturelding,Fjóla Rut Svavarsdóttir,fjola rut svavarsdottir,,Endar
+12,2017-18,54,Afturelding,Mikayla Marie Derochie,derochie marie mikayla,,Endar
+12,2017-18,54,Afturelding,Filipova Zaharina,filipova zaharina,,Endar
+12,2017-18,54,Afturelding,Kristín Fríða Sigurborgardóttir,fria kristin sigurborgardottir,,Endar
+12,2017-18,54,Afturelding,Þórey Símonardóttir,orey simonardottir,,Endar
+12,2017-18,54,Afturelding,Haley Rena Hampton,haley hampton rena,,Endar
+12,2017-18,54,Afturelding,Hilma Jakobsdóttir,hilma jakobsdottir,,Endar
+12,2017-18,54,Afturelding,Kincade Ceannia,ceannia kincade,,Endar
+12,2017-18,54,Afturelding,Aleksandra Agata Knasiak,agata aleksandra knasiak,,Endar
+12,2017-18,54,Afturelding,Rósborg Halldórsdóttir,halldorsdottir rosborg,,Endar
+12,2017-18,55,KA,Halldóra Margrét Bjarnadóttir,bjarnadottir halldora margret,,Endar
+12,2017-18,55,KA,Heiðrún Júlía Gunnarsdóttir,gunnarsdottir heirun julia,,Endar
+12,2017-18,55,KA,Jóna Margrét Arnarsdóttir,arnarsdottir jona margret,,Endar
+12,2017-18,55,KA,Eyrún Tanja Karlsdóttir,eyrun karlsdottir tanja,,Endar
+12,2017-18,55,KA,María Díaz Perez,diaz maria perez,,Endar
+12,2017-18,55,KA,Ásta Lilja Harðardóttir,asta harardottir lilja,,Endar
+12,2017-18,55,KA,Arnrún Eik Guðmundsdóttir,arnrun eik gumundsdottir,,Endar
+12,2017-18,55,KA,Andrea Þorvaldsdóttir,andrea orvaldsdottir,,Endar
+12,2017-18,55,KA,Hrönn Gunnarsdóttir,gunnarsdottir hronn,,Endar
+12,2017-18,55,KA,Helga Guðrún Magnúsdóttir,gurun helga magnusdottir,,Endar
+12,2017-18,55,KA,Sóley Karlsdóttir,karlsdottir soley,,Endar
+12,2017-18,55,KA,Ijeoma Moronu,ijeoma moronu,,Endar
+12,2017-18,55,KA,Ninna Rún Vésteinsdóttir,ninna run vesteinsdottir,,Endar
+12,2017-18,55,KA,Rut Jónsdóttir,jonsdottir rut,,Endar
+12,2017-18,55,KA,Barton Jensen,barton jensen,,Endar
+12,2017-18,55,KA,Jensen Barton,barton jensen,,Endar
+12,2017-18,55,KA,Amanda Caroline Martins,amanda caroline martins,,Endar
+12,2017-18,56,Þróttur Nes,Kristrún Thanyaton Rodpitak,kristrun rodpitak thanyaton,,Endar
+12,2017-18,56,Þróttur Nes,Vanda Jónasardóttir,jonasardottir vanda,,Endar
+12,2017-18,56,Þróttur Nes,Hrafnhildur Ásta Njálsdóttir,asta hrafnhildur njalsdottir,,Endar
+12,2017-18,56,Þróttur Nes,Paula Del Olmo Gomez,del gomez olmo paula,,Endar
+12,2017-18,56,Þróttur Nes,Tinna Rut Þórarinsdóttir,orarinsdottir rut tinna,,Endar
+12,2017-18,56,Þróttur Nes,Heiða Elísabet Gunnarsdóttir,elisabet gunnarsdottir heia,,Endar
+12,2017-18,56,Þróttur Nes,Særún Birta Eiríksdóttir,birta eiriksdottir srun,,Endar
+12,2017-18,56,Þróttur Nes,María Bóel Guðmundsdóttir,boel gumundsdottir maria,,Endar
+12,2017-18,56,Þróttur Nes,Helena Kristín Gunnarsdóttir,gunnarsdottir helena kristin,,Endar
+12,2017-18,56,Þróttur Nes,Ana Maria Vidal Bouza,ana bouza maria vidal,,Endar
+12,2017-18,56,Þróttur Nes,Valdís Kapitola Þorvarðardóttir,kapitola orvarardottir valdis,,Endar
+12,2017-18,56,Þróttur Nes,Ester Rún Jónsdóttir,ester jonsdottir run,,Endar
+12,2017-18,56,Þróttur Nes,Anna Karen Marinósdóttir,anna karen marinosdottir,,Endar
+12,2017-18,56,Þróttur Nes,Alexandra Ýr Ingvarsdóttir,alexandra ingvarsdottir yr,,Endar
+12,2017-18,56,Þróttur Nes,Eyrún Arna Ingólfsdóttir,arna eyrun ingolfsdottir,,Endar
+12,2017-18,57,HK,Sara Ósk Stefánsdóttir,osk sara stefansdottir,,Endar
+12,2017-18,57,HK,Hjördís Eiríksdóttir,eiriksdottir hjordis,,Endar
+12,2017-18,57,HK,Matthildur Einarsdóttir,einarsdottir matthildur,,Endar
+12,2017-18,57,HK,Edda Björk Ásgeirsdóttir,asgeirsdottir bjork edda,,Endar
+12,2017-18,57,HK,Hanna María Friðriksdóttir,fririksdottir hanna maria,,Endar
+12,2017-18,57,HK,Arna Sólrún Heimisdóttir,arna heimisdottir solrun,,Endar
+12,2017-18,57,HK,Sóley Sævarsdóttir Meyer,meyer soley svarsdottir,,Endar
+12,2017-18,57,HK,Maria Pana,maria pana,,Endar
+12,2017-18,57,HK,Herborg Vera Leifsdóttir,herborg leifsdottir vera,,Endar
+12,2017-18,57,HK,Laufey Björk Sigmundsdóttir,bjork laufey sigmundsdottir,,Endar
+12,2017-18,57,HK,Sigríður Gísladóttir,gisladottir sigriur,,Endar
+12,2017-18,57,HK,Líney Inga Guðmundsdóttir,gumundsdottir inga liney,,Endar
+12,2017-18,57,HK,Elsa Sæný Valgeirsdóttir,elsa sny valgeirsdottir,,Endar
+12,2017-18,57,HK,Birta Rós Þrastardóttir,birta rastardottir ros,,Endar
+12,2017-18,57,HK,Steinunn Helga Björgólfsdóttir,bjorgolfsdottir helga steinunn,,Endar
+12,2017-18,58,Stjarnan,Brynja María Ólafsdóttir,brynja maria olafsdottir,,Endar
+12,2017-18,58,Stjarnan,Dýrleif Hanna Sigmundsdóttir,dyrleif hanna sigmundsdottir,,Endar
+12,2017-18,58,Stjarnan,Ragnheiður Tryggvadóttir,ragnheiur tryggvadottir,,Endar
+12,2017-18,58,Stjarnan,Rosilyn Rae Cummings,cummings rae rosilyn,,Endar
+12,2017-18,58,Stjarnan,Sofie Sjöberg,sjoberg sofie,,Endar
+12,2017-18,58,Stjarnan,Ásthildur Gunnarsdóttir,asthildur gunnarsdottir,,Endar
+12,2017-18,58,Stjarnan,Rósa Dögg Ægisdóttir,dogg gisdottir rosa,,Endar
+12,2017-18,58,Stjarnan,Birta Björnsdóttir,birta bjornsdottir,,Endar
+12,2017-18,58,Stjarnan,Guðrún Ása Kristleifsdóttir,asa gurun kristleifsdottir,,Endar
+12,2017-18,58,Stjarnan,Guðrún Ása Kristleifsdóttir,asa gurun kristleifsdottir,,Endar
+12,2017-18,58,Stjarnan,Lilja Jónsdóttir,jonsdottir lilja,,Endar
+12,2017-18,58,Stjarnan,María Indriðadóttir,indriadottir maria,,Endar
+12,2017-18,58,Stjarnan,Pálmey Kamilla Pálmadóttir,kamilla palmadottir palmey,,Endar
+12,2017-18,58,Stjarnan,Sóley Berg Victorsdóttir,berg soley victorsdottir,,Endar
+12,2017-18,58,Stjarnan,Erla Rán Eiríksdóttir,eiriksdottir erla ran,,Endar
+12,2017-18,58,Stjarnan,Heiðrún Ómarsdóttir,heirun omarsdottir,,Endar
+12,2017-18,58,Stjarnan,Katrín Sara Reyes,katrin reyes sara,,Endar
+12,2017-18,62,Völsungur,Arney Kjartansdóttir,arney kjartansdottir,,Endar
+12,2017-18,62,Völsungur,Helga Jóna Jónasdóttir,helga jona jonasdottir,,Endar
+12,2017-18,62,Völsungur,Anna Karen Jónsdóttir,anna jonsdottir karen,,Endar
+12,2017-18,62,Völsungur,Ágústa Tryggvadóttir,agusta tryggvadottir,,Endar
+12,2017-18,62,Völsungur,Ágústa Pálsdóttir,agusta palsdottir,,Endar
+12,2017-18,62,Völsungur,Camilla Johansson,camilla johansson,,Endar
+12,2017-18,62,Völsungur,Katrín Guðmundsdóttir,gumundsdottir katrin,,Endar
+12,2017-18,62,Völsungur,Iðunn Bjarnadóttir,bjarnadottir iunn,,Endar
+12,2017-18,62,Völsungur,Arna Védís Bjarnadóttir,arna bjarnadottir vedis,,Endar
+12,2017-18,62,Völsungur,Berta María Hreinsdóttir,berta hreinsdottir maria,,Endar
+12,2017-18,62,Völsungur,Jóna Björk Gunnarsdóttir,bjork gunnarsdottir jona,,Endar
+12,2017-18,62,Völsungur,Þórunn Harðardóttir,harardottir orunn,,Endar
+12,2017-18,62,Völsungur,Dagbjört Erla Gunnarsdóttir,dagbjort erla gunnarsdottir,,Endar
+12,2017-18,62,Völsungur,Sladjana Smiljanic,sladjana smiljanic,,Endar
+12,2017-18,62,Völsungur,Guðrún María Guðnadóttir,gunadottir gurun maria,,Endar

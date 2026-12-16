@@ -14,7 +14,7 @@ cid,season,teamid,team,player,nkey,pos,role_raw
 143,2026-27,1439,Afturelding,Daníela Grétarsdóttir,daniela gretarsdottir,S,Setter
 143,2026-27,1439,Afturelding,Sóldís Björt Leifsdóttir Blöndal,bjort blondal leifsdottir soldis,OH,Wing-spiker
 143,2026-27,1439,Afturelding,Alexandra Björg Andradóttir,alexandra andradottir bjorg,OH,Wing-spiker
-143,2026-27,1439,Afturelding,Anabel Colina Sainz de la Maza,anabel colina de la maza sainz,L,Libero
+143,2026-27,1439,Afturelding,Anabel Colina Sainz de,anabel colina de sainz,L,Libero
 143,2026-27,1440,HK,Victoria Erwat,erwat victoria,MB,Middle-blocker
 143,2026-27,1440,HK,Savannah Dean Marshall,dean marshall savannah,L,Libero
 143,2026-27,1440,HK,Heiðdís Edda Lúðvíksdóttir,edda heidis luviksdottir,OH,Wing-spiker
@@ -61,6 +61,7 @@ cid,season,teamid,team,player,nkey,pos,role_raw
 143,2026-27,1442,Þróttur Fjarðabyggð,Heiða Elísabet Gunnarsdóttir,elisabet gunnarsdottir heia,OH,Wing-spiker
 143,2026-27,1442,Þróttur Fjarðabyggð,Hrefna Ágústa Marinosdóttir,agusta hrefna marinosdottir,OH,Wing-spiker
 143,2026-27,1442,Þróttur Fjarðabyggð,Ester Rún Jónsdóttir,ester jonsdottir run,OPP,Opposite
+143,2026-27,1442,Þróttur Fjarðabyggð,Sigrún Rósa,rosa sigrun,,Sigtryggsdóttir
 143,2026-27,1443,Þróttur Reykjavík/Blakfélag Hafnarfjarðar,Monika Janina Kristjánsdóttir,janina kristjansdottir monika,MB,Middle-blocker
 143,2026-27,1443,Þróttur Reykjavík/Blakfélag Hafnarfjarðar,Alicja Markiewicz,alicja markiewicz,L,Libero
 143,2026-27,1443,Þróttur Reykjavík/Blakfélag Hafnarfjarðar,Katla Hrafnsdóttir,hrafnsdottir katla,OPP,Opposite
@@ -76,11 +77,15 @@ cid,season,teamid,team,player,nkey,pos,role_raw
 143,2026-27,1443,Þróttur Reykjavík/Blakfélag Hafnarfjarðar,Ragnheiður Tryggvadóttir,ragnheiur tryggvadottir,OH,Wing-spiker
 143,2026-27,1443,Þróttur Reykjavík/Blakfélag Hafnarfjarðar,Martina Aymonod,aymonod martina,L,Libero
 143,2026-27,1443,Þróttur Reykjavík/Blakfélag Hafnarfjarðar,Lesly Maryori Pina Vargas,lesly maryori pina vargas,S,Setter
+143,2026-27,1443,Þróttur Reykjavík/Blakfélag Hafnarfjarðar,Despoina Kontonasiou,despoina kontonasiou,,
 143,2026-27,1444,Völsungur,Katla María Guðnadóttir,gunadottir katla maria,L,Libero
+143,2026-27,1444,Völsungur,Guðný Hanna,guny hanna,,Sigfúsdóttir
 143,2026-27,1444,Völsungur,Erla Þyri Brynjarsdóttir,brynjarsdottir erla yri,OPP,Opposite
 143,2026-27,1444,Völsungur,Vaka Steinþórsdóttir,steinorsdottir vaka,L,Libero
 143,2026-27,1444,Völsungur,Dagmara Helena Laurecka,dagmara helena laurecka,OH,Wing-spiker
 143,2026-27,1444,Völsungur,Nína Fanney Karlsdóttir,fanney karlsdottir nina,L,Libero
+143,2026-27,1444,Völsungur,Emma Rós,emma ros,,Birkisdóttir
+143,2026-27,1444,Völsungur,Daryna Stanonova,daryna stanonova,,
 143,2026-27,1444,Völsungur,Ingunn Elsa Apel Ingadóttir,apel elsa ingadottir ingunn,MB,Middle-blocker
 143,2026-27,1444,Völsungur,Auður Pétursdóttir,auur petursdottir,MB,Middle-blocker
 143,2026-27,1444,Völsungur,Berglind Elly Pétursdóttir,berglind elly petursdottir,S,Setter
@@ -91,6 +96,7 @@ cid,season,teamid,team,player,nkey,pos,role_raw
 143,2026-27,1444,Völsungur,Herdís María Aðalsteinsdóttir,aalsteinsdottir herdis maria,OPP,Opposite
 143,2026-27,1444,Völsungur,Jenný Birna Þórsidóttir,birna jenny orsidottir,MB,Middle-blocker
 143,2026-27,1444,Völsungur,Sigrún Anna Bjarnadóttir,anna bjarnadottir sigrun,OPP,Opposite
+143,2026-27,1616,HK Ýmir,Ásdís Inga,asdis inga,,Bjarnadóttir
 143,2026-27,1616,HK Ýmir,Snædís Erla Halldórsdóttir,erla halldorsdottir sndis,S,Setter
 143,2026-27,1616,HK Ýmir,Hanna Silva Hadziredzepovic,hadziredzepovic hanna silva,MB,Middle-blocker
 143,2026-27,1616,HK Ýmir,Andrea Ölversdóttir,andrea olversdottir,OPP,Opposite
@@ -106,3 +112,4 @@ cid,season,teamid,team,player,nkey,pos,role_raw
 143,2026-27,1616,HK Ýmir,Bjargey Guðmundsdóttir,bjargey gumundsdottir,OH,Wing-spiker
 143,2026-27,1616,HK Ýmir,Hildur Ósk Úlfarsdóttir,hildur osk ulfarsdottir,L,Libero
 143,2026-27,1616,HK Ýmir,Aldís Fönn Benediktsdóttir,aldis benediktsdottir fonn,MB,Middle-blocker
+143,2026-27,1616,HK Ýmir,Hekla Kristín,hekla kristin,,Árnadóttir

@@ -1,96 +1,183 @@
 cid,season,teamid,team,player,nkey,pos,role_raw
-439,2025-26,2778,Engelholms VS,Slominska Michalina Till och med - - Höger,hoger med michalina och slominska till,OH,spiker
-439,2025-26,2778,Engelholms VS,Johansson Oda Till och med - -,johansson med och oda till,L,Libero
-439,2025-26,2778,Engelholms VS,Rankovic Katarina Till och med - - Vänster,katarina med och rankovic till vanster,OH,spiker
-439,2025-26,2778,Engelholms VS,Yngvesson Liv Till och med - - Vänster,liv med och till vanster yngvesson,OH,spiker
-439,2025-26,2778,Engelholms VS,Nilsson Saga Till och med - - Vänster,med nilsson och saga till vanster,OH,spiker
-439,2025-26,2778,Engelholms VS,Nyström Alexandra Till och med - -,alexandra med nystrom och till,L,Libero
-439,2025-26,2778,Engelholms VS,Eduardo Oliveira Maria Till och med - - Vänster,eduardo maria med och oliveira till vanster,OH,spiker
-439,2025-26,2778,Engelholms VS,Omelaniuk Aleksandra Till och med - - Höger,aleksandra hoger med och omelaniuk till,OH,spiker
-439,2025-26,2778,Engelholms VS,Cooper Catarina Till och med - -,catarina cooper med och till,L,Libero
-439,2025-26,2779,Gislaveds VBK,Bogenroth Julia Till och med - -,bogenroth julia med och till,L,Libero
-439,2025-26,2779,Gislaveds VBK,Åqvist Ellie Till och med - - Vänster,aqvist ellie med och till vanster,OH,spiker
-439,2025-26,2779,Gislaveds VBK,Harengerd Ylva Till och med - - Höger,harengerd hoger med och till ylva,OH,spiker
-439,2025-26,2779,Gislaveds VBK,Dojcinovska Lara Till och med - -,dojcinovska lara med och till,L,Libero
-439,2025-26,2779,Gislaveds VBK,Andersson Céline Till och med - - Vänster,andersson celine med och till vanster,OH,spiker
-439,2025-26,2779,Gislaveds VBK,Jansson Filippa Till och med - - Höger,filippa hoger jansson med och till,OH,spiker
-439,2025-26,2779,Gislaveds VBK,Davis Jasmine Till och med - - Vänster,davis jasmine med och till vanster,OH,spiker
-439,2025-26,2780,Göteborg VBK,Axrup Disa Till och med - -,axrup disa med och till,L,Libero
-439,2025-26,2780,Göteborg VBK,Babalj Milica Till och med - - Vänster,babalj med milica och till vanster,OH,spiker
-439,2025-26,2780,Göteborg VBK,Gonton Ella Till och med - - Vänster,ella gonton med och till vanster,OH,spiker
-439,2025-26,2780,Göteborg VBK,Sjöberg Sofie Till och med - -,med och sjoberg sofie till,L,Libero
-439,2025-26,2780,Göteborg VBK,Svensson Cecilia Till och med - - Höger,cecilia hoger med och svensson till,OH,spiker
-439,2025-26,2780,Göteborg VBK,Ståhlberg Garcia Emma Till och med - -,emma garcia med och stahlberg till,L,Libero
-439,2025-26,2780,Göteborg VBK,Junelind Ellen Till och med - - Vänster,ellen junelind med och till vanster,OH,spiker
-439,2025-26,2780,Göteborg VBK,Derkintyte Juste Till och med - - Höger,derkintyte hoger juste med och till,OH,spiker
-439,2025-26,2780,Göteborg VBK,Rudberg Hulda Till och med - - Vänster,hulda med och rudberg till vanster,OH,spiker
-439,2025-26,2780,Göteborg VBK,Sahlberg Victoria Till och med - - Vänster,med och sahlberg till vanster victoria,OH,spiker
-439,2025-26,2781,Hylte Halmstad VBK,Engström Siri Till och med - - Vänster,engstrom med och siri till vanster,OH,spiker
-439,2025-26,2781,Hylte Halmstad VBK,Grahn Sonja Till och med - - Vänster,grahn med och sonja till vanster,OH,spiker
-439,2025-26,2781,Hylte Halmstad VBK,Julevik Klara Till och med - -,julevik klara med och till,L,Libero
-439,2025-26,2781,Hylte Halmstad VBK,Da Silva Milca Lubieska Till och med - - Vänster,da lubieska med milca och silva till vanster,OH,spiker
-439,2025-26,2781,Hylte Halmstad VBK,Toll Amanda Till och med - - Vänster,amanda med och till toll vanster,OH,spiker
-439,2025-26,2781,Hylte Halmstad VBK,Andersson Ida Till och med - -,andersson ida med och till,L,Libero
-439,2025-26,2781,Hylte Halmstad VBK,Fofana Fanta Till och med - - Höger,fanta fofana hoger med och till,OH,spiker
-439,2025-26,2781,Hylte Halmstad VBK,Savchenko Viktoriia Till och med - - Vänster,med och savchenko till vanster viktoriia,OH,spiker
-439,2025-26,2781,Hylte Halmstad VBK,Fernandez Gabrielle Till och med - - Vänster,fernandez gabrielle med och till vanster,OH,spiker
-439,2025-26,2782,Lindesberg VBK,Gren Tryselius Lina Till och med - -,gren lina med och till tryselius,L,Libero
-439,2025-26,2782,Lindesberg VBK,Grelowska-Mcnamee Klaudia Till och med - - Höger,grelowska hoger klaudia mcnamee med och till,OH,spiker
+439,2025-26,2778,Engelholms VS,Matre Elsa Till och,elsa matre och till,,med
+439,2025-26,2778,Engelholms VS,Tjernqvist Matilda Till och,matilda och till tjernqvist,,med
+439,2025-26,2778,Engelholms VS,Eklund Sophia Till och,eklund och sophia till,,med
+439,2025-26,2778,Engelholms VS,Slominska Michalina Till och,michalina och slominska till,,med
+439,2025-26,2778,Engelholms VS,Johansson Oda Till och,johansson och oda till,,med
+439,2025-26,2778,Engelholms VS,Rankovic Katarina Till och,katarina och rankovic till,,med
+439,2025-26,2778,Engelholms VS,Andersson Thea Till och,andersson och thea till,,med
+439,2025-26,2778,Engelholms VS,Nilsson Strömblad Clara Till,clara nilsson stromblad till,,med
+439,2025-26,2778,Engelholms VS,Yngvesson Liv Till och,liv och till yngvesson,,med
+439,2025-26,2778,Engelholms VS,Nilsson Saga Till och,nilsson och saga till,,med
+439,2025-26,2778,Engelholms VS,Nyström Alexandra Till och,alexandra nystrom och till,,med
+439,2025-26,2778,Engelholms VS,Eduardo Oliveira Maria Till,eduardo maria oliveira till,,med
+439,2025-26,2778,Engelholms VS,Omelaniuk Aleksandra Till och,aleksandra och omelaniuk till,,med
+439,2025-26,2778,Engelholms VS,Cossarini Claire Till och,claire cossarini och till,,med
+439,2025-26,2778,Engelholms VS,Nilsson Ellen,ellen nilsson,,
+439,2025-26,2778,Engelholms VS,Sandberg Ella Till och,ella och sandberg till,,med
+439,2025-26,2778,Engelholms VS,Cooper Catarina Till och,catarina cooper och till,,med
+439,2025-26,2779,Gislaveds VBK,Åqvist Beata Till och,aqvist beata och till,,med
+439,2025-26,2779,Gislaveds VBK,Ingolfsdottir Borgenström Elva Till,borgenstrom elva ingolfsdottir till,,med
+439,2025-26,2779,Gislaveds VBK,Johansson My Till och,johansson my och till,,med
+439,2025-26,2779,Gislaveds VBK,Manojlovska Nellie Till och,manojlovska nellie och till,,med
+439,2025-26,2779,Gislaveds VBK,Lindeborg Stella Till och,lindeborg och stella till,,med
+439,2025-26,2779,Gislaveds VBK,Tokic Emelie Till och,emelie och till tokic,,med
+439,2025-26,2779,Gislaveds VBK,Bogenroth Julia Till och,bogenroth julia och till,,med
+439,2025-26,2779,Gislaveds VBK,Åqvist Ellie Till och,aqvist ellie och till,,med
+439,2025-26,2779,Gislaveds VBK,Harengerd Ylva Till och,harengerd och till ylva,,med
+439,2025-26,2779,Gislaveds VBK,Andric Rebecka Till och,andric och rebecka till,,med
+439,2025-26,2779,Gislaveds VBK,Dojcinovska Lara Till och,dojcinovska lara och till,,med
+439,2025-26,2779,Gislaveds VBK,Ustyna Ivanko Till och,ivanko och till ustyna,,med
+439,2025-26,2779,Gislaveds VBK,Lindström Wilma Till och,lindstrom och till wilma,,med
+439,2025-26,2779,Gislaveds VBK,Skär Ida Till och,ida och skar till,,med
+439,2025-26,2779,Gislaveds VBK,Andersson Céline Till och,andersson celine och till,,med
+439,2025-26,2779,Gislaveds VBK,Jansson Filippa Till och,filippa jansson och till,,med
+439,2025-26,2779,Gislaveds VBK,Davis Jasmine Till och,davis jasmine och till,,med
+439,2025-26,2779,Gislaveds VBK,Keshock Kayla Till och,kayla keshock och till,,med
+439,2025-26,2780,Göteborg VBK,Olsson Nora Till och,nora och olsson till,,med
+439,2025-26,2780,Göteborg VBK,Quintero Castillo Madeline Till,castillo madeline quintero till,,med
+439,2025-26,2780,Göteborg VBK,Ekwall Eriksson Madeleine Till,ekwall eriksson madeleine till,,med
+439,2025-26,2780,Göteborg VBK,Axrup Disa Till och,axrup disa och till,,med
+439,2025-26,2780,Göteborg VBK,Babalj Milica Till och,babalj milica och till,,med
+439,2025-26,2780,Göteborg VBK,Karlsson Evelina Till och,evelina karlsson och till,,med
+439,2025-26,2780,Göteborg VBK,Gonton Ella Till och,ella gonton och till,,med
+439,2025-26,2780,Göteborg VBK,Sjöberg Sofie Till och,och sjoberg sofie till,,med
+439,2025-26,2780,Göteborg VBK,Svensson Cecilia Till och,cecilia och svensson till,,med
+439,2025-26,2780,Göteborg VBK,Ståhlberg Garcia Emma Till,emma garcia stahlberg till,,med
+439,2025-26,2780,Göteborg VBK,Uluöz Aysu Till och,aysu och till uluoz,,med
+439,2025-26,2780,Göteborg VBK,Ring Lina Till och,lina och ring till,,med
+439,2025-26,2780,Göteborg VBK,Jepson Maja Till och,jepson maja och till,,med
+439,2025-26,2780,Göteborg VBK,Monrose Mélissa Till och,melissa monrose och till,,med
+439,2025-26,2780,Göteborg VBK,Junelind Ellen Till och,ellen junelind och till,,med
+439,2025-26,2780,Göteborg VBK,Derkintyte Juste Till och,derkintyte juste och till,,med
+439,2025-26,2780,Göteborg VBK,Rudberg Hulda Till och,hulda och rudberg till,,med
+439,2025-26,2780,Göteborg VBK,Sahlberg Victoria Till och,och sahlberg till victoria,,med
+439,2025-26,2780,Göteborg VBK,Weisbjerg Emilia Till och,emilia och till weisbjerg,,med
+439,2025-26,2780,Göteborg VBK,Ek Ella Till och,ek ella och till,,med
+439,2025-26,2780,Göteborg VBK,Bendiksen Sofia Till och,bendiksen och sofia till,,med
+439,2025-26,2781,Hylte Halmstad VBK,Engström Siri Till och,engstrom och siri till,,med
+439,2025-26,2781,Hylte Halmstad VBK,Grahn Sonja Till och,grahn och sonja till,,med
+439,2025-26,2781,Hylte Halmstad VBK,Gustafsson Emmy Till och,emmy gustafsson och till,,med
+439,2025-26,2781,Hylte Halmstad VBK,Julevik Klara Till och,julevik klara och till,,med
+439,2025-26,2781,Hylte Halmstad VBK,Da Silva Milca Lubieska,da lubieska milca silva,,med
+439,2025-26,2781,Hylte Halmstad VBK,Julevik Vilma Till och,julevik och till vilma,,med
+439,2025-26,2781,Hylte Halmstad VBK,Toll Amanda Till och,amanda och till toll,,med
+439,2025-26,2781,Hylte Halmstad VBK,Andersson Ida Till och,andersson ida och till,,med
+439,2025-26,2781,Hylte Halmstad VBK,Lindqvist Erika Till och,erika lindqvist och till,,med
+439,2025-26,2781,Hylte Halmstad VBK,Fofana Fanta Till och,fanta fofana och till,,med
+439,2025-26,2781,Hylte Halmstad VBK,Jepson Tilda Till och,jepson och tilda till,,med
+439,2025-26,2781,Hylte Halmstad VBK,Eriksson Evelina Till och,eriksson evelina och till,,med
+439,2025-26,2781,Hylte Halmstad VBK,Savchenko Viktoriia Till och,och savchenko till viktoriia,,med
+439,2025-26,2781,Hylte Halmstad VBK,Fernandez Gabrielle Till och,fernandez gabrielle och till,,med
+439,2025-26,2781,Hylte Halmstad VBK,Tinnert Philippa Till och,och philippa till tinnert,,med
+439,2025-26,2781,Hylte Halmstad VBK,Kamara Zeinab Till och,kamara och till zeinab,,med
+439,2025-26,2782,Lindesberg VBK,Ahlström Alva Till och,ahlstrom alva och till,,med
+439,2025-26,2782,Lindesberg VBK,Falck Cornelia Till och,cornelia falck och till,,med
+439,2025-26,2782,Lindesberg VBK,Johansson Emilia Till och,emilia johansson och till,,med
+439,2025-26,2782,Lindesberg VBK,Mathers Philippa Till och,mathers och philippa till,,med
+439,2025-26,2782,Lindesberg VBK,Obradovic Jelena Till och,jelena obradovic och till,,med
+439,2025-26,2782,Lindesberg VBK,Gren Tryselius Lina Till,gren lina till tryselius,,med
+439,2025-26,2782,Lindesberg VBK,Eremo Elsa Till och,elsa eremo och till,,med
+439,2025-26,2782,Lindesberg VBK,Grelowska-Mcnamee Klaudia Till och,grelowska klaudia mcnamee och till,,med
 439,2025-26,2782,Lindesberg VBK,Eriksson Sofia,eriksson sofia,L,Libero
-439,2025-26,2782,Lindesberg VBK,Sjögren Merta Vänster,merta sjogren vanster,OH,spiker
-439,2025-26,2782,Lindesberg VBK,Sidén Dejeby Nelly Höger,dejeby hoger nelly siden,OH,spiker
-439,2025-26,2782,Lindesberg VBK,Wagner Sara Till och med - - Vänster,med och sara till vanster wagner,OH,spiker
-439,2025-26,2782,Lindesberg VBK,Boninsegna Chiara Till och med - - Vänster,boninsegna chiara med och till vanster,OH,spiker
-439,2025-26,2783,Linköpings VC,Åström Daniella Till och med - - Vänster,astrom daniella med och till vanster,OH,spiker
-439,2025-26,2783,Linköpings VC,Gomillion Milan Till och med - -,gomillion med milan och till,L,Libero
-439,2025-26,2783,Linköpings VC,Lang Elsa Till och med - - Höger,elsa hoger lang med och till,OH,spiker
-439,2025-26,2783,Linköpings VC,Stenlund Hanna Till och med - - Vänster,hanna med och stenlund till vanster,OH,spiker
-439,2025-26,2783,Linköpings VC,Andersson Poa Till och med - - Vänster,andersson med och poa till vanster,OH,spiker
-439,2025-26,2783,Linköpings VC,Milton Cornelia Till och med - -,cornelia med milton och till,L,Libero
-439,2025-26,2783,Linköpings VC,Anderson Riley Till och med - - Vänster,anderson med och riley till vanster,OH,spiker
-439,2025-26,2783,Linköpings VC,Conway Myah Maria Till och med - - Höger,conway hoger maria med myah och till,OH,spiker
-439,2025-26,2784,Lunds VK,Hagelsteen Luna Till och med - - Vänster,hagelsteen luna med och till vanster,OH,spiker
-439,2025-26,2784,Lunds VK,Åhman Ida Till och med - -,ahman ida med och till,L,Libero
-439,2025-26,2784,Lunds VK,Widaeus Vendela Till och med - -,med och till vendela widaeus,L,Libero
-439,2025-26,2784,Lunds VK,Bengtson Thea Till och med - - Vänster,bengtson med och thea till vanster,OH,spiker
-439,2025-26,2784,Lunds VK,Gillson Harriet Till och med - - Vänster,gillson harriet med och till vanster,OH,spiker
-439,2025-26,2784,Lunds VK,Bergamaschi Alessia Till och med - -,alessia bergamaschi med och till,L,Libero
-439,2025-26,2784,Lunds VK,Stojcevic Filippa Till och med - - Vänster,filippa med och stojcevic till vanster,OH,spiker
-439,2025-26,2784,Lunds VK,Håkansson Ellen Till och med - - Vänster,ellen hakansson med och till vanster,OH,spiker
-439,2025-26,2784,Lunds VK,Matthews Lana Till och med - - Vänster,lana matthews med och till vanster,OH,spiker
-439,2025-26,2784,Lunds VK,Maric Malin Till och med - - Höger,hoger malin maric med och till,OH,spiker
-439,2025-26,2784,Lunds VK,Schiöth Mira Till och med - - Vänster,med mira och schioth till vanster,OH,spiker
-439,2025-26,2784,Lunds VK,Bjurstam Amanda Till och med - - Vänster,amanda bjurstam med och till vanster,OH,spiker
-439,2025-26,2785,Örebro VBS,Bielova Iryna Till och med - - Vänster,bielova iryna med och till vanster,OH,spiker
-439,2025-26,2785,Örebro VBS,Persson Maya Till och med - -,maya med och persson till,L,Libero
-439,2025-26,2785,Örebro VBS,Nelson Haylee Till och med - - Vänster,haylee med nelson och till vanster,OH,spiker
-439,2025-26,2785,Örebro VBS,Phinizy Sabrina Till och med - - Vänster,med och phinizy sabrina till vanster,OH,spiker
-439,2025-26,2785,Örebro VBS,Hedén Maja Till och med - -,heden maja med och till,L,Libero
-439,2025-26,2785,Örebro VBS,Wolf-Watz Kerstin Till och med - - Höger,hoger kerstin med och till watz wolf,OH,spiker
-439,2025-26,2785,Örebro VBS,Lindberg Paulina Till och med - - Höger,hoger lindberg med och paulina till,OH,spiker
-439,2025-26,2785,Örebro VBS,Larsson Ida Till och med - - Vänster,ida larsson med och till vanster,OH,spiker
-439,2025-26,2786,Sollentuna VK,Vicente Lopez Benedetta Till och med - -,benedetta lopez med och till vicente,L,Libero
-439,2025-26,2786,Sollentuna VK,Lund Leia Till och med - - Vänster,leia lund med och till vanster,OH,spiker
-439,2025-26,2786,Sollentuna VK,Pattison Anna Till och med - - Vänster,anna med och pattison till vanster,OH,spiker
-439,2025-26,2786,Sollentuna VK,Blomgren Ulrika Till och med - -,blomgren med och till ulrika,L,Libero
-439,2025-26,2786,Sollentuna VK,Stenvall Nina Till och med - - Vänster,med nina och stenvall till vanster,OH,spiker
-439,2025-26,2786,Sollentuna VK,Shatygina Alexandra Till och med - - Vänster,alexandra med och shatygina till vanster,OH,spiker
-439,2025-26,2786,Sollentuna VK,Pierre Blom Elise Till och med - - Vänster,blom elise med och pierre till vanster,OH,spiker
-439,2025-26,2786,Sollentuna VK,Långström Ella Till och med - - Vänster,ella langstrom med och till vanster,OH,spiker
-439,2025-26,2786,Sollentuna VK,Harders Eva Till och med - - Vänster,eva harders med och till vanster,OH,spiker
-439,2025-26,2786,Sollentuna VK,Österdahl Linnea Till och med - -,linnea med och osterdahl till,L,Libero
-439,2025-26,2787,VBF RIG Falköping,Andreasson Franceska Till och med - - Vänster,andreasson franceska med och till vanster,OH,spiker
-439,2025-26,2787,VBF RIG Falköping,Hägglund Lova Till och med - - Vänster,hagglund lova med och till vanster,OH,spiker
-439,2025-26,2787,VBF RIG Falköping,Nordlund Alice Till och med - - Vänster,alice med nordlund och till vanster,OH,spiker
-439,2025-26,2787,VBF RIG Falköping,Schön Lydia Till och med - - Vänster,lydia med och schon till vanster,OH,spiker
-439,2025-26,2787,VBF RIG Falköping,Strandahl Stina Till och med - - Vänster,med och stina strandahl till vanster,OH,spiker
-439,2025-26,2787,VBF RIG Falköping,Svensson Lilly Till och med - - Vänster,lilly med och svensson till vanster,OH,spiker
-439,2025-26,2787,VBF RIG Falköping,Källströmer Ellen Till och med - - Vänster,ellen kallstromer med och till vanster,OH,spiker
-439,2025-26,2787,VBF RIG Falköping,Nordin Ottosson Elsa Till och med - -,elsa med nordin och ottosson till,L,Libero
-439,2025-26,2787,VBF RIG Falköping,Serneke Wolmebrant Cornelia Till och med - - Vänster,cornelia med och serneke till vanster wolmebrant,OH,spiker
-439,2025-26,2787,VBF RIG Falköping,Vartiainen Emilia Till och med - - Höger,emilia hoger med och till vartiainen,OH,spiker
-439,2025-26,2787,VBF RIG Falköping,Welander Ebba Till och med - - Vänster,ebba med och till vanster welander,OH,spiker
-439,2025-26,2787,VBF RIG Falköping,Focardi Alma Till och med - - Vänster,alma focardi med och till vanster,OH,spiker
-439,2025-26,2787,VBF RIG Falköping,Berg Maja Till och med - - Vänster,berg maja med och till vanster,OH,spiker
-439,2025-26,2787,VBF RIG Falköping,Hultcrantz Hilma Till och med - - Vänster,hilma hultcrantz med och till vanster,OH,spiker
-439,2025-26,2787,VBF RIG Falköping,Tannerfalk Ebba Till och med - -,ebba med och tannerfalk till,L,Libero
+439,2025-26,2782,Lindesberg VBK,Sjögren Merta,merta sjogren,OH,Vänsterspiker
+439,2025-26,2782,Lindesberg VBK,Holmkvist Elvira Till och,elvira holmkvist och till,,med
+439,2025-26,2782,Lindesberg VBK,Sidén Dejeby Nelly,dejeby nelly siden,OH,Högerspiker
+439,2025-26,2782,Lindesberg VBK,Ahlström Elin Till och,ahlstrom elin och till,,med
+439,2025-26,2782,Lindesberg VBK,Wagner Sara Till och,och sara till wagner,,med
+439,2025-26,2782,Lindesberg VBK,Takahashi Omote Carolina Till,carolina omote takahashi till,,med
+439,2025-26,2782,Lindesberg VBK,Boninsegna Chiara Till och,boninsegna chiara och till,,med
+439,2025-26,2783,Linköpings VC,Bjurstam Annie Till och,annie bjurstam och till,,med
+439,2025-26,2783,Linköpings VC,Åström Daniella Till och,astrom daniella och till,,med
+439,2025-26,2783,Linköpings VC,Sylva Arvidson Nathalie Till,arvidson nathalie sylva till,,med
+439,2025-26,2783,Linköpings VC,Gomillion Milan Till och,gomillion milan och till,,med
+439,2025-26,2783,Linköpings VC,Lang Elsa Till och,elsa lang och till,,med
+439,2025-26,2783,Linköpings VC,Stenlund Hanna Till och,hanna och stenlund till,,med
+439,2025-26,2783,Linköpings VC,Andersson Poa Till och,andersson och poa till,,med
+439,2025-26,2783,Linköpings VC,Gustafsson Hilda Till och,gustafsson hilda och till,,med
+439,2025-26,2783,Linköpings VC,Milton Cornelia Till och,cornelia milton och till,,med
+439,2025-26,2783,Linköpings VC,Anderson Riley Till och,anderson och riley till,,med
+439,2025-26,2783,Linköpings VC,Arnerdal Elin Till och,arnerdal elin och till,,med
+439,2025-26,2783,Linköpings VC,Sundqvist Lovisa Till och,lovisa och sundqvist till,,med
+439,2025-26,2783,Linköpings VC,Lindlöf Lovisa Till och,lindlof lovisa och till,,med
+439,2025-26,2783,Linköpings VC,Conway Myah Maria Till,conway maria myah till,,med
+439,2025-26,2784,Lunds VK,Hagelsteen Luna Till och,hagelsteen luna och till,,med
+439,2025-26,2784,Lunds VK,Åhman Ida Till och,ahman ida och till,,med
+439,2025-26,2784,Lunds VK,Widaeus Vendela Till och,och till vendela widaeus,,med
+439,2025-26,2784,Lunds VK,Bengtson Thea Till och,bengtson och thea till,,med
+439,2025-26,2784,Lunds VK,Larsson Stina Till och,larsson och stina till,,med
+439,2025-26,2784,Lunds VK,Gillson Harriet Till och,gillson harriet och till,,med
+439,2025-26,2784,Lunds VK,Stefánsdóttir Tekla Till och,och stefansdottir tekla till,,med
+439,2025-26,2784,Lunds VK,Bergamaschi Alessia Till och,alessia bergamaschi och till,,med
+439,2025-26,2784,Lunds VK,Feigl Valentina Victoria Till,feigl till valentina victoria,,med
+439,2025-26,2784,Lunds VK,Brink Evelina Till och,brink evelina och till,,med
+439,2025-26,2784,Lunds VK,Stojcevic Filippa Till och,filippa och stojcevic till,,med
+439,2025-26,2784,Lunds VK,Håkansson Ellen Till och,ellen hakansson och till,,med
+439,2025-26,2784,Lunds VK,Holmkvist Elsa Till och,elsa holmkvist och till,,med
+439,2025-26,2784,Lunds VK,Matthews Lana Till och,lana matthews och till,,med
+439,2025-26,2784,Lunds VK,Maric Malin Till och,malin maric och till,,med
+439,2025-26,2784,Lunds VK,Gudenkauf Thea Till och,gudenkauf och thea till,,med
+439,2025-26,2784,Lunds VK,Schiöth Mira Till och,mira och schioth till,,med
+439,2025-26,2784,Lunds VK,Johansson Ida Till och,ida johansson och till,,med
+439,2025-26,2784,Lunds VK,Larsson Ellen Till och,ellen larsson och till,,med
+439,2025-26,2784,Lunds VK,Ahlm Elin Till och,ahlm elin och till,,med
+439,2025-26,2784,Lunds VK,Bjurstam Amanda Till och,amanda bjurstam och till,,med
+439,2025-26,2784,Lunds VK,Skogsberg Linnea Till och,linnea och skogsberg till,,med
+439,2025-26,2785,Örebro VBS,Bielova Iryna Till och,bielova iryna och till,,med
+439,2025-26,2785,Örebro VBS,Persson Maya Till och,maya och persson till,,med
+439,2025-26,2785,Örebro VBS,Olofsson Elma Till och,elma och olofsson till,,med
+439,2025-26,2785,Örebro VBS,Nelson Haylee Till och,haylee nelson och till,,med
+439,2025-26,2785,Örebro VBS,Phinizy Sabrina Till och,och phinizy sabrina till,,med
+439,2025-26,2785,Örebro VBS,Drapalski Jéssica Till och,drapalski jessica och till,,med
+439,2025-26,2785,Örebro VBS,Arrestad Elsa Till och,arrestad elsa och till,,med
+439,2025-26,2785,Örebro VBS,Hedén Maja Till och,heden maja och till,,med
+439,2025-26,2785,Örebro VBS,Schafer Mia Till och,mia och schafer till,,med
+439,2025-26,2785,Örebro VBS,Wolf-Watz Kerstin Till och,kerstin och till watz wolf,,med
+439,2025-26,2785,Örebro VBS,Lindberg Paulina Till och,lindberg och paulina till,,med
+439,2025-26,2785,Örebro VBS,Larsson Ida Till och,ida larsson och till,,med
+439,2025-26,2785,Örebro VBS,Hellvig Agnes Till och,agnes hellvig och till,,med
+439,2025-26,2785,Örebro VBS,Malmlöv Sara Till och,malmlov och sara till,,med
+439,2025-26,2786,Sollentuna VK,Vicente Lopez Benedetta Till,benedetta lopez till vicente,,med
+439,2025-26,2786,Sollentuna VK,Lund Leia Till och,leia lund och till,,med
+439,2025-26,2786,Sollentuna VK,Areskoug Tyra Till och,areskoug och till tyra,,med
+439,2025-26,2786,Sollentuna VK,Nordmark Alma Till och,alma nordmark och till,,med
+439,2025-26,2786,Sollentuna VK,Pattison Anna Till och,anna och pattison till,,med
+439,2025-26,2786,Sollentuna VK,Blomgren Ulrika Till och,blomgren och till ulrika,,med
+439,2025-26,2786,Sollentuna VK,Prykhodko Yevheniia Till och,och prykhodko till yevheniia,,med
+439,2025-26,2786,Sollentuna VK,Stenvall Nina Till och,nina och stenvall till,,med
+439,2025-26,2786,Sollentuna VK,Shatygina Alexandra Till och,alexandra och shatygina till,,med
+439,2025-26,2786,Sollentuna VK,Vigren Hedda Till och,hedda och till vigren,,med
+439,2025-26,2786,Sollentuna VK,Pierre Blom Elise Till,blom elise pierre till,,med
+439,2025-26,2786,Sollentuna VK,Långström Ella Till och,ella langstrom och till,,med
+439,2025-26,2786,Sollentuna VK,Tolstoy Krantz Nina Till,krantz nina till tolstoy,,med
+439,2025-26,2786,Sollentuna VK,Lupin Nina Till och,lupin nina och till,,med
+439,2025-26,2786,Sollentuna VK,Harders Eva Till och,eva harders och till,,med
+439,2025-26,2786,Sollentuna VK,Hiller Freja Till och,freja hiller och till,,med
+439,2025-26,2786,Sollentuna VK,Österdahl Linnea Till och,linnea och osterdahl till,,med
+439,2025-26,2787,VBF RIG Falköping,Andreasson Franceska Till och,andreasson franceska och till,,med
+439,2025-26,2787,VBF RIG Falköping,Edlund Malva Till och,edlund malva och till,,med
+439,2025-26,2787,VBF RIG Falköping,Hägglund Lova Till och,hagglund lova och till,,med
+439,2025-26,2787,VBF RIG Falköping,Melin Alicia Till och,alicia melin och till,,med
+439,2025-26,2787,VBF RIG Falköping,Nordlund Alice Till och,alice nordlund och till,,med
+439,2025-26,2787,VBF RIG Falköping,Olofsson Vera Till och,och olofsson till vera,,med
+439,2025-26,2787,VBF RIG Falköping,Schön Lydia Till och,lydia och schon till,,med
+439,2025-26,2787,VBF RIG Falköping,Strandahl Stina Till och,och stina strandahl till,,med
+439,2025-26,2787,VBF RIG Falköping,Svensson Lilly Till och,lilly och svensson till,,med
+439,2025-26,2787,VBF RIG Falköping,Östberg Amanda Till och,amanda och ostberg till,,med
+439,2025-26,2787,VBF RIG Falköping,Rundcrantz Sonja Till och,och rundcrantz sonja till,,med
+439,2025-26,2787,VBF RIG Falköping,Källströmer Ellen Till och,ellen kallstromer och till,,med
+439,2025-26,2787,VBF RIG Falköping,Nordin Ottosson Elsa Till,elsa nordin ottosson till,,med
+439,2025-26,2787,VBF RIG Falköping,Serneke Wolmebrant Cornelia Till,cornelia serneke till wolmebrant,,med
+439,2025-26,2787,VBF RIG Falköping,Vartiainen Emilia Till och,emilia och till vartiainen,,med
+439,2025-26,2787,VBF RIG Falköping,Waldh Astrid Till och,astrid och till waldh,,med
+439,2025-26,2787,VBF RIG Falköping,Welander Ebba Till och,ebba och till welander,,med
+439,2025-26,2787,VBF RIG Falköping,Onema Josephine-véronique Till och,josephine och onema till veronique,,med
+439,2025-26,2787,VBF RIG Falköping,Focardi Alma Till och,alma focardi och till,,med
+439,2025-26,2787,VBF RIG Falköping,Adinger Maja Till och,adinger maja och till,,med
+439,2025-26,2787,VBF RIG Falköping,Berg Maja Till och,berg maja och till,,med
+439,2025-26,2787,VBF RIG Falköping,Elingstam Siri Till och,elingstam och siri till,,med
+439,2025-26,2787,VBF RIG Falköping,Lindquister Astrid Till och,astrid lindquister och till,,med
+439,2025-26,2787,VBF RIG Falköping,Hallin Malin Till och,hallin malin och till,,med
+439,2025-26,2787,VBF RIG Falköping,Hultcrantz Hilma Till och,hilma hultcrantz och till,,med
+439,2025-26,2787,VBF RIG Falköping,Tannerfalk Ebba Till och,ebba och tannerfalk till,,med
+439,2025-26,2787,VBF RIG Falköping,Vikström Linn Till och,linn och till vikstrom,,med

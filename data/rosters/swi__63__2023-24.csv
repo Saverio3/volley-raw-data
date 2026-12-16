@@ -1,93 +1,105 @@
 cid,season,teamid,team,player,nkey,pos,role_raw
-63,2023-24,463,Team 463,Schnegg Kimi,kimi schnegg,L,Libero
-63,2023-24,463,Team 463,Komlodi Dora,dora komlodi,S,Setter
-63,2023-24,463,Team 463,Wildberger Cosima,cosima wildberger,OH,Wing Spiker
-63,2023-24,463,Team 463,Joos Jil Jana,jana jil joos,S,Setter
-63,2023-24,463,Team 463,Marty Alina,alina marty,MB,Middle Blocker
-63,2023-24,463,Team 463,Roe Haley Jane,haley jane roe,OPP,Opposite
-63,2023-24,463,Team 463,Keller Karin,karin keller,MB,Middle Blocker
-63,2023-24,463,Team 463,Bürge Florina,burge florina,MB,Middle Blocker
-63,2023-24,463,Team 463,Purdy Savannah,purdy savannah,OH,Wing Spiker
-63,2023-24,463,Team 463,Schoop Soley,schoop soley,OH,Wing Spiker
-63,2023-24,465,Volleyball Academy,Wenger Svenja,svenja wenger,L,Libero
-63,2023-24,465,Volleyball Academy,Payá Fabienne Cristina,cristina fabienne paya,L,Libero
-63,2023-24,465,Volleyball Academy,Kjosås Mille Solvik,kjosas mille solvik,MB,Middle Blocker
-63,2023-24,465,Volleyball Academy,Maeder Fiona,fiona maeder,OPP,Opposite
-63,2023-24,465,Volleyball Academy,Giroud Sandrine,giroud sandrine,OH,Wing Spiker
-63,2023-24,465,Volleyball Academy,Schibli Ellen Elisabeth,elisabeth ellen schibli,OH,Wing Spiker
-63,2023-24,465,Volleyball Academy,Kellenberger Aline,aline kellenberger,MB,Middle Blocker
-63,2023-24,465,Volleyball Academy,Ammirati Chiara,ammirati chiara,OH,Wing Spiker
-63,2023-24,465,Volleyball Academy,Mico Sindi,mico sindi,OH,Wing Spiker
-63,2023-24,465,Volleyball Academy,Rodriguez Dubé Maria,dube maria rodriguez,OPP,Opposite
-63,2023-24,465,Volleyball Academy,Lüthi Mia,luthi mia,S,Setter
-63,2023-24,465,Volleyball Academy,Zingg Seraina,seraina zingg,MB,Middle Blocker
-63,2023-24,465,Volleyball Academy,Lohrer Alyssa,alyssa lohrer,S,Setter
-63,2023-24,465,Volleyball Academy,Koutsogiannakis Laura,koutsogiannakis laura,OH,Wing Spiker
-63,2023-24,465,Volleyball Academy,STEWART Melissa,melissa stewart,MB,Middle Blocker
-63,2023-24,466,VC Kanti Schaffhausen,Armer Jacque Lynn,armer jacque lynn,MB,Middle Blocker
-63,2023-24,466,VC Kanti Schaffhausen,Cavka Nina,cavka nina,OH,Wing Spiker
-63,2023-24,466,VC Kanti Schaffhausen,Dapic Barbara,barbara dapic,OPP,Opposite
-63,2023-24,466,VC Kanti Schaffhausen,Loffreda Isabella Chiara,chiara isabella loffreda,L,Libero
-63,2023-24,466,VC Kanti Schaffhausen,Çeçen Melis,cecen melis,OH,Wing Spiker
-63,2023-24,466,VC Kanti Schaffhausen,Flory Lindsay Frances,flory frances lindsay,S,Setter
-63,2023-24,467,VBC Cheseaux,Casto Livia,casto livia,OH,Wing Spiker
-63,2023-24,467,VBC Cheseaux,Zurlinden Lea,lea zurlinden,MB,Middle Blocker
-63,2023-24,468,FKB Power Cats Düdingen,Meawad Nada,meawad nada,OH,Wing Spiker
-63,2023-24,468,FKB Power Cats Düdingen,Gasser Anna Chiara,anna chiara gasser,S,Setter
-63,2023-24,468,FKB Power Cats Düdingen,Loosli Anna Stefanie,anna loosli stefanie,OPP,Opposite
-63,2023-24,468,FKB Power Cats Düdingen,Flühmann Leonie,fluhmann leonie,OH,Wing Spiker
-63,2023-24,468,FKB Power Cats Düdingen,Rothenbuehler Larissa,larissa rothenbuehler,MB,Middle Blocker
-63,2023-24,468,FKB Power Cats Düdingen,Gebhardt Carinne Lee,carinne gebhardt lee,S,Setter
-63,2023-24,468,FKB Power Cats Düdingen,Meuth Caroline,caroline meuth,OH,Wing Spiker
-63,2023-24,468,FKB Power Cats Düdingen,Fayad Thana Jena,fayad jena thana,OH,Wing Spiker
-63,2023-24,468,FKB Power Cats Düdingen,Koch Martina,koch martina,MB,Middle Blocker
-63,2023-24,469,Sm'Aesch Pfeffingen,Engel Mathilde,engel mathilde,L,Libero
-63,2023-24,469,Sm'Aesch Pfeffingen,Oude Luttikhuis Nicole,luttikhuis nicole oude,OH,Wing Spiker
-63,2023-24,469,Sm'Aesch Pfeffingen,Uiato Rainette Marita,marita rainette uiato,S,Setter
-63,2023-24,469,Sm'Aesch Pfeffingen,Hellvig Hanna,hanna hellvig,OH,Wing Spiker
-63,2023-24,469,Sm'Aesch Pfeffingen,Kneubühler Magdalena,kneubuhler magdalena,MB,Middle Blocker
-63,2023-24,469,Sm'Aesch Pfeffingen,McKenzie Cara,cara mckenzie,MB,Middle Blocker
-63,2023-24,470,Viteos NUC,Rohrer Marcia Vera,marcia rohrer vera,S,Setter
-63,2023-24,470,Viteos NUC,Delley Caroline,caroline delley,L,Libero
-63,2023-24,470,Viteos NUC,Camélique Tanaïs,camelique tanais,OH,Wing Spiker
-63,2023-24,470,Viteos NUC,Pierret Méline,meline pierret,S,Setter
-63,2023-24,470,Viteos NUC,Dalliard Tabea,dalliard tabea,L,Libero
-63,2023-24,470,Viteos NUC,Henriksen Kelly,henriksen kelly,L,Libero
-63,2023-24,470,Viteos NUC,Branca Fabiana,branca fabiana,MB,Middle Blocker
-63,2023-24,470,Viteos NUC,Scrucca Nina,nina scrucca,OPP,Opposite
-63,2023-24,470,Viteos NUC,Scambray Tia,scambray tia,OH,Wing Spiker
-63,2023-24,470,Viteos NUC,Chappatte Kimy,chappatte kimy,L,Libero
-63,2023-24,470,Viteos NUC,Lengweiler Amélie,amelie lengweiler,OH,Wing Spiker
-63,2023-24,471,BIWI VFM,Alessi Lisa,alessi lisa,MB,Middle Blocker
-63,2023-24,471,BIWI VFM,Steiner Sarah,sarah steiner,MB,Middle Blocker
-63,2023-24,471,BIWI VFM,Faivet Eloane,eloane faivet,OH,Wing Spiker
-63,2023-24,471,BIWI VFM,Chappatte Zora,chappatte zora,L,Libero
-63,2023-24,471,BIWI VFM,Bonardi Leticia,bonardi leticia,OPP,Opposite
-63,2023-24,471,BIWI VFM,Popic Tamara,popic tamara,S,Setter
-63,2023-24,471,BIWI VFM,Morandi Raphaela,morandi raphaela,S,Setter
-63,2023-24,471,BIWI VFM,Duleva Nikol,duleva nikol,OH,Wing Spiker
-63,2023-24,471,BIWI VFM,Tschanz Carine,carine tschanz,OPP,Opposite
-63,2023-24,476,Team 476,Mariani Lavinia,lavinia mariani,MB,Middle Blocker
-63,2023-24,476,Team 476,Hoogers Puck,hoogers puck,OH,Wing Spiker
-63,2023-24,476,Team 476,Allard Averie Sarah,allard averie sarah,S,Setter
-63,2023-24,476,Team 476,Garovi Julia,garovi julia,MB,Middle Blocker
-63,2023-24,476,Team 476,Caraballo Samaret,caraballo samaret,OH,Wing Spiker
-63,2023-24,476,Team 476,Colombo Isabella,colombo isabella,OH,Wing Spiker
-63,2023-24,476,Team 476,Sordo Alessia,alessia sordo,OPP,Opposite
-63,2023-24,476,Team 476,Mortati Giulia,giulia mortati,S,Setter
-63,2023-24,476,Team 476,Rè Victoria,re victoria,OH,Wing Spiker
-63,2023-24,476,Team 476,Rigon Giulia,giulia rigon,MB,Middle Blocker
-63,2023-24,476,Team 476,Cosulich Martinez Maria Luz,cosulich luz maria martinez,S,Setter
-63,2023-24,476,Team 476,KNUTTI Flavia,flavia knutti,L,Libero
-63,2023-24,476,Team 476,Campos Batista Fernanda Angelica,angelica batista campos fernanda,MB,Middle Blocker
-63,2023-24,476,Team 476,Nikolova Simona,nikolova simona,OPP,Opposite
-63,2023-24,476,Team 476,Lymareva Olena,lymareva olena,OH,Wing Spiker
-63,2023-24,476,Team 476,Leban Selena,leban selena,OH,Wing Spiker
-63,2023-24,479,Genève Volley,Warren Kennedy,kennedy warren,OH,Wing Spiker
-63,2023-24,479,Genève Volley,Lyklema Hyke,hyke lyklema,S,Setter
-63,2023-24,479,Genève Volley,Reesink Florien,florien reesink,L,Libero
-63,2023-24,479,Genève Volley,Biermann Sally,biermann sally,MB,Middle Blocker
-63,2023-24,499,VBC Glaronia,Wirz Jeanina,jeanina wirz,MB,Middle Blocker
-63,2023-24,499,VBC Glaronia,Mazzoleni Joanna,joanna mazzoleni,MB,Middle Blocker
-63,2023-24,499,VBC Glaronia,Schnyder Romina,romina schnyder,L,Libero
-63,2023-24,499,VBC Glaronia,DJURIC Nadja,djuric nadja,S,Setter
+63,2023-24,463,Team 463,Schnegg Kimi Ends,ends kimi schnegg,,at
+63,2023-24,463,Team 463,Komlodi Dora Ends,dora ends komlodi,,at
+63,2023-24,463,Team 463,Wildberger Cosima Ends,cosima ends wildberger,,at
+63,2023-24,463,Team 463,Joos Jil Jana Ends,ends jana jil joos,,at
+63,2023-24,463,Team 463,Marty Alina Ends,alina ends marty,,at
+63,2023-24,463,Team 463,Roe Haley Jane Ends,ends haley jane roe,,at
+63,2023-24,463,Team 463,Keller Karin Ends,ends karin keller,,at
+63,2023-24,463,Team 463,Bürge Florina Ends,burge ends florina,,at
+63,2023-24,463,Team 463,Purdy Savannah Ends,ends purdy savannah,,at
+63,2023-24,463,Team 463,Schoop Soley Ends,ends schoop soley,,at
+63,2023-24,465,Volleyball Academy,Loretan Anne-Sophie Ends,anne ends loretan sophie,,at
+63,2023-24,465,Volleyball Academy,Wenger Svenja Ends,ends svenja wenger,,at
+63,2023-24,465,Volleyball Academy,Payá Fabienne Cristina Ends,cristina ends fabienne paya,,at
+63,2023-24,465,Volleyball Academy,Kjosås Mille Solvik Ends,ends kjosas mille solvik,,at
+63,2023-24,465,Volleyball Academy,Maeder Fiona Ends,ends fiona maeder,,at
+63,2023-24,465,Volleyball Academy,Giroud Sandrine Ends,ends giroud sandrine,,at
+63,2023-24,465,Volleyball Academy,Schibli Ellen Elisabeth Ends,elisabeth ellen ends schibli,,at
+63,2023-24,465,Volleyball Academy,Kellenberger Aline Ends,aline ends kellenberger,,at
+63,2023-24,465,Volleyball Academy,Ammirati Chiara Ends,ammirati chiara ends,,at
+63,2023-24,465,Volleyball Academy,Mico Sindi Ends,ends mico sindi,,at
+63,2023-24,465,Volleyball Academy,Rodriguez Dubé Maria Ends,dube ends maria rodriguez,,at
+63,2023-24,465,Volleyball Academy,Lüthi Mia Ends,ends luthi mia,,at
+63,2023-24,465,Volleyball Academy,Zingg Seraina Ends,ends seraina zingg,,at
+63,2023-24,465,Volleyball Academy,Lohrer Alyssa Ends,alyssa ends lohrer,,at
+63,2023-24,465,Volleyball Academy,Koutsogiannakis Laura Ends,ends koutsogiannakis laura,,at
+63,2023-24,465,Volleyball Academy,STEWART Melissa Ends,ends melissa stewart,,at
+63,2023-24,466,VC Kanti Schaffhausen,Armer Jacque Lynn Ends,armer ends jacque lynn,,at
+63,2023-24,466,VC Kanti Schaffhausen,Cavka Nina Ends,cavka ends nina,,at
+63,2023-24,466,VC Kanti Schaffhausen,Dapic Barbara Ends,barbara dapic ends,,at
+63,2023-24,466,VC Kanti Schaffhausen,Loffreda Isabella Chiara Ends,chiara ends isabella loffreda,,at
+63,2023-24,466,VC Kanti Schaffhausen,Çeçen Melis Ends,cecen ends melis,,at
+63,2023-24,466,VC Kanti Schaffhausen,Flory Lindsay Frances Ends,ends flory frances lindsay,,at
+63,2023-24,467,VBC Cheseaux,Rackel Maia Ends,ends maia rackel,,at
+63,2023-24,467,VBC Cheseaux,Waeber Anaïs Ends,anais ends waeber,,at
+63,2023-24,467,VBC Cheseaux,Casto Livia Ends,casto ends livia,,at
+63,2023-24,467,VBC Cheseaux,Casto Délia Ends,casto delia ends,,at
+63,2023-24,467,VBC Cheseaux,Harrison Lauren Ends,ends harrison lauren,,at
+63,2023-24,467,VBC Cheseaux,Zurlinden Lea Ends,ends lea zurlinden,,at
+63,2023-24,467,VBC Cheseaux,Granvorka Inès Ends,ends granvorka ines,,at
+63,2023-24,467,VBC Cheseaux,Guyot Léonor Ends,ends guyot leonor,,at
+63,2023-24,468,FKB Power Cats Düdingen,Wieland Sarina Ends,ends sarina wieland,,at
+63,2023-24,468,FKB Power Cats Düdingen,Meawad Nada Ends,ends meawad nada,,at
+63,2023-24,468,FKB Power Cats Düdingen,Gasser Anna Chiara Ends,anna chiara ends gasser,,at
+63,2023-24,468,FKB Power Cats Düdingen,Loosli Anna Stefanie Ends,anna ends loosli stefanie,,at
+63,2023-24,468,FKB Power Cats Düdingen,Flühmann Leonie Ends,ends fluhmann leonie,,at
+63,2023-24,468,FKB Power Cats Düdingen,Rothenbuehler Larissa Ends,ends larissa rothenbuehler,,at
+63,2023-24,468,FKB Power Cats Düdingen,Gebhardt Carinne Lee Ends,carinne ends gebhardt lee,,at
+63,2023-24,468,FKB Power Cats Düdingen,Meuth Caroline Ends,caroline ends meuth,,at
+63,2023-24,468,FKB Power Cats Düdingen,Fayad Thana Jena Ends,ends fayad jena thana,,at
+63,2023-24,468,FKB Power Cats Düdingen,Koch Martina Ends,ends koch martina,,at
+63,2023-24,469,Sm'Aesch Pfeffingen,Brčić Bernarda Ends,bernarda brcic ends,,at
+63,2023-24,469,Sm'Aesch Pfeffingen,Gempeler Mara Ends,ends gempeler mara,,at
+63,2023-24,469,Sm'Aesch Pfeffingen,Engel Mathilde Ends,ends engel mathilde,,at
+63,2023-24,469,Sm'Aesch Pfeffingen,Oude Luttikhuis Nicole Ends,ends luttikhuis nicole oude,,at
+63,2023-24,469,Sm'Aesch Pfeffingen,Uiato Rainette Marita Ends,ends marita rainette uiato,,at
+63,2023-24,469,Sm'Aesch Pfeffingen,Hellvig Hanna Ends,ends hanna hellvig,,at
+63,2023-24,469,Sm'Aesch Pfeffingen,Kneubühler Magdalena Ends,ends kneubuhler magdalena,,at
+63,2023-24,469,Sm'Aesch Pfeffingen,McKenzie Cara Ends,cara ends mckenzie,,at
+63,2023-24,470,Viteos NUC,Rohrer Marcia Vera Ends,ends marcia rohrer vera,,at
+63,2023-24,470,Viteos NUC,Delley Caroline Ends,caroline delley ends,,at
+63,2023-24,470,Viteos NUC,Camélique Tanaïs Ends,camelique ends tanais,,at
+63,2023-24,470,Viteos NUC,Pierret Méline Ends,ends meline pierret,,at
+63,2023-24,470,Viteos NUC,Dalliard Tabea Ends,dalliard ends tabea,,at
+63,2023-24,470,Viteos NUC,Henriksen Kelly Ends,ends henriksen kelly,,at
+63,2023-24,470,Viteos NUC,Branca Fabiana Ends,branca ends fabiana,,at
+63,2023-24,470,Viteos NUC,Scrucca Nina Ends,ends nina scrucca,,at
+63,2023-24,470,Viteos NUC,Scambray Tia Ends,ends scambray tia,,at
+63,2023-24,470,Viteos NUC,Chappatte Kimy Ends,chappatte ends kimy,,at
+63,2023-24,470,Viteos NUC,Lengweiler Amélie Ends,amelie ends lengweiler,,at
+63,2023-24,471,BIWI VFM,Alessi Lisa Ends,alessi ends lisa,,at
+63,2023-24,471,BIWI VFM,Steiner Sarah Ends,ends sarah steiner,,at
+63,2023-24,471,BIWI VFM,Faivet Eloane Ends,eloane ends faivet,,at
+63,2023-24,471,BIWI VFM,Chappatte Zora Ends,chappatte ends zora,,at
+63,2023-24,471,BIWI VFM,Bonardi Leticia Ends,bonardi ends leticia,,at
+63,2023-24,471,BIWI VFM,Popic Tamara Ends,ends popic tamara,,at
+63,2023-24,471,BIWI VFM,Morandi Raphaela Ends,ends morandi raphaela,,at
+63,2023-24,471,BIWI VFM,Duleva Nikol Ends,duleva ends nikol,,at
+63,2023-24,471,BIWI VFM,Tschanz Carine Ends,carine ends tschanz,,at
+63,2023-24,476,Team 476,Mariani Lavinia Ends,ends lavinia mariani,,at
+63,2023-24,476,Team 476,Hoogers Puck Ends,ends hoogers puck,,at
+63,2023-24,476,Team 476,Allard Averie Sarah Ends,allard averie ends sarah,,at
+63,2023-24,476,Team 476,Garovi Julia Ends,ends garovi julia,,at
+63,2023-24,476,Team 476,Caraballo Samaret Ends,caraballo ends samaret,,at
+63,2023-24,476,Team 476,Colombo Isabella Ends,colombo ends isabella,,at
+63,2023-24,476,Team 476,Sordo Alessia Ends,alessia ends sordo,,at
+63,2023-24,476,Team 476,Mortati Giulia Ends,ends giulia mortati,,at
+63,2023-24,476,Team 476,Rè Victoria Ends,ends re victoria,,at
+63,2023-24,476,Team 476,Rigon Giulia Ends,ends giulia rigon,,at
+63,2023-24,476,Team 476,Cosulich Martinez Maria Luz,cosulich luz maria martinez,,at
+63,2023-24,476,Team 476,KNUTTI Flavia Ends,ends flavia knutti,,at
+63,2023-24,476,Team 476,Campos Batista Fernanda Angelica,angelica batista campos fernanda,,at
+63,2023-24,476,Team 476,Nikolova Simona Ends,ends nikolova simona,,at
+63,2023-24,476,Team 476,Lymareva Olena Ends,ends lymareva olena,,at
+63,2023-24,476,Team 476,Leban Selena Ends,ends leban selena,,at
+63,2023-24,479,Genève Volley,Warren Kennedy Ends,ends kennedy warren,,at
+63,2023-24,479,Genève Volley,Lyklema Hyke Ends,ends hyke lyklema,,at
+63,2023-24,479,Genève Volley,Reesink Florien Ends,ends florien reesink,,at
+63,2023-24,479,Genève Volley,Biermann Sally Ends,biermann ends sally,,at
+63,2023-24,499,VBC Glaronia,Wirz Jeanina Ends,ends jeanina wirz,,at
+63,2023-24,499,VBC Glaronia,Mazzoleni Joanna Ends,ends joanna mazzoleni,,at
+63,2023-24,499,VBC Glaronia,Schnyder Romina Ends,ends romina schnyder,,at
+63,2023-24,499,VBC Glaronia,Egger Michelle Ends,egger ends michelle,,at
+63,2023-24,499,VBC Glaronia,DJURIC Nadja Ends,djuric ends nadja,,at
+63,2023-24,499,VBC Glaronia,Szczyrba Daria Ends,daria ends szczyrba,,at

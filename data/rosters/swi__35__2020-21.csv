@@ -1,91 +1,93 @@
 cid,season,teamid,team,player,nkey,pos,role_raw
-35,2020-21,268,Team 268,Inauen Jil,inauen jil,OH,Wing Spiker
-35,2020-21,268,Team 268,Mazzoleni Joanna,joanna mazzoleni,MB,Middle Blocker
-35,2020-21,268,Team 268,Schnyder Romina,romina schnyder,L,Libero
-35,2020-21,268,Team 268,Sacher Diana Alexandra,alexandra diana sacher,OH,Wing Spiker
-35,2020-21,268,Team 268,Maciagowski Gabriela,gabriela maciagowski,OPP,Opposite
-35,2020-21,268,Team 268,Condotta Laura,condotta laura,OH,Wing Spiker
-35,2020-21,268,Team 268,Renko-Ilic Rudy,ilic renko rudy,S,Setter
-35,2020-21,271,VC Kanti Schaffhausen,Habegger Viviane Alisha,alisha habegger viviane,L,Libero
-35,2020-21,271,VC Kanti Schaffhausen,Kunz Melanie,kunz melanie,S,Setter
-35,2020-21,271,VC Kanti Schaffhausen,Watson Karis Elizabeth,elizabeth karis watson,MB,Middle Blocker
-35,2020-21,271,VC Kanti Schaffhausen,Fricano Taylor,fricano taylor,OPP,Opposite
-35,2020-21,271,VC Kanti Schaffhausen,Corbach Maelle,corbach maelle,OH,Wing Spiker
-35,2020-21,271,VC Kanti Schaffhausen,Reiser Miriam,miriam reiser,OPP,Opposite
-35,2020-21,271,VC Kanti Schaffhausen,Silge Wiebke,silge wiebke,MB,Middle Blocker
-35,2020-21,271,VC Kanti Schaffhausen,Hasler Lara Gabriela,gabriela hasler lara,L,Libero
-35,2020-21,271,VC Kanti Schaffhausen,Cukseeva Natalia,cukseeva natalia,OH,Wing Spiker
-35,2020-21,271,VC Kanti Schaffhausen,Kosma Sofia,kosma sofia,OH,Wing Spiker
-35,2020-21,271,VC Kanti Schaffhausen,Meier Monika,meier monika,OH,Wing Spiker
-35,2020-21,272,VBC Cheseaux,Casto Livia,casto livia,OPP,Opposite
-35,2020-21,272,VBC Cheseaux,Durussel Aurélie,aurelie durussel,S,Setter
-35,2020-21,272,VBC Cheseaux,Zurbuchen Lorena,lorena zurbuchen,S,Setter
-35,2020-21,272,VBC Cheseaux,Taylor Nikki,nikki taylor,OPP,Opposite
-35,2020-21,272,VBC Cheseaux,Granvorka Inès,granvorka ines,OH,Wing Spiker
-35,2020-21,272,VBC Cheseaux,Kostadinova Violeta,kostadinova violeta,MB,Middle Blocker
-35,2020-21,272,VBC Cheseaux,Wolowicz Margaret,margaret wolowicz,MB,Middle Blocker
-35,2020-21,272,VBC Cheseaux,Borges Teixeira da Silva Julia,borges da julia silva teixeira,OH,Wing Spiker
-35,2020-21,273,Team 273,Eiholzer Nicole Jasmine,eiholzer jasmine nicole,OPP,Opposite
-35,2020-21,273,Team 273,Kjelstrup Trine Noer,kjelstrup noer trine,OPP,Opposite
-35,2020-21,273,Team 273,Giustino Rachel,giustino rachel,OH,Wing Spiker
-35,2020-21,273,Team 273,WIeland Sarina,sarina wieland,OH,Wing Spiker
-35,2020-21,274,Sm'Aesch Pfeffingen,Oleksak Katherine,katherine oleksak,S,Setter
-35,2020-21,274,Sm'Aesch Pfeffingen,Olga Bogdanova,bogdanova olga,OH,Wing Spiker
-35,2020-21,274,Sm'Aesch Pfeffingen,Bates Kelli,bates kelli,OH,Wing Spiker
-35,2020-21,274,Sm'Aesch Pfeffingen,Duello Madison,duello madison,OPP,Opposite
-35,2020-21,275,Viteos NUC,Perret Amélie,amelie perret,S,Setter
-35,2020-21,275,Viteos NUC,Müller Lisa,lisa muller,OH,Wing Spiker
-35,2020-21,275,Viteos NUC,Rohrer Marcia Vera,marcia rohrer vera,S,Setter
-35,2020-21,275,Viteos NUC,Page Lauren,lauren page,MB,Middle Blocker
-35,2020-21,275,Viteos NUC,Engel Mathilde,engel mathilde,L,Libero
-35,2020-21,275,Viteos NUC,Boillat Elise,boillat elise,OH,Wing Spiker
-35,2020-21,275,Viteos NUC,De Micheli Alix,alix de micheli,OPP,Opposite
-35,2020-21,275,Viteos NUC,Wassner Olivia,olivia wassner,S,Setter
-35,2020-21,276,ZESAR-VFM,Rebetez Eloïse,eloise rebetez,S,Setter
-35,2020-21,276,ZESAR-VFM,Simonin Camille,camille simonin,MB,Middle Blocker
-35,2020-21,276,ZESAR-VFM,Vlasic Jurja,jurja vlasic,S,Setter
-35,2020-21,276,ZESAR-VFM,Weber Audrey,audrey weber,S,Setter
-35,2020-21,276,ZESAR-VFM,Gomes Sarah,gomes sarah,OH,Wing Spiker
-35,2020-21,276,ZESAR-VFM,Sène Lisa,lisa sene,OH,Wing Spiker
-35,2020-21,276,ZESAR-VFM,Vallat Elise,elise vallat,MB,Middle Blocker
-35,2020-21,276,ZESAR-VFM,Ivonne Montano,ivonne montano,OPP,Opposite
-35,2020-21,280,Team 280,Vögtlin Diandra,diandra vogtlin,MB,Middle Blocker
-35,2020-21,280,Team 280,Doyat Noa,doyat noa,L,Libero
-35,2020-21,280,Team 280,Slover Taylor,slover taylor,OH,Wing Spiker
-35,2020-21,280,Team 280,Sellitto Lara,lara sellitto,MB,Middle Blocker
-35,2020-21,280,Team 280,Bissig Laura,bissig laura,OH,Wing Spiker
-35,2020-21,280,Team 280,Fernandez Martina,fernandez martina,OPP,Opposite
-35,2020-21,280,Team 280,Panagiota Dioti,dioti panagiota,OPP,Opposite
-35,2020-21,280,Team 280,Bajde Anna Maria,anna bajde maria,S,Setter
-35,2020-21,280,Team 280,Rigon Giulia,giulia rigon,MB,Middle Blocker
-35,2020-21,280,Team 280,Albertini Elis,albertini elis,S,Setter
-35,2020-21,280,Team 280,Magnaghi sofia,magnaghi sofia,OH,Wing Spiker
-35,2020-21,280,Team 280,Groninger Lotte,groninger lotte,S,Setter
-35,2020-21,280,Team 280,Mortati Arianna,arianna mortati,OH,Wing Spiker
-35,2020-21,280,Team 280,Terry Lauryn,lauryn terry,MB,Middle Blocker
-35,2020-21,283,Genève Volley,Schouwey Mallaury,mallaury schouwey,S,Setter
-35,2020-21,283,Genève Volley,Rusek Olivia,olivia rusek,OH,Wing Spiker
-35,2020-21,283,Genève Volley,Guyot Léonor,guyot leonor,S,Setter
-35,2020-21,283,Genève Volley,Roman Ioana,ioana roman,MB,Middle Blocker
-35,2020-21,283,Genève Volley,Ruschetta Emma,emma ruschetta,OH,Wing Spiker
-35,2020-21,283,Genève Volley,Bielinski Alexandra,alexandra bielinski,OPP,Opposite
-35,2020-21,283,Genève Volley,Dancheva Maria,dancheva maria,OPP,Opposite
-35,2020-21,283,Genève Volley,Philippi Léa,lea philippi,OH,Wing Spiker
-35,2020-21,283,Genève Volley,Bartu Yonca,bartu yonca,OH,Wing Spiker
-35,2020-21,283,Genève Volley,Lundvall Diana,diana lundvall,OH,Wing Spiker
-35,2020-21,283,Genève Volley,Klopfenstein Marie-Hélène,helene klopfenstein marie,MB,Middle Blocker
-35,2020-21,283,Genève Volley,Wirz Jeanina,jeanina wirz,MB,Middle Blocker
-35,2020-21,283,Genève Volley,Brunat Laetitia,brunat laetitia,MB,Middle Blocker
-35,2020-21,283,Genève Volley,Oseghale Tryphosa,oseghale tryphosa,MB,Middle Blocker
-35,2020-21,304,Groupe E Valtra,Quiot Lauriane,lauriane quiot,L,Libero
-35,2020-21,304,Groupe E Valtra,Kalhousova Lucie,kalhousova lucie,OPP,Opposite
-35,2020-21,304,Groupe E Valtra,Mehmetaj Elodie,elodie mehmetaj,OH,Wing Spiker
-35,2020-21,304,Groupe E Valtra,Fabien Solenn,fabien solenn,OH,Wing Spiker
-35,2020-21,304,Groupe E Valtra,Fretzios Anastasia,anastasia fretzios,MB,Middle Blocker
-35,2020-21,304,Groupe E Valtra,Suhr Josephine,josephine suhr,OH,Wing Spiker
-35,2020-21,304,Groupe E Valtra,Gwerder Vanessa,gwerder vanessa,MB,Middle Blocker
-35,2020-21,304,Groupe E Valtra,Izquierdo Blanca,blanca izquierdo,S,Setter
-35,2020-21,304,Groupe E Valtra,José da Silva Ana Paula,ana da jose paula silva,OH,Wing Spiker
-35,2020-21,304,Groupe E Valtra,Kurtaliqi Lejla,kurtaliqi lejla,L,Libero
-35,2020-21,304,Groupe E Valtra,Schaber Alexandra,alexandra schaber,MB,Middle Blocker
-35,2020-21,304,Groupe E Valtra,Groninger Lotte,groninger lotte,S,Setter
+35,2020-21,268,Team 268,Inauen Jil Ends,ends inauen jil,,at
+35,2020-21,268,Team 268,Mazzoleni Joanna Ends,ends joanna mazzoleni,,at
+35,2020-21,268,Team 268,Schnyder Romina Ends,ends romina schnyder,,at
+35,2020-21,268,Team 268,Sacher Diana Alexandra Ends,alexandra diana ends sacher,,at
+35,2020-21,268,Team 268,Maciagowski Gabriela Ends,ends gabriela maciagowski,,at
+35,2020-21,268,Team 268,Condotta Laura Ends,condotta ends laura,,at
+35,2020-21,268,Team 268,Renko-Ilic Rudy Ends,ends ilic renko rudy,,at
+35,2020-21,271,VC Kanti Schaffhausen,Habegger Viviane Alisha Ends,alisha ends habegger viviane,,at
+35,2020-21,271,VC Kanti Schaffhausen,Kunz Melanie Ends,ends kunz melanie,,at
+35,2020-21,271,VC Kanti Schaffhausen,Watson Karis Elizabeth Ends,elizabeth ends karis watson,,at
+35,2020-21,271,VC Kanti Schaffhausen,Fricano Taylor Ends,ends fricano taylor,,at
+35,2020-21,271,VC Kanti Schaffhausen,Corbach Maelle Ends,corbach ends maelle,,at
+35,2020-21,271,VC Kanti Schaffhausen,Reiser Miriam Ends,ends miriam reiser,,at
+35,2020-21,271,VC Kanti Schaffhausen,Silge Wiebke Ends,ends silge wiebke,,at
+35,2020-21,271,VC Kanti Schaffhausen,Hasler Lara Gabriela Ends,ends gabriela hasler lara,,at
+35,2020-21,271,VC Kanti Schaffhausen,Cukseeva Natalia Ends,cukseeva ends natalia,,at
+35,2020-21,271,VC Kanti Schaffhausen,Kosma Sofia Ends,ends kosma sofia,,at
+35,2020-21,271,VC Kanti Schaffhausen,Meier Monika Ends,ends meier monika,,at
+35,2020-21,272,VBC Cheseaux,Casto Livia Ends,casto ends livia,,at
+35,2020-21,272,VBC Cheseaux,Durussel Aurélie Ends,aurelie durussel ends,,at
+35,2020-21,272,VBC Cheseaux,Zurbuchen Lorena Ends,ends lorena zurbuchen,,at
+35,2020-21,272,VBC Cheseaux,Taylor Nikki Ends,ends nikki taylor,,at
+35,2020-21,272,VBC Cheseaux,Granvorka Inès Ends,ends granvorka ines,,at
+35,2020-21,272,VBC Cheseaux,Kostadinova Violeta Ends,ends kostadinova violeta,,at
+35,2020-21,272,VBC Cheseaux,Wolowicz Margaret Ends,ends margaret wolowicz,,at
+35,2020-21,272,VBC Cheseaux,Borges Teixeira da Silva,borges da silva teixeira,,at
+35,2020-21,273,Team 273,Eiholzer Nicole Jasmine Ends,eiholzer ends jasmine nicole,,at
+35,2020-21,273,Team 273,Kjelstrup Trine Noer Ends,ends kjelstrup noer trine,,at
+35,2020-21,273,Team 273,Giustino Rachel Ends,ends giustino rachel,,at
+35,2020-21,273,Team 273,WIeland Sarina Ends,ends sarina wieland,,at
+35,2020-21,274,Sm'Aesch Pfeffingen,Oleksak Katherine Ends,ends katherine oleksak,,at
+35,2020-21,274,Sm'Aesch Pfeffingen,Olga Bogdanova Ends,bogdanova ends olga,,at
+35,2020-21,274,Sm'Aesch Pfeffingen,Bates Kelli Ends,bates ends kelli,,at
+35,2020-21,274,Sm'Aesch Pfeffingen,Duello Madison Ends,duello ends madison,,at
+35,2020-21,275,Viteos NUC,Perret Amélie Ends,amelie ends perret,,at
+35,2020-21,275,Viteos NUC,Müller Lisa Ends,ends lisa muller,,at
+35,2020-21,275,Viteos NUC,Rohrer Marcia Vera Ends,ends marcia rohrer vera,,at
+35,2020-21,275,Viteos NUC,Page Lauren Ends,ends lauren page,,at
+35,2020-21,275,Viteos NUC,Engel Mathilde Ends,ends engel mathilde,,at
+35,2020-21,275,Viteos NUC,Boillat Elise Ends,boillat elise ends,,at
+35,2020-21,275,Viteos NUC,De Micheli Alix Ends,alix de ends micheli,,at
+35,2020-21,275,Viteos NUC,Wassner Olivia Ends,ends olivia wassner,,at
+35,2020-21,276,ZESAR-VFM,Rebetez Eloïse Ends,eloise ends rebetez,,at
+35,2020-21,276,ZESAR-VFM,Simonin Camille Ends,camille ends simonin,,at
+35,2020-21,276,ZESAR-VFM,Vlasic Jurja Ends,ends jurja vlasic,,at
+35,2020-21,276,ZESAR-VFM,Weber Audrey Ends,audrey ends weber,,at
+35,2020-21,276,ZESAR-VFM,Gomes Sarah Ends,ends gomes sarah,,at
+35,2020-21,276,ZESAR-VFM,Sène Lisa Ends,ends lisa sene,,at
+35,2020-21,276,ZESAR-VFM,Vallat Elise Ends,elise ends vallat,,at
+35,2020-21,276,ZESAR-VFM,Ivonne Montano Ends,ends ivonne montano,,at
+35,2020-21,280,Team 280,Vögtlin Diandra Ends,diandra ends vogtlin,,at
+35,2020-21,280,Team 280,Doyat Noa Ends,doyat ends noa,,at
+35,2020-21,280,Team 280,Slover Taylor Ends,ends slover taylor,,at
+35,2020-21,280,Team 280,Sellitto Lara Ends,ends lara sellitto,,at
+35,2020-21,280,Team 280,Bissig Laura Ends,bissig ends laura,,at
+35,2020-21,280,Team 280,Bissig Lisa Ends,bissig ends lisa,,at
+35,2020-21,280,Team 280,Fernandez Martina Ends,ends fernandez martina,,at
+35,2020-21,280,Team 280,Panagiota Dioti Ends,dioti ends panagiota,,at
+35,2020-21,280,Team 280,Bajde Anna Maria Ends,anna bajde ends maria,,at
+35,2020-21,280,Team 280,Rigon Giulia Ends,ends giulia rigon,,at
+35,2020-21,280,Team 280,Albertini Elis Ends,albertini elis ends,,at
+35,2020-21,280,Team 280,Magnaghi sofia Ends,ends magnaghi sofia,,at
+35,2020-21,280,Team 280,Groninger Lotte Ends,ends groninger lotte,,at
+35,2020-21,280,Team 280,Mortati Arianna Ends,arianna ends mortati,,at
+35,2020-21,280,Team 280,Terry Lauryn Ends,ends lauryn terry,,at
+35,2020-21,283,Genève Volley,Schouwey Mallaury Ends,ends mallaury schouwey,,at
+35,2020-21,283,Genève Volley,Rusek Olivia Ends,ends olivia rusek,,at
+35,2020-21,283,Genève Volley,Guyot Léonor Ends,ends guyot leonor,,at
+35,2020-21,283,Genève Volley,Roman Ioana Ends,ends ioana roman,,at
+35,2020-21,283,Genève Volley,Ruschetta Emma Ends,emma ends ruschetta,,at
+35,2020-21,283,Genève Volley,Bielinski Alexandra Ends,alexandra bielinski ends,,at
+35,2020-21,283,Genève Volley,Dancheva Maria Ends,dancheva ends maria,,at
+35,2020-21,283,Genève Volley,Philippi Léa Ends,ends lea philippi,,at
+35,2020-21,283,Genève Volley,Bartu Yonca Ends,bartu ends yonca,,at
+35,2020-21,283,Genève Volley,Lundvall Diana Ends,diana ends lundvall,,at
+35,2020-21,283,Genève Volley,Klopfenstein Marie-Hélène Ends,ends helene klopfenstein marie,,at
+35,2020-21,283,Genève Volley,Wirz Jeanina Ends,ends jeanina wirz,,at
+35,2020-21,283,Genève Volley,Brunat Laetitia Ends,brunat ends laetitia,,at
+35,2020-21,283,Genève Volley,Oseghale Tryphosa Ends,ends oseghale tryphosa,,at
+35,2020-21,304,Groupe E Valtra,Quiot Lauriane Ends,ends lauriane quiot,,at
+35,2020-21,304,Groupe E Valtra,Kalhousova Lucie Ends,ends kalhousova lucie,,at
+35,2020-21,304,Groupe E Valtra,Mehmetaj Elodie Ends,elodie ends mehmetaj,,at
+35,2020-21,304,Groupe E Valtra,Fabien Solenn Ends,ends fabien solenn,,at
+35,2020-21,304,Groupe E Valtra,Nunes Rachel Ends,ends nunes rachel,,at
+35,2020-21,304,Groupe E Valtra,Fretzios Anastasia Ends,anastasia ends fretzios,,at
+35,2020-21,304,Groupe E Valtra,Suhr Josephine Ends,ends josephine suhr,,at
+35,2020-21,304,Groupe E Valtra,Gwerder Vanessa Ends,ends gwerder vanessa,,at
+35,2020-21,304,Groupe E Valtra,Izquierdo Blanca Ends,blanca ends izquierdo,,at
+35,2020-21,304,Groupe E Valtra,José da Silva Ana,ana da jose silva,,at
+35,2020-21,304,Groupe E Valtra,Kurtaliqi Lejla Ends,ends kurtaliqi lejla,,at
+35,2020-21,304,Groupe E Valtra,Schaber Alexandra Ends,alexandra ends schaber,,at
+35,2020-21,304,Groupe E Valtra,Groninger Lotte Ends,ends groninger lotte,,at

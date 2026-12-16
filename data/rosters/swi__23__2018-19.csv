@@ -1,75 +1,78 @@
 cid,season,teamid,team,player,nkey,pos,role_raw
-23,2018-19,148,VC Kanti Schaffhausen,Mebus Anna,anna mebus,S,Setter
-23,2018-19,148,VC Kanti Schaffhausen,Fiechter Jasmine,fiechter jasmine,OH,Wing Spiker
-23,2018-19,148,VC Kanti Schaffhausen,Zwanenburg Daphne,daphne zwanenburg,OH,Wing Spiker
-23,2018-19,148,VC Kanti Schaffhausen,Wagner Jessica,jessica wagner,MB,Middle Blocker
-23,2018-19,148,VC Kanti Schaffhausen,Klaric Karla,karla klaric,OH,Wing Spiker
-23,2018-19,149,VBC Cheseaux,Baird Cassidy,baird cassidy,OH,Wing Spiker
-23,2018-19,149,VBC Cheseaux,Schmid Sarah,sarah schmid,MB,Middle Blocker
-23,2018-19,149,VBC Cheseaux,Arsovic Aleksandra,aleksandra arsovic,OH,Wing Spiker
-23,2018-19,149,VBC Cheseaux,Simic Pauline,pauline simic,OPP,Opposite
-23,2018-19,149,VBC Cheseaux,De Micheli Alix,alix de micheli,OH,Wing Spiker
-23,2018-19,149,VBC Cheseaux,Trezzini Ioanna,ioanna trezzini,OH,Wing Spiker
-23,2018-19,149,VBC Cheseaux,Hämmerli Oriane,hammerli oriane,S,Setter
-23,2018-19,149,VBC Cheseaux,Schnetzer Marie,marie schnetzer,MB,Middle Blocker
-23,2018-19,149,VBC Cheseaux,Freymond Thaïs,freymond thais,OH,Wing Spiker
-23,2018-19,150,Team 150,Portmann Noemi,noemi portmann,L,Libero
-23,2018-19,150,Team 150,Kressler Anouk,anouk kressler,OH,Wing Spiker
-23,2018-19,150,Team 150,Pickrell Cassidy,cassidy pickrell,OPP,Opposite
-23,2018-19,150,Team 150,Sprumont Chloé Laurence Louise,chloe laurence louise sprumont,OH,Wing Spiker
-23,2018-19,150,Team 150,Beamish Brianna,beamish brianna,OH,Wing Spiker
-23,2018-19,150,Team 150,Sulser Samira,samira sulser,MB,Middle Blocker
-23,2018-19,150,Team 150,Wieland Sarina,sarina wieland,OH,Wing Spiker
-23,2018-19,150,Team 150,Kressler Zoé,kressler zoe,S,Setter
-23,2018-19,151,Sm'Aesch Pfeffingen,Kristen Hahn,hahn kristen,L,Libero
-23,2018-19,151,Sm'Aesch Pfeffingen,von Piekartz Tess,piekartz tess von,S,Setter
-23,2018-19,151,Sm'Aesch Pfeffingen,Schottroff Gabi,gabi schottroff,MB,Middle Blocker
-23,2018-19,151,Sm'Aesch Pfeffingen,Chrtianska Monika,chrtianska monika,OPP,Opposite
-23,2018-19,151,Sm'Aesch Pfeffingen,Schwörer Anika Lena,anika lena schworer,OPP,Opposite
-23,2018-19,151,Sm'Aesch Pfeffingen,Fabien Solenn,fabien solenn,OH,Wing Spiker
-23,2018-19,151,Sm'Aesch Pfeffingen,Grozer Dora,dora grozer,OH,Wing Spiker
-23,2018-19,151,Sm'Aesch Pfeffingen,Ventura Jessica,jessica ventura,OPP,Opposite
-23,2018-19,151,Sm'Aesch Pfeffingen,Taylor Tashima,tashima taylor,S,Setter
-23,2018-19,151,Sm'Aesch Pfeffingen,Maeder Annalea,annalea maeder,S,Setter
-23,2018-19,151,Sm'Aesch Pfeffingen,Saladin Livia,livia saladin,L,Libero
-23,2018-19,152,Viteos NUC,Holt Kyra,holt kyra,OH,Wing Spiker
-23,2018-19,152,Viteos NUC,Wigger Jana,jana wigger,L,Libero
-23,2018-19,152,Viteos NUC,Trösch Sarah,sarah trosch,S,Setter
-23,2018-19,152,Viteos NUC,Lengweiler Julie,julie lengweiler,OH,Wing Spiker
-23,2018-19,152,Viteos NUC,Scambray Tia,scambray tia,OH,Wing Spiker
-23,2018-19,152,Viteos NUC,Bettendorf Martenne,bettendorf martenne,OPP,Opposite
-23,2018-19,153,ZESAR-VFM,Vlasic Jurja,jurja vlasic,S,Setter
-23,2018-19,153,ZESAR-VFM,Mitrovic Nada,mitrovic nada,OH,Wing Spiker
-23,2018-19,153,ZESAR-VFM,Chappatte Kimy,chappatte kimy,OH,Wing Spiker
-23,2018-19,153,ZESAR-VFM,Cukseeva Natalia,cukseeva natalia,OH,Wing Spiker
-23,2018-19,153,ZESAR-VFM,Szafraniec Aleksandra,aleksandra szafraniec,MB,Middle Blocker
-23,2018-19,153,ZESAR-VFM,Klopfenstein Marie-Hélène,helene klopfenstein marie,MB,Middle Blocker
-23,2018-19,153,ZESAR-VFM,Juric Tea,juric tea,OPP,Opposite
-23,2018-19,153,ZESAR-VFM,Varé Coralie,coralie vare,OH,Wing Spiker
-23,2018-19,153,ZESAR-VFM,Hasler Lara Gabriela,gabriela hasler lara,L,Libero
-23,2018-19,157,Team 157,Da Silva Maria Gabriela,da gabriela maria silva,OPP,Opposite
-23,2018-19,157,Team 157,KYLMÄAHO KATJA,katja kylmaaho,S,Setter
-23,2018-19,157,Team 157,hasku Sara,hasku sara,MB,Middle Blocker
-23,2018-19,157,Team 157,kosonen jessica,jessica kosonen,OH,Wing Spiker
-23,2018-19,157,Team 157,Cozzi Valentina,cozzi valentina,L,Libero
-23,2018-19,157,Team 157,Romaneschi Lea,lea romaneschi,OPP,Opposite
-23,2018-19,157,Team 157,Branca Fabiana,branca fabiana,MB,Middle Blocker
-23,2018-19,157,Team 157,Maggi Giulia,giulia maggi,MB,Middle Blocker
-23,2018-19,157,Team 157,Astori Carlotta,astori carlotta,S,Setter
-23,2018-19,157,Team 157,Schaber Alexandra,alexandra schaber,MB,Middle Blocker
-23,2018-19,160,Genève Volley,Riley Margaret,margaret riley,S,Setter
-23,2018-19,160,Genève Volley,Ndebele Claudia,claudia ndebele,MB,Middle Blocker
-23,2018-19,160,Genève Volley,Emini Rina,emini rina,OPP,Opposite
-23,2018-19,160,Genève Volley,Berger Kathleen,berger kathleen,S,Setter
-23,2018-19,160,Genève Volley,Daramola Margaret Olamide,daramola margaret olamide,MB,Middle Blocker
-23,2018-19,160,Genève Volley,Soraru Manon,manon soraru,OH,Wing Spiker
-23,2018-19,160,Genève Volley,Hardy Meredith,hardy meredith,MB,Middle Blocker
-23,2018-19,160,Genève Volley,Berger Shanon,berger shanon,OH,Wing Spiker
-23,2018-19,160,Genève Volley,De Witt Caitlin,caitlin de witt,OH,Wing Spiker
-23,2018-19,160,Genève Volley,Stahl Azariah,azariah stahl,OH,Wing Spiker
-23,2018-19,160,Genève Volley,Perroud Laetitia,laetitia perroud,L,Libero
-23,2018-19,160,Genève Volley,Aveni Alyssa,alyssa aveni,OH,Wing Spiker
-23,2018-19,160,Genève Volley,Currat Fanny,currat fanny,OH,Wing Spiker
-23,2018-19,160,Genève Volley,Meche Clavie,clavie meche,L,Libero
-23,2018-19,160,Genève Volley,Küçükoba Jaré,jare kucukoba,S,Setter
-23,2018-19,160,Genève Volley,Remy Johanna,johanna remy,OH,Wing Spiker
+23,2018-19,148,VC Kanti Schaffhausen,Mebus Anna Ends,anna ends mebus,,at
+23,2018-19,148,VC Kanti Schaffhausen,Fiechter Jasmine Ends,ends fiechter jasmine,,at
+23,2018-19,148,VC Kanti Schaffhausen,Zwanenburg Daphne Ends,daphne ends zwanenburg,,at
+23,2018-19,148,VC Kanti Schaffhausen,Wagner Jessica Ends,ends jessica wagner,,at
+23,2018-19,148,VC Kanti Schaffhausen,Klaric Karla Ends,ends karla klaric,,at
+23,2018-19,149,VBC Cheseaux,Baird Cassidy Ends,baird cassidy ends,,at
+23,2018-19,149,VBC Cheseaux,Schmid Sarah Ends,ends sarah schmid,,at
+23,2018-19,149,VBC Cheseaux,Monge Julie Ends,ends julie monge,,at
+23,2018-19,149,VBC Cheseaux,Arsovic Aleksandra Ends,aleksandra arsovic ends,,at
+23,2018-19,149,VBC Cheseaux,Simic Pauline Ends,ends pauline simic,,at
+23,2018-19,149,VBC Cheseaux,Decurtins Sarah Ends,decurtins ends sarah,,at
+23,2018-19,149,VBC Cheseaux,De Micheli Alix Ends,alix de ends micheli,,at
+23,2018-19,149,VBC Cheseaux,Trezzini Ioanna Ends,ends ioanna trezzini,,at
+23,2018-19,149,VBC Cheseaux,Hämmerli Oriane Ends,ends hammerli oriane,,at
+23,2018-19,149,VBC Cheseaux,Schnetzer Marie Ends,ends marie schnetzer,,at
+23,2018-19,149,VBC Cheseaux,Freymond Thaïs Ends,ends freymond thais,,at
+23,2018-19,150,Team 150,Portmann Noemi Ends,ends noemi portmann,,at
+23,2018-19,150,Team 150,Kressler Anouk Ends,anouk ends kressler,,at
+23,2018-19,150,Team 150,Pickrell Cassidy Ends,cassidy ends pickrell,,at
+23,2018-19,150,Team 150,Sprumont Chloé Laurence Louise,chloe laurence louise sprumont,,at
+23,2018-19,150,Team 150,Beamish Brianna Ends,beamish brianna ends,,at
+23,2018-19,150,Team 150,Sulser Samira Ends,ends samira sulser,,at
+23,2018-19,150,Team 150,Wieland Sarina Ends,ends sarina wieland,,at
+23,2018-19,150,Team 150,Kressler Zoé Ends,ends kressler zoe,,at
+23,2018-19,151,Sm'Aesch Pfeffingen,Kristen Hahn Ends,ends hahn kristen,,at
+23,2018-19,151,Sm'Aesch Pfeffingen,von Piekartz Tess Ends,ends piekartz tess von,,at
+23,2018-19,151,Sm'Aesch Pfeffingen,Schottroff Gabi Ends,ends gabi schottroff,,at
+23,2018-19,151,Sm'Aesch Pfeffingen,Chrtianska Monika Ends,chrtianska ends monika,,at
+23,2018-19,151,Sm'Aesch Pfeffingen,Schwörer Anika Lena Ends,anika ends lena schworer,,at
+23,2018-19,151,Sm'Aesch Pfeffingen,Fabien Solenn Ends,ends fabien solenn,,at
+23,2018-19,151,Sm'Aesch Pfeffingen,Grozer Dora Ends,dora ends grozer,,at
+23,2018-19,151,Sm'Aesch Pfeffingen,Ventura Jessica Ends,ends jessica ventura,,at
+23,2018-19,151,Sm'Aesch Pfeffingen,Taylor Tashima Ends,ends tashima taylor,,at
+23,2018-19,151,Sm'Aesch Pfeffingen,Maeder Annalea Ends,annalea ends maeder,,at
+23,2018-19,151,Sm'Aesch Pfeffingen,Saladin Livia Ends,ends livia saladin,,at
+23,2018-19,152,Viteos NUC,Holt Kyra Ends,ends holt kyra,,at
+23,2018-19,152,Viteos NUC,Wigger Jana Ends,ends jana wigger,,at
+23,2018-19,152,Viteos NUC,Trösch Sarah Ends,ends sarah trosch,,at
+23,2018-19,152,Viteos NUC,Lengweiler Julie Ends,ends julie lengweiler,,at
+23,2018-19,152,Viteos NUC,Scambray Tia Ends,ends scambray tia,,at
+23,2018-19,152,Viteos NUC,Bettendorf Martenne Ends,bettendorf ends martenne,,at
+23,2018-19,153,ZESAR-VFM,Vlasic Jurja Ends,ends jurja vlasic,,at
+23,2018-19,153,ZESAR-VFM,Mitrovic Nada Ends,ends mitrovic nada,,at
+23,2018-19,153,ZESAR-VFM,Chappatte Kimy Ends,chappatte ends kimy,,at
+23,2018-19,153,ZESAR-VFM,Cukseeva Natalia Ends,cukseeva ends natalia,,at
+23,2018-19,153,ZESAR-VFM,Szafraniec Aleksandra Ends,aleksandra ends szafraniec,,at
+23,2018-19,153,ZESAR-VFM,Klopfenstein Marie-Hélène Ends,ends helene klopfenstein marie,,at
+23,2018-19,153,ZESAR-VFM,Juric Tea Ends,ends juric tea,,at
+23,2018-19,153,ZESAR-VFM,VARE Coralie Ends,coralie ends vare,,at
+23,2018-19,153,ZESAR-VFM,Varé Coralie Ends,coralie ends vare,,at
+23,2018-19,153,ZESAR-VFM,Hasler Lara Gabriela Ends,ends gabriela hasler lara,,at
+23,2018-19,157,Team 157,Da Silva Maria Gabriela,da gabriela maria silva,,at
+23,2018-19,157,Team 157,KYLMÄAHO KATJA Ends,ends katja kylmaaho,,at
+23,2018-19,157,Team 157,hasku Sara Ends,ends hasku sara,,at
+23,2018-19,157,Team 157,kosonen jessica Ends,ends jessica kosonen,,at
+23,2018-19,157,Team 157,Cozzi Valentina Ends,cozzi ends valentina,,at
+23,2018-19,157,Team 157,Romaneschi Lea Ends,ends lea romaneschi,,at
+23,2018-19,157,Team 157,Branca Fabiana Ends,branca ends fabiana,,at
+23,2018-19,157,Team 157,Maggi Giulia Ends,ends giulia maggi,,at
+23,2018-19,157,Team 157,Astori Carlotta Ends,astori carlotta ends,,at
+23,2018-19,157,Team 157,Schaber Alexandra Ends,alexandra ends schaber,,at
+23,2018-19,160,Genève Volley,Riley Margaret Ends,ends margaret riley,,at
+23,2018-19,160,Genève Volley,Ndebele Claudia Ends,claudia ends ndebele,,at
+23,2018-19,160,Genève Volley,Emini Rina Ends,emini ends rina,,at
+23,2018-19,160,Genève Volley,Berger Kathleen Ends,berger ends kathleen,,at
+23,2018-19,160,Genève Volley,Daramola Margaret Olamide Ends,daramola ends margaret olamide,,at
+23,2018-19,160,Genève Volley,Soraru Manon Ends,ends manon soraru,,at
+23,2018-19,160,Genève Volley,Hardy Meredith Ends,ends hardy meredith,,at
+23,2018-19,160,Genève Volley,Berger Shanon Ends,berger ends shanon,,at
+23,2018-19,160,Genève Volley,De Witt Caitlin Ends,caitlin de ends witt,,at
+23,2018-19,160,Genève Volley,Stahl Azariah Ends,azariah ends stahl,,at
+23,2018-19,160,Genève Volley,Perroud Laetitia Ends,ends laetitia perroud,,at
+23,2018-19,160,Genève Volley,Aveni Alyssa Ends,alyssa aveni ends,,at
+23,2018-19,160,Genève Volley,Currat Fanny Ends,currat ends fanny,,at
+23,2018-19,160,Genève Volley,Meche Clavie Ends,clavie ends meche,,at
+23,2018-19,160,Genève Volley,Küçükoba Jaré Ends,ends jare kucukoba,,at
+23,2018-19,160,Genève Volley,Remy Johanna Ends,ends johanna remy,,at

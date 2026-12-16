@@ -1,22 +1,149 @@
 cid,season,teamid,team,player,nkey,pos,role_raw
 157,2026-27,762,LP Kangasala,Timonen Rita,rita timonen,L,Libero
+157,2026-27,762,LP Kangasala,Kääntä Emilia,emilia kaanta,OPP,Yleispelaaja
+157,2026-27,762,LP Kangasala,Montonen Milena,milena montonen,OPP,Yleispelaaja
+157,2026-27,762,LP Kangasala,Huoman Venla,huoman venla,OPP,Yleispelaaja
+157,2026-27,762,LP Kangasala,Kähkölä Aliisa,aliisa kahkola,,Keskipelaaja
+157,2026-27,762,LP Kangasala,Jordan Sarah,jordan sarah,S,Passari
+157,2026-27,762,LP Kangasala,Pöllänen Iida,iida pollanen,OPP,Hakkuri
+157,2026-27,762,LP Kangasala,Rajamäki Iiris,iiris rajamaki,,Keskipelaaja
+157,2026-27,762,LP Kangasala,Manni Venla,manni venla,,Keskipelaaja
+157,2026-27,762,LP Kangasala,Vuorentausta Riikka,riikka vuorentausta,S,Passari
+157,2026-27,762,LP Kangasala,Saloranta Veera,saloranta veera,OPP,Hakkuri
+157,2026-27,762,LP Kangasala,Tyrkkö Saara,saara tyrkko,,Keskipelaaja
+157,2026-27,762,LP Kangasala,Lehmus Eevi,eevi lehmus,OPP,Yleispelaaja
 157,2026-27,762,LP Kangasala,Nieminen Juuli,juuli nieminen,L,Libero
+157,2026-27,764,LP Viesti,O'Dea Caitlin,caitlin dea o,OPP,Yleispelaaja
+157,2026-27,764,LP Viesti,Tuominen Tuuli,tuominen tuuli,OPP,Yleispelaaja
 157,2026-27,764,LP Viesti,Rissanen Elle,elle rissanen,L,Libero
 157,2026-27,764,LP Viesti,Syrjälä Anna,anna syrjala,L,Libero
+157,2026-27,764,LP Viesti,Helminen Muusa,helminen muusa,OPP,Yleispelaaja
+157,2026-27,764,LP Viesti,Czakan Anna,anna czakan,,Keskipelaaja
+157,2026-27,764,LP Viesti,Hörkkö Karoliina,horkko karoliina,,Keskipelaaja
+157,2026-27,764,LP Viesti,Kantokoski Aino,aino kantokoski,OPP,Yleispelaaja
+157,2026-27,764,LP Viesti,Nikkanen Selma,nikkanen selma,OPP,Yleispelaaja
+157,2026-27,764,LP Viesti,Laustola Helmi,helmi laustola,,Keskipelaaja
+157,2026-27,764,LP Viesti,Pyhäjärvi Viivi,pyhajarvi viivi,OPP,Yleispelaaja
+157,2026-27,764,LP Viesti,Alapuranen Laura,alapuranen laura,S,Passari
+157,2026-27,764,LP Viesti,Tuominen Kiira,kiira tuominen,OPP,Yleispelaaja
+157,2026-27,764,LP Viesti,Legien Karolina,karolina legien,S,Passari
 157,2026-27,765,Oriveden Ponnistus,Pirinen Venla,pirinen venla,L,Libero
+157,2026-27,765,Oriveden Ponnistus,James Jayden,james jayden,OPP,Yleispelaaja
+157,2026-27,765,Oriveden Ponnistus,Rajaniemi Ella,ella rajaniemi,,Keskipelaaja
+157,2026-27,765,Oriveden Ponnistus,Etelä Aino-Kaisa,aino etela kaisa,S,Passari
+157,2026-27,765,Oriveden Ponnistus,Strengell Henna,henna strengell,OPP,Yleispelaaja
+157,2026-27,765,Oriveden Ponnistus,Vartiainen Venla,vartiainen venla,S,Passari
+157,2026-27,765,Oriveden Ponnistus,Puputti Moona-Maria,maria moona puputti,OPP,Hakkuri
+157,2026-27,765,Oriveden Ponnistus,Ahvenjärvi Siiri,ahvenjarvi siiri,,Keskipelaaja
+157,2026-27,765,Oriveden Ponnistus,Muukkonen Emilia,emilia muukkonen,OPP,Yleispelaaja
+157,2026-27,765,Oriveden Ponnistus,Peura Ada,ada peura,,Keskipelaaja
+157,2026-27,765,Oriveden Ponnistus,Kovanen Heini,heini kovanen,OPP,Yleispelaaja
+157,2026-27,765,Oriveden Ponnistus,Rajala Venla,rajala venla,,Keskipelaaja
+157,2026-27,765,Oriveden Ponnistus,Ruokola Milla-Maarit,maarit milla ruokola,OPP,Hakkuri
+157,2026-27,765,Oriveden Ponnistus,Haarala Sara,haarala sara,,Keskipelaaja
+157,2026-27,765,Oriveden Ponnistus,Saari Enni,enni saari,OPP,Yleispelaaja
 157,2026-27,765,Oriveden Ponnistus,Hietalahti Venla,hietalahti venla,L,Libero
+157,2026-27,765,Oriveden Ponnistus,Hynninen Siiri,hynninen siiri,,Keskipelaaja
+157,2026-27,765,Oriveden Ponnistus,Lampinen Fiia,fiia lampinen,OPP,Hakkuri
+157,2026-27,765,Oriveden Ponnistus,Armer Marisa,armer marisa,,Loppunut
+157,2026-27,766,Arctic Volley,Aalto Ella,aalto ella,,Keskipelaaja
 157,2026-27,766,Arctic Volley,Luodes Neea,luodes neea,L,Libero
 157,2026-27,766,Arctic Volley,Isokääntä Larissa,isokaanta larissa,L,Libero
+157,2026-27,766,Arctic Volley,Isometsä Vilma,isometsa vilma,OPP,Yleispelaaja
+157,2026-27,766,Arctic Volley,Jantunen Jenni,jantunen jenni,,Keskipelaaja
+157,2026-27,766,Arctic Volley,Kämppi Krista,kamppi krista,OPP,Yleispelaaja
+157,2026-27,766,Arctic Volley,Kallinen Noora,kallinen noora,OPP,Yleispelaaja
+157,2026-27,766,Arctic Volley,Vasarainen Ella,ella vasarainen,OPP,Hakkuri
+157,2026-27,766,Arctic Volley,Siika-aho Sanni,aho sanni siika,S,Passari
+157,2026-27,766,Arctic Volley,Pöllänen Emma,emma pollanen,S,Passari
+157,2026-27,766,Arctic Volley,Haapaniemi Milla,haapaniemi milla,,Keskipelaaja
+157,2026-27,766,Arctic Volley,Mikkonen Iida,iida mikkonen,OPP,Yleispelaaja
 157,2026-27,767,LP Pihtipudas,Kukkohovi Jade,jade kukkohovi,L,Libero
+157,2026-27,767,LP Pihtipudas,Rantakangas Ella,ella rantakangas,,Keskipelaaja
 157,2026-27,767,LP Pihtipudas,Storck Jasmin,jasmin storck,L,Libero
+157,2026-27,767,LP Pihtipudas,Pohjanen Anni,anni pohjanen,OPP,Yleispelaaja
+157,2026-27,767,LP Pihtipudas,Batiste Madilyn,batiste madilyn,OPP,Yleispelaaja
+157,2026-27,767,LP Pihtipudas,Boricheva Anastasia,anastasia boricheva,,Keskipelaaja
+157,2026-27,767,LP Pihtipudas,Poutiainen Lotta,lotta poutiainen,OPP,Yleispelaaja
+157,2026-27,767,LP Pihtipudas,Vilkicka Karina,karina vilkicka,S,Passari
+157,2026-27,767,LP Pihtipudas,Ammerman Hannah,ammerman hannah,OPP,Yleispelaaja
+157,2026-27,767,LP Pihtipudas,Reid Brenya,brenya reid,OPP,Yleispelaaja
+157,2026-27,767,LP Pihtipudas,Anttila Laura,anttila laura,S,Passari
+157,2026-27,767,LP Pihtipudas,Maeder Fiona,fiona maeder,OPP,Hakkuri
+157,2026-27,767,LP Pihtipudas,Mosher Lia,lia mosher,,Keskipelaaja
+157,2026-27,767,LP Pihtipudas,Mäkinen Inka,inka makinen,,Keskipelaaja
 157,2026-27,768,Pfeifer Kuusamo,Somppi Pinja,pinja somppi,L,Libero
 157,2026-27,768,Pfeifer Kuusamo,Korhonen Nitta,korhonen nitta,L,Libero
+157,2026-27,768,Pfeifer Kuusamo,Mäki-Kojola Emmi,emmi kojola maki,,Keskipelaaja
+157,2026-27,768,Pfeifer Kuusamo,Verger Louane,louane verger,S,Passari
+157,2026-27,768,Pfeifer Kuusamo,Koramo Sara,koramo sara,OPP,Yleispelaaja
+157,2026-27,768,Pfeifer Kuusamo,Wagoner Riley,riley wagoner,OPP,Yleispelaaja
+157,2026-27,768,Pfeifer Kuusamo,Vuoriheimo Celina,celina vuoriheimo,,Keskipelaaja
+157,2026-27,768,Pfeifer Kuusamo,Subotic Nea,nea subotic,OPP,Yleispelaaja
+157,2026-27,768,Pfeifer Kuusamo,Rekola Netta,netta rekola,,Keskipelaaja
+157,2026-27,768,Pfeifer Kuusamo,Kaikkonen Iina-Reeta,iina kaikkonen reeta,OPP,Yleispelaaja
+157,2026-27,768,Pfeifer Kuusamo,Mikkonen Iida,iida mikkonen,S,Passari
+157,2026-27,768,Pfeifer Kuusamo,Kinnunen Nelly,kinnunen nelly,,Keskipelaaja
+157,2026-27,768,Pfeifer Kuusamo,Dambrehte Megija,dambrehte megija,OPP,Hakkuri
+157,2026-27,769,LP-Vampula,Humphrey Taylor,humphrey taylor,OPP,Yleispelaaja
+157,2026-27,769,LP-Vampula,Kannisto Siiri,kannisto siiri,OPP,Hakkuri
+157,2026-27,769,LP-Vampula,Tuuri Tilda,tilda tuuri,OPP,Yleispelaaja
+157,2026-27,769,LP-Vampula,Lehikoinen Ella,ella lehikoinen,,Keskipelaaja
+157,2026-27,769,LP-Vampula,Mattila Niina,mattila niina,OPP,Yleispelaaja
 157,2026-27,769,LP-Vampula,Etelä Elli-Saara,elli etela saara,L,Libero
 157,2026-27,769,LP-Vampula,Uusitalo Meea,meea uusitalo,L,Libero
+157,2026-27,769,LP-Vampula,Talvitie Nanna,nanna talvitie,S,Passari
+157,2026-27,769,LP-Vampula,Kuusela Linnea,kuusela linnea,OPP,Yleispelaaja
+157,2026-27,769,LP-Vampula,Kyröläinen Minttu,kyrolainen minttu,S,Passari
+157,2026-27,769,LP-Vampula,Lipand Mariliis,lipand mariliis,OPP,Hakkuri
+157,2026-27,769,LP-Vampula,Hantula Saana,hantula saana,,Keskipelaaja
+157,2026-27,769,LP-Vampula,Rantanen Sanni,rantanen sanni,,Keskipelaaja
+157,2026-27,769,LP-Vampula,Madut Ajok,ajok madut,OPP,Hakkuri
+157,2026-27,771,JymyVolley,Junila Julia,julia junila,S,Passari
+157,2026-27,771,JymyVolley,Hester Annika,annika hester,OPP,Hakkuri
+157,2026-27,771,JymyVolley,Tyynismaa Emilia,emilia tyynismaa,,Keskipelaaja
+157,2026-27,771,JymyVolley,Törmä Meri,meri torma,S,Passari
 157,2026-27,771,JymyVolley,Niemelä Iina,iina niemela,L,Libero
+157,2026-27,771,JymyVolley,Sandell Henna,henna sandell,OPP,Yleispelaaja
+157,2026-27,771,JymyVolley,Kattelus Emma,emma kattelus,OPP,Yleispelaaja
 157,2026-27,771,JymyVolley,Lehtonen Ellanoora,ellanoora lehtonen,L,Libero
+157,2026-27,771,JymyVolley,Ylihärsilä Ronja,ronja yliharsila,S,Passari
+157,2026-27,771,JymyVolley,Sandberg Terja,sandberg terja,OPP,Yleispelaaja
+157,2026-27,771,JymyVolley,Kujala Venla,kujala venla,,Keskipelaaja
+157,2026-27,771,JymyVolley,Mansikka-aho Alisa,aho alisa mansikka,OPP,Yleispelaaja
+157,2026-27,771,JymyVolley,Jesipenko Anastasija,anastasija jesipenko,OPP,Yleispelaaja
+157,2026-27,771,JymyVolley,Seikkula Milja,milja seikkula,,Keskipelaaja
+157,2026-27,771,JymyVolley,Luoma Vanilja,luoma vanilja,,Keskipelaaja
+157,2026-27,771,JymyVolley,Hautakangas Neea,hautakangas neea,OPP,Yleispelaaja
+157,2026-27,774,Puijo Wolley,Autere Ella,autere ella,,Keskipelaaja
+157,2026-27,774,Puijo Wolley,Päykkönen Noora,noora paykkonen,OPP,Hakkuri
+157,2026-27,774,Puijo Wolley,Anderson Carly,anderson carly,S,Passari
+157,2026-27,774,Puijo Wolley,Pertens Silvia,pertens silvia,OPP,Yleispelaaja
 157,2026-27,774,Puijo Wolley,Help Veera,help veera,L,Libero
+157,2026-27,774,Puijo Wolley,Rasinperä Oona,oona rasinpera,OPP,Yleispelaaja
+157,2026-27,774,Puijo Wolley,Vuorenmaa Teija,teija vuorenmaa,OPP,Yleispelaaja
+157,2026-27,774,Puijo Wolley,Peltomaa Ella,ella peltomaa,,Keskipelaaja
+157,2026-27,774,Puijo Wolley,Kilpinen Kerttu,kerttu kilpinen,OPP,Yleispelaaja
+157,2026-27,774,Puijo Wolley,Kallinen Joanna,joanna kallinen,S,Passari
+157,2026-27,774,Puijo Wolley,Vesterinen Aino,aino vesterinen,S,Passari
 157,2026-27,774,Puijo Wolley,Tolvanen Netta,netta tolvanen,L,Libero
+157,2026-27,774,Puijo Wolley,Jeger Naomie,jeger naomie,,Keskipelaaja
+157,2026-27,774,Puijo Wolley,Räsänen Selma,rasanen selma,OPP,Hakkuri
 157,2026-27,784,PuMa Helsinki,Jäppinen Juulia,jappinen juulia,L,Libero
 157,2026-27,784,PuMa Helsinki,Soimasuo Liisa,liisa soimasuo,L,Libero
+157,2026-27,784,PuMa Helsinki,Hujanen Hilkka,hilkka hujanen,OPP,Yleispelaaja
+157,2026-27,784,PuMa Helsinki,Bolink Erica,bolink erica,OPP,Yleispelaaja
+157,2026-27,784,PuMa Helsinki,Aito Sara,aito sara,OPP,Yleispelaaja
+157,2026-27,784,PuMa Helsinki,Suomela Sanni,sanni suomela,S,Passari
+157,2026-27,784,PuMa Helsinki,Gashi Ilba,gashi ilba,,Keskipelaaja
+157,2026-27,784,PuMa Helsinki,Heimala Emiliina,emiliina heimala,OPP,Hakkuri
+157,2026-27,784,PuMa Helsinki,Muukkonen Elisa,elisa muukkonen,OPP,Yleispelaaja
+157,2026-27,784,PuMa Helsinki,Vainikka Assi,assi vainikka,,Keskipelaaja
 157,2026-27,784,PuMa Helsinki,Henriksson Milja,henriksson milja,L,Libero
+157,2026-27,784,PuMa Helsinki,Lahdes Elli,elli lahdes,,Keskipelaaja
+157,2026-27,784,PuMa Helsinki,Bauer Callie,bauer callie,S,Passari
+157,2026-27,784,PuMa Helsinki,Francke Tessa,francke tessa,OPP,Yleispelaaja
+157,2026-27,784,PuMa Helsinki,Huoman Inka,huoman inka,S,Passari
+157,2026-27,784,PuMa Helsinki,Kuqi Vlera,kuqi vlera,,Keskipelaaja
+157,2026-27,784,PuMa Helsinki,Rantanen Elli,elli rantanen,S,Passari
+157,2026-27,784,PuMa Helsinki,Suntio Siiri,siiri suntio,,Keskipelaaja

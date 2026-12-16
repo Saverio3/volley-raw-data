@@ -2,65 +2,86 @@ cid,season,teamid,team,player,nkey,pos,role_raw
 90,2026-27,664,Team 664,Morandi Alina,alina morandi,L,Libero
 90,2026-27,664,Team 664,Rackel Maia,maia rackel,OPP,Opposite
 90,2026-27,664,Team 664,Larisch Céline,celine larisch,OPP,Opposite
-90,2026-27,664,Team 664,Øines Josefine Sørland,ines josefine srland,OH,Wing Spiker
+90,2026-27,664,Team 664,Øines Josefine Sørland,ines josefine srland,,Wing
 90,2026-27,664,Team 664,Wildberger Cosima,cosima wildberger,OPP,Opposite
-90,2026-27,664,Team 664,Stikic Ema,ema stikic,OH,Wing Spiker
-90,2026-27,664,Team 664,Herasymiv Nataliya,herasymiv nataliya,MB,Middle Blocker
+90,2026-27,664,Team 664,Stikic Ema,ema stikic,,Wing
+90,2026-27,664,Team 664,Herasymiv Nataliya,herasymiv nataliya,MB,Middle
 90,2026-27,664,Team 664,Simma Felicitas,felicitas simma,OPP,Opposite
 90,2026-27,664,Team 664,Oezdemir Lara,lara oezdemir,S,Setter
-90,2026-27,667,VC Kanti Schaffhausen,Palm Ava,ava palm,OH,Wing Spiker
-90,2026-27,667,VC Kanti Schaffhausen,Giroud Sandrine,giroud sandrine,OH,Wing Spiker
+90,2026-27,667,VC Kanti Schaffhausen,Palm Ava,ava palm,,Wing
+90,2026-27,667,VC Kanti Schaffhausen,Giroud Sandrine,giroud sandrine,,Wing
 90,2026-27,667,VC Kanti Schaffhausen,Grysak Martyna,grysak martyna,S,Setter
-90,2026-27,667,VC Kanti Schaffhausen,Werkmeister Emma Hope,emma hope werkmeister,OH,Wing Spiker
-90,2026-27,667,VC Kanti Schaffhausen,Milošič Klara,klara milosic,MB,Middle Blocker
+90,2026-27,667,VC Kanti Schaffhausen,Werkmeister Emma Hope,emma hope werkmeister,,Wing
+90,2026-27,667,VC Kanti Schaffhausen,Milošič Klara,klara milosic,MB,Middle
 90,2026-27,667,VC Kanti Schaffhausen,Soerensen Mia Kay Margarete,kay margarete mia soerensen,OPP,Opposite
-90,2026-27,667,VC Kanti Schaffhausen,Hartig Anna,anna hartig,MB,Middle Blocker
-90,2026-27,668,VBC Cheseaux,Garovi Julia,garovi julia,MB,Middle Blocker
+90,2026-27,667,VC Kanti Schaffhausen,Hartig Anna,anna hartig,MB,Middle
+90,2026-27,668,VBC Cheseaux,Gracia Bogner,bogner gracia,,Sara
+90,2026-27,668,VBC Cheseaux,Linnert Clara,clara linnert,,
+90,2026-27,668,VBC Cheseaux,Garovi Julia,garovi julia,MB,Middle
 90,2026-27,668,VBC Cheseaux,Monge Julie,julie monge,S,Setter
-90,2026-27,668,VBC Cheseaux,Camélique Tanaïs,camelique tanais,OH,Wing Spiker
+90,2026-27,668,VBC Cheseaux,Camélique Tanaïs,camelique tanais,,Wing
 90,2026-27,668,VBC Cheseaux,Dowler Sydney,dowler sydney,S,Setter
 90,2026-27,668,VBC Cheseaux,Payá Fabienne Cristina,cristina fabienne paya,L,Libero
-90,2026-27,668,VBC Cheseaux,Anderson Riley,anderson riley,OH,Wing Spiker
+90,2026-27,668,VBC Cheseaux,Anderson Riley,anderson riley,,Wing
+90,2026-27,669,Team 669,Blagojevic Anja,anja blagojevic,,
+90,2026-27,669,Team 669,Conway Myah,conway myah,,
+90,2026-27,669,Team 669,Gustafsson Hilda,gustafsson hilda,,
+90,2026-27,669,Team 669,Haenni Julie,haenni julie,,Anne
+90,2026-27,669,Team 669,Kneubühler Magdalena,kneubuhler magdalena,,
+90,2026-27,669,Team 669,Münstermann Jill,jill munstermann,,Ewa
+90,2026-27,669,Team 669,Niada Flore,flore niada,,Nebnooma
+90,2026-27,669,Team 669,Schenker Noelle,noelle schenker,,Lisa
+90,2026-27,669,Team 669,Shaffmaster Mabrey,mabrey shaffmaster,,Elaine
+90,2026-27,669,Team 669,Zbinden Valerie,valerie zbinden,,
+90,2026-27,670,Sm'Aesch Pfeffingen,Konatar Jana,jana konatar,,
 90,2026-27,670,Sm'Aesch Pfeffingen,Hovey Lauryn,hovey lauryn,OPP,Opposite
 90,2026-27,670,Sm'Aesch Pfeffingen,Gasser Anna Chiara,anna chiara gasser,S,Setter
-90,2026-27,670,Sm'Aesch Pfeffingen,Broberg Hedda,broberg hedda,MB,Middle Blocker
-90,2026-27,670,Sm'Aesch Pfeffingen,Silderhuis Emily,emily silderhuis,MB,Middle Blocker
+90,2026-27,670,Sm'Aesch Pfeffingen,Broberg Hedda,broberg hedda,MB,Middle
+90,2026-27,670,Sm'Aesch Pfeffingen,Silderhuis Emily,emily silderhuis,MB,Middle
 90,2026-27,670,Sm'Aesch Pfeffingen,Kolody Justine,justine kolody,S,Setter
-90,2026-27,670,Sm'Aesch Pfeffingen,de Graaf Mae,de graaf mae,MB,Middle Blocker
-90,2026-27,670,Sm'Aesch Pfeffingen,Gysin Alexandra Gloria,alexandra gloria gysin,OH,Wing Spiker
-90,2026-27,670,Sm'Aesch Pfeffingen,Demps Jade,demps jade,OH,Wing Spiker
-90,2026-27,670,Sm'Aesch Pfeffingen,Lengweiler Amélie,amelie lengweiler,OH,Wing Spiker
-90,2026-27,670,Sm'Aesch Pfeffingen,Sacher Diana Alexandra,alexandra diana sacher,OH,Wing Spiker
+90,2026-27,670,Sm'Aesch Pfeffingen,de Graaf Mae,de graaf mae,MB,Middle
+90,2026-27,670,Sm'Aesch Pfeffingen,Gysin Alexandra Gloria,alexandra gloria gysin,,Wing
+90,2026-27,670,Sm'Aesch Pfeffingen,Demps Jade,demps jade,,Wing
+90,2026-27,670,Sm'Aesch Pfeffingen,Lengweiler Amélie,amelie lengweiler,,Wing
+90,2026-27,670,Sm'Aesch Pfeffingen,Sacher Diana Alexandra,alexandra diana sacher,,Wing
+90,2026-27,671,Viteos NUC,Ben Moussa,ben moussa,,Sarah
 90,2026-27,671,Viteos NUC,Freymond Thaïs,freymond thais,L,Libero
-90,2026-27,671,Viteos NUC,Zanetti Seline,seline zanetti,MB,Middle Blocker
-90,2026-27,671,Viteos NUC,Rader Rylee,rader rylee,MB,Middle Blocker
-90,2026-27,671,Viteos NUC,Petit Elise,elise petit,OH,Wing Spiker
-90,2026-27,671,Viteos NUC,Dotson Sanaa,dotson sanaa,OH,Wing Spiker
+90,2026-27,671,Viteos NUC,Zanetti Seline,seline zanetti,MB,Middle
+90,2026-27,671,Viteos NUC,Rader Rylee,rader rylee,MB,Middle
+90,2026-27,671,Viteos NUC,Petit Elise,elise petit,,Wing
+90,2026-27,671,Viteos NUC,Dotson Sanaa,dotson sanaa,,Wing
+90,2026-27,671,Viteos NUC,Locatelli Léonie,leonie locatelli,,
 90,2026-27,671,Viteos NUC,Riva Chloë Renée,chloe renee riva,OPP,Opposite
-90,2026-27,671,Viteos NUC,Licka Fiona,fiona licka,OH,Wing Spiker
+90,2026-27,671,Viteos NUC,Licka Fiona,fiona licka,,Wing
 90,2026-27,671,Viteos NUC,Grills Sydney,grills sydney,OPP,Opposite
-90,2026-27,672,BIWI VFM,Garcia Carrière Clémence,carriere clemence garcia,MB,Middle Blocker
-90,2026-27,672,BIWI VFM,Gallo Geinitz Marina Astrid,astrid gallo geinitz marina,MB,Middle Blocker
-90,2026-27,672,BIWI VFM,Guerne Emma,emma guerne,OH,Wing Spiker
+90,2026-27,672,BIWI VFM,Garcia Carrière Clémence,carriere clemence garcia,MB,Middle
+90,2026-27,672,BIWI VFM,Gallo Geinitz Marina Astrid,astrid gallo geinitz marina,MB,Middle
+90,2026-27,672,BIWI VFM,Guerne Emma,emma guerne,,Wing
 90,2026-27,672,BIWI VFM,Faivet Alana,alana faivet,S,Setter
-90,2026-27,672,BIWI VFM,De Paula Maria Cecilia,cecilia de maria paula,OH,Wing Spiker
+90,2026-27,672,BIWI VFM,De Paula Maria Cecilia,cecilia de maria paula,,Wing
 90,2026-27,672,BIWI VFM,Gomes Sarah,gomes sarah,S,Setter
 90,2026-27,676,Team 676,Ekes Ashley,ashley ekes,OPP,Opposite
-90,2026-27,676,Team 676,Biermann Sally,biermann sally,MB,Middle Blocker
+90,2026-27,676,Team 676,Biermann Sally,biermann sally,MB,Middle
 90,2026-27,676,Team 676,Habegger Viviane Alisha,alisha habegger viviane,L,Libero
-90,2026-27,676,Team 676,Ternava Arita,arita ternava,OH,Wing Spiker
+90,2026-27,676,Team 676,Ternava Arita,arita ternava,,Wing
 90,2026-27,676,Team 676,Cabello Naomi,cabello naomi,S,Setter
+90,2026-27,676,Team 676,Saris Madison,madison saris,,Elisabeth
 90,2026-27,676,Team 676,Sacher Nora,nora sacher,S,Setter
-90,2026-27,676,Team 676,Engeman Kali Nicole,engeman kali nicole,MB,Middle Blocker
-90,2026-27,676,Team 676,Delcev Alesia,alesia delcev,MB,Middle Blocker
-90,2026-27,679,Infomaniak Genève Volley,LARSON Jody,jody larson,OH,Wing Spiker
+90,2026-27,676,Team 676,Engeman Kali Nicole,engeman kali nicole,MB,Middle
+90,2026-27,676,Team 676,Delcev Alesia,alesia delcev,MB,Middle
+90,2026-27,679,Infomaniak Genève Volley,LARSON Jody,jody larson,,Wing
 90,2026-27,679,Infomaniak Genève Volley,DJURIC Nadja,djuric nadja,S,Setter
 90,2026-27,679,Infomaniak Genève Volley,GOMBEAU Ninon,gombeau ninon,L,Libero
-90,2026-27,679,Infomaniak Genève Volley,AIROAIE Madalina Andreea,airoaie andreea madalina,OH,Wing Spiker
-90,2026-27,679,Infomaniak Genève Volley,HALITI Lorena,haliti lorena,MB,Middle Blocker
-90,2026-27,698,Team 698,Wildberger Cosima,cosima wildberger,OH,Wing Spiker
+90,2026-27,679,Infomaniak Genève Volley,AIROAIE Madalina Andreea,airoaie andreea madalina,,Wing
+90,2026-27,679,Infomaniak Genève Volley,HALITI Lorena,haliti lorena,MB,Middle
+90,2026-27,698,Team 698,Wildberger Cosima,cosima wildberger,,Wing
 90,2026-27,698,Team 698,Marty Riana,marty riana,L,Libero
-90,2026-27,698,Team 698,Reiser Miriam,miriam reiser,MB,Middle Blocker
+90,2026-27,698,Team 698,Reiser Miriam,miriam reiser,MB,Middle
 90,2026-27,698,Team 698,Boudot Tamie,boudot tamie,S,Setter
 90,2026-27,698,Team 698,Büsser Amelia,amelia busser,OPP,Opposite
-90,2026-27,698,Team 698,Looser Elena,elena looser,OH,Wing Spiker
+90,2026-27,698,Team 698,Looser Elena,elena looser,,Wing
+90,2026-27,709,BTV Aarau 1,Siegfried Nora,nora siegfried,,Paula
+90,2026-27,709,BTV Aarau 1,Joseph Adiva Ama,adiva ama joseph,,Cadence
+90,2026-27,709,BTV Aarau 1,Kjosås Mille,kjosas mille,,Solvik
+90,2026-27,709,BTV Aarau 1,Jordan Sarah,jordan sarah,,Allison
+90,2026-27,709,BTV Aarau 1,Gilomen Abigaël,abigael gilomen,,

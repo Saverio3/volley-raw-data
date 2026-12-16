@@ -1,118 +1,129 @@
 cid,season,teamid,team,player,nkey,pos,role_raw
-113,2024-25,1033,Afturelding,Valdís Unnur Einarsdóttir Endar . .,einarsdottir endar unnur valdis,MB,Middle-blocker
-113,2024-25,1033,Afturelding,Steinunn Guðbrandsdóttir Endar . .,endar gubrandsdottir steinunn,OH,Wing-spiker
-113,2024-25,1033,Afturelding,Velina Apostolova Endar . .,apostolova endar velina,OH,Wing-spiker
-113,2024-25,1033,Afturelding,Isabella Rink Endar . .,endar isabella rink,MB,Middle-blocker
-113,2024-25,1033,Afturelding,Þórey Símonardóttir Endar . .,endar orey simonardottir,OH,Wing-spiker
-113,2024-25,1033,Afturelding,Sunneva Björk Valdimarsdóttir Endar . .,bjork endar sunneva valdimarsdottir,S,Setter
-113,2024-25,1033,Afturelding,Sunna Rós Sigurjónsdóttir Endar . .,endar ros sigurjonsdottir sunna,OH,Wing-spiker
-113,2024-25,1033,Afturelding,Rut Ragnarsdóttir Endar . .,endar ragnarsdottir rut,L,Libero
-113,2024-25,1033,Afturelding,Thelma Dögg Grétarsdóttir Endar . .,dogg endar gretarsdottir thelma,OPP,Opposite
-113,2024-25,1033,Afturelding,Astrid Ericsson Endar . .,astrid endar ericsson,MB,Middle-blocker
-113,2024-25,1033,Afturelding,Ana Maria Vidal Bouza Endar . .,ana bouza endar maria vidal,S,Setter
-113,2024-25,1033,Afturelding,Dóróthea Huld Aðils Sigurðardóttir Endar . .,ails dorothea endar huld sigurardottir,OPP,Opposite
-113,2024-25,1033,Afturelding,Tinna Rut Þórarinsdóttir Endar . .,endar orarinsdottir rut tinna,OH,Wing-spiker
-113,2024-25,1033,Afturelding,Michelle Traini Endar . .,endar michelle traini,OH,Wing-spiker
-113,2024-25,1033,Afturelding,Daníela Grétarsdóttir Endar . .,daniela endar gretarsdottir,S,Setter
-113,2024-25,1033,Afturelding,Kinga Wysokiska Endar . .,endar kinga wysokiska,OH,Wing-spiker
-113,2024-25,1034,HK,Victoria Erwat Endar . .,endar erwat victoria,OH,Wing-spiker
-113,2024-25,1034,HK,Savannah Dean Marshall Endar . .,dean endar marshall savannah,L,Libero
-113,2024-25,1034,HK,Amalía Pálsdóttir Zoëga Endar . .,amalia endar palsdottir zoega,OPP,Opposite
-113,2024-25,1034,HK,Helena Einarsdóttir Endar . .,einarsdottir endar helena,OPP,Opposite
-113,2024-25,1034,HK,Elín Eyþóra Sverrisdóttir Endar . .,elin endar eyora sverrisdottir,MB,Middle-blocker
-113,2024-25,1034,HK,Líney Inga Guðmundsdóttir Endar . .,endar gumundsdottir inga liney,OH,Wing-spiker
-113,2024-25,1034,HK,Elísabet Einarsdóttir Endar . .,einarsdottir elisabet endar,OH,Wing-spiker
-113,2024-25,1034,HK,Þórdís Guðmundsdóttir Endar . .,endar gumundsdottir ordis,OH,Wing-spiker
-113,2024-25,1034,HK,Isabella Ósk Stefánsdóttir Endar . .,endar isabella osk stefansdottir,S,Setter
-113,2024-25,1034,HK,Rósa Dögg Ægisdóttir Endar . .,dogg endar gisdottir rosa,S,Setter
-113,2024-25,1034,HK,Guðný Rún Rósantsdóttir Endar . .,endar guny rosantsdottir run,MB,Middle-blocker
-113,2024-25,1034,HK,Sóldís Björt Leifsdóttir Blöndal Endar . .,bjort blondal endar leifsdottir soldis,OH,Wing-spiker
-113,2024-25,1034,HK,Halla Marín Sigurjónsdóttir Endar . .,endar halla marin sigurjonsdottir,S,Setter
-113,2024-25,1034,HK,Magdalena Sigurjónsdóttir Endar . .,endar magdalena sigurjonsdottir,OH,Wing-spiker
-113,2024-25,1034,HK,Bryndís Arna Guðmundsdóttir Endar . .,arna bryndis endar gumundsdottir,L,Libero
-113,2024-25,1034,HK,Íris Máney Viborg Endar . .,endar iris maney viborg,MB,Middle-blocker
-113,2024-25,1035,KA,Kara Margrét Árnadóttir Endar . .,arnadottir endar kara margret,S,Setter
-113,2024-25,1035,KA,Heiðrún Júlía Gunnarsdóttir Endar . .,endar gunnarsdottir heirun julia,MB,Middle-blocker
-113,2024-25,1035,KA,Paula Del Olmo Gomez Endar . .,del endar gomez olmo paula,OPP,Opposite
-113,2024-25,1035,KA,Diljá Mist Jensdóttir Endar . .,dilja endar jensdottir mist,MB,Middle-blocker
-113,2024-25,1035,KA,Julia Bonet Carreras Endar . .,bonet carreras endar julia,OH,Wing-spiker
-113,2024-25,1035,KA,Lilja Kristín Ágústsdóttir Endar . .,agustsdottir endar kristin lilja,OH,Wing-spiker
-113,2024-25,1035,KA,Lovísa Rut Aðalsteinsdóttir Endar . .,aalsteinsdottir endar lovisa rut,MB,Middle-blocker
-113,2024-25,1035,KA,Amelía Ýr Sigurðardóttir Endar . .,amelia endar sigurardottir yr,S,Setter
-113,2024-25,1035,KA,Rakel Hólmgeirsdóttir Endar . .,endar holmgeirsdottir rakel,L,Libero
-113,2024-25,1035,KA,Valdís Kapitola Þorvarðardóttir Endar . .,endar kapitola orvarardottir valdis,L,Libero
-113,2024-25,1035,KA,Þórhildur Lilja Einarsdóttir Endar . .,einarsdottir endar lilja orhildur,MB,Middle-blocker
-113,2024-25,1035,KA,Anika Snædís Gautadóttir Endar . .,anika endar gautadottir sndis,OH,Wing-spiker
-113,2024-25,1035,KA,Auður Pétursdóttir Endar . .,auur endar petursdottir,OH,Wing-spiker
-113,2024-25,1035,KA,Arnrún Eik Guðmundsdóttir Endar . .,arnrun eik endar gumundsdottir,L,Libero
-113,2024-25,1035,KA,Lilja Rut Kristjánsdóttir Endar . .,endar kristjansdottir lilja rut,S,Setter
-113,2024-25,1035,KA,Sveinbjörg Lilja Ingólfsdóttir Endar . .,endar ingolfsdottir lilja sveinbjorg,MB,Middle-blocker
-113,2024-25,1036,Álftanes,Ninna Rún Vésteinsdóttir Endar . .,endar ninna run vesteinsdottir,OPP,Opposite
-113,2024-25,1036,Álftanes,Ólöf Margrét Matthíasdóttir Endar . .,endar margret matthiasdottir olof,MB,Middle-blocker
-113,2024-25,1036,Álftanes,Katrín Sara Reyes Endar . .,endar katrin reyes sara,MB,Middle-blocker
-113,2024-25,1036,Álftanes,Nicole Hannah Johansen Endar . .,endar hannah johansen nicole,OH,Wing-spiker
-113,2024-25,1036,Álftanes,Joanna Kolec Szewczyk Endar . .,endar joanna kolec szewczyk,L,Libero
-113,2024-25,1036,Álftanes,Marija Cupkovic Endar . .,cupkovic endar marija,OH,Wing-spiker
-113,2024-25,1036,Álftanes,Nejira Zahirovic Endar . .,endar nejira zahirovic,OPP,Opposite
-113,2024-25,1036,Álftanes,Isbelia Diana Alfaro Coronel Endar . .,alfaro coronel diana endar isbelia,S,Setter
-113,2024-25,1036,Álftanes,Jenný Lilja Árnadóttir Endar . .,arnadottir endar jenny lilja,OPP,Opposite
-113,2024-25,1036,Álftanes,Halla Marín Sigurjónsdóttir Endar . .,endar halla marin sigurjonsdottir,S,Setter
-113,2024-25,1036,Álftanes,Simona Usic Endar . .,endar simona usic,S,Setter
-113,2024-25,1036,Álftanes,Margrét Maren Guðmundsdóttir Endar . .,endar gumundsdottir maren margret,OH,Wing-spiker
-113,2024-25,1036,Álftanes,Matthildur Sigurjónsdóttir Endar . .,endar matthildur sigurjonsdottir,OH,Wing-spiker
-113,2024-25,1036,Álftanes,Ysleidy Nazareth Alfaro Coronel Endar . .,alfaro coronel endar nazareth ysleidy,L,Libero
-113,2024-25,1036,Álftanes,Martyna Wlodarczyk Endar . .,endar martyna wlodarczyk,MB,Middle-blocker
-113,2024-25,1036,Álftanes,Luz Medina Endar . .,endar luz medina,S,Setter
-113,2024-25,1036,Álftanes,Sunna Katrín Jónasdóttir Endar . .,endar jonasdottir katrin sunna,OH,Wing-spiker
-113,2024-25,1037,Þróttur Fjarðabyggð,Ester Rún Jónsdóttir Endar . .,endar ester jonsdottir run,OH,Wing-spiker
-113,2024-25,1037,Þróttur Fjarðabyggð,Kolfinna Hafþórsdóttir Endar . .,endar haforsdottir kolfinna,S,Setter
-113,2024-25,1037,Þróttur Fjarðabyggð,Katla Sigurðardóttir Endar . .,endar katla sigurardottir,MB,Middle-blocker
-113,2024-25,1037,Þróttur Fjarðabyggð,Fanney Karlsdóttir Endar . .,endar fanney karlsdottir,OH,Wing-spiker
-113,2024-25,1037,Þróttur Fjarðabyggð,Aþena Dröfn Skúladóttir Endar . .,aena drofn endar skuladottir,OH,Wing-spiker
-113,2024-25,1037,Þróttur Fjarðabyggð,Tinna Rut Hjartardóttir Endar . .,endar hjartardottir rut tinna,OPP,Opposite
-113,2024-25,1037,Þróttur Fjarðabyggð,Erla Marín Guðmundsdóttir Endar . .,endar erla gumundsdottir marin,L,Libero
-113,2024-25,1037,Þróttur Fjarðabyggð,Sylvía Ósk Jónsdóttir Endar . .,endar jonsdottir osk sylvia,MB,Middle-blocker
-113,2024-25,1037,Þróttur Fjarðabyggð,Heiða Elísabet Gunnarsdóttir Endar . .,elisabet endar gunnarsdottir heia,OH,Wing-spiker
-113,2024-25,1037,Þróttur Fjarðabyggð,Ana Carolina Lemos Pimenta Endar . .,ana carolina endar lemos pimenta,OPP,Opposite
-113,2024-25,1037,Þróttur Fjarðabyggð,Heiðbrá Björgvinsdóttir Endar . .,bjorgvinsdottir endar heibra,OH,Wing-spiker
-113,2024-25,1037,Þróttur Fjarðabyggð,Helena Kristjánsdóttir Endar . .,endar helena kristjansdottir,S,Setter
-113,2024-25,1037,Þróttur Fjarðabyggð,Lena Marín Guðmundsdóttir Endar . .,endar gumundsdottir lena marin,L,Libero
-113,2024-25,1037,Þróttur Fjarðabyggð,Hrefna Ágústa Marinosdóttir Endar . .,agusta endar hrefna marinosdottir,OH,Wing-spiker
-113,2024-25,1037,Þróttur Fjarðabyggð,Stefanía Guðrún Birgisdóttir Endar . .,birgisdottir endar gurun stefania,MB,Middle-blocker
-113,2024-25,1037,Þróttur Fjarðabyggð,Ingibjörg Ásdís Heimisdóttir Endar . .,asdis endar heimisdottir ingibjorg,OH,Wing-spiker
-113,2024-25,1038,Þróttur Reykjavík,Paulina Katarzyna Berlinska Endar . .,berlinska endar katarzyna paulina,MB,Middle-blocker
-113,2024-25,1038,Þróttur Reykjavík,Alicja Markiewicz Endar . .,alicja endar markiewicz,L,Libero
-113,2024-25,1038,Þróttur Reykjavík,Katla Hrafnsdóttir Endar . .,endar hrafnsdottir katla,OH,Wing-spiker
-113,2024-25,1038,Þróttur Reykjavík,Gabriela Stasiek Endar . .,endar gabriela stasiek,OH,Wing-spiker
-113,2024-25,1038,Þróttur Reykjavík,Ása Árnadóttir Endar . .,arnadottir asa endar,OH,Wing-spiker
-113,2024-25,1038,Þróttur Reykjavík,Björk Caidi Bárðardóttir Endar . .,barardottir bjork caidi endar,L,Libero
-113,2024-25,1038,Þróttur Reykjavík,Svana Björk Steinarsdóttir Endar . .,bjork endar steinarsdottir svana,OH,Wing-spiker
-113,2024-25,1038,Þróttur Reykjavík,Brynhild Dam Endar . .,brynhild dam endar,OH,Wing-spiker
-113,2024-25,1038,Þróttur Reykjavík,Katla Logadóttir Endar . .,endar katla logadottir,OH,Wing-spiker
-113,2024-25,1038,Þróttur Reykjavík,Dana Gunnarsdóttir Endar . .,dana endar gunnarsdottir,MB,Middle-blocker
-113,2024-25,1038,Þróttur Reykjavík,Elísabet Nhien Yen Huynh Endar . .,elisabet endar huynh nhien yen,OH,Wing-spiker
-113,2024-25,1038,Þróttur Reykjavík,Abela Nathansdóttir Endar . .,abela endar nathansdottir,L,Libero
-113,2024-25,1038,Þróttur Reykjavík,Maria Korus Endar . .,endar korus maria,OH,Wing-spiker
-113,2024-25,1038,Þróttur Reykjavík,Stacie Angulo Endar . .,angulo endar stacie,MB,Middle-blocker
-113,2024-25,1038,Þróttur Reykjavík,Bergrós Arna Sævarsdóttir Endar . .,arna bergros endar svarsdottir,MB,Middle-blocker
-113,2024-25,1038,Þróttur Reykjavík,María Gunnarsdóttir Endar . .,endar gunnarsdottir maria,OH,Wing-spiker
-113,2024-25,1038,Þróttur Reykjavík,Sladjana Smiljanic Endar . .,endar sladjana smiljanic,OH,Wing-spiker
-113,2024-25,1038,Þróttur Reykjavík,Ragnheiður Tryggvadóttir Endar . .,endar ragnheiur tryggvadottir,OH,Wing-spiker
-113,2024-25,1038,Þróttur Reykjavík,Lesly Maryori Pina Vargas Endar . .,endar lesly maryori pina vargas,S,Setter
-113,2024-25,1039,Völsungur,Paula Verardo Endar . .,endar paula verardo,MB,Middle-blocker
-113,2024-25,1039,Völsungur,Sigrún Anna Bjarnadóttir Endar . .,anna bjarnadottir endar sigrun,OPP,Opposite
-113,2024-25,1039,Völsungur,Heiðdís Edda Lúðvíksdóttir Endar . .,edda endar heidis luviksdottir,OH,Wing-spiker
-113,2024-25,1039,Völsungur,Katla María Guðnadóttir Endar . .,endar gunadottir katla maria,L,Libero
-113,2024-25,1039,Völsungur,Tamara Kaposi-Peto Endar . .,endar kaposi peto tamara,S,Setter
-113,2024-25,1039,Völsungur,Kristine Teivane Endar . .,endar kristine teivane,OH,Wing-spiker
-113,2024-25,1039,Völsungur,Agnes Björk Ágústsdóttir Endar . .,agnes agustsdottir bjork endar,L,Libero
-113,2024-25,1039,Völsungur,Ornela Melchiorri Endar . .,endar melchiorri ornela,MB,Middle-blocker
-113,2024-25,1039,Völsungur,Kristey Marín Hallsdóttir Endar . .,endar hallsdottir kristey marin,S,Setter
-113,2024-25,1039,Völsungur,Tamara Beerová Endar . .,beerova endar tamara,MB,Middle-blocker
-113,2024-25,1039,Völsungur,Sigrún Marta Jónsdóttir Endar . .,endar jonsdottir marta sigrun,L,Libero
-113,2024-25,1039,Völsungur,Lilja Mist Birkisdóttir Endar . .,birkisdottir endar lilja mist,OPP,Opposite
-113,2024-25,1039,Völsungur,Isold Assa Guðmundsdóttir Endar . .,assa endar gumundsdottir isold,OPP,Opposite
-113,2024-25,1039,Völsungur,Jenný Birna Þórsidóttir Endar . .,birna endar jenny orsidottir,MB,Middle-blocker
-113,2024-25,1039,Völsungur,Inga Björg Brynjúlfsdóttir Endar . .,bjorg brynjulfsdottir endar inga,OH,Wing-spiker
-113,2024-25,1039,Völsungur,Guðrún Halla Jónsdóttir Endar . .,endar gurun halla jonsdottir,MB,Middle-blocker
-113,2024-25,1039,Völsungur,Hildur Gauja Svavarsdóttir Endar . .,endar gauja hildur svavarsdottir,MB,Middle-blocker
+113,2024-25,1033,Afturelding,Valdís Unnur Einarsdóttir,einarsdottir unnur valdis,,Endar
+113,2024-25,1033,Afturelding,Steinunn Guðbrandsdóttir,gubrandsdottir steinunn,,Endar
+113,2024-25,1033,Afturelding,Velina Apostolova,apostolova velina,,Endar
+113,2024-25,1033,Afturelding,Isabella Rink,isabella rink,,Endar
+113,2024-25,1033,Afturelding,Þórey Símonardóttir,orey simonardottir,,Endar
+113,2024-25,1033,Afturelding,Sunneva Björk Valdimarsdóttir,bjork sunneva valdimarsdottir,,Endar
+113,2024-25,1033,Afturelding,Sunna Rós Sigurjónsdóttir,ros sigurjonsdottir sunna,,Endar
+113,2024-25,1033,Afturelding,Rut Ragnarsdóttir,ragnarsdottir rut,,Endar
+113,2024-25,1033,Afturelding,Thelma Dögg Grétarsdóttir,dogg gretarsdottir thelma,,Endar
+113,2024-25,1033,Afturelding,Astrid Ericsson,astrid ericsson,,Endar
+113,2024-25,1033,Afturelding,Ana Maria Vidal Bouza,ana bouza maria vidal,,Endar
+113,2024-25,1033,Afturelding,Dóróthea Huld Aðils Sigurðardóttir,ails dorothea huld sigurardottir,,Endar
+113,2024-25,1033,Afturelding,Tinna Rut Þórarinsdóttir,orarinsdottir rut tinna,,Endar
+113,2024-25,1033,Afturelding,Michelle Traini,michelle traini,,Endar
+113,2024-25,1033,Afturelding,Daníela Grétarsdóttir,daniela gretarsdottir,,Endar
+113,2024-25,1033,Afturelding,Kinga Wysokiska,kinga wysokiska,,Endar
+113,2024-25,1034,HK,Victoria Erwat,erwat victoria,,Endar
+113,2024-25,1034,HK,Savannah Dean Marshall,dean marshall savannah,,Endar
+113,2024-25,1034,HK,Amalía Pálsdóttir Zoëga,amalia palsdottir zoega,,Endar
+113,2024-25,1034,HK,Helena Einarsdóttir,einarsdottir helena,,Endar
+113,2024-25,1034,HK,Elín Eyþóra Sverrisdóttir,elin eyora sverrisdottir,,Endar
+113,2024-25,1034,HK,Líney Inga Guðmundsdóttir,gumundsdottir inga liney,,Endar
+113,2024-25,1034,HK,Elísabet Einarsdóttir,einarsdottir elisabet,,Endar
+113,2024-25,1034,HK,Þórdís Guðmundsdóttir,gumundsdottir ordis,,Endar
+113,2024-25,1034,HK,Isabella Ósk Stefánsdóttir,isabella osk stefansdottir,,Endar
+113,2024-25,1034,HK,Rósa Dögg Ægisdóttir,dogg gisdottir rosa,,Endar
+113,2024-25,1034,HK,Guðný Rún Rósantsdóttir,guny rosantsdottir run,,Endar
+113,2024-25,1034,HK,Sóldís Björt Leifsdóttir Blöndal,bjort blondal leifsdottir soldis,,Endar
+113,2024-25,1034,HK,Halla Marín Sigurjónsdóttir,halla marin sigurjonsdottir,,Endar
+113,2024-25,1034,HK,Ingunn Elsa Apel Ingadóttir,apel elsa ingadottir ingunn,,Endar
+113,2024-25,1034,HK,Magdalena Sigurjónsdóttir,magdalena sigurjonsdottir,,Endar
+113,2024-25,1034,HK,Bryndís Arna Guðmundsdóttir,arna bryndis gumundsdottir,,Endar
+113,2024-25,1034,HK,Arnhildur Káradóttir,arnhildur karadottir,,Endar
+113,2024-25,1034,HK,Bjargey Guðmundsdóttir,bjargey gumundsdottir,,Endar
+113,2024-25,1034,HK,Herdís Laufey Guðmundsdóttir,gumundsdottir herdis laufey,,Endar
+113,2024-25,1034,HK,Íris Máney Viborg,iris maney viborg,,Endar
+113,2024-25,1034,HK,Hildur Ósk Úlfarsdóttir,hildur osk ulfarsdottir,,Endar
+113,2024-25,1034,HK,Björg Eva Helgadóttir,bjorg eva helgadottir,,Endar
+113,2024-25,1034,HK,Ragnhildur Guðrún Guðmundsdóttir,gumundsdottir gurun ragnhildur,,Endar
+113,2024-25,1035,KA,Kara Margrét Árnadóttir,arnadottir kara margret,,Endar
+113,2024-25,1035,KA,Heiðrún Júlía Gunnarsdóttir,gunnarsdottir heirun julia,,Endar
+113,2024-25,1035,KA,Katla Fönn Valsdóttir,fonn katla valsdottir,,Endar
+113,2024-25,1035,KA,Paula Del Olmo Gomez,del gomez olmo paula,,Endar
+113,2024-25,1035,KA,Diljá Mist Jensdóttir,dilja jensdottir mist,,Endar
+113,2024-25,1035,KA,Julia Bonet Carreras,bonet carreras julia,,Endar
+113,2024-25,1035,KA,Lilja Kristín Ágústsdóttir,agustsdottir kristin lilja,,Endar
+113,2024-25,1035,KA,Sóldís Júlía Sigurpálsdóttir,julia sigurpalsdottir soldis,,Endar
+113,2024-25,1035,KA,Lovísa Rut Aðalsteinsdóttir,aalsteinsdottir lovisa rut,,Endar
+113,2024-25,1035,KA,Amelía Ýr Sigurðardóttir,amelia sigurardottir yr,,Endar
+113,2024-25,1035,KA,Rakel Hólmgeirsdóttir,holmgeirsdottir rakel,,Endar
+113,2024-25,1035,KA,Valdís Kapitola Þorvarðardóttir,kapitola orvarardottir valdis,,Endar
+113,2024-25,1035,KA,Þórhildur Lilja Einarsdóttir,einarsdottir lilja orhildur,,Endar
+113,2024-25,1035,KA,Anika Snædís Gautadóttir,anika gautadottir sndis,,Endar
+113,2024-25,1035,KA,Auður Pétursdóttir,auur petursdottir,,Endar
+113,2024-25,1035,KA,Arnrún Eik Guðmundsdóttir,arnrun eik gumundsdottir,,Endar
+113,2024-25,1035,KA,Lilja Rut Kristjánsdóttir,kristjansdottir lilja rut,,Endar
+113,2024-25,1035,KA,Lucia Martin Carrasco,carrasco lucia martin,,Endar
+113,2024-25,1035,KA,Sveinbjörg Lilja Ingólfsdóttir,ingolfsdottir lilja sveinbjorg,,Endar
+113,2024-25,1036,Álftanes,Alicja Markiewicz,alicja markiewicz,,Endar
+113,2024-25,1036,Álftanes,Ninna Rún Vésteinsdóttir,ninna run vesteinsdottir,,Endar
+113,2024-25,1036,Álftanes,Ólöf Margrét Matthíasdóttir,margret matthiasdottir olof,,Endar
+113,2024-25,1036,Álftanes,Katrín Sara Reyes,katrin reyes sara,,Endar
+113,2024-25,1036,Álftanes,Nicole Hannah Johansen,hannah johansen nicole,,Endar
+113,2024-25,1036,Álftanes,Joanna Kolec Szewczyk,joanna kolec szewczyk,,Endar
+113,2024-25,1036,Álftanes,Marija Cupkovic,cupkovic marija,,Endar
+113,2024-25,1036,Álftanes,Nejira Zahirovic,nejira zahirovic,,Endar
+113,2024-25,1036,Álftanes,Isbelia Diana Alfaro Coronel,alfaro coronel diana isbelia,,Endar
+113,2024-25,1036,Álftanes,Jenný Lilja Árnadóttir,arnadottir jenny lilja,,Endar
+113,2024-25,1036,Álftanes,Halla Marín Sigurjónsdóttir,halla marin sigurjonsdottir,,Endar
+113,2024-25,1036,Álftanes,Simona Usic,simona usic,,Endar
+113,2024-25,1036,Álftanes,Margrét Maren Guðmundsdóttir,gumundsdottir maren margret,,Endar
+113,2024-25,1036,Álftanes,Matthildur Sigurjónsdóttir,matthildur sigurjonsdottir,,Endar
+113,2024-25,1036,Álftanes,Ysleidy Nazareth Alfaro Coronel,alfaro coronel nazareth ysleidy,,Endar
+113,2024-25,1036,Álftanes,Martyna Wlodarczyk,martyna wlodarczyk,,Endar
+113,2024-25,1036,Álftanes,Luz Medina,luz medina,,Endar
+113,2024-25,1036,Álftanes,Sunna Katrín Jónasdóttir,jonasdottir katrin sunna,,Endar
+113,2024-25,1037,Þróttur Fjarðabyggð,Ester Rún Jónsdóttir,ester jonsdottir run,,Endar
+113,2024-25,1037,Þróttur Fjarðabyggð,Kolfinna Hafþórsdóttir,haforsdottir kolfinna,,Endar
+113,2024-25,1037,Þróttur Fjarðabyggð,Katla Sigurðardóttir,katla sigurardottir,,Endar
+113,2024-25,1037,Þróttur Fjarðabyggð,Fanney Karlsdóttir,fanney karlsdottir,,Endar
+113,2024-25,1037,Þróttur Fjarðabyggð,Aþena Dröfn Skúladóttir,aena drofn skuladottir,,Endar
+113,2024-25,1037,Þróttur Fjarðabyggð,Tinna Rut Hjartardóttir,hjartardottir rut tinna,,Endar
+113,2024-25,1037,Þróttur Fjarðabyggð,Erla Marín Guðmundsdóttir,erla gumundsdottir marin,,Endar
+113,2024-25,1037,Þróttur Fjarðabyggð,Sylvía Ósk Jónsdóttir,jonsdottir osk sylvia,,Endar
+113,2024-25,1037,Þróttur Fjarðabyggð,Heiða Elísabet Gunnarsdóttir,elisabet gunnarsdottir heia,,Endar
+113,2024-25,1037,Þróttur Fjarðabyggð,Ana Carolina Lemos Pimenta,ana carolina lemos pimenta,,Endar
+113,2024-25,1037,Þróttur Fjarðabyggð,Heiðbrá Björgvinsdóttir,bjorgvinsdottir heibra,,Endar
+113,2024-25,1037,Þróttur Fjarðabyggð,Helena Kristjánsdóttir,helena kristjansdottir,,Endar
+113,2024-25,1037,Þróttur Fjarðabyggð,Lena Marín Guðmundsdóttir,gumundsdottir lena marin,,Endar
+113,2024-25,1037,Þróttur Fjarðabyggð,Hrefna Ágústa Marinosdóttir,agusta hrefna marinosdottir,,Endar
+113,2024-25,1037,Þróttur Fjarðabyggð,Stefanía Guðrún Birgisdóttir,birgisdottir gurun stefania,,Endar
+113,2024-25,1037,Þróttur Fjarðabyggð,Ingibjörg Ásdís Heimisdóttir,asdis heimisdottir ingibjorg,,Endar
+113,2024-25,1038,Þróttur Reykjavík,Paulina Katarzyna Berlinska,berlinska katarzyna paulina,,Endar
+113,2024-25,1038,Þróttur Reykjavík,Alicja Markiewicz,alicja markiewicz,,Endar
+113,2024-25,1038,Þróttur Reykjavík,Katla Hrafnsdóttir,hrafnsdottir katla,,Endar
+113,2024-25,1038,Þróttur Reykjavík,Gabriela Stasiek,gabriela stasiek,,Endar
+113,2024-25,1038,Þróttur Reykjavík,Ása Árnadóttir,arnadottir asa,,Endar
+113,2024-25,1038,Þróttur Reykjavík,Björk Caidi Bárðardóttir,barardottir bjork caidi,,Endar
+113,2024-25,1038,Þróttur Reykjavík,Svana Björk Steinarsdóttir,bjork steinarsdottir svana,,Endar
+113,2024-25,1038,Þróttur Reykjavík,Brynhild Dam,brynhild dam,,Endar
+113,2024-25,1038,Þróttur Reykjavík,Katla Logadóttir,katla logadottir,,Endar
+113,2024-25,1038,Þróttur Reykjavík,Dana Gunnarsdóttir,dana gunnarsdottir,,Endar
+113,2024-25,1038,Þróttur Reykjavík,Elísabet Nhien Yen Huynh,elisabet huynh nhien yen,,Endar
+113,2024-25,1038,Þróttur Reykjavík,Abela Nathansdóttir,abela nathansdottir,,Endar
+113,2024-25,1038,Þróttur Reykjavík,Maria Korus,korus maria,,Endar
+113,2024-25,1038,Þróttur Reykjavík,Stacie Angulo,angulo stacie,,Endar
+113,2024-25,1038,Þróttur Reykjavík,Bergrós Arna Sævarsdóttir,arna bergros svarsdottir,,Endar
+113,2024-25,1038,Þróttur Reykjavík,María Gunnarsdóttir,gunnarsdottir maria,,Endar
+113,2024-25,1038,Þróttur Reykjavík,Sladjana Smiljanic,sladjana smiljanic,,Endar
+113,2024-25,1038,Þróttur Reykjavík,Ragnheiður Tryggvadóttir,ragnheiur tryggvadottir,,Endar
+113,2024-25,1038,Þróttur Reykjavík,Lesly Maryori Pina Vargas,lesly maryori pina vargas,,Endar
+113,2024-25,1039,Völsungur,Paula Verardo,paula verardo,,Endar
+113,2024-25,1039,Völsungur,Sigrún Anna Bjarnadóttir,anna bjarnadottir sigrun,,Endar
+113,2024-25,1039,Völsungur,Heiðdís Edda Lúðvíksdóttir,edda heidis luviksdottir,,Endar
+113,2024-25,1039,Völsungur,Katla María Guðnadóttir,gunadottir katla maria,,Endar
+113,2024-25,1039,Völsungur,Tamara Kaposi-Peto,kaposi peto tamara,,Endar
+113,2024-25,1039,Völsungur,Kristine Teivane,kristine teivane,,Endar
+113,2024-25,1039,Völsungur,Agnes Björk Ágústsdóttir,agnes agustsdottir bjork,,Endar
+113,2024-25,1039,Völsungur,Ornela Melchiorri,melchiorri ornela,,Endar
+113,2024-25,1039,Völsungur,Kristey Marín Hallsdóttir,hallsdottir kristey marin,,Endar
+113,2024-25,1039,Völsungur,Tamara Beerová,beerova tamara,,Endar
+113,2024-25,1039,Völsungur,Sigrún Marta Jónsdóttir,jonsdottir marta sigrun,,Endar
+113,2024-25,1039,Völsungur,Lilja Mist Birkisdóttir,birkisdottir lilja mist,,Endar
+113,2024-25,1039,Völsungur,Isold Assa Guðmundsdóttir,assa gumundsdottir isold,,Endar
+113,2024-25,1039,Völsungur,Jenný Birna Þórsidóttir,birna jenny orsidottir,,Endar
+113,2024-25,1039,Völsungur,Inga Björg Brynjúlfsdóttir,bjorg brynjulfsdottir inga,,Endar
+113,2024-25,1039,Völsungur,Guðrún Halla Jónsdóttir,gurun halla jonsdottir,,Endar
+113,2024-25,1039,Völsungur,Hildur Gauja Svavarsdóttir,gauja hildur svavarsdottir,,Endar

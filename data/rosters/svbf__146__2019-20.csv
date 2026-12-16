@@ -1,96 +1,175 @@
 cid,season,teamid,team,player,nkey,pos,role_raw
-146,2019-20,899,Engelholm,Andersson Nora Till och med - - Vänster,andersson med nora och till vanster,OH,spiker
-146,2019-20,899,Engelholm,Calkins Natasha Till och med - - Höger,calkins hoger med natasha och till,OH,spiker
-146,2019-20,899,Engelholm,Woodford Mckenna Till och med - - Vänster,mckenna med och till vanster woodford,OH,spiker
-146,2019-20,899,Engelholm,Åström Daniella Till och med - - Vänster,astrom daniella med och till vanster,OH,spiker
-146,2019-20,899,Engelholm,Julevik Klara Till och med - -,julevik klara med och till,L,Libero
-146,2019-20,899,Engelholm,Klarin Ekholm Matilda Till och med - - Vänster,ekholm klarin matilda med och till vanster,OH,spiker
-146,2019-20,899,Engelholm,Kline Madison Till och med - - Vänster,kline madison med och till vanster,OH,spiker
-146,2019-20,899,Engelholm,Rizzoll Verena Till och med - -,med och rizzoll till verena,L,Libero
-146,2019-20,900,Gislaved,Bailey Hannah Till och med - - Höger,bailey hannah hoger med och till,OH,spiker
-146,2019-20,900,Gislaved,Carlsson Frida Till och med - - Vänster,carlsson frida med och till vanster,OH,spiker
-146,2019-20,900,Gislaved,Bengtsson Linnéa Till och med - - Vänster,bengtsson linnea med och till vanster,OH,spiker
-146,2019-20,900,Gislaved,Majewski Nikala Till och med - - Vänster,majewski med nikala och till vanster,OH,spiker
-146,2019-20,900,Gislaved,Andersson Ida Till och med - -,andersson ida med och till,L,Libero
-146,2019-20,900,Gislaved,Lakatos Jessica Till och med - -,jessica lakatos med och till,L,Libero
-146,2019-20,900,Gislaved,Toll Amanda Till och med - - Vänster,amanda med och till toll vanster,OH,spiker
-146,2019-20,901,Hylte Halmstad,Grahn Sonja Till och med - - Vänster,grahn med och sonja till vanster,OH,spiker
-146,2019-20,901,Hylte Halmstad,Jedrycha Alexandra Till och med - - Vänster,alexandra jedrycha med och till vanster,OH,spiker
-146,2019-20,901,Hylte Halmstad,Vigfusdottir Jona Till och med - - Höger,hoger jona med och till vigfusdottir,OH,spiker
-146,2019-20,901,Hylte Halmstad,Zackiewicz Katarzynia Till och med - - Vänster,katarzynia med och till vanster zackiewicz,OH,spiker
-146,2019-20,901,Hylte Halmstad,Eriksson Michaela Till och med - -,eriksson med michaela och till,L,Libero
-146,2019-20,901,Hylte Halmstad,Hill Emily Till och med - - Vänster,emily hill med och till vanster,OH,spiker
-146,2019-20,901,Hylte Halmstad,Thulin Olga Till och med - - Vänster,med och olga thulin till vanster,OH,spiker
-146,2019-20,901,Hylte Halmstad,Mårtensdotter Emma Till och med - -,emma martensdotter med och till,L,Libero
-146,2019-20,901,Hylte Halmstad,Evans Esther Till och med - - Vänster,esther evans med och till vanster,OH,spiker
-146,2019-20,901,Hylte Halmstad,Turner Whitney Till och med - - Höger,hoger med och till turner whitney,OH,spiker
-146,2019-20,901,Hylte Halmstad,Andersson Emmy Till och med - -,andersson emmy med och till,L,Libero
-146,2019-20,902,Lindesberg,Johansson Emilia Till och med - - Vänster,emilia johansson med och till vanster,OH,spiker
-146,2019-20,902,Lindesberg,Babic Antonia Till och med - - Vänster,antonia babic med och till vanster,OH,spiker
-146,2019-20,902,Lindesberg,Sjögren Merta Till och med - -,med merta och sjogren till,L,Libero
-146,2019-20,902,Lindesberg,Johnsson Matilda Till och med - - Vänster,johnsson matilda med och till vanster,OH,spiker
-146,2019-20,902,Lindesberg,Reeks Laura Till och med - - Höger,hoger laura med och reeks till,OH,spiker
-146,2019-20,902,Lindesberg,Kelecsényi Zita Till och med - - Vänster,kelecsenyi med och till vanster zita,OH,spiker
-146,2019-20,902,Lindesberg,Janssen Katrina Till och med - - Vänster,janssen katrina med och till vanster,OH,spiker
-146,2019-20,903,Linköpings VC,Fransson Matilda Till och med - - Vänster,fransson matilda med och till vanster,OH,spiker
-146,2019-20,903,Linköpings VC,Waser Karin Till och med - -,karin med och till waser,L,Libero
-146,2019-20,903,Linköpings VC,Nilsson Lowisa Till och med - - Vänster,lowisa med nilsson och till vanster,OH,spiker
-146,2019-20,903,Linköpings VC,Bendiksen Sofia Till och med - - Vänster,bendiksen med och sofia till vanster,OH,spiker
-146,2019-20,903,Linköpings VC,Milton Cornelia Till och med - -,cornelia med milton och till,L,Libero
-146,2019-20,903,Linköpings VC,Pettersson Lisa Till och med - - Vänster,lisa med och pettersson till vanster,OH,spiker
-146,2019-20,904,Lund,Engström Siri Till och med - - Vänster,engstrom med och siri till vanster,OH,spiker
-146,2019-20,904,Lund,Bengtsson Mangi Till och med - - Vänster,bengtsson mangi med och till vanster,OH,spiker
-146,2019-20,904,Lund,Abrahamsson Linn Till och med - - Höger,abrahamsson hoger linn med och till,OH,spiker
-146,2019-20,904,Lund,Rix Stina Till och med - - Vänster,med och rix stina till vanster,OH,spiker
-146,2019-20,904,Lund,Costa Arianna Till och med - -,arianna costa med och till,L,Libero
-146,2019-20,904,Lund,Eldh Karin Till och med - - Vänster,eldh karin med och till vanster,OH,spiker
-146,2019-20,905,Örebro,Cooper Catarina Till och med - -,catarina cooper med och till,L,Libero
-146,2019-20,905,Örebro,Granberg Ewelina Till och med - - Vänster,ewelina granberg med och till vanster,OH,spiker
-146,2019-20,905,Örebro,Stiernström Sofia Till och med - - Vänster,med och sofia stiernstrom till vanster,OH,spiker
-146,2019-20,905,Örebro,Sjöberg Sofie Till och med - -,med och sjoberg sofie till,L,Libero
-146,2019-20,905,Örebro,Montano Ivonee Till och med - - Höger,hoger ivonee med montano och till,OH,spiker
-146,2019-20,905,Örebro,Murto Iida Till och med - - Vänster,iida med murto och till vanster,OH,spiker
-146,2019-20,905,Örebro,Lindbom Diana Till och med - - Vänster,diana lindbom med och till vanster,OH,spiker
-146,2019-20,906,RIG Falköping,Larsson Elin Till och med - - Vänster,elin larsson med och till vanster,OH,spiker
-146,2019-20,906,RIG Falköping,Andersson Poaa Till och med - - Vänster,andersson med och poaa till vanster,OH,spiker
-146,2019-20,906,RIG Falköping,Birkedal Mia Till och med - - Vänster,birkedal med mia och till vanster,OH,spiker
-146,2019-20,906,RIG Falköping,Lundmark Nora Till och med - -,lundmark med nora och till,L,Libero
-146,2019-20,906,RIG Falköping,Malm Cecilia Till och med - - Vänster,cecilia malm med och till vanster,OH,spiker
-146,2019-20,906,RIG Falköping,Nketia Acheampong Sandra Till och med - - Vänster,acheampong med nketia och sandra till vanster,OH,spiker
-146,2019-20,906,RIG Falköping,Blomgren Ulrika Till och med - - Vänster,blomgren med och till ulrika vanster,OH,spiker
-146,2019-20,906,RIG Falköping,Brink Filippa Till och med - - Vänster,brink filippa med och till vanster,OH,spiker
-146,2019-20,906,RIG Falköping,Hedén Maja Till och med - - Vänster,heden maja med och till vanster,OH,spiker
-146,2019-20,906,RIG Falköping,Larsson Ida Till och med - - Vänster,ida larsson med och till vanster,OH,spiker
-146,2019-20,906,RIG Falköping,Reffel Isabelle Till och med - - Vänster,isabelle med och reffel till vanster,OH,spiker
-146,2019-20,906,RIG Falköping,Stenman Maja Till och med - - Vänster,maja med och stenman till vanster,OH,spiker
-146,2019-20,906,RIG Falköping,Svantesson Saga Till och med - - Vänster,med och saga svantesson till vanster,OH,spiker
-146,2019-20,907,Sollentuna,Laurin Emma Till och med - -,emma laurin med och till,L,Libero
-146,2019-20,907,Sollentuna,Lindstam Stina Till och med - - Höger,hoger lindstam med och stina till,OH,spiker
-146,2019-20,907,Sollentuna,Stolt Rebecca Till och med - - Höger,hoger med och rebecca stolt till,OH,spiker
-146,2019-20,907,Sollentuna,Lundvall Gabriella Till och med - -,gabriella lundvall med och till,L,Libero
-146,2019-20,907,Sollentuna,Dickhoff Leah Till och med - - Vänster,dickhoff leah med och till vanster,OH,spiker
-146,2019-20,907,Sollentuna,Muurinen Jenni Till och med - - Vänster,jenni med muurinen och till vanster,OH,spiker
-146,2019-20,907,Sollentuna,Green Madelene Till och med - - Vänster,green madelene med och till vanster,OH,spiker
-146,2019-20,907,Sollentuna,Adamopoulou Christina Till och med - - Vänster,adamopoulou christina med och till vanster,OH,spiker
-146,2019-20,908,Svedala,Broms Sofia Till och med - - Vänster,broms med och sofia till vanster,OH,spiker
-146,2019-20,908,Svedala,Nilsson Andrea Till och med - - Vänster,andrea med nilsson och till vanster,OH,spiker
-146,2019-20,908,Svedala,Nilsson Rakel Till och med - - Vänster,med nilsson och rakel till vanster,OH,spiker
-146,2019-20,908,Svedala,Samuelson Alva Till och med - - Vänster,alva med och samuelson till vanster,OH,spiker
-146,2019-20,908,Svedala,Johansson Lovisa Till och med - - Vänster,johansson lovisa med och till vanster,OH,spiker
-146,2019-20,908,Svedala,Lööw Felicia Till och med - - Vänster,felicia loow med och till vanster,OH,spiker
-146,2019-20,908,Svedala,Olsson Louise Till och med - - Vänster,louise med och olsson till vanster,OH,spiker
-146,2019-20,908,Svedala,Kerpčarová Tereza Till och med - - Höger,hoger kerpcarova med och tereza till,OH,spiker
-146,2019-20,908,Svedala,Wallgård Bo Till och med - - Vänster,bo med och till vanster wallgard,OH,spiker
-146,2019-20,908,Svedala,Carlstedt Mikaela Till och med - -,carlstedt med mikaela och till,L,Libero
-146,2019-20,908,Svedala,Björk Cornelia Till och med - -,bjork cornelia med och till,L,Libero
-146,2019-20,909,Värnamo,Morency Moa Till och med - -,med moa morency och till,L,Libero
-146,2019-20,909,Värnamo,Gustafsson Mathilda Till och med - - Vänster,gustafsson mathilda med och till vanster,OH,spiker
-146,2019-20,909,Värnamo,Abrahamsson Sandra Till och med - - Höger,abrahamsson hoger med och sandra till,OH,spiker
-146,2019-20,909,Värnamo,Viking Ida Till och med - - Vänster,ida med och till vanster viking,OH,spiker
-146,2019-20,909,Värnamo,Paukovic Vanessa Till och med - - Vänster,med och paukovic till vanessa vanster,OH,spiker
-146,2019-20,909,Värnamo,Engström Alva Till och med - - Vänster,alva engstrom med och till vanster,OH,spiker
-146,2019-20,909,Värnamo,Eek Wilma Till och med - - Vänster,eek med och till vanster wilma,OH,spiker
-146,2019-20,909,Värnamo,Fjätström Nike Till och med - - Höger,fjatstrom hoger med nike och till,OH,spiker
-146,2019-20,909,Värnamo,Bogenroth Julia Till och med - -,bogenroth julia med och till,L,Libero
-146,2019-20,909,Värnamo,Gunnarsson Maja Till och med - - Höger,gunnarsson hoger maja med och till,OH,spiker
-146,2019-20,909,Värnamo,Nordh Filippa Till och med - - Vänster,filippa med nordh och till vanster,OH,spiker
+146,2019-20,899,Engelholm,Axelsson Svärd Julia Till,axelsson julia svard till,,med
+146,2019-20,899,Engelholm,Andersson Nora Till och,andersson nora och till,,med
+146,2019-20,899,Engelholm,Calkins Natasha Till och,calkins natasha och till,,med
+146,2019-20,899,Engelholm,Julevik Vilma Till och,julevik och till vilma,,med
+146,2019-20,899,Engelholm,Woodford Mckenna Till och,mckenna och till woodford,,med
+146,2019-20,899,Engelholm,Åström Daniella Till och,astrom daniella och till,,med
+146,2019-20,899,Engelholm,Julevik Klara Till och,julevik klara och till,,med
+146,2019-20,899,Engelholm,Klarin Ekholm Matilda Till,ekholm klarin matilda till,,med
+146,2019-20,899,Engelholm,Kline Madison Till och,kline madison och till,,med
+146,2019-20,899,Engelholm,Ardenvik Hanna Till och,ardenvik hanna och till,,med
+146,2019-20,899,Engelholm,Nilsson Julia Till och,julia nilsson och till,,med
+146,2019-20,899,Engelholm,Van Leusen Kirsten Till,kirsten leusen till van,,med
+146,2019-20,899,Engelholm,Eriksson Evelina Till och,eriksson evelina och till,,med
+146,2019-20,899,Engelholm,Slipac Leni Till och,leni och slipac till,,med
+146,2019-20,899,Engelholm,Rizzoll Verena Till och,och rizzoll till verena,,med
+146,2019-20,900,Gislaved,Bäck Sofie Till och,back och sofie till,,med
+146,2019-20,900,Gislaved,Bäck Louise Till och,back louise och till,,med
+146,2019-20,900,Gislaved,Bailey Hannah Till och,bailey hannah och till,,med
+146,2019-20,900,Gislaved,Carlsson Frida Till och,carlsson frida och till,,med
+146,2019-20,900,Gislaved,Trapp Gina Till och,gina och till trapp,,med
+146,2019-20,900,Gislaved,Bengtsson Terese Till och,bengtsson och terese till,,med
+146,2019-20,900,Gislaved,Bengtsson Linnéa Till och,bengtsson linnea och till,,med
+146,2019-20,900,Gislaved,Majewski Nikala Till och,majewski nikala och till,,med
+146,2019-20,900,Gislaved,Tomovic Anja Till och,anja och till tomovic,,med
+146,2019-20,900,Gislaved,Petkova Alexandra Till och,alexandra och petkova till,,med
+146,2019-20,900,Gislaved,Andersson Ida Till och,andersson ida och till,,med
+146,2019-20,900,Gislaved,Aspen Aubrey Till och,aspen aubrey och till,,med
+146,2019-20,900,Gislaved,Lakatos Jessica Till och,jessica lakatos och till,,med
+146,2019-20,900,Gislaved,Toll Amanda Till och,amanda och till toll,,med
+146,2019-20,901,Hylte Halmstad,Grahn Sonja Till och,grahn och sonja till,,med
+146,2019-20,901,Hylte Halmstad,Jedrycha Alexandra Till och,alexandra jedrycha och till,,med
+146,2019-20,901,Hylte Halmstad,Tran Katarina Till och,katarina och till tran,,med
+146,2019-20,901,Hylte Halmstad,Wolf Marie-Sophie Till och,marie och sophie till wolf,,med
+146,2019-20,901,Hylte Halmstad,Vigfusdottir Jona Till och,jona och till vigfusdottir,,med
+146,2019-20,901,Hylte Halmstad,Zackiewicz Katarzynia Till och,katarzynia och till zackiewicz,,med
+146,2019-20,901,Hylte Halmstad,Rivera Wilma Till och,och rivera till wilma,,med
+146,2019-20,901,Hylte Halmstad,Vlasic Jurja Till och,jurja och till vlasic,,med
+146,2019-20,901,Hylte Halmstad,Eriksson Michaela Till och,eriksson michaela och till,,med
+146,2019-20,901,Hylte Halmstad,Hill Emily Till och,emily hill och till,,med
+146,2019-20,901,Hylte Halmstad,Thulin Olga Till och,och olga thulin till,,med
+146,2019-20,901,Hylte Halmstad,Mårtensdotter Emma Till och,emma martensdotter och till,,med
+146,2019-20,901,Hylte Halmstad,Hellgren Tilda Till och,hellgren och tilda till,,med
+146,2019-20,901,Hylte Halmstad,Topic Dalila-Lilly Till och,dalila lilly och till topic,,med
+146,2019-20,901,Hylte Halmstad,Rosenqvist Cornelia Till och,cornelia och rosenqvist till,,med
+146,2019-20,901,Hylte Halmstad,Evans Esther Till och,esther evans och till,,med
+146,2019-20,901,Hylte Halmstad,Turner Whitney Till och,och till turner whitney,,med
+146,2019-20,901,Hylte Halmstad,Havili Ainise Till och,ainise havili och till,,med
+146,2019-20,901,Hylte Halmstad,Harris Deja Till och,deja harris och till,,med
+146,2019-20,901,Hylte Halmstad,Hillyer Kirstie Till och,hillyer kirstie och till,,med
+146,2019-20,901,Hylte Halmstad,Andersson Emmy Till och,andersson emmy och till,,med
+146,2019-20,902,Lindesberg,Ederfors Matilda Till och,ederfors matilda och till,,med
+146,2019-20,902,Lindesberg,Johansson Emilia Till och,emilia johansson och till,,med
+146,2019-20,902,Lindesberg,Skogsberg Linnea Till och,linnea och skogsberg till,,med
+146,2019-20,902,Lindesberg,Bisztyga Maria Till och,bisztyga maria och till,,med
+146,2019-20,902,Lindesberg,Tutton Braedyn Till och,braedyn och till tutton,,med
+146,2019-20,902,Lindesberg,Babic Antonia Till och,antonia babic och till,,med
+146,2019-20,902,Lindesberg,Sjögren Merta Till och,merta och sjogren till,,med
+146,2019-20,902,Lindesberg,Johnsson Matilda Till och,johnsson matilda och till,,med
+146,2019-20,902,Lindesberg,Reeks Laura Till och,laura och reeks till,,med
+146,2019-20,902,Lindesberg,Andersson Rebecca Till och,andersson och rebecca till,,med
+146,2019-20,902,Lindesberg,Kelecsényi Zita Till och,kelecsenyi och till zita,,med
+146,2019-20,902,Lindesberg,Fahlin Sofie Till och,fahlin och sofie till,,med
+146,2019-20,902,Lindesberg,Janssen Katrina Till och,janssen katrina och till,,med
+146,2019-20,903,Linköpings VC,Zetterqvist Annie Till och,annie och till zetterqvist,,med
+146,2019-20,903,Linköpings VC,Nyberg Annie Till och,annie nyberg och till,,med
+146,2019-20,903,Linköpings VC,Fransson Matilda Till och,fransson matilda och till,,med
+146,2019-20,903,Linköpings VC,Waser Karin Till och,karin och till waser,,med
+146,2019-20,903,Linköpings VC,Nilsson Lowisa Till och,lowisa nilsson och till,,med
+146,2019-20,903,Linköpings VC,Svensson Julia Till och,julia och svensson till,,med
+146,2019-20,903,Linköpings VC,Bendiksen Sofia Till och,bendiksen och sofia till,,med
+146,2019-20,903,Linköpings VC,Milton Cornelia Till och,cornelia milton och till,,med
+146,2019-20,903,Linköpings VC,Pettersson Lisa Till och,lisa och pettersson till,,med
+146,2019-20,903,Linköpings VC,Kindbom Frida Till och,frida kindbom och till,,med
+146,2019-20,903,Linköpings VC,Sundqvist Lovisa Till och,lovisa och sundqvist till,,med
+146,2019-20,904,Lund,Engström Siri Till och,engstrom och siri till,,med
+146,2019-20,904,Lund,Bengtsson Mangi Till och,bengtsson mangi och till,,med
+146,2019-20,904,Lund,Brink Evelina Till och,brink evelina och till,,med
+146,2019-20,904,Lund,Abrahamsson Linn Till och,abrahamsson linn och till,,med
+146,2019-20,904,Lund,Nilsson Lina Till och,lina nilsson och till,,med
+146,2019-20,904,Lund,Thulin Helena Till och,helena och thulin till,,med
+146,2019-20,904,Lund,Rix Stina Till och,och rix stina till,,med
+146,2019-20,904,Lund,Costa Arianna Till och,arianna costa och till,,med
+146,2019-20,904,Lund,Hellichius Beatrice Till och,beatrice hellichius och till,,med
+146,2019-20,904,Lund,Jepson Tilda Till och,jepson och tilda till,,med
+146,2019-20,904,Lund,Nuraldin Melek Till och,melek nuraldin och till,,med
+146,2019-20,904,Lund,Eldh Karin Till och,eldh karin och till,,med
+146,2019-20,904,Lund,Hegardt Agnes Till och,agnes hegardt och till,,med
+146,2019-20,905,Örebro,Cooper Catarina Till och,catarina cooper och till,,med
+146,2019-20,905,Örebro,Andersson Sofia Till och,andersson och sofia till,,med
+146,2019-20,905,Örebro,Nilsson Jonna Till och,jonna nilsson och till,,med
+146,2019-20,905,Örebro,Granberg Ewelina Till och,ewelina granberg och till,,med
+146,2019-20,905,Örebro,Stiernström Sofia Till och,och sofia stiernstrom till,,med
+146,2019-20,905,Örebro,Sjöberg Sofie Till och,och sjoberg sofie till,,med
+146,2019-20,905,Örebro,Morén Freja Till och,freja moren och till,,med
+146,2019-20,905,Örebro,Tegenfalk Josephine Till och,josephine och tegenfalk till,,med
+146,2019-20,905,Örebro,Arrestad Elsa Till och,arrestad elsa och till,,med
+146,2019-20,905,Örebro,Montano Ivonee Till och,ivonee montano och till,,med
+146,2019-20,905,Örebro,Andersson Linda Till och,andersson linda och till,,med
+146,2019-20,905,Örebro,Murto Iida Till och,iida murto och till,,med
+146,2019-20,905,Örebro,Lindbom Diana Till och,diana lindbom och till,,med
+146,2019-20,906,RIG Falköping,Dahlström Matilda Till och,dahlstrom matilda och till,,med
+146,2019-20,906,RIG Falköping,Larsson Elin Till och,elin larsson och till,,med
+146,2019-20,906,RIG Falköping,Karlsson Tindra Till och,karlsson och till tindra,,med
+146,2019-20,906,RIG Falköping,Lupin Nina Till och,lupin nina och till,,med
+146,2019-20,906,RIG Falköping,Andersson Poaa Till och,andersson och poaa till,,med
+146,2019-20,906,RIG Falköping,Birkedal Mia Till och,birkedal mia och till,,med
+146,2019-20,906,RIG Falköping,Lundmark Nora Till och,lundmark nora och till,,med
+146,2019-20,906,RIG Falköping,Arvidson Nathalie Till och,arvidson nathalie och till,,med
+146,2019-20,906,RIG Falköping,Gustafsson Hilda Till och,gustafsson hilda och till,,med
+146,2019-20,906,RIG Falköping,Malm Cecilia Till och,cecilia malm och till,,med
+146,2019-20,906,RIG Falköping,Lindberg Paulina Till och,lindberg och paulina till,,med
+146,2019-20,906,RIG Falköping,Nketia Acheampong Sandra Till,acheampong nketia sandra till,,med
+146,2019-20,906,RIG Falköping,Areskoug Tyra Till och,areskoug och till tyra,,med
+146,2019-20,906,RIG Falköping,Blomgren Ulrika Till och,blomgren och till ulrika,,med
+146,2019-20,906,RIG Falköping,Brink Filippa Till och,brink filippa och till,,med
+146,2019-20,906,RIG Falköping,Broberg Hedda Till och,broberg hedda och till,,med
+146,2019-20,906,RIG Falköping,Hedén Maja Till och,heden maja och till,,med
+146,2019-20,906,RIG Falköping,Jobe Alicia Till och,alicia jobe och till,,med
+146,2019-20,906,RIG Falköping,Juneholm Klara Till och,juneholm klara och till,,med
+146,2019-20,906,RIG Falköping,Larsson Ida Till och,ida larsson och till,,med
+146,2019-20,906,RIG Falköping,Reffel Isabelle Till och,isabelle och reffel till,,med
+146,2019-20,906,RIG Falköping,Stenman Maja Till och,maja och stenman till,,med
+146,2019-20,906,RIG Falköping,Svantesson Saga Till och,och saga svantesson till,,med
+146,2019-20,907,Sollentuna,Österman Kajsa Till och,kajsa och osterman till,,med
+146,2019-20,907,Sollentuna,Laurin Emma Till och,emma laurin och till,,med
+146,2019-20,907,Sollentuna,Blomgren Fanny Till och,blomgren fanny och till,,med
+146,2019-20,907,Sollentuna,Lindstam Stina Till och,lindstam och stina till,,med
+146,2019-20,907,Sollentuna,Stolt Rebecca Till och,och rebecca stolt till,,med
+146,2019-20,907,Sollentuna,Lundvall Gabriella Till och,gabriella lundvall och till,,med
+146,2019-20,907,Sollentuna,Gustavsson Mirjam Till och,gustavsson mirjam och till,,med
+146,2019-20,907,Sollentuna,Altin Matilda Till och,altin matilda och till,,med
+146,2019-20,907,Sollentuna,Nolsjö Anita Till och,anita nolsjo och till,,med
+146,2019-20,907,Sollentuna,Rahm Linnéa Till och,linnea och rahm till,,med
+146,2019-20,907,Sollentuna,Åkerström Maria Till och,akerstrom maria och till,,med
+146,2019-20,907,Sollentuna,Dickhoff Leah Till och,dickhoff leah och till,,med
+146,2019-20,907,Sollentuna,Muurinen Jenni Till och,jenni muurinen och till,,med
+146,2019-20,907,Sollentuna,Green Madelene Till och,green madelene och till,,med
+146,2019-20,907,Sollentuna,Adamopoulou Christina Till och,adamopoulou christina och till,,med
+146,2019-20,908,Svedala,Andersson Elin Till och,andersson elin och till,,med
+146,2019-20,908,Svedala,Gahne Petra Till och,gahne och petra till,,med
+146,2019-20,908,Svedala,Nuraldin Melek Till och,melek nuraldin och till,,med
+146,2019-20,908,Svedala,Olsson Moa Till och,moa och olsson till,,med
+146,2019-20,908,Svedala,Broms Sofia Till och,broms och sofia till,,med
+146,2019-20,908,Svedala,Nilsson Andrea Till och,andrea nilsson och till,,med
+146,2019-20,908,Svedala,Nilsson Rakel Till och,nilsson och rakel till,,med
+146,2019-20,908,Svedala,Håkansson Emma Till och,emma hakansson och till,,med
+146,2019-20,908,Svedala,Samuelson Alva Till och,alva och samuelson till,,med
+146,2019-20,908,Svedala,Mårtensson Sofie Till och,martensson och sofie till,,med
+146,2019-20,908,Svedala,Hutchinson Latoya Till och,hutchinson latoya och till,,med
+146,2019-20,908,Svedala,Johansson Lovisa Till och,johansson lovisa och till,,med
+146,2019-20,908,Svedala,Lööw Felicia Till och,felicia loow och till,,med
+146,2019-20,908,Svedala,Bosse-Foster Kendall Till och,bosse foster kendall och till,,med
+146,2019-20,908,Svedala,Franck Hedda Till och,franck hedda och till,,med
+146,2019-20,908,Svedala,Olsson Louise Till och,louise och olsson till,,med
+146,2019-20,908,Svedala,Kerpčarová Tereza Till och,kerpcarova och tereza till,,med
+146,2019-20,908,Svedala,Wallgård Bo Till och,bo och till wallgard,,med
+146,2019-20,908,Svedala,Johansson Ida Till och,ida johansson och till,,med
+146,2019-20,908,Svedala,Carlstedt Mikaela Till och,carlstedt mikaela och till,,med
+146,2019-20,908,Svedala,Björk Cornelia Till och,bjork cornelia och till,,med
+146,2019-20,909,Värnamo,Morency Moa Till och,moa morency och till,,med
+146,2019-20,909,Värnamo,Sandberg Ella Till och,ella och sandberg till,,med
+146,2019-20,909,Värnamo,Gustafsson Mathilda Till och,gustafsson mathilda och till,,med
+146,2019-20,909,Värnamo,Abrahamsson Sandra Till och,abrahamsson och sandra till,,med
+146,2019-20,909,Värnamo,Viking Ida Till och,ida och till viking,,med
+146,2019-20,909,Värnamo,Paukovic Vanessa Till och,och paukovic till vanessa,,med
+146,2019-20,909,Värnamo,Engström Alva Till och,alva engstrom och till,,med
+146,2019-20,909,Värnamo,Eek Wilma Till och,eek och till wilma,,med
+146,2019-20,909,Värnamo,Tannerfalk Lisa Till och,lisa och tannerfalk till,,med
+146,2019-20,909,Värnamo,Fjätström Nike Till och,fjatstrom nike och till,,med
+146,2019-20,909,Värnamo,Hjelm Sara Till och,hjelm och sara till,,med
+146,2019-20,909,Värnamo,Bogenroth Julia Till och,bogenroth julia och till,,med
+146,2019-20,909,Värnamo,Gunnarsson Maja Till och,gunnarsson maja och till,,med
+146,2019-20,909,Värnamo,Jakupovic Selma Till och,jakupovic och selma till,,med
+146,2019-20,909,Värnamo,Nordh Filippa Till och,filippa nordh och till,,med

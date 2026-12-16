@@ -1,24 +1,179 @@
 cid,season,teamid,team,player,nkey,pos,role_raw
-68,2024-25,430,Slávia Kooperativa EUBA,Pavlíková Jasmína Koniec . .,jasmina koniec pavlikova,L,Libero
-68,2024-25,430,Slávia Kooperativa EUBA,Malíková Alica Koniec . .,alica koniec malikova,L,Libero
-68,2024-25,430,Slávia Kooperativa EUBA,Magdinová Ema Koniec . .,ema koniec magdinova,L,Libero
-68,2024-25,431,Team 431,Maťová Natália Koniec . .,koniec matova natalia,L,Libero
-68,2024-25,431,Team 431,Justhová Zuzana Koniec . .,justhova koniec zuzana,L,Libero
-68,2024-25,432,VK Prešov,Štefaníková Petra Koniec . .,koniec petra stefanikova,L,Libero
-68,2024-25,432,VK Prešov,Šromovská Lívia Koniec . .,koniec livia sromovska,L,Libero
-68,2024-25,433,HIT UCM Trnava,Pagáčová Alžbeta Koniec . .,alzbeta koniec pagacova,L,Libero
-68,2024-25,433,HIT UCM Trnava,Slezáková Lesia Koniec . .,koniec lesia slezakova,L,Libero
-68,2024-25,435,VK Pirane Brusno,Patáková Beáta Koniec . .,beata koniec patakova,L,Libero
-68,2024-25,435,VK Pirane Brusno,Drapak Mariia Koniec . .,drapak koniec mariia,L,Libero
-68,2024-25,435,VK Pirane Brusno,Dlhošová Tamara Koniec . .,dlhosova koniec tamara,L,Libero
-68,2024-25,436,VK Nové Mesto nad Váhom,Jurdová Linda Koniec . .,jurdova koniec linda,L,Libero
-68,2024-25,436,VK Nové Mesto nad Váhom,Miková Natália Koniec . .,koniec mikova natalia,L,Libero
-68,2024-25,439,VKP FTVŠ UK Bratislava,Jančová Skarleta Koniec . .,jancova koniec skarleta,L,Libero
-68,2024-25,439,VKP FTVŠ UK Bratislava,Čavojská Daniela Koniec . .,cavojska daniela koniec,L,Libero
-68,2024-25,440,ŠVK Pezinok,Vidová Rebeka Koniec . .,koniec rebeka vidova,L,Libero
-68,2024-25,440,ŠVK Pezinok,Šeďová Diana Koniec . .,diana koniec sedova,L,Libero
-68,2024-25,441,VA UNIZA Žilina,Kardošová Ivana Koniec . .,ivana kardosova koniec,L,Libero
-68,2024-25,441,VA UNIZA Žilina,Kraľovanská Lujza Koniec . .,koniec kralovanska lujza,L,Libero
-68,2024-25,445,VK Spartak UJS Komárno,Juhászová Nikoleta Koniec . .,juhaszova koniec nikoleta,L,Libero
-68,2024-25,445,VK Spartak UJS Komárno,Nagy Réka Koniec . .,koniec nagy reka,L,Libero
-68,2024-25,445,VK Spartak UJS Komárno,Garayová Veronika Koniec . .,garayova koniec veronika,L,Libero
+68,2024-25,430,Slávia Kooperativa EUBA,Van Der Verff Amelia,amelia der van verff,,Koniec
+68,2024-25,430,Slávia Kooperativa EUBA,Cibulová Karolína,cibulova karolina,,Koniec
+68,2024-25,430,Slávia Kooperativa EUBA,Bahnová Karolína,bahnova karolina,,Koniec
+68,2024-25,430,Slávia Kooperativa EUBA,Hašková Radka,haskova radka,,Koniec
+68,2024-25,430,Slávia Kooperativa EUBA,Denysenko Daria,daria denysenko,,Koniec
+68,2024-25,430,Slávia Kooperativa EUBA,Einarsdóttir Matthildur,einarsdottir matthildur,,Koniec
+68,2024-25,430,Slávia Kooperativa EUBA,Kánová Michaela,kanova michaela,,Koniec
+68,2024-25,430,Slávia Kooperativa EUBA,Pavlíková Jasmína,jasmina pavlikova,,Koniec
+68,2024-25,430,Slávia Kooperativa EUBA,Malíková Alica,alica malikova,,Koniec
+68,2024-25,430,Slávia Kooperativa EUBA,Furdová Nikola,furdova nikola,,Koniec
+68,2024-25,430,Slávia Kooperativa EUBA,Matalíková Karolína,karolina matalikova,,Koniec
+68,2024-25,430,Slávia Kooperativa EUBA,Libáková Sofia,libakova sofia,,Koniec
+68,2024-25,430,Slávia Kooperativa EUBA,Činčurová Melisa,cincurova melisa,,Koniec
+68,2024-25,430,Slávia Kooperativa EUBA,Montague Lydia,lydia montague,,Koniec
+68,2024-25,430,Slávia Kooperativa EUBA,Siládiová Marína,marina siladiova,,Koniec
+68,2024-25,430,Slávia Kooperativa EUBA,Horváthová Zuzana,horvathova zuzana,,Koniec
+68,2024-25,430,Slávia Kooperativa EUBA,Zapotoková Hana,hana zapotokova,,Koniec
+68,2024-25,430,Slávia Kooperativa EUBA,Magdinová Ema,ema magdinova,,Koniec
+68,2024-25,430,Slávia Kooperativa EUBA,Krausová Zuzana,krausova zuzana,,Koniec
+68,2024-25,430,Slávia Kooperativa EUBA,Kolen Földesiová Rebecca,foldesiova kolen rebecca,,Koniec
+68,2024-25,430,Slávia Kooperativa EUBA,Gašparíková Lucia,gasparikova lucia,,Koniec
+68,2024-25,430,Slávia Kooperativa EUBA,Katriaková Lujza,katriakova lujza,,Koniec
+68,2024-25,430,Slávia Kooperativa EUBA,Paštrnáková Sofia,pastrnakova sofia,,Koniec
+68,2024-25,430,Slávia Kooperativa EUBA,Kiššová Romana,kissova romana,,Koniec
+68,2024-25,430,Slávia Kooperativa EUBA,Stoličná Zuzana,stolicna zuzana,,Koniec
+68,2024-25,431,Team 431,Wojdyla Weronika,weronika wojdyla,,Koniec
+68,2024-25,431,Team 431,Silva Vanessa,silva vanessa,,Koniec
+68,2024-25,431,Team 431,Hvozdová Zdenka,hvozdova zdenka,,Koniec
+68,2024-25,431,Team 431,Veliká Viktória,velika viktoria,,Koniec
+68,2024-25,431,Team 431,Dlhošová Sára,dlhosova sara,,Koniec
+68,2024-25,431,Team 431,Maťová Natália,matova natalia,,Koniec
+68,2024-25,431,Team 431,Bodnárová Bianka,bianka bodnarova,,Koniec
+68,2024-25,431,Team 431,Baráthová Barbora,barathova barbora,,Koniec
+68,2024-25,431,Team 431,Sedláčková Lucia,lucia sedlackova,,Koniec
+68,2024-25,431,Team 431,Kubová Nicol,kubova nicol,,Koniec
+68,2024-25,431,Team 431,Justhová Zuzana,justhova zuzana,,Koniec
+68,2024-25,431,Team 431,Nebusová Dorota,dorota nebusova,,Koniec
+68,2024-25,431,Team 431,Némová Karin,karin nemova,,Koniec
+68,2024-25,431,Team 431,Königová Viktória,konigova viktoria,,Koniec
+68,2024-25,431,Team 431,Matejovová Ema,ema matejovova,,Koniec
+68,2024-25,431,Team 431,Lopes Paloma Fernanda,fernanda lopes paloma,,Koniec
+68,2024-25,432,VK Prešov,Štefaníková Petra,petra stefanikova,,Koniec
+68,2024-25,432,VK Prešov,Smokoňová Simona,simona smokonova,,Koniec
+68,2024-25,432,VK Prešov,Kartíková Kristína,kartikova kristina,,Koniec
+68,2024-25,432,VK Prešov,Veliká Viktória,velika viktoria,,Koniec
+68,2024-25,432,VK Prešov,Grocká Lenka,grocka lenka,,Koniec
+68,2024-25,432,VK Prešov,Zubková Natália,natalia zubkova,,Koniec
+68,2024-25,432,VK Prešov,Bognárová Katarína,bognarova katarina,,Koniec
+68,2024-25,432,VK Prešov,Pisarčíková Sára,pisarcikova sara,,Koniec
+68,2024-25,432,VK Prešov,Lukáčová Katarína,katarina lukacova,,Koniec
+68,2024-25,432,VK Prešov,Dudová Petra,dudova petra,,Koniec
+68,2024-25,432,VK Prešov,Semanová Sabina,sabina semanova,,Koniec
+68,2024-25,432,VK Prešov,Vrábelová Andrea,andrea vrabelova,,Koniec
+68,2024-25,432,VK Prešov,Uher Emi,emi uher,,Koniec
+68,2024-25,432,VK Prešov,Petrovská Katarína,katarina petrovska,,Koniec
+68,2024-25,432,VK Prešov,Šromovská Lívia,livia sromovska,,Koniec
+68,2024-25,432,VK Prešov,Neupauerová Jana,jana neupauerova,,Koniec
+68,2024-25,433,HIT UCM Trnava,Mlynarčíková Tímea,mlynarcikova timea,,Koniec
+68,2024-25,433,HIT UCM Trnava,Pagáčová Alžbeta,alzbeta pagacova,,Koniec
+68,2024-25,433,HIT UCM Trnava,Límová Adriána,adriana limova,,Koniec
+68,2024-25,433,HIT UCM Trnava,Sivičeková Sofia,sivicekova sofia,,Koniec
+68,2024-25,433,HIT UCM Trnava,Sukovská Vanesa,sukovska vanesa,,Koniec
+68,2024-25,433,HIT UCM Trnava,Slezáková Lesia,lesia slezakova,,Koniec
+68,2024-25,433,HIT UCM Trnava,Ritterová Petra,petra ritterova,,Koniec
+68,2024-25,433,HIT UCM Trnava,Slávková Zoja,slavkova zoja,,Koniec
+68,2024-25,433,HIT UCM Trnava,Jánošíková Natália,janosikova natalia,,Koniec
+68,2024-25,433,HIT UCM Trnava,Sadloňová Karin,karin sadlonova,,Koniec
+68,2024-25,433,HIT UCM Trnava,Rosinská Michaela,michaela rosinska,,Koniec
+68,2024-25,433,HIT UCM Trnava,Jančová Michaela,jancova michaela,,Koniec
+68,2024-25,433,HIT UCM Trnava,Písečná Zuzana,pisecna zuzana,,Koniec
+68,2024-25,433,HIT UCM Trnava,Hrašnová Adela,adela hrasnova,,Koniec
+68,2024-25,433,HIT UCM Trnava,Jančová Dagmar,dagmar jancova,,Koniec
+68,2024-25,433,HIT UCM Trnava,Povrazníková Ivana,ivana povraznikova,,Koniec
+68,2024-25,433,HIT UCM Trnava,Truchlá Barbora,barbora truchla,,Koniec
+68,2024-25,433,HIT UCM Trnava,Ondrejková Viktória,ondrejkova viktoria,,Koniec
+68,2024-25,433,HIT UCM Trnava,Neupauerová Jana,jana neupauerova,,Koniec
+68,2024-25,435,VK Pirane Brusno,Mederly Synthia,mederly synthia,,Koniec
+68,2024-25,435,VK Pirane Brusno,Rihová Terézia,rihova terezia,,Koniec
+68,2024-25,435,VK Pirane Brusno,Dobryn Zlata,dobryn zlata,,Koniec
+68,2024-25,435,VK Pirane Brusno,Patáková Beáta,beata patakova,,Koniec
+68,2024-25,435,VK Pirane Brusno,Krajčírová Alica,alica krajcirova,,Koniec
+68,2024-25,435,VK Pirane Brusno,Krajčírová Chiara,chiara krajcirova,,Koniec
+68,2024-25,435,VK Pirane Brusno,Tomková Ema,ema tomkova,,Koniec
+68,2024-25,435,VK Pirane Brusno,Hoshylyk Anna-Mariia,anna hoshylyk mariia,,Koniec
+68,2024-25,435,VK Pirane Brusno,Holčíková Lucia,holcikova lucia,,Koniec
+68,2024-25,435,VK Pirane Brusno,Holčíková Lenka,holcikova lenka,,Koniec
+68,2024-25,435,VK Pirane Brusno,Ramajová Dominika,dominika ramajova,,Koniec
+68,2024-25,435,VK Pirane Brusno,Pisarčíková Sára,pisarcikova sara,,Koniec
+68,2024-25,435,VK Pirane Brusno,Homolová Karin,homolova karin,,Koniec
+68,2024-25,435,VK Pirane Brusno,Drapak Mariia,drapak mariia,,Koniec
+68,2024-25,435,VK Pirane Brusno,Dlhošová Tamara,dlhosova tamara,,Koniec
+68,2024-25,435,VK Pirane Brusno,Jenatová Sára,jenatova sara,,Koniec
+68,2024-25,436,VK Nové Mesto nad Váhom,Jonuzi Erjona,erjona jonuzi,,Koniec
+68,2024-25,436,VK Nové Mesto nad Váhom,Martáková Denisa,denisa martakova,,Koniec
+68,2024-25,436,VK Nové Mesto nad Váhom,Vassová Lívia,livia vassova,,Koniec
+68,2024-25,436,VK Nové Mesto nad Váhom,Schmid Sarah Rose,rose sarah schmid,,Koniec
+68,2024-25,436,VK Nové Mesto nad Váhom,Barbieriková Liliana,barbierikova liliana,,Koniec
+68,2024-25,436,VK Nové Mesto nad Váhom,Jurdová Linda,jurdova linda,,Koniec
+68,2024-25,436,VK Nové Mesto nad Váhom,Kovalčíková Linda,kovalcikova linda,,Koniec
+68,2024-25,436,VK Nové Mesto nad Váhom,Dančová Dominika,dancova dominika,,Koniec
+68,2024-25,436,VK Nové Mesto nad Váhom,Vojtechová Renáta,renata vojtechova,,Koniec
+68,2024-25,436,VK Nové Mesto nad Váhom,Moníková Barbora,barbora monikova,,Koniec
+68,2024-25,436,VK Nové Mesto nad Váhom,Miková Natália,mikova natalia,,Koniec
+68,2024-25,436,VK Nové Mesto nad Váhom,Matyushenková Ľudmila,ludmila matyushenkova,,Koniec
+68,2024-25,436,VK Nové Mesto nad Váhom,Bíliková Nika,bilikova nika,,Koniec
+68,2024-25,436,VK Nové Mesto nad Váhom,Palkovičová Ema,ema palkovicova,,Koniec
+68,2024-25,436,VK Nové Mesto nad Váhom,Skopalová Ivana,ivana skopalova,,Koniec
+68,2024-25,436,VK Nové Mesto nad Váhom,Zelenáková Lea,lea zelenakova,,Koniec
+68,2024-25,436,VK Nové Mesto nad Váhom,Bíliková Monika,bilikova monika,,Koniec
+68,2024-25,436,VK Nové Mesto nad Váhom,Richweissová Veronika,richweissova veronika,,Koniec
+68,2024-25,436,VK Nové Mesto nad Váhom,Špilárová Lara,lara spilarova,,Koniec
+68,2024-25,439,VKP FTVŠ UK Bratislava,Fričová Alexandra,alexandra fricova,,Koniec
+68,2024-25,439,VKP FTVŠ UK Bratislava,Laučíková Kristína,kristina laucikova,,Koniec
+68,2024-25,439,VKP FTVŠ UK Bratislava,Hudecová Romana,hudecova romana,,Koniec
+68,2024-25,439,VKP FTVŠ UK Bratislava,Pazúriková Katarína,katarina pazurikova,,Koniec
+68,2024-25,439,VKP FTVŠ UK Bratislava,Smiešková Ema,ema smieskova,,Koniec
+68,2024-25,439,VKP FTVŠ UK Bratislava,Snopková Andrea,andrea snopkova,,Koniec
+68,2024-25,439,VKP FTVŠ UK Bratislava,Jančová Skarleta,jancova skarleta,,Koniec
+68,2024-25,439,VKP FTVŠ UK Bratislava,Barros Baijo Lenara,baijo barros lenara,,Koniec
+68,2024-25,439,VKP FTVŠ UK Bratislava,Návratová Adela,adela navratova,,Koniec
+68,2024-25,439,VKP FTVŠ UK Bratislava,Boldocká Hana,boldocka hana,,Koniec
+68,2024-25,439,VKP FTVŠ UK Bratislava,Návratová Diana,diana navratova,,Koniec
+68,2024-25,439,VKP FTVŠ UK Bratislava,Renteria Moreno Karen Tatiana,karen moreno renteria tatiana,,Koniec
+68,2024-25,439,VKP FTVŠ UK Bratislava,Kabinová Kristína,kabinova kristina,,Koniec
+68,2024-25,439,VKP FTVŠ UK Bratislava,Tavares Canedo Machado Laura,canedo laura machado tavares,,Koniec
+68,2024-25,439,VKP FTVŠ UK Bratislava,Čavojská Daniela,cavojska daniela,,Koniec
+68,2024-25,440,ŠVK Pezinok,Gavorníková Simona,gavornikova simona,,Koniec
+68,2024-25,440,ŠVK Pezinok,Vidová Rebeka,rebeka vidova,,Koniec
+68,2024-25,440,ŠVK Pezinok,Rybaničová Martina,martina rybanicova,,Koniec
+68,2024-25,440,ŠVK Pezinok,Písečná Ľubica,lubica pisecna,,Koniec
+68,2024-25,440,ŠVK Pezinok,Rusnáková Sabina,rusnakova sabina,,Koniec
+68,2024-25,440,ŠVK Pezinok,Kokavecová Veronika,kokavecova veronika,,Koniec
+68,2024-25,440,ŠVK Pezinok,Krajmerová Sofia,krajmerova sofia,,Koniec
+68,2024-25,440,ŠVK Pezinok,Rarigová Nikola,nikola rarigova,,Koniec
+68,2024-25,440,ŠVK Pezinok,Šeďová Diana,diana sedova,,Koniec
+68,2024-25,440,ŠVK Pezinok,Verešová Alexandra,alexandra veresova,,Koniec
+68,2024-25,440,ŠVK Pezinok,Úradníčková Kristína,kristina uradnickova,,Koniec
+68,2024-25,440,ŠVK Pezinok,Mikšíková Eva,eva miksikova,,Koniec
+68,2024-25,440,ŠVK Pezinok,Benčuriková Radka,bencurikova radka,,Koniec
+68,2024-25,440,ŠVK Pezinok,Pavle Nina,nina pavle,,Koniec
+68,2024-25,440,ŠVK Pezinok,Poláková Mária,maria polakova,,Koniec
+68,2024-25,440,ŠVK Pezinok,Juríková Kristína,jurikova kristina,,Koniec
+68,2024-25,440,ŠVK Pezinok,Borkaová Veronika,borkaova veronika,,Koniec
+68,2024-25,440,ŠVK Pezinok,Kapinová Tamara,kapinova tamara,,Koniec
+68,2024-25,440,ŠVK Pezinok,Andrišinová Alexandra,alexandra andrisinova,,Koniec
+68,2024-25,440,ŠVK Pezinok,Smutná Rebecca,rebecca smutna,,Koniec
+68,2024-25,440,ŠVK Pezinok,Kujovičová Sára,kujovicova sara,,Koniec
+68,2024-25,441,VA UNIZA Žilina,Kandalíková Nikola,kandalikova nikola,,Koniec
+68,2024-25,441,VA UNIZA Žilina,Kartíková Kristína,kartikova kristina,,Koniec
+68,2024-25,441,VA UNIZA Žilina,Kováčiková Magdaléna,kovacikova magdalena,,Koniec
+68,2024-25,441,VA UNIZA Žilina,Žernovič Mária,maria zernovic,,Koniec
+68,2024-25,441,VA UNIZA Žilina,Kardošová Ivana,ivana kardosova,,Koniec
+68,2024-25,441,VA UNIZA Žilina,Slivková Kamila,kamila slivkova,,Koniec
+68,2024-25,441,VA UNIZA Žilina,Horváthová Linda,horvathova linda,,Koniec
+68,2024-25,441,VA UNIZA Žilina,Kraľovanská Lujza,kralovanska lujza,,Koniec
+68,2024-25,441,VA UNIZA Žilina,Slivková Simona,simona slivkova,,Koniec
+68,2024-25,441,VA UNIZA Žilina,Paulínyová Katarína,katarina paulinyova,,Koniec
+68,2024-25,441,VA UNIZA Žilina,Popić Katarina,katarina popic,,Koniec
+68,2024-25,441,VA UNIZA Žilina,Bobáňová Klára,bobanova klara,,Koniec
+68,2024-25,441,VA UNIZA Žilina,Viedenská Mária,maria viedenska,,Koniec
+68,2024-25,441,VA UNIZA Žilina,Jurišová Monika,jurisova monika,,Koniec
+68,2024-25,441,VA UNIZA Žilina,Olbertová Michaela,michaela olbertova,,Koniec
+68,2024-25,445,VK Spartak UJS Komárno,Pažická Frederika,frederika pazicka,,Koniec
+68,2024-25,445,VK Spartak UJS Komárno,Krajčiová Dominika,dominika krajciova,,Koniec
+68,2024-25,445,VK Spartak UJS Komárno,Kiššová Marta,kissova marta,,Koniec
+68,2024-25,445,VK Spartak UJS Komárno,Juhászová Nikoleta,juhaszova nikoleta,,Koniec
+68,2024-25,445,VK Spartak UJS Komárno,Valachová Simona,simona valachova,,Koniec
+68,2024-25,445,VK Spartak UJS Komárno,Schvábová Silvia,schvabova silvia,,Koniec
+68,2024-25,445,VK Spartak UJS Komárno,Lengyelová Viktória,lengyelova viktoria,,Koniec
+68,2024-25,445,VK Spartak UJS Komárno,Urbanová Petra,petra urbanova,,Koniec
+68,2024-25,445,VK Spartak UJS Komárno,Nagy Réka,nagy reka,,Koniec
+68,2024-25,445,VK Spartak UJS Komárno,Igrényi Réka,igrenyi reka,,Koniec
+68,2024-25,445,VK Spartak UJS Komárno,Kijaková Miroslava,kijakova miroslava,,Koniec
+68,2024-25,445,VK Spartak UJS Komárno,Szaboová Emma,emma szaboova,,Koniec
+68,2024-25,445,VK Spartak UJS Komárno,Cziborová Diana,cziborova diana,,Koniec
+68,2024-25,445,VK Spartak UJS Komárno,Garayová Veronika,garayova veronika,,Koniec
+68,2024-25,445,VK Spartak UJS Komárno,Csíková Simone,csikova simone,,Koniec
+68,2024-25,445,VK Spartak UJS Komárno,Úradníčková Kristína,kristina uradnickova,,Koniec

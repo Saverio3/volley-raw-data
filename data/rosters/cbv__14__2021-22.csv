@@ -1,1 +1,197 @@
 cid,season,teamid,team,player,nkey,pos,role_raw
+14,2021-22,131,SESC RJ FLAMENGO,MILKA SILVA Terminado,milka silva terminado,,em
+14,2021-22,131,SESC RJ FLAMENGO,NATALIA ARAUJO Terminado,araujo natalia terminado,,em
+14,2021-22,131,SESC RJ FLAMENGO,JUMA SILVA Terminado,juma silva terminado,,em
+14,2021-22,131,SESC RJ FLAMENGO,MAIRA CIPRIANO Terminado,cipriano maira terminado,,em
+14,2021-22,131,SESC RJ FLAMENGO,JUCIELY SILVA Terminado,juciely silva terminado,,em
+14,2021-22,131,SESC RJ FLAMENGO,MILENA MIRANDA Terminado,milena miranda terminado,,em
+14,2021-22,131,SESC RJ FLAMENGO,ARIELE FERREIRA Terminado,ariele ferreira terminado,,em
+14,2021-22,131,SESC RJ FLAMENGO,SABRINA MACHADO Terminado,machado sabrina terminado,,em
+14,2021-22,131,SESC RJ FLAMENGO,VALQUIRIA DULLIUS Terminado,dullius terminado valquiria,,em
+14,2021-22,131,SESC RJ FLAMENGO,GABRIELLA GUIMARAES Terminado,gabriella guimaraes terminado,,em
+14,2021-22,131,SESC RJ FLAMENGO,NANDYALA GAMA Terminado,gama nandyala terminado,,em
+14,2021-22,131,SESC RJ FLAMENGO,MONIQUE PAVAO Terminado,monique pavao terminado,,em
+14,2021-22,131,SESC RJ FLAMENGO,YONKAIRA PENA Terminado,pena terminado yonkaira,,em
+14,2021-22,131,SESC RJ FLAMENGO,MARCELLE SILVA Terminado,marcelle silva terminado,,em
+14,2021-22,131,SESC RJ FLAMENGO,GIOVANA GASPARINI Terminado,gasparini giovana terminado,,em
+14,2021-22,132,DENTIL PRAIA CLUBE,WALEWSKA OLIVEIRA Terminado,oliveira terminado walewska,,em
+14,2021-22,132,DENTIL PRAIA CLUBE,BRAYELIN MARTINEZ Terminado,brayelin martinez terminado,,em
+14,2021-22,132,DENTIL PRAIA CLUBE,JINEIRY MARTINEZ Terminado,jineiry martinez terminado,,em
+14,2021-22,132,DENTIL PRAIA CLUBE,CLAUDIA BUENO Terminado,bueno claudia terminado,,em
+14,2021-22,132,DENTIL PRAIA CLUBE,JORDANE TOLENTINO Terminado,jordane terminado tolentino,,em
+14,2021-22,132,DENTIL PRAIA CLUBE,ANGELICA MALINVERNO Terminado,angelica malinverno terminado,,em
+14,2021-22,132,DENTIL PRAIA CLUBE,TAINARA SANTOS Terminado,santos tainara terminado,,em
+14,2021-22,132,DENTIL PRAIA CLUBE,ANNE ELISE BUIJS Terminado,anne buijs elise terminado,,em
+14,2021-22,132,DENTIL PRAIA CLUBE,ARIANE PINTO Terminado,ariane pinto terminado,,em
+14,2021-22,132,DENTIL PRAIA CLUBE,KASIELY CLEMENTE Terminado,clemente kasiely terminado,,em
+14,2021-22,132,DENTIL PRAIA CLUBE,JULIANA PERDIGAO Terminado,juliana perdigao terminado,,em
+14,2021-22,132,DENTIL PRAIA CLUBE,ANA CAROLINA SILVA Terminado,ana carolina silva terminado,,em
+14,2021-22,132,DENTIL PRAIA CLUBE,VANESSA JANKE Terminado,janke terminado vanessa,,em
+14,2021-22,132,DENTIL PRAIA CLUBE,SUELEN PINTO Terminado,pinto suelen terminado,,em
+14,2021-22,132,DENTIL PRAIA CLUBE,LYARA BATISTA Terminado,batista lyara terminado,,em
+14,2021-22,133,FLUMINENSE,LARA NOBRE Terminado,lara nobre terminado,,em
+14,2021-22,133,FLUMINENSE,BRUNA COSTA Terminado,bruna costa terminado,,em
+14,2021-22,133,FLUMINENSE,MARIA CLARA CARVALHAES Terminado,carvalhaes clara maria terminado,,em
+14,2021-22,133,FLUMINENSE,DANIELA SEIBT Terminado,daniela seibt terminado,,em
+14,2021-22,133,FLUMINENSE,FRANCINE TOMAZONI Terminado,francine terminado tomazoni,,em
+14,2021-22,133,FLUMINENSE,GABRIELA CANDIDO Terminado,candido gabriela terminado,,em
+14,2021-22,133,FLUMINENSE,LAYS FERNANDA FREITAS Terminado,fernanda freitas lays terminado,,em
+14,2021-22,133,FLUMINENSE,JADA BURSE Terminado,burse jada terminado,,em
+14,2021-22,133,FLUMINENSE,ISABELLA LETICIA ROCHA Terminado,isabella leticia rocha terminado,,em
+14,2021-22,133,FLUMINENSE,MAYARA BARCELOS Terminado,barcelos mayara terminado,,em
+14,2021-22,133,FLUMINENSE,PAULA MOHR Terminado,mohr paula terminado,,em
+14,2021-22,133,FLUMINENSE,FRANCYNNE JACINTHO Terminado,francynne jacintho terminado,,em
+14,2021-22,133,FLUMINENSE,KIMBERLY GOMES Terminado,gomes kimberly terminado,,em
+14,2021-22,133,FLUMINENSE,BRUNA MORAES Terminado,bruna moraes terminado,,em
+14,2021-22,133,FLUMINENSE,STEFANIE TARRAGA Terminado,stefanie tarraga terminado,,em
+14,2021-22,133,FLUMINENSE,FERNANDA TROCCOLI ACHA Terminado,acha fernanda terminado troccoli,,em
+14,2021-22,133,FLUMINENSE,LETICIA MOURA Terminado,leticia moura terminado,,em
+14,2021-22,134,ESPORTE CLUBE PINHEIROS,ROSELY NOGUEIRA Terminado,nogueira rosely terminado,,em
+14,2021-22,134,ESPORTE CLUBE PINHEIROS,ISABELLA BERNARDO Terminado,bernardo isabella terminado,,em
+14,2021-22,134,ESPORTE CLUBE PINHEIROS,CAROLINA GROSSI Terminado,carolina grossi terminado,,em
+14,2021-22,134,ESPORTE CLUBE PINHEIROS,CAROLINA LEITE Terminado,carolina leite terminado,,em
+14,2021-22,134,ESPORTE CLUBE PINHEIROS,EDINARA BRANCHER Terminado,brancher edinara terminado,,em
+14,2021-22,134,ESPORTE CLUBE PINHEIROS,GABRIELA MARTINS Terminado,gabriela martins terminado,,em
+14,2021-22,134,ESPORTE CLUBE PINHEIROS,DANIELE OLIVEIRA Terminado,daniele oliveira terminado,,em
+14,2021-22,134,ESPORTE CLUBE PINHEIROS,ISIS BORTOLASO Terminado,bortolaso isis terminado,,em
+14,2021-22,134,ESPORTE CLUBE PINHEIROS,TALIA COSTA Terminado,costa talia terminado,,em
+14,2021-22,134,ESPORTE CLUBE PINHEIROS,YASMIN SANCHEZ Terminado,sanchez terminado yasmin,,em
+14,2021-22,134,ESPORTE CLUBE PINHEIROS,ERICA MOTTA LIMA Terminado,erica lima motta terminado,,em
+14,2021-22,134,ESPORTE CLUBE PINHEIROS,CAMILA MESQUITA Terminado,camila mesquita terminado,,em
+14,2021-22,134,ESPORTE CLUBE PINHEIROS,SONALY CIDRÃO Terminado,cidrao sonaly terminado,,em
+14,2021-22,134,ESPORTE CLUBE PINHEIROS,KELLY GOMES Terminado,gomes kelly terminado,,em
+14,2021-22,134,ESPORTE CLUBE PINHEIROS,LARISSA GONGRA Terminado,gongra larissa terminado,,em
+14,2021-22,134,ESPORTE CLUBE PINHEIROS,ALEXIA COCCO Terminado,alexia cocco terminado,,em
+14,2021-22,134,ESPORTE CLUBE PINHEIROS,VITORIA PARISE Terminado,parise terminado vitoria,,em
+14,2021-22,134,ESPORTE CLUBE PINHEIROS,VICTORIA JUST Terminado,just terminado victoria,,em
+14,2021-22,138,ITAMBÉ MINAS,JAQUELINE SCHMITZ Terminado,jaqueline schmitz terminado,,em
+14,2021-22,138,ITAMBÉ MINAS,CAROLINE GATTAZ Terminado,caroline gattaz terminado,,em
+14,2021-22,138,ITAMBÉ MINAS,MACRIS CARNEIRO Terminado,carneiro macris terminado,,em
+14,2021-22,138,ITAMBÉ MINAS,FERNANDA SAGRILO Terminado,fernanda sagrilo terminado,,em
+14,2021-22,138,ITAMBÉ MINAS,PRISCILA DAROIT Terminado,daroit priscila terminado,,em
+14,2021-22,138,ITAMBÉ MINAS,THAISA DAHER Terminado,daher terminado thaisa,,em
+14,2021-22,138,ITAMBÉ MINAS,ANA VITORIA SILVA Terminado,ana silva terminado vitoria,,em
+14,2021-22,138,ITAMBÉ MINAS,JULIA KUDIESS Terminado,julia kudiess terminado,,em
+14,2021-22,138,ITAMBÉ MINAS,KISY CESARIO NASCIMENTO Terminado,cesario kisy nascimento terminado,,em
+14,2021-22,138,ITAMBÉ MINAS,JULIA MOREIRA Terminado,julia moreira terminado,,em
+14,2021-22,138,ITAMBÉ MINAS,PRISCILA HELDES Terminado,heldes priscila terminado,,em
+14,2021-22,138,ITAMBÉ MINAS,SABRINA DE PAULA Terminado,de paula sabrina terminado,,em
+14,2021-22,138,ITAMBÉ MINAS,NERIMAN OZSOY Terminado,neriman ozsoy terminado,,em
+14,2021-22,138,ITAMBÉ MINAS,LUIZA VICENTE Terminado,luiza terminado vicente,,em
+14,2021-22,138,ITAMBÉ MINAS,LARISA FERREIRA Terminado,ferreira larisa terminado,,em
+14,2021-22,138,ITAMBÉ MINAS,PRISCILA SOUZA RAMOS Terminado,priscila ramos souza terminado,,em
+14,2021-22,138,ITAMBÉ MINAS,MARIA EDUARDA FONTES Terminado,eduarda fontes maria terminado,,em
+14,2021-22,138,ITAMBÉ MINAS,REBECA CAMILLE Terminado,camille rebeca terminado,,em
+14,2021-22,138,ITAMBÉ MINAS,LEIA SILVA NICOLOSI Terminado,leia nicolosi silva terminado,,em
+14,2021-22,138,ITAMBÉ MINAS,DANIELLE CUTTINO Terminado,cuttino danielle terminado,,em
+14,2021-22,139,SESI VOLEI BAURU,MARA LEÃO Terminado,leao mara terminado,,em
+14,2021-22,139,SESI VOLEI BAURU,DANIELLE LINS Terminado,danielle lins terminado,,em
+14,2021-22,139,SESI VOLEI BAURU,SUELLE OLIVEIRA Terminado,oliveira suelle terminado,,em
+14,2021-22,139,SESI VOLEI BAURU,ADENIZIA FERREIRA Terminado,adenizia ferreira terminado,,em
+14,2021-22,139,SESI VOLEI BAURU,NYEME NUNES Terminado,nunes nyeme terminado,,em
+14,2021-22,139,SESI VOLEI BAURU,PAMELA SANABIO Terminado,pamela sanabio terminado,,em
+14,2021-22,139,SESI VOLEI BAURU,LETICIA LINHARES Terminado,leticia linhares terminado,,em
+14,2021-22,139,SESI VOLEI BAURU,MAYHARA SILVA Terminado,mayhara silva terminado,,em
+14,2021-22,139,SESI VOLEI BAURU,ODINA ALRYEVA Terminado,alryeva odina terminado,,em
+14,2021-22,139,SESI VOLEI BAURU,LETICIA GOMES Terminado,gomes leticia terminado,,em
+14,2021-22,139,SESI VOLEI BAURU,SABRINA GROTH Terminado,groth sabrina terminado,,em
+14,2021-22,139,SESI VOLEI BAURU,REED NIA Terminado,nia reed terminado,,em
+14,2021-22,139,SESI VOLEI BAURU,IVNA COLOMBO NASCIMENTO Terminado,colombo ivna nascimento terminado,,em
+14,2021-22,139,SESI VOLEI BAURU,DRUSSYLA COSTA Terminado,costa drussyla terminado,,em
+14,2021-22,139,SESI VOLEI BAURU,MAYANY SOUZA Terminado,mayany souza terminado,,em
+14,2021-22,139,SESI VOLEI BAURU,THAIS CUSTODIO Terminado,custodio terminado thais,,em
+14,2021-22,141,OSASCO SÃO CRISTOVÃO SAÚDE,FABIANA CLAUDINO Terminado,claudino fabiana terminado,,em
+14,2021-22,141,OSASCO SÃO CRISTOVÃO SAÚDE,KEYLA RAMALHO Terminado,keyla ramalho terminado,,em
+14,2021-22,141,OSASCO SÃO CRISTOVÃO SAÚDE,SARAELEN LIMA Terminado,lima saraelen terminado,,em
+14,2021-22,141,OSASCO SÃO CRISTOVÃO SAÚDE,KARINE SCHOOSLER Terminado,karine schoosler terminado,,em
+14,2021-22,141,OSASCO SÃO CRISTOVÃO SAÚDE,RACHAEL ADAMS Terminado,adams rachael terminado,,em
+14,2021-22,141,OSASCO SÃO CRISTOVÃO SAÚDE,SILVANA PAPINI Terminado,papini silvana terminado,,em
+14,2021-22,141,OSASCO SÃO CRISTOVÃO SAÚDE,TIFANNY ABREU Terminado,abreu terminado tifanny,,em
+14,2021-22,141,OSASCO SÃO CRISTOVÃO SAÚDE,MICHELLE PAVAO Terminado,michelle pavao terminado,,em
+14,2021-22,141,OSASCO SÃO CRISTOVÃO SAÚDE,JOYCE SILVA Terminado,joyce silva terminado,,em
+14,2021-22,141,OSASCO SÃO CRISTOVÃO SAÚDE,CAROLINA ALBUQUERQUE Terminado,albuquerque carolina terminado,,em
+14,2021-22,141,OSASCO SÃO CRISTOVÃO SAÚDE,KENYA MALACHIAS Terminado,kenya malachias terminado,,em
+14,2021-22,141,OSASCO SÃO CRISTOVÃO SAÚDE,JOSEFA FABIOLA Terminado,fabiola josefa terminado,,em
+14,2021-22,141,OSASCO SÃO CRISTOVÃO SAÚDE,CAMILA BARBOSA Terminado,barbosa camila terminado,,em
+14,2021-22,141,OSASCO SÃO CRISTOVÃO SAÚDE,CEREN KAPUCU Terminado,ceren kapucu terminado,,em
+14,2021-22,141,OSASCO SÃO CRISTOVÃO SAÚDE,CAMILA BRAIT Terminado,brait camila terminado,,em
+14,2021-22,141,OSASCO SÃO CRISTOVÃO SAÚDE,CARLA SANTOS Terminado,carla santos terminado,,em
+14,2021-22,142,CURITIBA VÔLEI,BEATRIZ FERNANDES DOS SANTOS,beatriz dos fernandes santos,,em
+14,2021-22,142,CURITIBA VÔLEI,GABRIELA LIMA CORDAL SASSO,cordal gabriela lima sasso,,em
+14,2021-22,142,CURITIBA VÔLEI,TAMARA ABILA PAULA Terminado,abila paula tamara terminado,,em
+14,2021-22,142,CURITIBA VÔLEI,IZADORA STEDILE Terminado,izadora stedile terminado,,em
+14,2021-22,142,CURITIBA VÔLEI,VALESKA SANTOS MENEZES Terminado,menezes santos terminado valeska,,em
+14,2021-22,142,CURITIBA VÔLEI,GABRIELLA ALEXANDRA GUEDES Terminado,alexandra gabriella guedes terminado,,em
+14,2021-22,142,CURITIBA VÔLEI,NELMAIRA CAROLINA VALDEZ Terminado,carolina nelmaira terminado valdez,,em
+14,2021-22,142,CURITIBA VÔLEI,CALI TORI THOMPSON Terminado,cali terminado thompson tori,,em
+14,2021-22,142,CURITIBA VÔLEI,MELISSA RANGEL PAEZ Terminado,melissa paez rangel terminado,,em
+14,2021-22,142,CURITIBA VÔLEI,RAFAELA BERNARDES PATALLO Terminado,bernardes patallo rafaela terminado,,em
+14,2021-22,142,CURITIBA VÔLEI,PAMELLA OLIVEIRA Terminado,oliveira pamella terminado,,em
+14,2021-22,142,CURITIBA VÔLEI,TASSIA STHAEL Terminado,sthael tassia terminado,,em
+14,2021-22,153,BARUERI VOLLEYBALL CLUB,LIMA VIVIAN Terminado,lima terminado vivian,,em
+14,2021-22,153,BARUERI VOLLEYBALL CLUB,DIANA DUARTE Terminado,diana duarte terminado,,em
+14,2021-22,153,BARUERI VOLLEYBALL CLUB,MARIA EDUARDA SANGLARD Terminado,eduarda maria sanglard terminado,,em
+14,2021-22,153,BARUERI VOLLEYBALL CLUB,GLAYCE VASCONCELOS Terminado,glayce terminado vasconcelos,,em
+14,2021-22,153,BARUERI VOLLEYBALL CLUB,ANA LUIZA RUDIGER Terminado,ana luiza rudiger terminado,,em
+14,2021-22,153,BARUERI VOLLEYBALL CLUB,MARYS DA SILVA LORRAYNA,da lorrayna marys silva,,em
+14,2021-22,153,BARUERI VOLLEYBALL CLUB,JHEOVANA EMANUELLE COSTA Terminado,costa emanuelle jheovana terminado,,em
+14,2021-22,153,BARUERI VOLLEYBALL CLUB,LIVIA LIMA Terminado,lima livia terminado,,em
+14,2021-22,153,BARUERI VOLLEYBALL CLUB,LORENA VIEZEL Terminado,lorena terminado viezel,,em
+14,2021-22,153,BARUERI VOLLEYBALL CLUB,KARINA BARBOSA Terminado,barbosa karina terminado,,em
+14,2021-22,153,BARUERI VOLLEYBALL CLUB,LARISSA BESEN Terminado,besen larissa terminado,,em
+14,2021-22,153,BARUERI VOLLEYBALL CLUB,JACKELINE SANTOS Terminado,jackeline santos terminado,,em
+14,2021-22,153,BARUERI VOLLEYBALL CLUB,LAIS ZURLY VASQUES Terminado,lais terminado vasques zurly,,em
+14,2021-22,153,BARUERI VOLLEYBALL CLUB,PAULINA DE SOUZA Terminado,de paulina souza terminado,,em
+14,2021-22,153,BARUERI VOLLEYBALL CLUB,KAROLINE TORMENA Terminado,karoline terminado tormena,,em
+14,2021-22,153,BARUERI VOLLEYBALL CLUB,GABRIELA SOUZA Terminado,gabriela souza terminado,,em
+14,2021-22,153,BARUERI VOLLEYBALL CLUB,CAUANE QUEIROZ Terminado,cauane queiroz terminado,,em
+14,2021-22,153,BARUERI VOLLEYBALL CLUB,STEPHANY MORETE Terminado,morete stephany terminado,,em
+14,2021-22,154,COUNTRY CLUB VALINHOS,PAULA PANNO Terminado,panno paula terminado,,em
+14,2021-22,154,COUNTRY CLUB VALINHOS,ANA CLARA MEDINA Terminado,ana clara medina terminado,,em
+14,2021-22,154,COUNTRY CLUB VALINHOS,GABRIELLA SILVA Terminado,gabriella silva terminado,,em
+14,2021-22,154,COUNTRY CLUB VALINHOS,EMANUELLA DA SILVA Terminado,da emanuella silva terminado,,em
+14,2021-22,154,COUNTRY CLUB VALINHOS,AMANDA KAROLINE MARQUES Terminado,amanda karoline marques terminado,,em
+14,2021-22,154,COUNTRY CLUB VALINHOS,JULIA MOURA Terminado,julia moura terminado,,em
+14,2021-22,154,COUNTRY CLUB VALINHOS,GABRIELLE MARCONDES Terminado,gabrielle marcondes terminado,,em
+14,2021-22,154,COUNTRY CLUB VALINHOS,AMANDA RODRIGUES Terminado,amanda rodrigues terminado,,em
+14,2021-22,154,COUNTRY CLUB VALINHOS,LANNA GABRIELLA MACHADO Terminado,gabriella lanna machado terminado,,em
+14,2021-22,154,COUNTRY CLUB VALINHOS,MAYRA VITORIA DE SOUZA,de mayra souza vitoria,,em
+14,2021-22,154,COUNTRY CLUB VALINHOS,KARYNA MALACHIAS Terminado,karyna malachias terminado,,em
+14,2021-22,154,COUNTRY CLUB VALINHOS,DANIELA CECHETTO Terminado,cechetto daniela terminado,,em
+14,2021-22,154,COUNTRY CLUB VALINHOS,JULIA FAHEL Terminado,fahel julia terminado,,em
+14,2021-22,154,COUNTRY CLUB VALINHOS,PAULINI RAMME Terminado,paulini ramme terminado,,em
+14,2021-22,155,BRASÍLIA VÔLEI,ANA CRISTINA Terminado,ana cristina terminado,,em
+14,2021-22,155,BRASÍLIA VÔLEI,LIA MARIANO Terminado,lia mariano terminado,,em
+14,2021-22,155,BRASÍLIA VÔLEI,NATALIA MONTEIRO Terminado,monteiro natalia terminado,,em
+14,2021-22,155,BRASÍLIA VÔLEI,ALESSANDRA JANUARIA Terminado,alessandra januaria terminado,,em
+14,2021-22,155,BRASÍLIA VÔLEI,MAYNARA DEVESA Terminado,devesa maynara terminado,,em
+14,2021-22,155,BRASÍLIA VÔLEI,ALINE CRISTINA Terminado,aline cristina terminado,,em
+14,2021-22,155,BRASÍLIA VÔLEI,ANA CAROLINE Terminado,ana caroline terminado,,em
+14,2021-22,155,BRASÍLIA VÔLEI,ARIANNE TOLENTINO Terminado,arianne terminado tolentino,,em
+14,2021-22,155,BRASÍLIA VÔLEI,EDNA SCHLINDWEIN Terminado,edna schlindwein terminado,,em
+14,2021-22,155,BRASÍLIA VÔLEI,EMILCE SOSA Terminado,emilce sosa terminado,,em
+14,2021-22,155,BRASÍLIA VÔLEI,GEOVANA FREITAS Terminado,freitas geovana terminado,,em
+14,2021-22,155,BRASÍLIA VÔLEI,VITORIA TRINDADE Terminado,terminado trindade vitoria,,em
+14,2021-22,155,BRASÍLIA VÔLEI,THAYANE MASCARENHAS Terminado,mascarenhas terminado thayane,,em
+14,2021-22,155,BRASÍLIA VÔLEI,SARA DIAS Terminado,dias sara terminado,,em
+14,2021-22,155,BRASÍLIA VÔLEI,ISABELA PAQUIARDI Terminado,isabela paquiardi terminado,,em
+14,2021-22,155,BRASÍLIA VÔLEI,JULIANA PAES Terminado,juliana paes terminado,,em
+14,2021-22,156,UNILIFE-MARINGA,TANIELLY STORCH Terminado,storch tanielly terminado,,em
+14,2021-22,156,UNILIFE-MARINGA,NATALIA DANIELSKI Terminado,danielski natalia terminado,,em
+14,2021-22,156,UNILIFE-MARINGA,JULIANA ODILON Terminado,juliana odilon terminado,,em
+14,2021-22,156,UNILIFE-MARINGA,BEATRIZ MORAES Terminado,beatriz moraes terminado,,em
+14,2021-22,156,UNILIFE-MARINGA,LAIZA FERREIRA Terminado,ferreira laiza terminado,,em
+14,2021-22,156,UNILIFE-MARINGA,BRUNA PAVAN Terminado,bruna pavan terminado,,em
+14,2021-22,156,UNILIFE-MARINGA,CAMILA LEITE Terminado,camila leite terminado,,em
+14,2021-22,156,UNILIFE-MARINGA,FRANCIANE RICHTER Terminado,franciane richter terminado,,em
+14,2021-22,156,UNILIFE-MARINGA,AMANDA SILVA Terminado,amanda silva terminado,,em
+14,2021-22,156,UNILIFE-MARINGA,CAMILA SANTOS Terminado,camila santos terminado,,em
+14,2021-22,156,UNILIFE-MARINGA,LAURA MACHADO Terminado,laura machado terminado,,em
+14,2021-22,156,UNILIFE-MARINGA,THAIS OLIVEIRA Terminado,oliveira terminado thais,,em
+14,2021-22,156,UNILIFE-MARINGA,TIFANY NASCIMENTO Terminado,nascimento terminado tifany,,em
+14,2021-22,156,UNILIFE-MARINGA,KATRINA ZILBERMAN Terminado,katrina terminado zilberman,,em
+14,2021-22,156,UNILIFE-MARINGA,ADRIADNE BORGES Terminado,adriadne borges terminado,,em
+14,2021-22,156,UNILIFE-MARINGA,PALOMA LOPES Terminado,lopes paloma terminado,,em
+14,2021-22,156,UNILIFE-MARINGA,JUSSARA MARIA TIAGO Terminado,jussara maria terminado tiago,,em
+14,2021-22,156,UNILIFE-MARINGA,JULIA MACHADO Terminado,julia machado terminado,,em
+14,2021-22,156,UNILIFE-MARINGA,DEBORA PADILHA NUNES Terminado,debora nunes padilha terminado,,em

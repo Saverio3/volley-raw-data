@@ -1,108 +1,116 @@
 cid,season,teamid,team,player,nkey,pos,role_raw
-52,2022-23,388,Team 388,Hughes Griere,griere hughes,OH,Wing Spiker
-52,2022-23,388,Team 388,Schnegg Kimi,kimi schnegg,L,Libero
-52,2022-23,388,Team 388,Schnyder Romina,romina schnyder,L,Libero
-52,2022-23,388,Team 388,Nedoma Margaret,margaret nedoma,OPP,Opposite
-52,2022-23,388,Team 388,Kellenberger Aline,aline kellenberger,MB,Middle Blocker
-52,2022-23,388,Team 388,Wenger Svenja,svenja wenger,OH,Wing Spiker
-52,2022-23,388,Team 388,Egger Michelle,egger michelle,OPP,Opposite
-52,2022-23,388,Team 388,Tays Julia,julia tays,S,Setter
-52,2022-23,388,Team 388,Borup Taylor,borup taylor,OH,Wing Spiker
-52,2022-23,390,Volero Zürich,Kharlova Valeriia,kharlova valeriia,OPP,Opposite
-52,2022-23,390,Volero Zürich,Sandrk Maja,maja sandrk,MB,Middle Blocker
-52,2022-23,390,Volero Zürich,Khabibrakhmanova Anna,anna khabibrakhmanova,L,Libero
-52,2022-23,390,Volero Zürich,Deak Lea,deak lea,S,Setter
-52,2022-23,390,Volero Zürich,Engel Mathilde,engel mathilde,L,Libero
-52,2022-23,390,Volero Zürich,Ammirati Chiara,ammirati chiara,OH,Wing Spiker
-52,2022-23,390,Volero Zürich,Partnoi Lidia-Paula,lidia partnoi paula,OH,Wing Spiker
-52,2022-23,390,Volero Zürich,Selimovic Edina,edina selimovic,MB,Middle Blocker
-52,2022-23,390,Volero Zürich,Schwarz Godeliv,godeliv schwarz,MB,Middle Blocker
-52,2022-23,390,Volero Zürich,Murtezi Belinda,belinda murtezi,L,Libero
-52,2022-23,390,Volero Zürich,STEWART Melissa,melissa stewart,MB,Middle Blocker
-52,2022-23,390,Volero Zürich,Zingg Seraina,seraina zingg,MB,Middle Blocker
-52,2022-23,390,Volero Zürich,Pejicic Ana,ana pejicic,OH,Wing Spiker
-52,2022-23,390,Volero Zürich,Palma Rodriguez Dalila,dalila palma rodriguez,OPP,Opposite
-52,2022-23,390,Volero Zürich,Koutsogiannakis Laura,koutsogiannakis laura,OH,Wing Spiker
-52,2022-23,390,Volero Zürich,Tisma Andrea,andrea tisma,S,Setter
-52,2022-23,390,Volero Zürich,Mico Sindi,mico sindi,OPP,Opposite
-52,2022-23,391,VC Kanti Schaffhausen,Lohman Molly Marie,lohman marie molly,MB,Middle Blocker
-52,2022-23,391,VC Kanti Schaffhausen,Krasteva Monika Krasimirova,krasimirova krasteva monika,OH,Wing Spiker
-52,2022-23,391,VC Kanti Schaffhausen,Kuch Jasmin Tian yi,jasmin kuch tian yi,MB,Middle Blocker
-52,2022-23,391,VC Kanti Schaffhausen,Iosia Norene Moe,iosia moe norene,S,Setter
-52,2022-23,391,VC Kanti Schaffhausen,Gaskin Angel Destiny,angel destiny gaskin,OPP,Opposite
-52,2022-23,391,VC Kanti Schaffhausen,Künzler Julia,julia kunzler,OH,Wing Spiker
-52,2022-23,391,VC Kanti Schaffhausen,Suriano Elisa,elisa suriano,OH,Wing Spiker
-52,2022-23,392,VBC Cheseaux,Oseghale Tryphosa,oseghale tryphosa,MB,Middle Blocker
-52,2022-23,392,VBC Cheseaux,Monge Julie,julie monge,S,Setter
-52,2022-23,392,VBC Cheseaux,Lavanchy Maude,lavanchy maude,MB,Middle Blocker
-52,2022-23,392,VBC Cheseaux,Hanon Julie,hanon julie,OPP,Opposite
-52,2022-23,392,VBC Cheseaux,Pritchard Erika,erika pritchard,OH,Wing Spiker
-52,2022-23,392,VBC Cheseaux,Novakovic Jelena,jelena novakovic,OPP,Opposite
-52,2022-23,392,VBC Cheseaux,Ferguson Katherine,ferguson katherine,MB,Middle Blocker
-52,2022-23,393,Team 393,Hasler Lara Gabriela,gabriela hasler lara,L,Libero
-52,2022-23,393,Team 393,Moser Anouk,anouk moser,MB,Middle Blocker
-52,2022-23,393,Team 393,Dias Godoi Caroline,caroline dias godoi,MB,Middle Blocker
-52,2022-23,393,Team 393,Kojundzic Tea,kojundzic tea,OPP,Opposite
-52,2022-23,393,Team 393,Da Silva Ferreira Bruna Fernanda,bruna da fernanda ferreira silva,MB,Middle Blocker
-52,2022-23,393,Team 393,Baka Eleni,baka eleni,OH,Wing Spiker
-52,2022-23,394,Sm'Aesch Pfeffingen,Capraro Lia,capraro lia,OH,Wing Spiker
-52,2022-23,394,Sm'Aesch Pfeffingen,Weber Ann-Soleil,ann soleil weber,MB,Middle Blocker
-52,2022-23,394,Sm'Aesch Pfeffingen,Deprati Thays,deprati thays,L,Libero
-52,2022-23,394,Sm'Aesch Pfeffingen,Haegele Shana,haegele shana,OPP,Opposite
-52,2022-23,394,Sm'Aesch Pfeffingen,Becic Luna,becic luna,OH,Wing Spiker
-52,2022-23,394,Sm'Aesch Pfeffingen,Ammeter Ella Olivia,ammeter ella olivia,S,Setter
-52,2022-23,394,Sm'Aesch Pfeffingen,Zernovic Maria,maria zernovic,OH,Wing Spiker
-52,2022-23,394,Sm'Aesch Pfeffingen,Lindberg Taylor,lindberg taylor,S,Setter
-52,2022-23,395,Viteos NUC,Milz Sara,milz sara,S,Setter
-52,2022-23,395,Viteos NUC,Modjo Yvana,modjo yvana,MB,Middle Blocker
-52,2022-23,395,Viteos NUC,Müller Lucie,lucie muller,MB,Middle Blocker
-52,2022-23,395,Viteos NUC,Haynes Madeline Renée,haynes madeline renee,OH,Wing Spiker
-52,2022-23,395,Viteos NUC,Lund Kayla,kayla lund,OH,Wing Spiker
-52,2022-23,395,Viteos NUC,Grubbs Tessa,grubbs tessa,OPP,Opposite
-52,2022-23,396,BIWI VFM,Doyat Noa,doyat noa,L,Libero
-52,2022-23,396,BIWI VFM,Perret Amélie,amelie perret,S,Setter
-52,2022-23,396,BIWI VFM,Zakościelna Barbara,barbara zakoscielna,OH,Wing Spiker
-52,2022-23,396,BIWI VFM,Baumruková Tiziana,baumrukova tiziana,S,Setter
-52,2022-23,396,BIWI VFM,Membrez Vanina,membrez vanina,MB,Middle Blocker
-52,2022-23,396,BIWI VFM,Finckel Olivia,finckel olivia,OPP,Opposite
-52,2022-23,396,BIWI VFM,Rocha Gabriella,gabriella rocha,MB,Middle Blocker
-52,2022-23,401,Team 401,Milovic Marija,marija milovic,MB,Middle Blocker
-52,2022-23,401,Team 401,Stackhouse Jada,jada stackhouse,MB,Middle Blocker
-52,2022-23,401,Team 401,Payá Fabienne Cristina,cristina fabienne paya,L,Libero
-52,2022-23,401,Team 401,Meawad Nada,meawad nada,OH,Wing Spiker
-52,2022-23,401,Team 401,Bigger Chiara,bigger chiara,OH,Wing Spiker
-52,2022-23,401,Team 401,DJURIC Nadja,djuric nadja,S,Setter
-52,2022-23,401,Team 401,Gwerder Vanessa,gwerder vanessa,MB,Middle Blocker
-52,2022-23,401,Team 401,Vaida Beáta,beata vaida,OH,Wing Spiker
-52,2022-23,401,Team 401,Mortati Arianna,arianna mortati,L,Libero
-52,2022-23,401,Team 401,Runjic Marijeta,marijeta runjic,OPP,Opposite
-52,2022-23,401,Team 401,Kantor Mercedesz,kantor mercedesz,OH,Wing Spiker
-52,2022-23,401,Team 401,Branca Fabiana,branca fabiana,MB,Middle Blocker
-52,2022-23,401,Team 401,Zanetti Seline,seline zanetti,MB,Middle Blocker
-52,2022-23,401,Team 401,Gebhardt Carinne Lee,carinne gebhardt lee,S,Setter
-52,2022-23,401,Team 401,Benda Gabrielle Nicole,benda gabrielle nicole,S,Setter
-52,2022-23,401,Team 401,Lytvinenko Yuliia,lytvinenko yuliia,OPP,Opposite
-52,2022-23,404,Genève Volley,Le Thuc Lucile,le lucile thuc,S,Setter
-52,2022-23,404,Genève Volley,Mackeviciute Gintare,gintare mackeviciute,MB,Middle Blocker
-52,2022-23,404,Genève Volley,Andersson Vilma,andersson vilma,S,Setter
-52,2022-23,404,Genève Volley,Ndoye Odette,ndoye odette,OH,Wing Spiker
-52,2022-23,404,Genève Volley,Baum Yasmina,baum yasmina,L,Libero
-52,2022-23,404,Genève Volley,Heikkiniemi Ronja,heikkiniemi ronja,OH,Wing Spiker
-52,2022-23,404,Genève Volley,Neciporuka Petra,neciporuka petra,OH,Wing Spiker
-52,2022-23,404,Genève Volley,Szabó Anezka,anezka szabo,OPP,Opposite
-52,2022-23,404,Genève Volley,Gomes Sarah,gomes sarah,S,Setter
-52,2022-23,404,Genève Volley,Ertz Annie,annie ertz,OH,Wing Spiker
-52,2022-23,404,Genève Volley,Philippi Léa,lea philippi,OH,Wing Spiker
-52,2022-23,404,Genève Volley,Borlenghi Noémie,borlenghi noemie,L,Libero
-52,2022-23,429,VBC Glaronia,Schädler Nathalie,nathalie schadler,OH,Wing Spiker
-52,2022-23,429,VBC Glaronia,Werfeli Lea,lea werfeli,MB,Middle Blocker
-52,2022-23,429,VBC Glaronia,Lenzinger Tina,lenzinger tina,OH,Wing Spiker
-52,2022-23,429,VBC Glaronia,Salvati Alice,alice salvati,L,Libero
-52,2022-23,429,VBC Glaronia,Cembranos Barbara,barbara cembranos,OH,Wing Spiker
-52,2022-23,429,VBC Glaronia,Mandelbaum Mariah,mandelbaum mariah,S,Setter
-52,2022-23,429,VBC Glaronia,Reiser Miriam,miriam reiser,MB,Middle Blocker
-52,2022-23,429,VBC Glaronia,Bulajic Ivana,bulajic ivana,OPP,Opposite
-52,2022-23,429,VBC Glaronia,Coluccello Natalia,coluccello natalia,MB,Middle Blocker
-52,2022-23,429,VBC Glaronia,Brzezinska Ewelina,brzezinska ewelina,OH,Wing Spiker
-52,2022-23,429,VBC Glaronia,Reuther Ann-Kathrin,ann kathrin reuther,S,Setter
-52,2022-23,429,VBC Glaronia,Schoop Soley,schoop soley,OPP,Opposite
+52,2022-23,388,Team 388,Hughes Griere Ends,ends griere hughes,,at
+52,2022-23,388,Team 388,Schnegg Kimi Ends,ends kimi schnegg,,at
+52,2022-23,388,Team 388,Schnyder Romina Ends,ends romina schnyder,,at
+52,2022-23,388,Team 388,Nedoma Margaret Ends,ends margaret nedoma,,at
+52,2022-23,388,Team 388,Kellenberger Aline Ends,aline ends kellenberger,,at
+52,2022-23,388,Team 388,Wenger Svenja Ends,ends svenja wenger,,at
+52,2022-23,388,Team 388,Egger Michelle Ends,egger ends michelle,,at
+52,2022-23,388,Team 388,Tays Julia Ends,ends julia tays,,at
+52,2022-23,388,Team 388,Borup Taylor Ends,borup ends taylor,,at
+52,2022-23,390,Volero Zürich,Kharlova Valeriia Ends,ends kharlova valeriia,,at
+52,2022-23,390,Volero Zürich,Sandrk Maja Ends,ends maja sandrk,,at
+52,2022-23,390,Volero Zürich,Khabibrakhmanova Anna Ends,anna ends khabibrakhmanova,,at
+52,2022-23,390,Volero Zürich,Deak Lea Ends,deak ends lea,,at
+52,2022-23,390,Volero Zürich,Engel Mathilde Ends,ends engel mathilde,,at
+52,2022-23,390,Volero Zürich,Ammirati Chiara Ends,ammirati chiara ends,,at
+52,2022-23,390,Volero Zürich,Partnoi Lidia-Paula Ends,ends lidia partnoi paula,,at
+52,2022-23,390,Volero Zürich,Selimovic Edina Ends,edina ends selimovic,,at
+52,2022-23,390,Volero Zürich,Schwarz Godeliv Ends,ends godeliv schwarz,,at
+52,2022-23,390,Volero Zürich,Murtezi Belinda Ends,belinda ends murtezi,,at
+52,2022-23,390,Volero Zürich,STEWART Melissa Ends,ends melissa stewart,,at
+52,2022-23,390,Volero Zürich,Zingg Seraina Ends,ends seraina zingg,,at
+52,2022-23,390,Volero Zürich,Pejicic Ana Ends,ana ends pejicic,,at
+52,2022-23,390,Volero Zürich,Palma Rodriguez Dalila Ends,dalila ends palma rodriguez,,at
+52,2022-23,390,Volero Zürich,Koutsogiannakis Laura Ends,ends koutsogiannakis laura,,at
+52,2022-23,390,Volero Zürich,Tisma Andrea Ends,andrea ends tisma,,at
+52,2022-23,390,Volero Zürich,Mico Sindi Ends,ends mico sindi,,at
+52,2022-23,391,VC Kanti Schaffhausen,Lohman Molly Marie Ends,ends lohman marie molly,,at
+52,2022-23,391,VC Kanti Schaffhausen,Krasteva Monika Krasimirova Ends,ends krasimirova krasteva monika,,at
+52,2022-23,391,VC Kanti Schaffhausen,Kuch Jasmin Tian yi,jasmin kuch tian yi,,at
+52,2022-23,391,VC Kanti Schaffhausen,Iosia Norene Moe Ends,ends iosia moe norene,,at
+52,2022-23,391,VC Kanti Schaffhausen,Gaskin Angel Destiny Ends,angel destiny ends gaskin,,at
+52,2022-23,391,VC Kanti Schaffhausen,Künzler Julia Ends,ends julia kunzler,,at
+52,2022-23,391,VC Kanti Schaffhausen,Suriano Elisa Ends,elisa ends suriano,,at
+52,2022-23,392,VBC Cheseaux,Van Rooij Sarah Ends,ends rooij sarah van,,at
+52,2022-23,392,VBC Cheseaux,Oseghale Tryphosa Ends,ends oseghale tryphosa,,at
+52,2022-23,392,VBC Cheseaux,Monge Julie Ends,ends julie monge,,at
+52,2022-23,392,VBC Cheseaux,Lavanchy Maude Ends,ends lavanchy maude,,at
+52,2022-23,392,VBC Cheseaux,Hanon Julie Ends,ends hanon julie,,at
+52,2022-23,392,VBC Cheseaux,Pritchard Erika Ends,ends erika pritchard,,at
+52,2022-23,392,VBC Cheseaux,Novakovic Jelena Ends,ends jelena novakovic,,at
+52,2022-23,392,VBC Cheseaux,Ferguson Katherine Ends,ends ferguson katherine,,at
+52,2022-23,393,Team 393,Wieland Sarina Ends,ends sarina wieland,,at
+52,2022-23,393,Team 393,Hasler Lara Gabriela Ends,ends gabriela hasler lara,,at
+52,2022-23,393,Team 393,Moser Anouk Ends,anouk ends moser,,at
+52,2022-23,393,Team 393,Dias Godoi Caroline Ends,caroline dias ends godoi,,at
+52,2022-23,393,Team 393,Kojundzic Tea Ends,ends kojundzic tea,,at
+52,2022-23,393,Team 393,Da Silva Ferreira Bruna,bruna da ferreira silva,,at
+52,2022-23,393,Team 393,Baka Eleni Ends,baka eleni ends,,at
+52,2022-23,394,Sm'Aesch Pfeffingen,Klaric Karla Ends,ends karla klaric,,at
+52,2022-23,394,Sm'Aesch Pfeffingen,Lindberg Taylor-Annette Ends,annette ends lindberg taylor,,at
+52,2022-23,394,Sm'Aesch Pfeffingen,Passos Silva Franciele Ends,ends franciele passos silva,,at
+52,2022-23,394,Sm'Aesch Pfeffingen,Wylie Tarah Ends,ends tarah wylie,,at
+52,2022-23,394,Sm'Aesch Pfeffingen,Capraro Lia Ends,capraro ends lia,,at
+52,2022-23,394,Sm'Aesch Pfeffingen,Weber Ann-Soleil Ends,ann ends soleil weber,,at
+52,2022-23,394,Sm'Aesch Pfeffingen,Deprati Thays Ends,deprati ends thays,,at
+52,2022-23,394,Sm'Aesch Pfeffingen,Haegele Shana Ends,ends haegele shana,,at
+52,2022-23,394,Sm'Aesch Pfeffingen,Becic Luna Ends,becic ends luna,,at
+52,2022-23,394,Sm'Aesch Pfeffingen,Ammeter Ella Olivia Ends,ammeter ella ends olivia,,at
+52,2022-23,394,Sm'Aesch Pfeffingen,Zernovic Maria Ends,ends maria zernovic,,at
+52,2022-23,394,Sm'Aesch Pfeffingen,Lindberg Taylor Ends,ends lindberg taylor,,at
+52,2022-23,395,Viteos NUC,Milz Sara Ends,ends milz sara,,at
+52,2022-23,395,Viteos NUC,Modjo Yvana Ends,ends modjo yvana,,at
+52,2022-23,395,Viteos NUC,Müller Lucie Ends,ends lucie muller,,at
+52,2022-23,395,Viteos NUC,Haynes Madeline Renée Ends,ends haynes madeline renee,,at
+52,2022-23,395,Viteos NUC,Lund Kayla Ends,ends kayla lund,,at
+52,2022-23,395,Viteos NUC,Grubbs Tessa Ends,ends grubbs tessa,,at
+52,2022-23,396,BIWI VFM,Burillo Oscar Ends,burillo ends oscar,,at
+52,2022-23,396,BIWI VFM,Lindgren Saana Ends,ends lindgren saana,,at
+52,2022-23,396,BIWI VFM,Doyat Noa Ends,doyat ends noa,,at
+52,2022-23,396,BIWI VFM,Perret Amélie Ends,amelie ends perret,,at
+52,2022-23,396,BIWI VFM,Zakościelna Barbara Ends,barbara ends zakoscielna,,at
+52,2022-23,396,BIWI VFM,Baumruková Tiziana Ends,baumrukova ends tiziana,,at
+52,2022-23,396,BIWI VFM,Membrez Vanina Ends,ends membrez vanina,,at
+52,2022-23,396,BIWI VFM,Finckel Olivia Ends,ends finckel olivia,,at
+52,2022-23,396,BIWI VFM,Rocha Gabriella Ends,ends gabriella rocha,,at
+52,2022-23,401,Team 401,Milovic Marija Ends,ends marija milovic,,at
+52,2022-23,401,Team 401,Stackhouse Jada Ends,ends jada stackhouse,,at
+52,2022-23,401,Team 401,Payá Fabienne Cristina Ends,cristina ends fabienne paya,,at
+52,2022-23,401,Team 401,Meawad Nada Ends,ends meawad nada,,at
+52,2022-23,401,Team 401,Bigger Chiara Ends,bigger chiara ends,,at
+52,2022-23,401,Team 401,DJURIC Nadja Ends,djuric ends nadja,,at
+52,2022-23,401,Team 401,Gwerder Vanessa Ends,ends gwerder vanessa,,at
+52,2022-23,401,Team 401,Vaida Beáta Ends,beata ends vaida,,at
+52,2022-23,401,Team 401,Mortati Arianna Ends,arianna ends mortati,,at
+52,2022-23,401,Team 401,Runjic Marijeta Ends,ends marijeta runjic,,at
+52,2022-23,401,Team 401,Kantor Mercedesz Ends,ends kantor mercedesz,,at
+52,2022-23,401,Team 401,Branca Fabiana Ends,branca ends fabiana,,at
+52,2022-23,401,Team 401,Zanetti Seline Ends,ends seline zanetti,,at
+52,2022-23,401,Team 401,Gebhardt Carinne Lee Ends,carinne ends gebhardt lee,,at
+52,2022-23,401,Team 401,Benda Gabrielle Nicole Ends,benda ends gabrielle nicole,,at
+52,2022-23,401,Team 401,Lytvinenko Yuliia Ends,ends lytvinenko yuliia,,at
+52,2022-23,404,Genève Volley,Le Thuc Lucile Ends,ends le lucile thuc,,at
+52,2022-23,404,Genève Volley,Mackeviciute Gintare Ends,ends gintare mackeviciute,,at
+52,2022-23,404,Genève Volley,Andersson Vilma Ends,andersson ends vilma,,at
+52,2022-23,404,Genève Volley,Ndoye Odette Ends,ends ndoye odette,,at
+52,2022-23,404,Genève Volley,Baum Yasmina Ends,baum ends yasmina,,at
+52,2022-23,404,Genève Volley,Heikkiniemi Ronja Ends,ends heikkiniemi ronja,,at
+52,2022-23,404,Genève Volley,Neciporuka Petra Ends,ends neciporuka petra,,at
+52,2022-23,404,Genève Volley,Szabó Anezka Ends,anezka ends szabo,,at
+52,2022-23,404,Genève Volley,Gomes Sarah Ends,ends gomes sarah,,at
+52,2022-23,404,Genève Volley,Ertz Annie Ends,annie ends ertz,,at
+52,2022-23,404,Genève Volley,Philippi Léa Ends,ends lea philippi,,at
+52,2022-23,404,Genève Volley,Borlenghi Noémie Ends,borlenghi ends noemie,,at
+52,2022-23,429,VBC Glaronia,Schädler Nathalie Ends,ends nathalie schadler,,at
+52,2022-23,429,VBC Glaronia,Werfeli Lea Ends,ends lea werfeli,,at
+52,2022-23,429,VBC Glaronia,Lenzinger Tina Ends,ends lenzinger tina,,at
+52,2022-23,429,VBC Glaronia,Salvati Alice Ends,alice ends salvati,,at
+52,2022-23,429,VBC Glaronia,Cembranos Barbara Ends,barbara cembranos ends,,at
+52,2022-23,429,VBC Glaronia,Mandelbaum Mariah Ends,ends mandelbaum mariah,,at
+52,2022-23,429,VBC Glaronia,Reiser Miriam Ends,ends miriam reiser,,at
+52,2022-23,429,VBC Glaronia,Bulajic Ivana Ends,bulajic ends ivana,,at
+52,2022-23,429,VBC Glaronia,Coluccello Natalia Ends,coluccello ends natalia,,at
+52,2022-23,429,VBC Glaronia,Brzezinska Ewelina Ends,brzezinska ends ewelina,,at
+52,2022-23,429,VBC Glaronia,Reuther Ann-Kathrin Ends,ann ends kathrin reuther,,at
+52,2022-23,429,VBC Glaronia,Schoop Soley Ends,ends schoop soley,,at
