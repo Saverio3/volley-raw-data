@@ -1,0 +1,103 @@
+cid,season,teamid,team,player,nkey,pos,role_raw
+29,2019-20,199,Team 199,Cantoni Loredana,cantoni loredana,S,Setter
+29,2019-20,199,Team 199,Fiechter Jasmine,fiechter jasmine,OH,Wing Spiker
+29,2019-20,199,Team 199,Bigger Chiara,bigger chiara,OH,Wing Spiker
+29,2019-20,199,Team 199,Riesen Tamara,riesen tamara,OPP,Opposite
+29,2019-20,199,Team 199,Yi Rong,rong yi,S,Setter
+29,2019-20,199,Team 199,Kuch Jasmin Tian yi,jasmin kuch tian yi,MB,Middle Blocker
+29,2019-20,199,Team 199,Erni Annouk,annouk erni,OH,Wing Spiker
+29,2019-20,199,Team 199,Pfyl Jana,jana pfyl,L,Libero
+29,2019-20,199,Team 199,Koch Martina,koch martina,MB,Middle Blocker
+29,2019-20,199,Team 199,Vögtlin Diandra,diandra vogtlin,MB,Middle Blocker
+29,2019-20,199,Team 199,Xinrui Liu,liu xinrui,OPP,Opposite
+29,2019-20,202,VC Kanti Schaffhausen,Kemmsies Irina,irina kemmsies,S,Setter
+29,2019-20,202,VC Kanti Schaffhausen,Leweling Pia,leweling pia,OH,Wing Spiker
+29,2019-20,202,VC Kanti Schaffhausen,Payne Kelsie,kelsie payne,OPP,Opposite
+29,2019-20,202,VC Kanti Schaffhausen,Holásková Katerina,holaskova katerina,MB,Middle Blocker
+29,2019-20,202,VC Kanti Schaffhausen,Sarı Filiz Açelya,acelya filiz sar,OPP,Opposite
+29,2019-20,202,VC Kanti Schaffhausen,Lohmann Elisa,elisa lohmann,L,Libero
+29,2019-20,202,VC Kanti Schaffhausen,Wagner Jessica,jessica wagner,MB,Middle Blocker
+29,2019-20,202,VC Kanti Schaffhausen,Koutsogiannakis Laura,koutsogiannakis laura,OH,Wing Spiker
+29,2019-20,202,VC Kanti Schaffhausen,Suriano Elisa,elisa suriano,OH,Wing Spiker
+29,2019-20,203,VBC Cheseaux,Bulliard Manon,bulliard manon,S,Setter
+29,2019-20,203,VBC Cheseaux,Rightnowar Nicole,nicole rightnowar,OH,Wing Spiker
+29,2019-20,203,VBC Cheseaux,Lavanchy Maude,lavanchy maude,MB,Middle Blocker
+29,2019-20,203,VBC Cheseaux,Van Rooij Sarah,rooij sarah van,OH,Wing Spiker
+29,2019-20,203,VBC Cheseaux,Dancheva Maria,dancheva maria,OPP,Opposite
+29,2019-20,204,Team 204,Portmann Noemi,noemi portmann,L,Libero
+29,2019-20,204,Team 204,Doskhova Ralina,doskhova ralina,OPP,Opposite
+29,2019-20,204,Team 204,Pierret Méline,meline pierret,S,Setter
+29,2019-20,204,Team 204,Deprati Thays,deprati thays,L,Libero
+29,2019-20,204,Team 204,Mebus Anna,anna mebus,S,Setter
+29,2019-20,204,Team 204,Dimitrova Simona,dimitrova simona,OH,Wing Spiker
+29,2019-20,204,Team 204,Sulser Samira,samira sulser,MB,Middle Blocker
+29,2019-20,204,Team 204,Wieland Sarina,sarina wieland,OH,Wing Spiker
+29,2019-20,204,Team 204,Zurlinden Lea,lea zurlinden,MB,Middle Blocker
+29,2019-20,204,Team 204,Granvorka Inès,granvorka ines,OH,Wing Spiker
+29,2019-20,204,Team 204,Girard Ségolène,girard segolene,MB,Middle Blocker
+29,2019-20,204,Team 204,KNUTTI Flavia,flavia knutti,L,Libero
+29,2019-20,204,Team 204,Steinemann Elena Lisa Maria,elena lisa maria steinemann,OH,Wing Spiker
+29,2019-20,204,Team 204,Cash Samantha,cash samantha,MB,Middle Blocker
+29,2019-20,205,Sm'Aesch Pfeffingen,Wylie Tarah Madison,madison tarah wylie,MB,Middle Blocker
+29,2019-20,205,Sm'Aesch Pfeffingen,Schirmer Luisa,luisa schirmer,OH,Wing Spiker
+29,2019-20,205,Sm'Aesch Pfeffingen,Fricano Taylor,fricano taylor,OPP,Opposite
+29,2019-20,205,Sm'Aesch Pfeffingen,Matter Madlaina,madlaina matter,MB,Middle Blocker
+29,2019-20,205,Sm'Aesch Pfeffingen,Saita An,an saita,L,Libero
+29,2019-20,205,Sm'Aesch Pfeffingen,Saladin Livia,livia saladin,L,Libero
+29,2019-20,205,Sm'Aesch Pfeffingen,White Jazmine,jazmine white,MB,Middle Blocker
+29,2019-20,205,Sm'Aesch Pfeffingen,Cyr Megan,cyr megan,S,Setter
+29,2019-20,206,Viteos NUC,Fabien Solenn,fabien solenn,OH,Wing Spiker
+29,2019-20,206,Viteos NUC,Williams Stephanie,stephanie williams,OH,Wing Spiker
+29,2019-20,206,Viteos NUC,Schnyder Romina,romina schnyder,L,Libero
+29,2019-20,206,Viteos NUC,Guyot Léonor,guyot leonor,S,Setter
+29,2019-20,206,Viteos NUC,Eiholzer Nicole Jasmine,eiholzer jasmine nicole,OH,Wing Spiker
+29,2019-20,206,Viteos NUC,Benson Amanda,amanda benson,L,Libero
+29,2019-20,206,Viteos NUC,Sabin Sabel,sabel sabin,MB,Middle Blocker
+29,2019-20,207,ZESAR-VFM,Crittenden Naya,crittenden naya,OPP,Opposite
+29,2019-20,207,ZESAR-VFM,Bozic Milana,bozic milana,S,Setter
+29,2019-20,207,ZESAR-VFM,Fabien Solenn,fabien solenn,OH,Wing Spiker
+29,2019-20,207,ZESAR-VFM,Gerber Lara Estée,estee gerber lara,OH,Wing Spiker
+29,2019-20,207,ZESAR-VFM,Faivet Emma,emma faivet,OPP,Opposite
+29,2019-20,207,ZESAR-VFM,Willis Emmaline,emmaline willis,MB,Middle Blocker
+29,2019-20,207,ZESAR-VFM,Rothenbuehler Larissa,larissa rothenbuehler,MB,Middle Blocker
+29,2019-20,207,ZESAR-VFM,Monnin Déliane,deliane monnin,OH,Wing Spiker
+29,2019-20,207,ZESAR-VFM,Dukic Sara,dukic sara,MB,Middle Blocker
+29,2019-20,207,ZESAR-VFM,Sciarini Taryn,sciarini taryn,L,Libero
+29,2019-20,207,ZESAR-VFM,Varé Coralie,coralie vare,OH,Wing Spiker
+29,2019-20,207,ZESAR-VFM,Albertini Elis,albertini elis,S,Setter
+29,2019-20,207,ZESAR-VFM,Nicolet Manon,manon nicolet,L,Libero
+29,2019-20,207,ZESAR-VFM,Nsunguimina Belly,belly nsunguimina,OH,Wing Spiker
+29,2019-20,207,ZESAR-VFM,Chappatte Kimy,chappatte kimy,OH,Wing Spiker
+29,2019-20,211,Team 211,Livingstone Caroline,caroline livingstone,OH,Wing Spiker
+29,2019-20,211,Team 211,Astori Carlotta,astori carlotta,S,Setter
+29,2019-20,211,Team 211,Kotnik Tjasa,kotnik tjasa,OPP,Opposite
+29,2019-20,211,Team 211,Ammirati Chiara,ammirati chiara,OH,Wing Spiker
+29,2019-20,211,Team 211,Ludovica Brandi,brandi ludovica,MB,Middle Blocker
+29,2019-20,211,Team 211,Nesimovic Nina,nesimovic nina,MB,Middle Blocker
+29,2019-20,211,Team 211,Berta Joy,berta joy,L,Libero
+29,2019-20,211,Team 211,Kantor Mercedesz,kantor mercedesz,OH,Wing Spiker
+29,2019-20,211,Team 211,Hasler Lara Gabriela,gabriela hasler lara,L,Libero
+29,2019-20,211,Team 211,Mottis Fabiana,fabiana mottis,L,Libero
+29,2019-20,211,Team 211,Schmit Dana,dana schmit,S,Setter
+29,2019-20,211,Team 211,Bélanger Marie-Alex,alex belanger marie,OH,Wing Spiker
+29,2019-20,211,Team 211,Kozubikova Marie,kozubikova marie,OPP,Opposite
+29,2019-20,214,Genève Volley,Church Anna Marie,anna church marie,OH,Wing Spiker
+29,2019-20,214,Genève Volley,Guscetti Ewine,ewine guscetti,S,Setter
+29,2019-20,214,Genève Volley,Calvin Lindsey,calvin lindsey,OPP,Opposite
+29,2019-20,214,Genève Volley,Page Lauren,lauren page,MB,Middle Blocker
+29,2019-20,214,Genève Volley,Gonzalez Syria,gonzalez syria,OH,Wing Spiker
+29,2019-20,214,Genève Volley,Aveni Alyssa,alyssa aveni,OH,Wing Spiker
+29,2019-20,214,Genève Volley,Julia Brown,brown julia,OH,Wing Spiker
+29,2019-20,214,Genève Volley,Engelbrecht Liesl,engelbrecht liesl,MB,Middle Blocker
+29,2019-20,214,Genève Volley,Ruschetta Emma,emma ruschetta,OH,Wing Spiker
+29,2019-20,214,Genève Volley,Philippi Léa,lea philippi,OH,Wing Spiker
+29,2019-20,235,Groupe E Valtra,Doyat Noa,doyat noa,L,Libero
+29,2019-20,235,Groupe E Valtra,Cheshire Kory,cheshire kory,MB,Middle Blocker
+29,2019-20,235,Groupe E Valtra,Sène Lisa,lisa sene,OPP,Opposite
+29,2019-20,235,Groupe E Valtra,Hübscher Tania,hubscher tania,MB,Middle Blocker
+29,2019-20,235,Groupe E Valtra,Wassner Olivia,olivia wassner,S,Setter
+29,2019-20,235,Groupe E Valtra,Davenport Alexandra,alexandra davenport,OH,Wing Spiker
+29,2019-20,235,Groupe E Valtra,Capovilla Francischini Mariana,capovilla francischini mariana,OH,Wing Spiker
+29,2019-20,235,Groupe E Valtra,Riley Margaret,margaret riley,S,Setter
+29,2019-20,235,Groupe E Valtra,Schoene Makena,makena schoene,OPP,Opposite
+29,2019-20,235,Groupe E Valtra,Emiliana da Fonseca Rafaela,da emiliana fonseca rafaela,OH,Wing Spiker

@@ -1,0 +1,174 @@
+cid,season,teamid,team,player,nkey,pos,role_raw
+56,2024-25,246,"CS ""U"" Cluj",CRETU Andreia Riana,andreia cretu riana,L,Libero
+56,2024-25,246,"CS ""U"" Cluj",DUMA Iulia-Malina,duma iulia malina,OH,Wing-spiker
+56,2024-25,246,"CS ""U"" Cluj",MOCAN Sorina,mocan sorina,S,Setter
+56,2024-25,246,"CS ""U"" Cluj",PAVLIASHYK Olha,olha pavliashyk,OPP,Opposite
+56,2024-25,246,"CS ""U"" Cluj",IANCAU Heidi,heidi iancau,MB,Middle-blocker
+56,2024-25,246,"CS ""U"" Cluj",CULDA Bianca Maria,bianca culda maria,L,Libero
+56,2024-25,246,"CS ""U"" Cluj",HRIAZINA Daria,daria hriazina,S,Setter
+56,2024-25,246,"CS ""U"" Cluj",POPA Beatrice Andreea,andreea beatrice popa,MB,Middle-blocker
+56,2024-25,246,"CS ""U"" Cluj",BARA Alexandra Tatiana,alexandra bara tatiana,OH,Wing-spiker
+56,2024-25,246,"CS ""U"" Cluj",DRAGOVIC Nada,dragovic nada,OH,Wing-spiker
+56,2024-25,246,"CS ""U"" Cluj",ANDRECUT bianca,andrecut bianca,L,Libero
+56,2024-25,246,"CS ""U"" Cluj",DUMITRESCU Mara,dumitrescu mara,OH,Wing-spiker
+56,2024-25,246,"CS ""U"" Cluj",STANCIU Adina,adina stanciu,OH,Wing-spiker
+56,2024-25,247,CS Dinamo Bucuresti,CRISTEA Minca Andreea,andreea cristea minca,L,Libero
+56,2024-25,247,CS Dinamo Bucuresti,KLISURA Sara,klisura sara,OH,Wing-spiker
+56,2024-25,247,CS Dinamo Bucuresti,OTCUPARU Mihaela Roxana,mihaela otcuparu roxana,OPP,Opposite
+56,2024-25,247,CS Dinamo Bucuresti,VELIKONJA GRBAC Mirta,grbac mirta velikonja,MB,Middle-blocker
+56,2024-25,247,CS Dinamo Bucuresti,MIRON Ana Cristina,ana cristina miron,OH,Wing-spiker
+56,2024-25,247,CS Dinamo Bucuresti,GRAMA Bianca,bianca grama,MB,Middle-blocker
+56,2024-25,247,CS Dinamo Bucuresti,TEODORO Silva Tassia Sthael,silva sthael tassia teodoro,L,Libero
+56,2024-25,247,CS Dinamo Bucuresti,KYOSEVA Gergana,gergana kyoseva,OH,Wing-spiker
+56,2024-25,247,CS Dinamo Bucuresti,RUS Ramona Adelina,adelina ramona rus,OH,Wing-spiker
+56,2024-25,247,CS Dinamo Bucuresti,RÉKA Szedmák,reka szedmak,OH,Wing-spiker
+56,2024-25,247,CS Dinamo Bucuresti,BURICEA Sara,buricea sara,OH,Wing-spiker
+56,2024-25,247,CS Dinamo Bucuresti,ANASTASIIA Maievska,anastasiia maievska,MB,Middle-blocker
+56,2024-25,247,CS Dinamo Bucuresti,SKRYPAK Olga,olga skrypak,S,Setter
+56,2024-25,247,CS Dinamo Bucuresti,DINU Sara Mihaela,dinu mihaela sara,L,Libero
+56,2024-25,247,CS Dinamo Bucuresti,POSTEA Ramona Beatrice,beatrice postea ramona,S,Setter
+56,2024-25,247,CS Dinamo Bucuresti,MANOLACHI Bianca,bianca manolachi,MB,Middle-blocker
+56,2024-25,247,CS Dinamo Bucuresti,PAOLA Martínez Vela,martinez paola vela,OPP,Opposite
+56,2024-25,249,CS Rapid Bucuresti,TUCMEANU Roxana,roxana tucmeanu,L,Libero
+56,2024-25,249,CS Rapid Bucuresti,JEGDIC Aleksandra,aleksandra jegdic,L,Libero
+56,2024-25,249,CS Rapid Bucuresti,KIM Alisa Haejin,alisa haejin kim,L,Libero
+56,2024-25,249,CS Rapid Bucuresti,PASOL Maria Cristina,cristina maria pasol,OH,Wing-spiker
+56,2024-25,249,CS Rapid Bucuresti,KITIPOVA Lora,kitipova lora,S,Setter
+56,2024-25,249,CS Rapid Bucuresti,MICLAUS Sorina,miclaus sorina,OH,Wing-spiker
+56,2024-25,249,CS Rapid Bucuresti,RADU Carolina,carolina radu,S,Setter
+56,2024-25,249,CS Rapid Bucuresti,DIACONESCU Petruta Gabriela,diaconescu gabriela petruta,MB,Middle-blocker
+56,2024-25,249,CS Rapid Bucuresti,BERKO Liliana,berko liliana,S,Setter
+56,2024-25,249,CS Rapid Bucuresti,COLLAR Nguema Milagros Catalina,catalina collar milagros nguema,OPP,Opposite
+56,2024-25,249,CS Rapid Bucuresti,SAVU Badiu Andra,andra badiu savu,MB,Middle-blocker
+56,2024-25,249,CS Rapid Bucuresti,OHMAN Daniela Maria,daniela maria ohman,MB,Middle-blocker
+56,2024-25,249,CS Rapid Bucuresti,COMAN Maria Irina,coman irina maria,L,Libero
+56,2024-25,249,CS Rapid Bucuresti,STANCIU Maria Isabela,isabela maria stanciu,MB,Middle-blocker
+56,2024-25,249,CS Rapid Bucuresti,VASILICA Larisa,larisa vasilica,OPP,Opposite
+56,2024-25,249,CS Rapid Bucuresti,SOOKSOD Thanasha,sooksod thanasha,OH,Wing-spiker
+56,2024-25,249,CS Rapid Bucuresti,SEVARIKA Natasa,natasa sevarika,OH,Wing-spiker
+56,2024-25,250,CSM Bucuresti,SOBO Alexandra,alexandra sobo,MB,Middle-blocker
+56,2024-25,250,CSM Bucuresti,COJOCARU Andra,andra cojocaru,L,Libero
+56,2024-25,250,CSM Bucuresti,CALINOIU Stefania Elena,calinoiu elena stefania,MB,Middle-blocker
+56,2024-25,250,CSM Bucuresti,TSERENNADMID Misheel,misheel tserennadmid,OH,Wing-spiker
+56,2024-25,250,CSM Bucuresti,KOVAC Andela,andela kovac,OH,Wing-spiker
+56,2024-25,250,CSM Bucuresti,ROSCA Adina Maria,adina maria rosca,OPP,Opposite
+56,2024-25,250,CSM Bucuresti,APOLINARIO COREEA Marjorie Fernanda,apolinario coreea fernanda marjorie,MB,Middle-blocker
+56,2024-25,250,CSM Bucuresti,RADU Irina Cristina,cristina irina radu,OH,Wing-spiker
+56,2024-25,250,CSM Bucuresti,KIKUCHI Anna,anna kikuchi,S,Setter
+56,2024-25,250,CSM Bucuresti,YAVORSKA Vlada,vlada yavorska,MB,Middle-blocker
+56,2024-25,250,CSM Bucuresti,ALUPEI Stefania Teodora,alupei stefania teodora,OH,Wing-spiker
+56,2024-25,250,CSM Bucuresti,CUCU Bianca Gabriela,bianca cucu gabriela,OH,Wing-spiker
+56,2024-25,250,CSM Bucuresti,OTET Eliza,eliza otet,L,Libero
+56,2024-25,250,CSM Bucuresti,STIRBU Maria Alesia,alesia maria stirbu,S,Setter
+56,2024-25,250,CSM Bucuresti,STEFANOV Catrin Elena,catrin elena stefanov,OPP,Opposite
+56,2024-25,250,CSM Bucuresti,MARIN Ioana,ioana marin,OH,Wing-spiker
+56,2024-25,251,CSM CSU SH Constanta,TOMA Nicole Alexia,alexia nicole toma,L,Libero
+56,2024-25,251,CSM CSU SH Constanta,SHUPIANIOVA Anastasiya,anastasiya shupianiova,OPP,Opposite
+56,2024-25,251,CSM CSU SH Constanta,RUCI Alexia,alexia ruci,OPP,Opposite
+56,2024-25,251,CSM CSU SH Constanta,BALAE Gabriela Florina,balae florina gabriela,OH,Wing-spiker
+56,2024-25,251,CSM CSU SH Constanta,MANOLE Mihaela,manole mihaela,L,Libero
+56,2024-25,251,CSM CSU SH Constanta,MOHR Paula Camila,camila mohr paula,OH,Wing-spiker
+56,2024-25,251,CSM CSU SH Constanta,MARINESCU Cosmina Stefania,cosmina marinescu stefania,S,Setter
+56,2024-25,251,CSM CSU SH Constanta,ROCHA DA SILVA Gabriella,da gabriella rocha silva,MB,Middle-blocker
+56,2024-25,251,CSM CSU SH Constanta,VILAU Ana Maria,ana maria vilau,MB,Middle-blocker
+56,2024-25,251,CSM CSU SH Constanta,PUICA Marilena,marilena puica,OH,Wing-spiker
+56,2024-25,251,CSM CSU SH Constanta,CIMPU Andreea,andreea cimpu,OH,Wing-spiker
+56,2024-25,251,CSM CSU SH Constanta,ELISAIA Seleisa Moriah,elisaia moriah seleisa,S,Setter
+56,2024-25,251,CSM CSU SH Constanta,IANCU Teodora-Elena,elena iancu teodora,OH,Wing-spiker
+56,2024-25,251,CSM CSU SH Constanta,REKNERE Elza,elza reknere,S,Setter
+56,2024-25,251,CSM CSU SH Constanta,SPINOCHE Alexandra,alexandra spinoche,S,Setter
+56,2024-25,251,CSM CSU SH Constanta,SNITSAREVYCH Sofiia,snitsarevych sofiia,MB,Middle-blocker
+56,2024-25,252,CSM Corona Brasov,ARITON Diana Andreea,andreea ariton diana,MB,Middle-blocker
+56,2024-25,252,CSM Corona Brasov,DRASKOVIC Adelija,adelija draskovic,S,Setter
+56,2024-25,252,CSM Corona Brasov,SHAHPAZOVA Mirela,mirela shahpazova,S,Setter
+56,2024-25,252,CSM Corona Brasov,LASIC Maja,lasic maja,MB,Middle-blocker
+56,2024-25,252,CSM Corona Brasov,KARABASHEVA Galina Elin,elin galina karabasheva,L,Libero
+56,2024-25,252,CSM Corona Brasov,COLESNICOV Alexandra,alexandra colesnicov,OPP,Opposite
+56,2024-25,252,CSM Corona Brasov,TELISCA Medeea,medeea telisca,OH,Wing-spiker
+56,2024-25,252,CSM Corona Brasov,AGUERO-AGUILERA Aidachi-Attilah,aguero aguilera aidachi attilah,OH,Wing-spiker
+56,2024-25,252,CSM Corona Brasov,STRACHINESCU Simina Elena,elena simina strachinescu,OPP,Opposite
+56,2024-25,252,CSM Corona Brasov,BURTEA Adriana Maria,adriana burtea maria,OH,Wing-spiker
+56,2024-25,252,CSM Corona Brasov,GHIMBASAN Dariana,dariana ghimbasan,S,Setter
+56,2024-25,252,CSM Corona Brasov,POPA Adriana Madalina,adriana madalina popa,L,Libero
+56,2024-25,252,CSM Corona Brasov,MILANOVA Aleksandra Ivanova,aleksandra ivanova milanova,OH,Wing-spiker
+56,2024-25,252,CSM Corona Brasov,HOEFT Shayla Taylor,hoeft shayla taylor,MB,Middle-blocker
+56,2024-25,252,CSM Corona Brasov,COCAN Daria Maria,cocan daria maria,MB,Middle-blocker
+56,2024-25,252,CSM Corona Brasov,CHELUTA Stefania,cheluta stefania,OPP,Opposite
+56,2024-25,253,CSM Lugoj,PARV Carla,carla parv,OPP,Opposite
+56,2024-25,253,CSM Lugoj,ANDAYA Tia Joy,andaya joy tia,S,Setter
+56,2024-25,253,CSM Lugoj,MILJEVIC Marija,marija miljevic,S,Setter
+56,2024-25,253,CSM Lugoj,URIAS Castro Jocelyn,castro jocelyn urias,MB,Middle-blocker
+56,2024-25,253,CSM Lugoj,SAITA An,an saita,L,Libero
+56,2024-25,253,CSM Lugoj,COMAN Silvia,coman silvia,OH,Wing-spiker
+56,2024-25,253,CSM Lugoj,ARTIN Andra,andra artin,OH,Wing-spiker
+56,2024-25,253,CSM Lugoj,DIAZ CAIRO Yelennis,cairo diaz yelennis,MB,Middle-blocker
+56,2024-25,253,CSM Lugoj,PIRV Ariana-Cristiana,ariana cristiana pirv,OH,Wing-spiker
+56,2024-25,253,CSM Lugoj,MANAILA Ioana,ioana manaila,MB,Middle-blocker
+56,2024-25,253,CSM Lugoj,MILJEVIC Tamara,miljevic tamara,OPP,Opposite
+56,2024-25,253,CSM Lugoj,NISTOR-POPOVICI Sandra,nistor popovici sandra,L,Libero
+56,2024-25,253,CSM Lugoj,DRAGOVIC Mina,dragovic mina,MB,Middle-blocker
+56,2024-25,253,CSM Lugoj,KINDELAN IZNAGA Yensy De La Caridad,caridad de iznaga kindelan la yensy,OPP,Opposite
+56,2024-25,253,CSM Lugoj,POPA Georgiana Florentina,florentina georgiana popa,OH,Wing-spiker
+56,2024-25,254,CSM Targoviste,GIDIUTA Ema,ema gidiuta,MB,Middle-blocker
+56,2024-25,254,CSM Targoviste,FALES Georgiana,fales georgiana,MB,Middle-blocker
+56,2024-25,254,CSM Targoviste,BIZDRIGHEANU Denisa,bizdrigheanu denisa,OPP,Opposite
+56,2024-25,254,CSM Targoviste,MILOJEVIC Ljubica,ljubica milojevic,MB,Middle-blocker
+56,2024-25,254,CSM Targoviste,RADU Ana-Marisa,ana marisa radu,S,Setter
+56,2024-25,254,CSM Targoviste,ANGHELACHE Marina Elena,anghelache elena marina,S,Setter
+56,2024-25,254,CSM Targoviste,MALESEVIC Ana,ana malesevic,MB,Middle-blocker
+56,2024-25,254,CSM Targoviste,WAGONER Riley Morgan,morgan riley wagoner,OH,Wing-spiker
+56,2024-25,254,CSM Targoviste,ISPAS Andreea,andreea ispas,L,Libero
+56,2024-25,254,CSM Targoviste,KARAOGLU Yagmur,karaoglu yagmur,OPP,Opposite
+56,2024-25,254,CSM Targoviste,DORNELLES RABELO Roberta,dornelles rabelo roberta,OH,Wing-spiker
+56,2024-25,254,CSM Targoviste,ILINCA Lorena,ilinca lorena,L,Libero
+56,2024-25,254,CSM Targoviste,SHERMAN Jocelyn Danika,danika jocelyn sherman,OH,Wing-spiker
+56,2024-25,255,CSM Volei Alba-Blaj,CIUCU Alexandra,alexandra ciucu,L,Libero
+56,2024-25,255,CSM Volei Alba-Blaj,VERES Diana,diana veres,L,Libero
+56,2024-25,255,CSM Volei Alba-Blaj,RUBAN Yelizaveta,ruban yelizaveta,OH,Wing-spiker
+56,2024-25,255,CSM Volei Alba-Blaj,VALKOVA Katerina,katerina valkova,S,Setter
+56,2024-25,255,CSM Volei Alba-Blaj,ISANOVIC Iman,iman isanovic,OH,Wing-spiker
+56,2024-25,255,CSM Volei Alba-Blaj,MATEJKO Marta,marta matejko,OPP,Opposite
+56,2024-25,255,CSM Volei Alba-Blaj,IOAN Raisa-Laura,ioan laura raisa,MB,Middle-blocker
+56,2024-25,255,CSM Volei Alba-Blaj,SKALICKA Lenka,lenka skalicka,S,Setter
+56,2024-25,255,CSM Volei Alba-Blaj,KRASTEVA Monika Kasimirova,kasimirova krasteva monika,OPP,Opposite
+56,2024-25,255,CSM Volei Alba-Blaj,PARTNOI Paula,partnoi paula,OH,Wing-spiker
+56,2024-25,255,CSM Volei Alba-Blaj,LEAO Mara,leao mara,MB,Middle-blocker
+56,2024-25,255,CSM Volei Alba-Blaj,OCENIC Daria,daria ocenic,OH,Wing-spiker
+56,2024-25,255,CSM Volei Alba-Blaj,ROMAN Roxana Daiana,daiana roman roxana,MB,Middle-blocker
+56,2024-25,255,CSM Volei Alba-Blaj,KOCKAREVIC Isidora,isidora kockarevic,OH,Wing-spiker
+56,2024-25,255,CSM Volei Alba-Blaj,SHACKELFORD Amina Rose,amina rose shackelford,OPP,Opposite
+56,2024-25,255,CSM Volei Alba-Blaj,FELIX COSTA Drussyla Andressa,andressa costa drussyla felix,OH,Wing-spiker
+56,2024-25,255,CSM Volei Alba-Blaj,KHARCHENKO Olena,kharchenko olena,MB,Middle-blocker
+56,2024-25,255,CSM Volei Alba-Blaj,ROTAR Amelie Maria,amelie maria rotar,OH,Wing-spiker
+56,2024-25,256,Campionat National - Divizia A1 feminin 24-25,KOSINSKI Irina,irina kosinski,L,Libero
+56,2024-25,256,Campionat National - Divizia A1 feminin 24-25,ZADOROJNAI Iuna,iuna zadorojnai,OPP,Opposite
+56,2024-25,256,Campionat National - Divizia A1 feminin 24-25,BUTEREZ Rodica,buterez rodica,OH,Wing-spiker
+56,2024-25,256,Campionat National - Divizia A1 feminin 24-25,KOKKONEN Suvi,kokkonen suvi,OH,Wing-spiker
+56,2024-25,256,Campionat National - Divizia A1 feminin 24-25,FRICANO Taylor,fricano taylor,OPP,Opposite
+56,2024-25,256,Campionat National - Divizia A1 feminin 24-25,MALDONADO DIAZ Sofia,diaz maldonado sofia,OPP,Opposite
+56,2024-25,256,Campionat National - Divizia A1 feminin 24-25,AXINTE Iarina-Luana,axinte iarina luana,S,Setter
+56,2024-25,256,Campionat National - Divizia A1 feminin 24-25,IONESCU Denisa,denisa ionescu,MB,Middle-blocker
+56,2024-25,256,Campionat National - Divizia A1 feminin 24-25,TODOROVA Mira,mira todorova,MB,Middle-blocker
+56,2024-25,256,Campionat National - Divizia A1 feminin 24-25,RADOSOVA Nikola,nikola radosova,OH,Wing-spiker
+56,2024-25,256,Campionat National - Divizia A1 feminin 24-25,KAPELOVIES Alexandra Alice,alexandra alice kapelovies,S,Setter
+56,2024-25,256,Campionat National - Divizia A1 feminin 24-25,CRISTEA Tara Anamaria,anamaria cristea tara,MB,Middle-blocker
+56,2024-25,256,Campionat National - Divizia A1 feminin 24-25,GHETI Antonia,antonia gheti,OH,Wing-spiker
+56,2024-25,256,Campionat National - Divizia A1 feminin 24-25,ALEXANDRU Adriana,adriana alexandru,MB,Middle-blocker
+56,2024-25,256,Campionat National - Divizia A1 feminin 24-25,MAZEJ Anja,anja mazej,L,Libero
+56,2024-25,256,Campionat National - Divizia A1 feminin 24-25,LUKASIK Justyna,justyna lukasik,MB,Middle-blocker
+56,2024-25,256,Campionat National - Divizia A1 feminin 24-25,TERRA FERNANDES A GUIMARAES Daniela,a daniela fernandes guimaraes terra,L,Libero
+56,2024-25,257,FC Arges,MOSTSITKA Viktoriia,mostsitka viktoriia,MB,Middle-blocker
+56,2024-25,257,FC Arges,VIZITIU Eva,eva vizitiu,L,Libero
+56,2024-25,257,FC Arges,GOMEZ CHACON Alejandra,alejandra chacon gomez,OPP,Opposite
+56,2024-25,257,FC Arges,RICKS Laila,laila ricks,OPP,Opposite
+56,2024-25,257,FC Arges,NEMES Maria Daniela,daniela maria nemes,S,Setter
+56,2024-25,257,FC Arges,IGIESCU Andreea Narcisa,andreea igiescu narcisa,OPP,Opposite
+56,2024-25,257,FC Arges,STAN Violeta,stan violeta,L,Libero
+56,2024-25,257,FC Arges,AIROAIE Madalina Andreea,airoaie andreea madalina,OH,Wing-spiker
+56,2024-25,257,FC Arges,STAICU Nadia,nadia staicu,OH,Wing-spiker
+56,2024-25,257,FC Arges,BADEA Maria-Valentina,badea maria valentina,MB,Middle-blocker
+56,2024-25,257,FC Arges,SCEKIC Aleksandra,aleksandra scekic,MB,Middle-blocker
+56,2024-25,257,FC Arges,REYES MORA Edisleidys,edisleidys mora reyes,MB,Middle-blocker
+56,2024-25,257,FC Arges,MASSIP MURSULI Carmela,carmela massip mursuli,OH,Wing-spiker
+56,2024-25,257,FC Arges,KOHUTOVA Anna,anna kohutova,S,Setter
+56,2024-25,257,FC Arges,RUIZ PIS Yamilena,pis ruiz yamilena,OH,Wing-spiker

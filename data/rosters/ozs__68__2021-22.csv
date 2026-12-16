@@ -1,0 +1,160 @@
+cid,season,teamid,team,player,nkey,pos,role_raw
+68,2021-22,298,ATK Grosuplje,Habjan Neja,habjan neja,L,Libero
+68,2021-22,298,ATK Grosuplje,Pavič Karin,karin pavic,OH,Wing-spiker
+68,2021-22,298,ATK Grosuplje,Koletnik Hana,hana koletnik,MB,Middle-blocker
+68,2021-22,298,ATK Grosuplje,Kogelnik Eva,eva kogelnik,MB,Middle-blocker
+68,2021-22,298,ATK Grosuplje,Trunkelj Klara,klara trunkelj,S,Setter
+68,2021-22,298,ATK Grosuplje,Kobilca Taja,kobilca taja,L,Libero
+68,2021-22,298,ATK Grosuplje,Strgar Neja,neja strgar,OPP,Opposite
+68,2021-22,298,ATK Grosuplje,Kukman Naja,kukman naja,OPP,Opposite
+68,2021-22,298,ATK Grosuplje,Ahlin Anamarija,ahlin anamarija,MB,Middle-blocker
+68,2021-22,298,ATK Grosuplje,Koletnik Ula,koletnik ula,S,Setter
+68,2021-22,298,ATK Grosuplje,Lovšin Tajda,lovsin tajda,OH,Wing-spiker
+68,2021-22,298,ATK Grosuplje,Lenart Manca,lenart manca,S,Setter
+68,2021-22,298,ATK Grosuplje,Čož Klavdija,coz klavdija,MB,Middle-blocker
+68,2021-22,298,ATK Grosuplje,Mijoč Helena,helena mijoc,OPP,Opposite
+68,2021-22,298,ATK Grosuplje,Maček Anja,anja macek,OH,Wing-spiker
+68,2021-22,298,ATK Grosuplje,Pucelj Maša,masa pucelj,OH,Wing-spiker
+68,2021-22,299,OD Krim,Mohorič Katjuša,katjusa mohoric,MB,Middle-blocker
+68,2021-22,299,OD Krim,Ščuka Ajda,ajda scuka,OH,Wing-spiker
+68,2021-22,299,OD Krim,Frelih Polona,frelih polona,OPP,Opposite
+68,2021-22,299,OD Krim,Deželak Mojca,dezelak mojca,S,Setter
+68,2021-22,299,OD Krim,Mohorič Julija,julija mohoric,MB,Middle-blocker
+68,2021-22,299,OD Krim,Metelko Naja,metelko naja,S,Setter
+68,2021-22,299,OD Krim,Bavdaž Nika,bavdaz nika,OPP,Opposite
+68,2021-22,299,OD Krim,Jovanović Maja,jovanovic maja,MB,Middle-blocker
+68,2021-22,299,OD Krim,Blažič Pia,blazic pia,OH,Wing-spiker
+68,2021-22,299,OD Krim,Ščuka Ana,ana scuka,OH,Wing-spiker
+68,2021-22,299,OD Krim,Kavčič Tinkara,kavcic tinkara,OH,Wing-spiker
+68,2021-22,299,OD Krim,Bogataj Laura,bogataj laura,OPP,Opposite
+68,2021-22,299,OD Krim,Zdešar Nina,nina zdesar,L,Libero
+68,2021-22,299,OD Krim,Jerman Alja,alja jerman,L,Libero
+68,2021-22,299,OD Krim,Kenda Amina,amina kenda,MB,Middle-blocker
+68,2021-22,300,Ankaran,Markežič Naja,markezic naja,MB,Middle-blocker
+68,2021-22,300,Ankaran,Pobega Arlen,arlen pobega,S,Setter
+68,2021-22,300,Ankaran,Dobrina Valentinova Hristoskova,dobrina hristoskova valentinova,OPP,Opposite
+68,2021-22,300,Ankaran,Pangerc Nina,nina pangerc,MB,Middle-blocker
+68,2021-22,300,Ankaran,Trobec Koni,koni trobec,OH,Wing-spiker
+68,2021-22,300,Ankaran,Ačko Jarkovič Sabina,acko jarkovic sabina,OH,Wing-spiker
+68,2021-22,300,Ankaran,Čotar Anja,anja cotar,OPP,Opposite
+68,2021-22,300,Ankaran,Valencic Sara,sara valencic,OH,Wing-spiker
+68,2021-22,300,Ankaran,Cerovac Tara,cerovac tara,S,Setter
+68,2021-22,300,Ankaran,Petranovič Nina,nina petranovic,OPP,Opposite
+68,2021-22,300,Ankaran,Ačko Jarkovič Melanija,acko jarkovic melanija,L,Libero
+68,2021-22,300,Ankaran,Okuka Arijana,arijana okuka,MB,Middle-blocker
+68,2021-22,300,Ankaran,Pirjevec Gaja,gaja pirjevec,OPP,Opposite
+68,2021-22,300,Ankaran,Romih Živa,romih ziva,MB,Middle-blocker
+68,2021-22,300,Ankaran,Vedlin Gojčič Eva,eva gojcic vedlin,L,Libero
+68,2021-22,300,Ankaran,Frank Karin,frank karin,OH,Wing-spiker
+68,2021-22,301,Formis,Bavdaž Teja,bavdaz teja,MB,Middle-blocker
+68,2021-22,301,Formis,Podjavoršek Deja,deja podjavorsek,S,Setter
+68,2021-22,301,Formis,Stražišar Lina,lina strazisar,MB,Middle-blocker
+68,2021-22,301,Formis,Škoflek Adela,adela skoflek,L,Libero
+68,2021-22,301,Formis,Belec Špela,belec spela,S,Setter
+68,2021-22,301,Formis,Fišer Nika,fiser nika,OPP,Opposite
+68,2021-22,301,Formis,Zupan Lana,lana zupan,L,Libero
+68,2021-22,301,Formis,Godec Žana,godec zana,OH,Wing-spiker
+68,2021-22,301,Formis,Detiček Hana,deticek hana,OPP,Opposite
+68,2021-22,301,Formis,Daks Lana,daks lana,MB,Middle-blocker
+68,2021-22,301,Formis,Grubišič Čabo Julija,cabo grubisic julija,OH,Wing-spiker
+68,2021-22,301,Formis,Babič Tjaša,babic tjasa,OPP,Opposite
+68,2021-22,301,Formis,Štampar Ronja,ronja stampar,MB,Middle-blocker
+68,2021-22,301,Formis,Lukman Ana,ana lukman,OH,Wing-spiker
+68,2021-22,301,Formis,Halužan Sagadin Žana Ivana,haluzan ivana sagadin zana,S,Setter
+68,2021-22,301,Formis,Bračič Neja,bracic neja,OH,Wing-spiker
+68,2021-22,301,Formis,Milošič Nika,milosic nika,MB,Middle-blocker
+68,2021-22,302,GEN-I Volley,Pene Mojca,mojca pene,OH,Wing-spiker
+68,2021-22,302,GEN-I Volley,Grbac Ana,ana grbac,S,Setter
+68,2021-22,302,GEN-I Volley,Damjanović Sanja,damjanovic sanja,MB,Middle-blocker
+68,2021-22,302,GEN-I Volley,Karnel Tiana,karnel tiana,L,Libero
+68,2021-22,302,GEN-I Volley,Leban Selena,leban selena,OH,Wing-spiker
+68,2021-22,302,GEN-I Volley,Kovačič Maja,kovacic maja,OH,Wing-spiker
+68,2021-22,302,GEN-I Volley,Goršek Neli,gorsek neli,OPP,Opposite
+68,2021-22,302,GEN-I Volley,Forštnarič Maja,forstnaric maja,MB,Middle-blocker
+68,2021-22,302,GEN-I Volley,Đukić Sara,sara ukic,MB,Middle-blocker
+68,2021-22,302,GEN-I Volley,Sillah Fatoumatta,fatoumatta sillah,OPP,Opposite
+68,2021-22,302,GEN-I Volley,Blažič Teja,blazic teja,L,Libero
+68,2021-22,302,GEN-I Volley,Gubaš Leja,gubas leja,OH,Wing-spiker
+68,2021-22,302,GEN-I Volley,Žigon Ana,ana zigon,S,Setter
+68,2021-22,302,GEN-I Volley,Krajnc Ana Mojca,ana krajnc mojca,MB,Middle-blocker
+68,2021-22,303,Calcit Volley,Špoljarič Zala,spoljaric zala,L,Libero
+68,2021-22,303,Calcit Volley,Mihevc Katja,katja mihevc,MB,Middle-blocker
+68,2021-22,303,Calcit Volley,Pogačar Eva,eva pogacar,S,Setter
+68,2021-22,303,Calcit Volley,Marušič Polona,marusic polona,OH,Wing-spiker
+68,2021-22,303,Calcit Volley,Smrekar Špela,smrekar spela,S,Setter
+68,2021-22,303,Calcit Volley,Vovk Ana Marija,ana marija vovk,OH,Wing-spiker
+68,2021-22,303,Calcit Volley,Kostić Olivera,kostic olivera,OPP,Opposite
+68,2021-22,303,Calcit Volley,Boisa Naja,boisa naja,OH,Wing-spiker
+68,2021-22,303,Calcit Volley,Zatković Eva,eva zatkovic,OH,Wing-spiker
+68,2021-22,303,Calcit Volley,Janežič Leja,janezic leja,L,Libero
+68,2021-22,303,Calcit Volley,Charuk Lucille June,charuk june lucille,MB,Middle-blocker
+68,2021-22,303,Calcit Volley,Jerala Manja,jerala manja,MB,Middle-blocker
+68,2021-22,303,Calcit Volley,Radišković Andjelka,andjelka radiskovic,OH,Wing-spiker
+68,2021-22,303,Calcit Volley,Guiggi Martina,guiggi martina,MB,Middle-blocker
+68,2021-22,303,Calcit Volley,Zorman Anja,anja zorman,MB,Middle-blocker
+68,2021-22,304,Luka Koper,Primik Pia,pia primik,OPP,Opposite
+68,2021-22,304,Luka Koper,Đukić Nina,nina ukic,OPP,Opposite
+68,2021-22,304,Luka Koper,Kladnik Ana,ana kladnik,OH,Wing-spiker
+68,2021-22,304,Luka Koper,Debernardi Taia,debernardi taia,L,Libero
+68,2021-22,304,Luka Koper,Suljić Vanesa,suljic vanesa,MB,Middle-blocker
+68,2021-22,304,Luka Koper,Smolnik Dajana,dajana smolnik,OH,Wing-spiker
+68,2021-22,304,Luka Koper,Kolbl Teja,kolbl teja,OH,Wing-spiker
+68,2021-22,304,Luka Koper,Uršič Urša,ursa ursic,MB,Middle-blocker
+68,2021-22,304,Luka Koper,Širol Neja,neja sirol,OH,Wing-spiker
+68,2021-22,304,Luka Koper,Simčić Nađa,naa simcic,L,Libero
+68,2021-22,304,Luka Koper,Šiljić Višnja,siljic visnja,S,Setter
+68,2021-22,304,Luka Koper,Pavlovič Lana,lana pavlovic,S,Setter
+68,2021-22,304,Luka Koper,Kaker Tina,kaker tina,MB,Middle-blocker
+68,2021-22,304,Luka Koper,Lazar Lea,lazar lea,OH,Wing-spiker
+68,2021-22,306,Nova KBM Branik,Milošič Klara,klara milosic,MB,Middle-blocker
+68,2021-22,306,Nova KBM Branik,Košenina Maja,kosenina maja,OH,Wing-spiker
+68,2021-22,306,Nova KBM Branik,Šalamun Naja,naja salamun,OH,Wing-spiker
+68,2021-22,306,Nova KBM Branik,Winkler Lina,lina winkler,S,Setter
+68,2021-22,306,Nova KBM Branik,Pahor Maja,maja pahor,L,Libero
+68,2021-22,306,Nova KBM Branik,Dobaj Nika,dobaj nika,L,Libero
+68,2021-22,306,Nova KBM Branik,Bračko Brina,bracko brina,MB,Middle-blocker
+68,2021-22,306,Nova KBM Branik,Gradišnik Klanjšček Taja,gradisnik klanjscek taja,OH,Wing-spiker
+68,2021-22,306,Nova KBM Branik,Velikonja Grbac Mirta,grbac mirta velikonja,MB,Middle-blocker
+68,2021-22,306,Nova KBM Branik,Cikač Urška,cikac urska,L,Libero
+68,2021-22,306,Nova KBM Branik,Sobočan Anita,anita sobocan,OH,Wing-spiker
+68,2021-22,306,Nova KBM Branik,Ramić Isa,isa ramic,OH,Wing-spiker
+68,2021-22,306,Nova KBM Branik,Pintar Ela,ela pintar,MB,Middle-blocker
+68,2021-22,306,Nova KBM Branik,Galić Anamaria,anamaria galic,OPP,Opposite
+68,2021-22,306,Nova KBM Branik,Lorber Fijok Lorena,fijok lorber lorena,OH,Wing-spiker
+68,2021-22,306,Nova KBM Branik,Akeo Lynzi Ann Kamalani,akeo ann kamalani lynzi,S,Setter
+68,2021-22,306,Nova KBM Branik,Veselinović Anđela,anela veselinovic,S,Setter
+68,2021-22,306,Nova KBM Branik,Augustinovič Ajda,ajda augustinovic,MB,Middle-blocker
+68,2021-22,306,Nova KBM Branik,Džaković Danijela,danijela dzakovic,OH,Wing-spiker
+68,2021-22,306,Nova KBM Branik,Kočar Karmen,karmen kocar,S,Setter
+68,2021-22,307,SIP Šempeter,Rituper Lara,lara rituper,MB,Middle-blocker
+68,2021-22,307,SIP Šempeter,Božič Mojca,bozic mojca,S,Setter
+68,2021-22,307,SIP Šempeter,Koren Tia,koren tia,MB,Middle-blocker
+68,2021-22,307,SIP Šempeter,Črnila Vita,crnila vita,MB,Middle-blocker
+68,2021-22,307,SIP Šempeter,Markovič Nika,markovic nika,OPP,Opposite
+68,2021-22,307,SIP Šempeter,Mihalinec Katja,katja mihalinec,OH,Wing-spiker
+68,2021-22,307,SIP Šempeter,Žnidar Anastazija,anastazija znidar,OH,Wing-spiker
+68,2021-22,307,SIP Šempeter,Banko Katja,banko katja,L,Libero
+68,2021-22,307,SIP Šempeter,Kotnik Nina,kotnik nina,OH,Wing-spiker
+68,2021-22,307,SIP Šempeter,Trbojevič-Ovčar Ana,ana ovcar trbojevic,OPP,Opposite
+68,2021-22,307,SIP Šempeter,Božič Maša,bozic masa,S,Setter
+68,2021-22,307,SIP Šempeter,Lekše Tali,lekse tali,OH,Wing-spiker
+68,2021-22,307,SIP Šempeter,Mazej Anja,anja mazej,L,Libero
+68,2021-22,307,SIP Šempeter,Lakovšek Jerneja,jerneja lakovsek,OPP,Opposite
+68,2021-22,311,ŽOK Ljutomer,Banfi Monika,banfi monika,S,Setter
+68,2021-22,311,ŽOK Ljutomer,Praprotnik Flisar Ana,ana flisar praprotnik,S,Setter
+68,2021-22,311,ŽOK Ljutomer,Belec Vita,belec vita,L,Libero
+68,2021-22,311,ŽOK Ljutomer,Makoter Kaja,kaja makoter,OPP,Opposite
+68,2021-22,311,ŽOK Ljutomer,Kutnjak Sara,kutnjak sara,OH,Wing-spiker
+68,2021-22,311,ŽOK Ljutomer,Petek Barbara,barbara petek,MB,Middle-blocker
+68,2021-22,311,ŽOK Ljutomer,Stavbar Urška,stavbar urska,S,Setter
+68,2021-22,311,ŽOK Ljutomer,Pintarič Adela,adela pintaric,MB,Middle-blocker
+68,2021-22,311,ŽOK Ljutomer,Sakovič Sara,sakovic sara,OH,Wing-spiker
+68,2021-22,311,ŽOK Ljutomer,Stanković Ana,ana stankovic,OPP,Opposite
+68,2021-22,311,ŽOK Ljutomer,Kolmanič Ana,ana kolmanic,OH,Wing-spiker
+68,2021-22,311,ŽOK Ljutomer,Belec Lea,belec lea,OH,Wing-spiker
+68,2021-22,311,ŽOK Ljutomer,Nedok Ana,ana nedok,OPP,Opposite
+68,2021-22,311,ŽOK Ljutomer,Kosi Nika,kosi nika,MB,Middle-blocker
+68,2021-22,311,ŽOK Ljutomer,Rakuša Tjaša,rakusa tjasa,L,Libero
+68,2021-22,311,ŽOK Ljutomer,Kolmanič Anja,anja kolmanic,OH,Wing-spiker
+68,2021-22,311,ŽOK Ljutomer,Mikl Veronika,mikl veronika,L,Libero
+68,2021-22,311,ŽOK Ljutomer,Šmauc Benja,benja smauc,OH,Wing-spiker

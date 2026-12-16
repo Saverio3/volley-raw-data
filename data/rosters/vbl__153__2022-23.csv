@@ -1,0 +1,161 @@
+cid,season,teamid,team,player,nkey,pos,role_raw
+153,2022-23,5976,Allianz MTV Stuttgart,Koskelo Roosa,koskelo roosa,L,Libero
+153,2022-23,5976,Allianz MTV Stuttgart,Nowicka Julia,julia nowicka,S,Setter
+153,2022-23,5976,Allianz MTV Stuttgart,Segura Palleres Maria,maria palleres segura,OH,Wing-spiker
+153,2022-23,5976,Allianz MTV Stuttgart,Lohuis Juliët,juliet lohuis,MB,Middle-blocker
+153,2022-23,5976,Allianz MTV Stuttgart,Jasper Hester,hester jasper,OH,Wing-spiker
+153,2022-23,5976,Allianz MTV Stuttgart,van de Vyver Ilka,de ilka van vyver,S,Setter
+153,2022-23,5976,Allianz MTV Stuttgart,Timmerman Eline,eline timmerman,MB,Middle-blocker
+153,2022-23,5976,Allianz MTV Stuttgart,Lee Simone,lee simone,OH,Wing-spiker
+153,2022-23,5976,Allianz MTV Stuttgart,Todorova Mira,mira todorova,MB,Middle-blocker
+153,2022-23,5976,Allianz MTV Stuttgart,Kohn Hannah,hannah kohn,S,Setter
+153,2022-23,5976,Allianz MTV Stuttgart,Rivers Krystal,krystal rivers,OPP,Opposite
+153,2022-23,5976,Allianz MTV Stuttgart,Dornheim Helena,dornheim helena,OH,Wing-spiker
+153,2022-23,5976,Allianz MTV Stuttgart,Berger Lara,berger lara,OPP,Opposite
+153,2022-23,5976,Allianz MTV Stuttgart,Ceasar T'ara,ara ceasar t,OH,Wing-spiker
+153,2022-23,5977,Dresdner SC,Bock Linda,bock linda,L,Libero
+153,2022-23,5977,Dresdner SC,Kicka Kristina,kicka kristina,OPP,Opposite
+153,2022-23,5977,Dresdner SC,Janiska Jennifer,janiska jennifer,OH,Wing-spiker
+153,2022-23,5977,Dresdner SC,Berger Laura,berger laura,MB,Middle-blocker
+153,2022-23,5977,Dresdner SC,Strubbe Monique,monique strubbe,MB,Middle-blocker
+153,2022-23,5977,Dresdner SC,Stöckmann Sina,sina stockmann,OH,Wing-spiker
+153,2022-23,5977,Dresdner SC,Pusic Teodora,pusic teodora,L,Libero
+153,2022-23,5977,Dresdner SC,Storck Maja,maja storck,OPP,Opposite
+153,2022-23,5977,Dresdner SC,Dreblow Sophie,dreblow sophie,L,Libero
+153,2022-23,5977,Dresdner SC,Klause Juli,juli klause,OH,Wing-spiker
+153,2022-23,5977,Dresdner SC,Linke Lena,lena linke,MB,Middle-blocker
+153,2022-23,5977,Dresdner SC,Gray Jenna,gray jenna,S,Setter
+153,2022-23,5977,Dresdner SC,Wesser Julia,julia wesser,OH,Wing-spiker
+153,2022-23,5977,Dresdner SC,Gates Madeleine,gates madeleine,MB,Middle-blocker
+153,2022-23,5977,Dresdner SC,Straube Sarah,sarah straube,S,Setter
+153,2022-23,5979,Ladies in Black Aachen,Dowd Lindsay,dowd lindsay,S,Setter
+153,2022-23,5979,Ladies in Black Aachen,Vedder Lena,lena vedder,OH,Wing-spiker
+153,2022-23,5979,Ladies in Black Aachen,Hodanová Eva,eva hodanova,OH,Wing-spiker
+153,2022-23,5979,Ladies in Black Aachen,Kosekova Barbora,barbora kosekova,S,Setter
+153,2022-23,5979,Ladies in Black Aachen,Poll Jana Franziska,franziska jana poll,OH,Wing-spiker
+153,2022-23,5979,Ladies in Black Aachen,Clark Tess,clark tess,MB,Middle-blocker
+153,2022-23,5979,Ladies in Black Aachen,Stemmler Lydia,lydia stemmler,OPP,Opposite
+153,2022-23,5979,Ladies in Black Aachen,Löcker Maja,locker maja,L,Libero
+153,2022-23,5979,Ladies in Black Aachen,Cesar Annie,annie cesar,L,Libero
+153,2022-23,5979,Ladies in Black Aachen,Vukasovic Lara,lara vukasovic,OPP,Opposite
+153,2022-23,5979,Ladies in Black Aachen,Fallah Sophia,fallah sophia,MB,Middle-blocker
+153,2022-23,5979,Ladies in Black Aachen,Kalinouskaya Hanna,hanna kalinouskaya,MB,Middle-blocker
+153,2022-23,5979,Ladies in Black Aachen,Schwertmann Leonie,leonie schwertmann,MB,Middle-blocker
+153,2022-23,5980,Rote Raben Vilsbiburg,Dammer Simona,dammer simona,L,Libero
+153,2022-23,5980,Rote Raben Vilsbiburg,Keller Luisa,keller luisa,OH,Wing-spiker
+153,2022-23,5980,Rote Raben Vilsbiburg,Segovia elles Dayana Patricia,dayana elles patricia segovia,OPP,Opposite
+153,2022-23,5980,Rote Raben Vilsbiburg,Guilliams Jodie,guilliams jodie,OH,Wing-spiker
+153,2022-23,5980,Rote Raben Vilsbiburg,Vyklická Klára,klara vyklicka,MB,Middle-blocker
+153,2022-23,5980,Rote Raben Vilsbiburg,Clark Tiffany,clark tiffany,L,Libero
+153,2022-23,5980,Rote Raben Vilsbiburg,Hart Alexis,alexis hart,OH,Wing-spiker
+153,2022-23,5980,Rote Raben Vilsbiburg,Bock Josepha,bock josepha,MB,Middle-blocker
+153,2022-23,5980,Rote Raben Vilsbiburg,Dumančić Beta,beta dumancic,MB,Middle-blocker
+153,2022-23,5980,Rote Raben Vilsbiburg,Darowski Lara Alyssa,alyssa darowski lara,OH,Wing-spiker
+153,2022-23,5980,Rote Raben Vilsbiburg,Schwabe Katharina,katharina schwabe,OH,Wing-spiker
+153,2022-23,5980,Rote Raben Vilsbiburg,Flory Lindsay,flory lindsay,S,Setter
+153,2022-23,5980,Rote Raben Vilsbiburg,Gryka Magdalena,gryka magdalena,S,Setter
+153,2022-23,5981,SC Potsdam,Bokan Tatjana,bokan tatjana,OH,Wing-spiker
+153,2022-23,5981,SC Potsdam,Savic Maja,maja savic,MB,Middle-blocker
+153,2022-23,5981,SC Potsdam,Page Lauren,lauren page,MB,Middle-blocker
+153,2022-23,5981,SC Potsdam,Vlachaki Konstantina,konstantina vlachaki,OH,Wing-spiker
+153,2022-23,5981,SC Potsdam,Lilley Madison,lilley madison,S,Setter
+153,2022-23,5981,SC Potsdam,van Aalen Sarah Emma,aalen emma sarah van,S,Setter
+153,2022-23,5981,SC Potsdam,Papa Valeria,papa valeria,OH,Wing-spiker
+153,2022-23,5981,SC Potsdam,Nemeth Anett,anett nemeth,OPP,Opposite
+153,2022-23,5981,SC Potsdam,Cekulaev Anastasia,anastasia cekulaev,MB,Middle-blocker
+153,2022-23,5981,SC Potsdam,Jegdic Aleksandra,aleksandra jegdic,L,Libero
+153,2022-23,5981,SC Potsdam,Emonts Laura,emonts laura,OH,Wing-spiker
+153,2022-23,5981,SC Potsdam,Helic Adela,adela helic,OPP,Opposite
+153,2022-23,5982,SSC Palmberg Schwerin,Stoltenborg Femke,femke stoltenborg,S,Setter
+153,2022-23,5982,SSC Palmberg Schwerin,Ruddins Lindsey,lindsey ruddins,OH,Wing-spiker
+153,2022-23,5982,SSC Palmberg Schwerin,Pogany Anna,anna pogany,L,Libero
+153,2022-23,5982,SSC Palmberg Schwerin,Negri Leandra Rixa,leandra negri rixa,MB,Middle-blocker
+153,2022-23,5982,SSC Palmberg Schwerin,Nestler Patricia,nestler patricia,L,Libero
+153,2022-23,5982,SSC Palmberg Schwerin,Speech Symone,speech symone,MB,Middle-blocker
+153,2022-23,5982,SSC Palmberg Schwerin,Alsmeier Lina,alsmeier lina,OH,Wing-spiker
+153,2022-23,5982,SSC Palmberg Schwerin,Hölzig Annegret,annegret holzig,OH,Wing-spiker
+153,2022-23,5982,SSC Palmberg Schwerin,Samedy Stephanie,samedy stephanie,OPP,Opposite
+153,2022-23,5982,SSC Palmberg Schwerin,Imoudu Denise,denise imoudu,S,Setter
+153,2022-23,5982,SSC Palmberg Schwerin,Baijens Indy,baijens indy,MB,Middle-blocker
+153,2022-23,5982,SSC Palmberg Schwerin,Ambrosius Lea,ambrosius lea,MB,Middle-blocker
+153,2022-23,5983,USC Münster,Maros Nikolina,maros nikolina,OPP,Opposite
+153,2022-23,5983,USC Münster,Fuchs Carla,carla fuchs,S,Setter
+153,2022-23,5983,USC Münster,Schmidt Nikola,nikola schmidt,OH,Wing-spiker
+153,2022-23,5983,USC Münster,Sendner Maya,maya sendner,MB,Middle-blocker
+153,2022-23,5983,USC Münster,Stein Alexandra,alexandra stein,OH,Wing-spiker
+153,2022-23,5983,USC Münster,Kildau Erika,erika kildau,L,Libero
+153,2022-23,5983,USC Münster,Scholten Iris,iris scholten,OPP,Opposite
+153,2022-23,5983,USC Münster,Santos Hurst Marta,hurst marta santos,OH,Wing-spiker
+153,2022-23,5983,USC Münster,Bathen Ines,bathen ines,L,Libero
+153,2022-23,5983,USC Münster,Schröder Juliane,juliane schroder,MB,Middle-blocker
+153,2022-23,5983,USC Münster,Valkova Katerina,katerina valkova,S,Setter
+153,2022-23,5983,USC Münster,Wezorke Barbara Roxana,barbara roxana wezorke,MB,Middle-blocker
+153,2022-23,5983,USC Münster,Barthel Meghan,barthel meghan,S,Setter
+153,2022-23,5983,USC Münster,Kirchhoff Mia,kirchhoff mia,OH,Wing-spiker
+153,2022-23,5983,USC Münster,Schlegel Mosegui Maria Priscilla,maria mosegui priscilla schlegel,OH,Wing-spiker
+153,2022-23,5983,USC Münster,Kömmling Elena,elena kommling,OH,Wing-spiker
+153,2022-23,5983,USC Münster,Dukic Sara,dukic sara,MB,Middle-blocker
+153,2022-23,5984,VC Wiesbaden,Handley Erica Jean,erica handley jean,S,Setter
+153,2022-23,5984,VC Wiesbaden,Kastrup Liza,kastrup liza,OPP,Opposite
+153,2022-23,5984,VC Wiesbaden,Großer Tanja,groer tanja,OH,Wing-spiker
+153,2022-23,5984,VC Wiesbaden,Wong-Orantes Justine,justine orantes wong,L,Libero
+153,2022-23,5984,VC Wiesbaden,Leweling Pia,leweling pia,OH,Wing-spiker
+153,2022-23,5984,VC Wiesbaden,Topic Dalila-Lilly,dalila lilly topic,MB,Middle-blocker
+153,2022-23,5984,VC Wiesbaden,Große Scharmann Lena,groe lena scharmann,OPP,Opposite
+153,2022-23,5984,VC Wiesbaden,Osterloh Julia,julia osterloh,MB,Middle-blocker
+153,2022-23,5984,VC Wiesbaden,Wienand Herelová Nina,herelova nina wienand,MB,Middle-blocker
+153,2022-23,5984,VC Wiesbaden,Lee Jaimeson Tierra,jaimeson lee tierra,S,Setter
+153,2022-23,5984,VC Wiesbaden,Künzler Laura,kunzler laura,OH,Wing-spiker
+153,2022-23,5984,VC Wiesbaden,Wruck Anna,anna wruck,MB,Middle-blocker
+153,2022-23,5984,VC Wiesbaden,Agbolossou Joyce Ablavi,ablavi agbolossou joyce,OH,Wing-spiker
+153,2022-23,5984,VC Wiesbaden,Grabovská Kveta,grabovska kveta,S,Setter
+153,2022-23,5985,VfB Suhl LOTTO Thüringen,Kadiku Brianna,brianna kadiku,MB,Middle-blocker
+153,2022-23,5985,VfB Suhl LOTTO Thüringen,Wiblin Roxanne,roxanne wiblin,OH,Wing-spiker
+153,2022-23,5985,VfB Suhl LOTTO Thüringen,Harbin Danielle,danielle harbin,OPP,Opposite
+153,2022-23,5985,VfB Suhl LOTTO Thüringen,Meis Lisanne,lisanne meis,S,Setter
+153,2022-23,5985,VfB Suhl LOTTO Thüringen,Prosvirina Tatiana,prosvirina tatiana,MB,Middle-blocker
+153,2022-23,5985,VfB Suhl LOTTO Thüringen,Sunjic Jelena,jelena sunjic,OPP,Opposite
+153,2022-23,5985,VfB Suhl LOTTO Thüringen,de Zwart Laura,de laura zwart,MB,Middle-blocker
+153,2022-23,5985,VfB Suhl LOTTO Thüringen,Meijers Annick,annick meijers,OH,Wing-spiker
+153,2022-23,5985,VfB Suhl LOTTO Thüringen,Haneline Kayla,haneline kayla,MB,Middle-blocker
+153,2022-23,5985,VfB Suhl LOTTO Thüringen,Lohmann Elisa,elisa lohmann,L,Libero
+153,2022-23,5985,VfB Suhl LOTTO Thüringen,Pallag Agnes,agnes pallag,OH,Wing-spiker
+153,2022-23,5985,VfB Suhl LOTTO Thüringen,Jaksetic Vedrana,jaksetic vedrana,S,Setter
+153,2022-23,6001,NawaRo Straubing,Hoogers Puck,hoogers puck,OH,Wing-spiker
+153,2022-23,6001,NawaRo Straubing,Lieb Lina-Marie,lieb lina marie,OH,Wing-spiker
+153,2022-23,6001,NawaRo Straubing,Mebus Anna,anna mebus,S,Setter
+153,2022-23,6001,NawaRo Straubing,Krause Sabrina,krause sabrina,MB,Middle-blocker
+153,2022-23,6001,NawaRo Straubing,Fuchs Sina,fuchs sina,OH,Wing-spiker
+153,2022-23,6001,NawaRo Straubing,Kleuskens Lindsay,kleuskens lindsay,MB,Middle-blocker
+153,2022-23,6001,NawaRo Straubing,Jordan Emilia,emilia jordan,S,Setter
+153,2022-23,6001,NawaRo Straubing,Kettenbach Elisabeth,elisabeth kettenbach,S,Setter
+153,2022-23,6001,NawaRo Straubing,de Tant Amber,amber de tant,L,Libero
+153,2022-23,6001,NawaRo Straubing,Brown Julia Kathryn,brown julia kathryn,OH,Wing-spiker
+153,2022-23,6001,NawaRo Straubing,Hänle Marie,hanle marie,OPP,Opposite
+153,2022-23,6001,NawaRo Straubing,Cash Samantha,cash samantha,MB,Middle-blocker
+153,2022-23,6004,Schwarz-Weiß Erfurt,Schwerdtner Michelle,michelle schwerdtner,L,Libero
+153,2022-23,6004,Schwarz-Weiß Erfurt,White Jazmine,jazmine white,MB,Middle-blocker
+153,2022-23,6004,Schwarz-Weiß Erfurt,Reinisch Paula,paula reinisch,OH,Wing-spiker
+153,2022-23,6004,Schwarz-Weiß Erfurt,Glaab Corina,corina glaab,S,Setter
+153,2022-23,6004,Schwarz-Weiß Erfurt,Stautz Antonia,antonia stautz,OH,Wing-spiker
+153,2022-23,6004,Schwarz-Weiß Erfurt,Merte Franca,franca merte,MB,Middle-blocker
+153,2022-23,6004,Schwarz-Weiß Erfurt,Lenz Sindy,lenz sindy,OH,Wing-spiker
+153,2022-23,6004,Schwarz-Weiß Erfurt,Liegert Lena,lena liegert,MB,Middle-blocker
+153,2022-23,6004,Schwarz-Weiß Erfurt,Hurley Hillary,hillary hurley,OH,Wing-spiker
+153,2022-23,6004,Schwarz-Weiß Erfurt,Eschenberg Kennedy,eschenberg kennedy,MB,Middle-blocker
+153,2022-23,6004,Schwarz-Weiß Erfurt,Speaks Margaret,margaret speaks,S,Setter
+153,2022-23,6004,Schwarz-Weiß Erfurt,Maase Rica,maase rica,OPP,Opposite
+153,2022-23,6004,Schwarz-Weiß Erfurt,Kettner Mia Mercedes,kettner mercedes mia,L,Libero
+153,2022-23,6004,Schwarz-Weiß Erfurt,Hellvig Hanna,hanna hellvig,OPP,Opposite
+153,2022-23,6048,VC Neuwied 77,Church Anna Marie,anna church marie,L,Libero
+153,2022-23,6048,VC Neuwied 77,Pollard Lexi Elizabeth,elizabeth lexi pollard,OPP,Opposite
+153,2022-23,6048,VC Neuwied 77,Marciniak Isabelle Richmond,isabelle marciniak richmond,S,Setter
+153,2022-23,6048,VC Neuwied 77,Henning Maike,henning maike,OH,Wing-spiker
+153,2022-23,6048,VC Neuwied 77,Barke Senta,barke senta,OH,Wing-spiker
+153,2022-23,6048,VC Neuwied 77,Conaway Alexis Maria,alexis conaway maria,OH,Wing-spiker
+153,2022-23,6048,VC Neuwied 77,Gomez Rachel Joy,gomez joy rachel,MB,Middle-blocker
+153,2022-23,6048,VC Neuwied 77,Halteman Madelyn Joy,halteman joy madelyn,S,Setter
+153,2022-23,6048,VC Neuwied 77,Watson Haile Joyce,haile joyce watson,MB,Middle-blocker
+153,2022-23,6048,VC Neuwied 77,Bevan-Matias Lauren,bevan lauren matias,OH,Wing-spiker
+153,2022-23,6048,VC Neuwied 77,Kamarah Sarah,kamarah sarah,OPP,Opposite
+153,2022-23,6048,VC Neuwied 77,Slover Taylor Rae,rae slover taylor,OH,Wing-spiker

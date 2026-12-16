@@ -1,0 +1,121 @@
+cid,season,teamid,team,player,nkey,pos,role_raw
+30,2023-24,136,Asterix AVO Beveren,NEUFKENS Romane,neufkens romane,S,Setter
+30,2023-24,136,Asterix AVO Beveren,KOULBERG Anna,anna koulberg,MB,Middle-blocker
+30,2023-24,136,Asterix AVO Beveren,OVERWATER Laura,laura overwater,MB,Middle-blocker
+30,2023-24,136,Asterix AVO Beveren,VOS Iris,iris vos,OPP,Opposite
+30,2023-24,136,Asterix AVO Beveren,COS Kaat,cos kaat,OH,Wing-spiker
+30,2023-24,136,Asterix AVO Beveren,VLAHOVIC Mila,mila vlahovic,OPP,Opposite
+30,2023-24,136,Asterix AVO Beveren,STRAGIER Manon,manon stragier,OH,Wing-spiker
+30,2023-24,136,Asterix AVO Beveren,GILSON Helena,gilson helena,OH,Wing-spiker
+30,2023-24,136,Asterix AVO Beveren,DEBOUT Jasmine,debout jasmine,L,Libero
+30,2023-24,136,Asterix AVO Beveren,KRENICKY Charlotte,charlotte krenicky,S,Setter
+30,2023-24,136,Asterix AVO Beveren,DEBOUCK Noor,debouck noor,L,Libero
+30,2023-24,136,Asterix AVO Beveren,WOUTERS Yana,wouters yana,MB,Middle-blocker
+30,2023-24,137,VDK Bank Gent Damesvolley,DIVOUX Aziliz,aziliz divoux,S,Setter
+30,2023-24,137,VDK Bank Gent Damesvolley,BROKKING Romy,brokking romy,L,Libero
+30,2023-24,137,VDK Bank Gent Damesvolley,VAN ELSEN Eline,eline elsen van,OH,Wing-spiker
+30,2023-24,137,VDK Bank Gent Damesvolley,GUILLIAMS Jodie,guilliams jodie,OH,Wing-spiker
+30,2023-24,137,VDK Bank Gent Damesvolley,BLENCKERS Lynn,blenckers lynn,MB,Middle-blocker
+30,2023-24,137,VDK Bank Gent Damesvolley,FRANSEN Britt,britt fransen,MB,Middle-blocker
+30,2023-24,137,VDK Bank Gent Damesvolley,ENGELS Annelore,annelore engels,S,Setter
+30,2023-24,137,VDK Bank Gent Damesvolley,DECLAT DorIne,declat dorine,MB,Middle-blocker
+30,2023-24,137,VDK Bank Gent Damesvolley,BOOM Dagmar,boom dagmar,OH,Wing-spiker
+30,2023-24,137,VDK Bank Gent Damesvolley,EVERAERT Annelotte,annelotte everaert,OH,Wing-spiker
+30,2023-24,137,VDK Bank Gent Damesvolley,VANDENABEELE Lea,lea vandenabeele,L,Libero
+30,2023-24,137,VDK Bank Gent Damesvolley,WIELANDT Mila,mila wielandt,OH,Wing-spiker
+30,2023-24,137,VDK Bank Gent Damesvolley,D'HOOGE Fleure,d fleure hooge,S,Setter
+30,2023-24,137,VDK Bank Gent Damesvolley,VANDESTEENE Els,els vandesteene,OH,Wing-spiker
+30,2023-24,139,Bevo Rekkenshop Roeselare,DEVOS Sien,devos sien,MB,Middle-blocker
+30,2023-24,139,Bevo Rekkenshop Roeselare,WHITE Kory,kory white,OPP,Opposite
+30,2023-24,139,Bevo Rekkenshop Roeselare,FLAMENT Laure,flament laure,OH,Wing-spiker
+30,2023-24,139,Bevo Rekkenshop Roeselare,RADOVIC Tea,radovic tea,OH,Wing-spiker
+30,2023-24,139,Bevo Rekkenshop Roeselare,LEYS Charlotte,charlotte leys,OH,Wing-spiker
+30,2023-24,139,Bevo Rekkenshop Roeselare,DE LEEUW Yana,de leeuw yana,S,Setter
+30,2023-24,139,Bevo Rekkenshop Roeselare,WALLAEYS Saar,saar wallaeys,S,Setter
+30,2023-24,139,Bevo Rekkenshop Roeselare,VANDEWIELE Iris,iris vandewiele,MB,Middle-blocker
+30,2023-24,139,Bevo Rekkenshop Roeselare,VAN GRINSVEN Leen,grinsven leen van,L,Libero
+30,2023-24,139,Bevo Rekkenshop Roeselare,VAN ACKER Sofie,acker sofie van,MB,Middle-blocker
+30,2023-24,139,Bevo Rekkenshop Roeselare,VANDEN BERGHE Megan,berghe megan vanden,L,Libero
+30,2023-24,140,VC Oudegem,KUSTERMANS SARAH,kustermans sarah,MB,Middle-blocker
+30,2023-24,140,VC Oudegem,JANSSENS Marlies,janssens marlies,MB,Middle-blocker
+30,2023-24,140,VC Oudegem,SMEETS Julie,julie smeets,OH,Wing-spiker
+30,2023-24,140,VC Oudegem,DEMEYER Nel,demeyer nel,L,Libero
+30,2023-24,140,VC Oudegem,COPPIN Charlotte,charlotte coppin,S,Setter
+30,2023-24,140,VC Oudegem,DECKERS Bente,bente deckers,OH,Wing-spiker
+30,2023-24,140,VC Oudegem,DE QUICK Lotte,de lotte quick,S,Setter
+30,2023-24,140,VC Oudegem,D'HONDT Justine,d hondt justine,OH,Wing-spiker
+30,2023-24,140,VC Oudegem,VREYS Dauke,dauke vreys,OH,Wing-spiker
+30,2023-24,140,VC Oudegem,DE PAEPE Nikita,de nikita paepe,OPP,Opposite
+30,2023-24,140,VC Oudegem,WAELKENS Anke,anke waelkens,MB,Middle-blocker
+30,2023-24,140,VC Oudegem,TIMMERMAN Mirte,mirte timmerman,S,Setter
+30,2023-24,140,VC Oudegem,DELANOTE Justine,delanote justine,L,Libero
+30,2023-24,141,Team 141,FOLLA Nikky,folla nikky,MB,Middle-blocker
+30,2023-24,141,Team 141,VAN GERWEN Janneke,gerwen janneke van,OPP,Opposite
+30,2023-24,141,Team 141,NUYENS Zoë,nuyens zoe,L,Libero
+30,2023-24,141,Team 141,MAERTENS Louka,louka maertens,OPP,Opposite
+30,2023-24,141,Team 141,MEES Lana,lana mees,OH,Wing-spiker
+30,2023-24,141,Team 141,GERARDI Fien,fien gerardi,MB,Middle-blocker
+30,2023-24,141,Team 141,ALAERTS Julie,alaerts julie,OH,Wing-spiker
+30,2023-24,141,Team 141,THIERENS Jana,jana thierens,OH,Wing-spiker
+30,2023-24,141,Team 141,VERMEIREN Elise,elise vermeiren,S,Setter
+30,2023-24,141,Team 141,VAN BOUWEL Anouck,anouck bouwel van,OH,Wing-spiker
+30,2023-24,141,Team 141,SOMMEN Janne,janne sommen,MB,Middle-blocker
+30,2023-24,141,Team 141,VAN DEN VONDER Lisa,den lisa van vonder,S,Setter
+30,2023-24,141,Team 141,DANIELS Bente,bente daniels,MB,Middle-blocker
+30,2023-24,141,Team 141,DRIESEN Sarah,driesen sarah,L,Libero
+30,2023-24,141,Team 141,GUELINCKX Leen,guelinckx leen,S,Setter
+30,2023-24,142,E.S. Charleroi Volley,KNEIFLOVA Ema,ema kneiflova,MB,Middle-blocker
+30,2023-24,142,E.S. Charleroi Volley,ZECEVIC Sara,sara zecevic,OH,Wing-spiker
+30,2023-24,142,E.S. Charleroi Volley,CHRTIANSKA Monika,chrtianska monika,OH,Wing-spiker
+30,2023-24,142,E.S. Charleroi Volley,MARTINEZ VELA Paola,martinez paola vela,OH,Wing-spiker
+30,2023-24,142,E.S. Charleroi Volley,VAN DE VYVER Jutta,de jutta van vyver,S,Setter
+30,2023-24,142,E.S. Charleroi Volley,DE VALKENEER Lise,de lise valkeneer,OH,Wing-spiker
+30,2023-24,142,E.S. Charleroi Volley,MOULIN Oriane,moulin oriane,S,Setter
+30,2023-24,142,E.S. Charleroi Volley,HUBEAUX Lea,hubeaux lea,S,Setter
+30,2023-24,142,E.S. Charleroi Volley,HANNAERT Camille,camille hannaert,OH,Wing-spiker
+30,2023-24,142,E.S. Charleroi Volley,ZECEVIC Anastasija,anastasija zecevic,MB,Middle-blocker
+30,2023-24,142,E.S. Charleroi Volley,JANDOVA Veronika,jandova veronika,MB,Middle-blocker
+30,2023-24,142,E.S. Charleroi Volley,REUL Océane,oceane reul,L,Libero
+30,2023-24,142,E.S. Charleroi Volley,SANTOS Beatriz,beatriz santos,OPP,Opposite
+30,2023-24,143,Interfreight Brabo Antwerp VT,COENS Youna,coens youna,OH,Wing-spiker
+30,2023-24,143,Interfreight Brabo Antwerp VT,MEYNCKENS Laura,laura meynckens,OH,Wing-spiker
+30,2023-24,143,Interfreight Brabo Antwerp VT,VAN DE PERRE Caitlin,caitlin de perre van,OPP,Opposite
+30,2023-24,143,Interfreight Brabo Antwerp VT,VERSTEYNEN Lena,lena versteynen,OPP,Opposite
+30,2023-24,143,Interfreight Brabo Antwerp VT,FIEREMANS Eline,eline fieremans,S,Setter
+30,2023-24,143,Interfreight Brabo Antwerp VT,VANDRIESSCHE Lynne,lynne vandriessche,MB,Middle-blocker
+30,2023-24,143,Interfreight Brabo Antwerp VT,VAN DEUN Jade,deun jade van,OH,Wing-spiker
+30,2023-24,143,Interfreight Brabo Antwerp VT,RUYSSCHAERT Britt,britt ruysschaert,OH,Wing-spiker
+30,2023-24,143,Interfreight Brabo Antwerp VT,DE DONDER Sara,de donder sara,S,Setter
+30,2023-24,143,Interfreight Brabo Antwerp VT,EYER Enna,enna eyer,MB,Middle-blocker
+30,2023-24,143,Interfreight Brabo Antwerp VT,MERTENS Hélène,helene mertens,MB,Middle-blocker
+30,2023-24,143,Interfreight Brabo Antwerp VT,TIMMERMANS Lize,lize timmermans,MB,Middle-blocker
+30,2023-24,143,Interfreight Brabo Antwerp VT,VAN PEER Luna,luna peer van,L,Libero
+30,2023-24,143,Interfreight Brabo Antwerp VT,HILLEN Kato,hillen kato,L,Libero
+30,2023-24,144,Team 144,VAN LANGENDONCK Mere,langendonck mere van,L,Libero
+30,2023-24,144,Team 144,BREMS Erine,brems erine,MB,Middle-blocker
+30,2023-24,144,Team 144,HOEYBERGHS Joke,hoeyberghs joke,S,Setter
+30,2023-24,144,Team 144,WELLENS Lien,lien wellens,OH,Wing-spiker
+30,2023-24,144,Team 144,DAMS Marte,dams marte,OH,Wing-spiker
+30,2023-24,144,Team 144,CLAES Laura,claes laura,OH,Wing-spiker
+30,2023-24,144,Team 144,TRUYERS Eline,eline truyers,MB,Middle-blocker
+30,2023-24,144,Team 144,AIT-ATMANE Yasmine,ait atmane yasmine,MB,Middle-blocker
+30,2023-24,144,Team 144,JUWET Mira,juwet mira,L,Libero
+30,2023-24,144,Team 144,WELLENS Clara,clara wellens,OH,Wing-spiker
+30,2023-24,144,Team 144,VERBINNEN Jitse,jitse verbinnen,OPP,Opposite
+30,2023-24,144,Team 144,VALKENBORG Anna,anna valkenborg,L,Libero
+30,2023-24,144,Team 144,EVRARD Flore,evrard flore,S,Setter
+30,2023-24,144,Team 144,DEVOS Janne,devos janne,OH,Wing-spiker
+30,2023-24,144,Team 144,LAFALIZE Deborah,deborah lafalize,S,Setter
+30,2023-24,144,Team 144,LAURENT Hope,hope laurent,OH,Wing-spiker
+30,2023-24,145,CapitalatWork BAO Tchalou Volley,HUMBLET Charline,charline humblet,MB,Middle-blocker
+30,2023-24,145,CapitalatWork BAO Tchalou Volley,SEPELOVA Suzana,sepelova suzana,OH,Wing-spiker
+30,2023-24,145,CapitalatWork BAO Tchalou Volley,KOVACIC Isabel,isabel kovacic,OPP,Opposite
+30,2023-24,145,CapitalatWork BAO Tchalou Volley,LEONARD Corinne,corinne leonard,OPP,Opposite
+30,2023-24,145,CapitalatWork BAO Tchalou Volley,NATICCHI Clara,clara naticchi,OH,Wing-spiker
+30,2023-24,145,CapitalatWork BAO Tchalou Volley,DIGRINOVA Daniela,daniela digrinova,L,Libero
+30,2023-24,145,CapitalatWork BAO Tchalou Volley,THOKBUOM Nyadholi,nyadholi thokbuom,MB,Middle-blocker
+30,2023-24,145,CapitalatWork BAO Tchalou Volley,THEVENIN Juliette,juliette thevenin,OH,Wing-spiker
+30,2023-24,145,CapitalatWork BAO Tchalou Volley,VAN GEERTRUYDEN Lien,geertruyden lien van,S,Setter
+30,2023-24,145,CapitalatWork BAO Tchalou Volley,ABRASSART Marie,abrassart marie,MB,Middle-blocker
+30,2023-24,145,CapitalatWork BAO Tchalou Volley,JOSEVSKI Léa,josevski lea,S,Setter
+30,2023-24,145,CapitalatWork BAO Tchalou Volley,DELHELLE Léa,delhelle lea,L,Libero

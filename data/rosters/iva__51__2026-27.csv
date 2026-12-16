@@ -1,0 +1,155 @@
+cid,season,teamid,team,player,nkey,pos,role_raw
+51,2026-27,315,Hapoel Kfar Saba,ALEXEEV Nikol,alexeev nikol,OH,Wing-spiker
+51,2026-27,315,Hapoel Kfar Saba,LIPPERMAN Roni,lipperman roni,OH,Wing-spiker
+51,2026-27,315,Hapoel Kfar Saba,DVASH Galit,dvash galit,MB,Middle-blocker
+51,2026-27,315,Hapoel Kfar Saba,DHONATO Mia,dhonato mia,OH,Wing-spiker
+51,2026-27,315,Hapoel Kfar Saba,KIRSHENBAUM Yam,kirshenbaum yam,MB,Middle-blocker
+51,2026-27,315,Hapoel Kfar Saba,SILVA DE MELLO Thamiere,de mello silva thamiere,MB,Middle-blocker
+51,2026-27,315,Hapoel Kfar Saba,GVOZDIEVSKY Anastasia,anastasia gvozdievsky,OH,Wing-spiker
+51,2026-27,315,Hapoel Kfar Saba,KOPOLOVICH Jennifer,jennifer kopolovich,S,Setter
+51,2026-27,315,Hapoel Kfar Saba,KARNI Maayan,karni maayan,L,Libero
+51,2026-27,315,Hapoel Kfar Saba,RONEN Mika,mika ronen,OPP,Opposite
+51,2026-27,315,Hapoel Kfar Saba,COHEN Tamara,cohen tamara,L,Libero
+51,2026-27,315,Hapoel Kfar Saba,DAVE Anita,anita dave,OPP,Opposite
+51,2026-27,315,Hapoel Kfar Saba,POPOVIC Jana,jana popovic,S,Setter
+51,2026-27,315,Hapoel Kfar Saba,ARTZI Liron,artzi liron,OH,Wing-spiker
+51,2026-27,316,Maccabi XT Haifa,RELLER Adi,adi reller,MB,Middle-blocker
+51,2026-27,316,Maccabi XT Haifa,MARMEN Tali,marmen tali,OH,Wing-spiker
+51,2026-27,316,Maccabi XT Haifa,KITIPOVA Lora,kitipova lora,S,Setter
+51,2026-27,316,Maccabi XT Haifa,KOSTINSKY Gali,gali kostinsky,OH,Wing-spiker
+51,2026-27,316,Maccabi XT Haifa,SAKRADZIJA Sara,sakradzija sara,OH,Wing-spiker
+51,2026-27,316,Maccabi XT Haifa,SOUZA RAMOS Priscila,priscila ramos souza,OH,Wing-spiker
+51,2026-27,316,Maccabi XT Haifa,LOTAN Gali,gali lotan,OPP,Opposite
+51,2026-27,316,Maccabi XT Haifa,ROBLES BATISTA Yunieska,batista robles yunieska,OPP,Opposite
+51,2026-27,316,Maccabi XT Haifa,FORMELA SHIR-ON May,formela may on shir,L,Libero
+51,2026-27,316,Maccabi XT Haifa,COHEN Dana,cohen dana,MB,Middle-blocker
+51,2026-27,316,Maccabi XT Haifa,SHIRAZI Neta,neta shirazi,S,Setter
+51,2026-27,316,Maccabi XT Haifa,LAMBEZ Gaya,gaya lambez,L,Libero
+51,2026-27,318,Hapoel Ironi Kiryat Ata,KESTENBOIM Hila,hila kestenboim,S,Setter
+51,2026-27,318,Hapoel Ironi Kiryat Ata,TARASIUK Liya,liya tarasiuk,OPP,Opposite
+51,2026-27,318,Hapoel Ironi Kiryat Ata,ARAZA Shaked,araza shaked,MB,Middle-blocker
+51,2026-27,318,Hapoel Ironi Kiryat Ata,VULACH Taisia,taisia vulach,OH,Wing-spiker
+51,2026-27,318,Hapoel Ironi Kiryat Ata,MENSHCHIKOVA Veronika,menshchikova veronika,S,Setter
+51,2026-27,318,Hapoel Ironi Kiryat Ata,ZLOTIN Valeria,valeria zlotin,OH,Wing-spiker
+51,2026-27,318,Hapoel Ironi Kiryat Ata,SHUMEIKO Anna,anna shumeiko,OH,Wing-spiker
+51,2026-27,318,Hapoel Ironi Kiryat Ata,KOYFMAN Sava,koyfman sava,MB,Middle-blocker
+51,2026-27,318,Hapoel Ironi Kiryat Ata,ZUBAREVA Veronika,veronika zubareva,OPP,Opposite
+51,2026-27,318,Hapoel Ironi Kiryat Ata,SHANDRIKOV Svetlana,shandrikov svetlana,MB,Middle-blocker
+51,2026-27,318,Hapoel Ironi Kiryat Ata,GORFINKEL Dana,dana gorfinkel,MB,Middle-blocker
+51,2026-27,318,Hapoel Ironi Kiryat Ata,KANZUCER Rotem,kanzucer rotem,OPP,Opposite
+51,2026-27,318,Hapoel Ironi Kiryat Ata,VOLOKH Irit,irit volokh,L,Libero
+51,2026-27,318,Hapoel Ironi Kiryat Ata,PARSELANY Naama,naama parselany,L,Libero
+51,2026-27,319,Maccabi Nazareth V.C.,ELIAS Sama,elias sama,S,Setter
+51,2026-27,319,Maccabi Nazareth V.C.,SULIMAN Jullie,jullie suliman,MB,Middle-blocker
+51,2026-27,319,Maccabi Nazareth V.C.,NASSER Ghazal,ghazal nasser,MB,Middle-blocker
+51,2026-27,319,Maccabi Nazareth V.C.,MARJEYEH Layan,layan marjeyeh,L,Libero
+51,2026-27,319,Maccabi Nazareth V.C.,TOUTRY Nour,nour toutry,MB,Middle-blocker
+51,2026-27,319,Maccabi Nazareth V.C.,REGALADO BRAVO Julinnies,bravo julinnies regalado,OH,Wing-spiker
+51,2026-27,319,Maccabi Nazareth V.C.,TANNOUS SHEHADEH Aida,aida shehadeh tannous,MB,Middle-blocker
+51,2026-27,319,Maccabi Nazareth V.C.,REYES MORA Edislidys,edislidys mora reyes,OPP,Opposite
+51,2026-27,319,Maccabi Nazareth V.C.,KOLNOGOROV Ella,ella kolnogorov,OH,Wing-spiker
+51,2026-27,319,Maccabi Nazareth V.C.,YOUNES Seba,seba younes,L,Libero
+51,2026-27,319,Maccabi Nazareth V.C.,ZAHER Hala,hala zaher,OPP,Opposite
+51,2026-27,319,Maccabi Nazareth V.C.,JAHSHAN Bana,bana jahshan,OH,Wing-spiker
+51,2026-27,319,Maccabi Nazareth V.C.,PEREZ Yokaty,perez yokaty,S,Setter
+51,2026-27,319,Maccabi Nazareth V.C.,DURR Sophia,durr sophia,OH,Wing-spiker
+51,2026-27,319,Maccabi Nazareth V.C.,ZAHER Carole,carole zaher,OH,Wing-spiker
+51,2026-27,320,Maccabi Hadera,IVGI Ortal,ivgi ortal,OH,Wing-spiker
+51,2026-27,320,Maccabi Hadera,BARANNIK Michal,barannik michal,L,Libero
+51,2026-27,320,Maccabi Hadera,EYAL Roni,eyal roni,L,Libero
+51,2026-27,320,Maccabi Hadera,HAR EVEN Amit,amit even har,OH,Wing-spiker
+51,2026-27,320,Maccabi Hadera,GRUBNER Ori,grubner ori,MB,Middle-blocker
+51,2026-27,320,Maccabi Hadera,HAIM Omer,haim omer,OPP,Opposite
+51,2026-27,320,Maccabi Hadera,FINKELSHTEIN Kim,finkelshtein kim,OH,Wing-spiker
+51,2026-27,320,Maccabi Hadera,GREEN Naama,green naama,MB,Middle-blocker
+51,2026-27,320,Maccabi Hadera,SHAMUNOVA Aleksandra,aleksandra shamunova,S,Setter
+51,2026-27,320,Maccabi Hadera,CORREA Marcela,correa marcela,S,Setter
+51,2026-27,320,Maccabi Hadera,PUSHKIN Yulia,pushkin yulia,S,Setter
+51,2026-27,320,Maccabi Hadera,HOZ Mika,hoz mika,OH,Wing-spiker
+51,2026-27,320,Maccabi Hadera,KIMEL Amit,amit kimel,MB,Middle-blocker
+51,2026-27,320,Maccabi Hadera,KNEIFLOVA Ema,ema kneiflova,MB,Middle-blocker
+51,2026-27,320,Maccabi Hadera,FELIX Ingrid,felix ingrid,OH,Wing-spiker
+51,2026-27,320,Maccabi Hadera,DA SILVA Maria Gabriela,da gabriela maria silva,OPP,Opposite
+51,2026-27,323,Maccabi Ashdod,GUDOVA Anastasiia,anastasiia gudova,S,Setter
+51,2026-27,323,Maccabi Ashdod,VESELINOVIC Andjela,andjela veselinovic,S,Setter
+51,2026-27,323,Maccabi Ashdod,MITSOV Stefanida,mitsov stefanida,MB,Middle-blocker
+51,2026-27,323,Maccabi Ashdod,MINAMI Satsuki,minami satsuki,S,Setter
+51,2026-27,323,Maccabi Ashdod,SAADA Ella,ella saada,OH,Wing-spiker
+51,2026-27,323,Maccabi Ashdod,PROTSKICH Maria,maria protskich,OH,Wing-spiker
+51,2026-27,323,Maccabi Ashdod,KHARCHYNSKA Anna,anna kharchynska,OH,Wing-spiker
+51,2026-27,323,Maccabi Ashdod,ZILBERMAN Katrina,katrina zilberman,L,Libero
+51,2026-27,323,Maccabi Ashdod,TZUR LOUK Moran,louk moran tzur,OH,Wing-spiker
+51,2026-27,323,Maccabi Ashdod,LEWIS Cara Joy,cara joy lewis,MB,Middle-blocker
+51,2026-27,323,Maccabi Ashdod,KHOBER Yevheniia,khober yevheniia,OH,Wing-spiker
+51,2026-27,323,Maccabi Ashdod,DOLKART Ekatrina,dolkart ekatrina,MB,Middle-blocker
+51,2026-27,323,Maccabi Ashdod,KERSCHENBAUM Eve,eve kerschenbaum,OPP,Opposite
+51,2026-27,325,Maccabi Tel Aviv,LOPEZ Alma,alma lopez,S,Setter
+51,2026-27,325,Maccabi Tel Aviv,ROZENBLUM Stav,rozenblum stav,OH,Wing-spiker
+51,2026-27,325,Maccabi Tel Aviv,DOROSHENKO Yana,doroshenko yana,S,Setter
+51,2026-27,325,Maccabi Tel Aviv,GAVINO Camille,camille gavino,L,Libero
+51,2026-27,325,Maccabi Tel Aviv,GEVERO Ayshee,ayshee gevero,OPP,Opposite
+51,2026-27,325,Maccabi Tel Aviv,SHTENGELEVA Yaktarina,shtengeleva yaktarina,MB,Middle-blocker
+51,2026-27,325,Maccabi Tel Aviv,HADAV Hadar,hadar hadav,OPP,Opposite
+51,2026-27,325,Maccabi Tel Aviv,CARDONIS Anastasia,anastasia cardonis,MB,Middle-blocker
+51,2026-27,325,Maccabi Tel Aviv,BERNSHTEIN Katrin,bernshtein katrin,OH,Wing-spiker
+51,2026-27,325,Maccabi Tel Aviv,AHARON Liya,aharon liya,S,Setter
+51,2026-27,325,Maccabi Tel Aviv,SHEYNIN Yelena,sheynin yelena,OH,Wing-spiker
+51,2026-27,325,Maccabi Tel Aviv,BILAL Haya,bilal haya,OH,Wing-spiker
+51,2026-27,325,Maccabi Tel Aviv,EREZ VATARU Noah,erez noah vataru,L,Libero
+51,2026-27,325,Maccabi Tel Aviv,MIRTSKHULAVA Yullia,mirtskhulava yullia,OH,Wing-spiker
+51,2026-27,326,V.C. Eilaboun,COHEN Tehila,cohen tehila,L,Libero
+51,2026-27,326,V.C. Eilaboun,EILABOUNI Mays,eilabouni mays,S,Setter
+51,2026-27,326,V.C. Eilaboun,SLAYEH Tala,slayeh tala,OH,Wing-spiker
+51,2026-27,326,V.C. Eilaboun,SIMAAN Merel,merel simaan,OH,Wing-spiker
+51,2026-27,326,V.C. Eilaboun,OLIVA DE OLIVEIRA Giovanna,de giovanna oliva oliveira,OPP,Opposite
+51,2026-27,326,V.C. Eilaboun,GODOY DONATIELLO Carolina,carolina donatiello godoy,S,Setter
+51,2026-27,326,V.C. Eilaboun,FLYSHMAN Hila,flyshman hila,MB,Middle-blocker
+51,2026-27,326,V.C. Eilaboun,MOSKOVICH Tahel,moskovich tahel,OH,Wing-spiker
+51,2026-27,326,V.C. Eilaboun,RAHAL Marya,marya rahal,MB,Middle-blocker
+51,2026-27,326,V.C. Eilaboun,LEVENSON Mika,levenson mika,MB,Middle-blocker
+51,2026-27,326,V.C. Eilaboun,MAIDA ETEROVIC Maria Fernanda,eterovic fernanda maida maria,OH,Wing-spiker
+51,2026-27,326,V.C. Eilaboun,GOREN Dana,dana goren,MB,Middle-blocker
+51,2026-27,326,V.C. Eilaboun,HAYEK Tina,hayek tina,S,Setter
+51,2026-27,326,V.C. Eilaboun,SIMAAN Dima,dima simaan,L,Libero
+51,2026-27,327,Maccabi SVA Rehovot,TOMASHEVSKY Alina,alina tomashevsky,OPP,Opposite
+51,2026-27,327,Maccabi SVA Rehovot,AINES Nitzan,aines nitzan,L,Libero
+51,2026-27,327,Maccabi SVA Rehovot,BEN YEHUDA Yahli,ben yahli yehuda,OH,Wing-spiker
+51,2026-27,327,Maccabi SVA Rehovot,FERNANDES SILVA Natalia,fernandes natalia silva,OH,Wing-spiker
+51,2026-27,327,Maccabi SVA Rehovot,ALSBERG Rona,alsberg rona,MB,Middle-blocker
+51,2026-27,327,Maccabi SVA Rehovot,ASTANGELOV Yasmin,astangelov yasmin,MB,Middle-blocker
+51,2026-27,327,Maccabi SVA Rehovot,HAMEIRI Mika,hameiri mika,S,Setter
+51,2026-27,327,Maccabi SVA Rehovot,SIRIH Liza,liza sirih,OPP,Opposite
+51,2026-27,327,Maccabi SVA Rehovot,MILANOVA Nikol,milanova nikol,S,Setter
+51,2026-27,327,Maccabi SVA Rehovot,SHOSHAN Anna,anna shoshan,L,Libero
+51,2026-27,327,Maccabi SVA Rehovot,GRENMAN Anastasia,anastasia grenman,OH,Wing-spiker
+51,2026-27,327,Maccabi SVA Rehovot,DOLOTOV Romi,dolotov romi,OH,Wing-spiker
+51,2026-27,327,Maccabi SVA Rehovot,CAMPOS Fernanda,campos fernanda,MB,Middle-blocker
+51,2026-27,327,Maccabi SVA Rehovot,MENDEL Ayelet,ayelet mendel,OH,Wing-spiker
+51,2026-27,327,Maccabi SVA Rehovot,LAHOVICH Yaeli,lahovich yaeli,MB,Middle-blocker
+51,2026-27,329,Ramat Aviv S.C.,DEL RIO AID CORREA Nikolle,aid correa del nikolle rio,OH,Wing-spiker
+51,2026-27,329,Ramat Aviv S.C.,SHPAN Lihi,lihi shpan,S,Setter
+51,2026-27,329,Ramat Aviv S.C.,STEIN Tamar,stein tamar,S,Setter
+51,2026-27,329,Ramat Aviv S.C.,SMARTIN Alexandra,alexandra smartin,OH,Wing-spiker
+51,2026-27,329,Ramat Aviv S.C.,TKACH Olga,olga tkach,OPP,Opposite
+51,2026-27,329,Ramat Aviv S.C.,ELIYAHU Yuval,eliyahu yuval,MB,Middle-blocker
+51,2026-27,329,Ramat Aviv S.C.,ADAM Sofia,adam sofia,OH,Wing-spiker
+51,2026-27,329,Ramat Aviv S.C.,ROTMAN Elizabeth,elizabeth rotman,L,Libero
+51,2026-27,329,Ramat Aviv S.C.,YAVORSKA Vlada,vlada yavorska,MB,Middle-blocker
+51,2026-27,329,Ramat Aviv S.C.,XAVIER DA SILVA Melyssa,da melyssa silva xavier,OPP,Opposite
+51,2026-27,329,Ramat Aviv S.C.,BAR KAHAN Lihi,bar kahan lihi,S,Setter
+51,2026-27,329,Ramat Aviv S.C.,ALAL Daphnah,alal daphnah,L,Libero
+51,2026-27,329,Ramat Aviv S.C.,SARA Hoshen,hoshen sara,MB,Middle-blocker
+51,2026-27,332,Hapoel Mate-Asher,KUTAKHINA Ruslana,kutakhina ruslana,OH,Wing-spiker
+51,2026-27,332,Hapoel Mate-Asher,HALEVI Shahar,halevi shahar,OH,Wing-spiker
+51,2026-27,332,Hapoel Mate-Asher,MUNTZAK Maya,maya muntzak,OH,Wing-spiker
+51,2026-27,332,Hapoel Mate-Asher,HIRSCH Agam,agam hirsch,OH,Wing-spiker
+51,2026-27,332,Hapoel Mate-Asher,MELLER Noga,meller noga,MB,Middle-blocker
+51,2026-27,332,Hapoel Mate-Asher,BEZERRA Luciana,bezerra luciana,S,Setter
+51,2026-27,332,Hapoel Mate-Asher,MAAN Roni,maan roni,OH,Wing-spiker
+51,2026-27,332,Hapoel Mate-Asher,RIBEIRO Thais,ribeiro thais,OH,Wing-spiker
+51,2026-27,332,Hapoel Mate-Asher,KATZ Shaked,katz shaked,L,Libero
+51,2026-27,332,Hapoel Mate-Asher,ALESIN Sofia,alesin sofia,L,Libero
+51,2026-27,332,Hapoel Mate-Asher,ASHKENAZI Shir,ashkenazi shir,OPP,Opposite
+51,2026-27,332,Hapoel Mate-Asher,DUDOCKIN Maya,dudockin maya,MB,Middle-blocker
+51,2026-27,332,Hapoel Mate-Asher,FRESENIUS Stila,fresenius stila,OH,Wing-spiker
+51,2026-27,332,Hapoel Mate-Asher,HAMEIRI Lia,hameiri lia,MB,Middle-blocker

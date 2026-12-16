@@ -1,0 +1,163 @@
+cid,season,teamid,team,player,nkey,pos,role_raw
+52,2026-27,225,OK ORT Novo Sarajevo,Torlak Duru,duru torlak,OH,Wing-spiker
+52,2026-27,225,OK ORT Novo Sarajevo,Balta Adna,adna balta,OH,Wing-spiker
+52,2026-27,225,OK ORT Novo Sarajevo,Halilović Adna,adna halilovic,OH,Wing-spiker
+52,2026-27,225,OK ORT Novo Sarajevo,Kanlić Aja,aja kanlic,OH,Wing-spiker
+52,2026-27,225,OK ORT Novo Sarajevo,Šurković Iman,iman surkovic,OPP,Opposite
+52,2026-27,225,OK ORT Novo Sarajevo,Glamoč Farah,farah glamoc,L,Libero
+52,2026-27,225,OK ORT Novo Sarajevo,Sokolović Berina,berina sokolovic,S,Setter
+52,2026-27,225,OK ORT Novo Sarajevo,Joldić Neira,joldic neira,L,Libero
+52,2026-27,225,OK ORT Novo Sarajevo,Obarčanin Adijata,adijata obarcanin,MB,Middle-blocker
+52,2026-27,225,OK ORT Novo Sarajevo,Starhonić Amina,amina starhonic,S,Setter
+52,2026-27,225,OK ORT Novo Sarajevo,Karaman Nudžejma,karaman nudzejma,S,Setter
+52,2026-27,225,OK ORT Novo Sarajevo,Starhonić Esma,esma starhonic,MB,Middle-blocker
+52,2026-27,225,OK ORT Novo Sarajevo,Zekić Ana,ana zekic,OH,Wing-spiker
+52,2026-27,225,OK ORT Novo Sarajevo,Mihaljević Hana,hana mihaljevic,MB,Middle-blocker
+52,2026-27,225,OK ORT Novo Sarajevo,Isanović Nadja,isanovic nadja,OPP,Opposite
+52,2026-27,226,ŽOK Bimal Jedinstvo,Terzić Ana,ana terzic,MB,Middle-blocker
+52,2026-27,226,ŽOK Bimal Jedinstvo,Lukić Anđela,anela lukic,OH,Wing-spiker
+52,2026-27,226,ŽOK Bimal Jedinstvo,Lukić Tamara,lukic tamara,OH,Wing-spiker
+52,2026-27,226,ŽOK Bimal Jedinstvo,Nakić Teodora,nakic teodora,OPP,Opposite
+52,2026-27,226,ŽOK Bimal Jedinstvo,Novaković Jana,jana novakovic,L,Libero
+52,2026-27,226,ŽOK Bimal Jedinstvo,Savić Milica,milica savic,S,Setter
+52,2026-27,226,ŽOK Bimal Jedinstvo,Tanić Vera,tanic vera,S,Setter
+52,2026-27,226,ŽOK Bimal Jedinstvo,Miljanić Marina,marina miljanic,L,Libero
+52,2026-27,226,ŽOK Bimal Jedinstvo,Brklja Tatjana,brklja tatjana,OH,Wing-spiker
+52,2026-27,226,ŽOK Bimal Jedinstvo,Omerhodžić Ajla,ajla omerhodzic,L,Libero
+52,2026-27,226,ŽOK Bimal Jedinstvo,Erić Slađana,eric slaana,MB,Middle-blocker
+52,2026-27,226,ŽOK Bimal Jedinstvo,Dragović Manuela,dragovic manuela,OPP,Opposite
+52,2026-27,226,ŽOK Bimal Jedinstvo,Tošić Anja,anja tosic,MB,Middle-blocker
+52,2026-27,226,ŽOK Bimal Jedinstvo,Jović Andrea,andrea jovic,S,Setter
+52,2026-27,226,ŽOK Bimal Jedinstvo,Ahmetović Sajra,ahmetovic sajra,OPP,Opposite
+52,2026-27,227,ŽOK Gacko  RD Swisslion,Ričlieva Sofija,riclieva sofija,S,Setter
+52,2026-27,227,ŽOK Gacko  RD Swisslion,Fundup Marija,fundup marija,OPP,Opposite
+52,2026-27,227,ŽOK Gacko  RD Swisslion,Rončević Valentina,roncevic valentina,L,Libero
+52,2026-27,227,ŽOK Gacko  RD Swisslion,Tomović Andrea,andrea tomovic,MB,Middle-blocker
+52,2026-27,227,ŽOK Gacko  RD Swisslion,Divljan Tamara,divljan tamara,L,Libero
+52,2026-27,227,ŽOK Gacko  RD Swisslion,Kuljić Emilija,emilija kuljic,OH,Wing-spiker
+52,2026-27,227,ŽOK Gacko  RD Swisslion,Milidrag Jovana,jovana milidrag,OH,Wing-spiker
+52,2026-27,227,ŽOK Gacko  RD Swisslion,Govedarica Kristina,govedarica kristina,MB,Middle-blocker
+52,2026-27,227,ŽOK Gacko  RD Swisslion,Knežević Milica,knezevic milica,OH,Wing-spiker
+52,2026-27,227,ŽOK Gacko  RD Swisslion,Lažetić Ana,ana lazetic,S,Setter
+52,2026-27,227,ŽOK Gacko  RD Swisslion,Zubac Ana,ana zubac,MB,Middle-blocker
+52,2026-27,227,ŽOK Gacko  RD Swisslion,Nikolić Maja,maja nikolic,L,Libero
+52,2026-27,227,ŽOK Gacko  RD Swisslion,Medan Anastasija,anastasija medan,OPP,Opposite
+52,2026-27,227,ŽOK Gacko  RD Swisslion,Radović Ivana,ivana radovic,OH,Wing-spiker
+52,2026-27,227,ŽOK Gacko  RD Swisslion,Vuković Marina,marina vukovic,S,Setter
+52,2026-27,227,ŽOK Gacko  RD Swisslion,Buha Nikolina,buha nikolina,OH,Wing-spiker
+52,2026-27,228,ŽOK Borac,Šakotić Jelena,jelena sakotic,OH,Wing-spiker
+52,2026-27,228,ŽOK Borac,Lazarević Nada,lazarevic nada,L,Libero
+52,2026-27,228,ŽOK Borac,Marković Sara,markovic sara,MB,Middle-blocker
+52,2026-27,228,ŽOK Borac,Karlica Anđela,anela karlica,OH,Wing-spiker
+52,2026-27,228,ŽOK Borac,Garić Sara,garic sara,OPP,Opposite
+52,2026-27,228,ŽOK Borac,Damjanović Anđela,anela damjanovic,OH,Wing-spiker
+52,2026-27,228,ŽOK Borac,Švraka Mirjana,mirjana svraka,OH,Wing-spiker
+52,2026-27,228,ŽOK Borac,Vujnić Sonja,sonja vujnic,OPP,Opposite
+52,2026-27,228,ŽOK Borac,Jokić Milica,jokic milica,MB,Middle-blocker
+52,2026-27,228,ŽOK Borac,Vidović Teodora,teodora vidovic,S,Setter
+52,2026-27,228,ŽOK Borac,Gagić Mila,gagic mila,MB,Middle-blocker
+52,2026-27,228,ŽOK Borac,Malić Tamara,malic tamara,OH,Wing-spiker
+52,2026-27,228,ŽOK Borac,Zvonar Sanja,sanja zvonar,S,Setter
+52,2026-27,228,ŽOK Borac,Kolobarić Tina,kolobaric tina,OH,Wing-spiker
+52,2026-27,229,OK Sloboda,Ilić Nastja,ilic nastja,OH,Wing-spiker
+52,2026-27,229,OK Sloboda,Mujanović Emina,emina mujanovic,OH,Wing-spiker
+52,2026-27,229,OK Sloboda,Hidanović Ilma,hidanovic ilma,MB,Middle-blocker
+52,2026-27,229,OK Sloboda,Dedić Irna,dedic irna,MB,Middle-blocker
+52,2026-27,229,OK Sloboda,Avdić Tamara,avdic tamara,OH,Wing-spiker
+52,2026-27,229,OK Sloboda,Stanković Matea,matea stankovic,OPP,Opposite
+52,2026-27,229,OK Sloboda,Ibrišimović Amina,amina ibrisimovic,S,Setter
+52,2026-27,229,OK Sloboda,Husarić Merima,husaric merima,OH,Wing-spiker
+52,2026-27,229,OK Sloboda,Ganibegović Lara,ganibegovic lara,OPP,Opposite
+52,2026-27,229,OK Sloboda,Fočak Zerina,focak zerina,L,Libero
+52,2026-27,229,OK Sloboda,Padžić Medina,medina padzic,MB,Middle-blocker
+52,2026-27,229,OK Sloboda,Mulahalilović Selma,mulahalilovic selma,MB,Middle-blocker
+52,2026-27,229,OK Sloboda,Mešanović Ema,ema mesanovic,S,Setter
+52,2026-27,229,OK Sloboda,Vrabac Nudžejma,nudzejma vrabac,OH,Wing-spiker
+52,2026-27,229,OK Sloboda,Baručija Elma,barucija elma,L,Libero
+52,2026-27,229,OK Sloboda,Đapa Ilić Tamara,apa ilic tamara,S,Setter
+52,2026-27,230,UOK Banja Luka Volej,Benić Sara,benic sara,L,Libero
+52,2026-27,230,UOK Banja Luka Volej,Albijanić Emilija,albijanic emilija,MB,Middle-blocker
+52,2026-27,230,UOK Banja Luka Volej,Perić Nadja,nadja peric,MB,Middle-blocker
+52,2026-27,230,UOK Banja Luka Volej,Plavšić Lana,lana plavsic,OH,Wing-spiker
+52,2026-27,230,UOK Banja Luka Volej,Peulić Aleksandra,aleksandra peulic,S,Setter
+52,2026-27,230,UOK Banja Luka Volej,Popović Milica,milica popovic,L,Libero
+52,2026-27,230,UOK Banja Luka Volej,Torović Marija,marija torovic,S,Setter
+52,2026-27,230,UOK Banja Luka Volej,Samardžić Jovana,jovana samardzic,OH,Wing-spiker
+52,2026-27,230,UOK Banja Luka Volej,Bratić Sofija,bratic sofija,OH,Wing-spiker
+52,2026-27,230,UOK Banja Luka Volej,Šantić Andrea,andrea santic,L,Libero
+52,2026-27,230,UOK Banja Luka Volej,Vidović Nadja,nadja vidovic,OH,Wing-spiker
+52,2026-27,230,UOK Banja Luka Volej,Moravac Maja,maja moravac,OH,Wing-spiker
+52,2026-27,230,UOK Banja Luka Volej,Gašić Katarina,gasic katarina,OH,Wing-spiker
+52,2026-27,230,UOK Banja Luka Volej,Bundalo Minja,bundalo minja,S,Setter
+52,2026-27,230,UOK Banja Luka Volej,Zeljković Teodora,teodora zeljkovic,OPP,Opposite
+52,2026-27,230,UOK Banja Luka Volej,Vulić Katarina,katarina vulic,OPP,Opposite
+52,2026-27,230,UOK Banja Luka Volej,Momčičević Mihaela,mihaela momcicevic,OH,Wing-spiker
+52,2026-27,230,UOK Banja Luka Volej,Vrućinić Ivana,ivana vrucinic,L,Libero
+52,2026-27,230,UOK Banja Luka Volej,Kežić Mirna,kezic mirna,S,Setter
+52,2026-27,230,UOK Banja Luka Volej,Glišić Nikolina,glisic nikolina,MB,Middle-blocker
+52,2026-27,231,OK Kula Gradačac,Stević Jovana,jovana stevic,MB,Middle-blocker
+52,2026-27,231,OK Kula Gradačac,Jusufbašić Sara,jusufbasic sara,S,Setter
+52,2026-27,231,OK Kula Gradačac,Lugonja Svjetlana,lugonja svjetlana,OH,Wing-spiker
+52,2026-27,231,OK Kula Gradačac,Davidović Ana,ana davidovic,S,Setter
+52,2026-27,231,OK Kula Gradačac,Pirić Ajla,ajla piric,OPP,Opposite
+52,2026-27,231,OK Kula Gradačac,Golać Admira,admira golac,L,Libero
+52,2026-27,231,OK Kula Gradačac,Gibić Sabina,gibic sabina,MB,Middle-blocker
+52,2026-27,231,OK Kula Gradačac,Hadžidedić Merima,hadzidedic merima,OH,Wing-spiker
+52,2026-27,231,OK Kula Gradačac,Stanić Marina Ivona,ivona marina stanic,MB,Middle-blocker
+52,2026-27,231,OK Kula Gradačac,Kovačević Elena,elena kovacevic,MB,Middle-blocker
+52,2026-27,231,OK Kula Gradačac,Kenjalo Duška,duska kenjalo,OPP,Opposite
+52,2026-27,231,OK Kula Gradačac,Čosić Lejla,cosic lejla,L,Libero
+52,2026-27,231,OK Kula Gradačac,Nedeljković Đurđa,nedeljkovic ura,OH,Wing-spiker
+52,2026-27,231,OK Kula Gradačac,Jašarević Lejla,jasarevic lejla,OH,Wing-spiker
+52,2026-27,231,OK Kula Gradačac,Kukilo Mia,kukilo mia,OH,Wing-spiker
+52,2026-27,232,OK Goražde,Obuča Džana,dzana obuca,MB,Middle-blocker
+52,2026-27,232,OK Goražde,Vesnić Ajla,ajla vesnic,MB,Middle-blocker
+52,2026-27,232,OK Goražde,Žigo Amna,amna zigo,OH,Wing-spiker
+52,2026-27,232,OK Goražde,Kapuran Marina,kapuran marina,OH,Wing-spiker
+52,2026-27,232,OK Goražde,Cicović Marija,cicovic marija,S,Setter
+52,2026-27,232,OK Goražde,Obarčanin Ajla,ajla obarcanin,S,Setter
+52,2026-27,232,OK Goražde,Dragolj Adna,adna dragolj,MB,Middle-blocker
+52,2026-27,232,OK Goražde,Djana Hana,djana hana,OH,Wing-spiker
+52,2026-27,232,OK Goražde,Pjano Ajna,ajna pjano,OPP,Opposite
+52,2026-27,232,OK Goražde,Vrećo Tamara,tamara vreco,S,Setter
+52,2026-27,232,OK Goražde,Pozder Ema,ema pozder,OPP,Opposite
+52,2026-27,232,OK Goražde,Kadić Adna,adna kadic,L,Libero
+52,2026-27,232,OK Goražde,Kazagić Lamija,kazagic lamija,OH,Wing-spiker
+52,2026-27,232,OK Goražde,Koranjić Vanja,koranjic vanja,OH,Wing-spiker
+52,2026-27,232,OK Goražde,Drljević Hena,drljevic hena,L,Libero
+52,2026-27,232,OK Goražde,Hodo Naida,hodo naida,S,Setter
+52,2026-27,233,ŽOK Igman,Zilić Nejra,nejra zilic,OH,Wing-spiker
+52,2026-27,233,ŽOK Igman,Taći Selma,selma taci,MB,Middle-blocker
+52,2026-27,233,ŽOK Igman,Poturak Amra,amra poturak,S,Setter
+52,2026-27,233,ŽOK Igman,Smailagić Sara,sara smailagic,L,Libero
+52,2026-27,233,ŽOK Igman,Tupković Amila,amila tupkovic,OH,Wing-spiker
+52,2026-27,233,ŽOK Igman,Klačar Katarina,katarina klacar,L,Libero
+52,2026-27,233,ŽOK Igman,Bezdrob Mia,bezdrob mia,OH,Wing-spiker
+52,2026-27,233,ŽOK Igman,Hadžović Hena,hadzovic hena,OH,Wing-spiker
+52,2026-27,233,ŽOK Igman,Miletić Kai,kai miletic,OH,Wing-spiker
+52,2026-27,233,ŽOK Igman,Mandžukić Amra,amra mandzukic,OPP,Opposite
+52,2026-27,233,ŽOK Igman,Turković Kanita,kanita turkovic,L,Libero
+52,2026-27,233,ŽOK Igman,Harbaš Merima,harbas merima,MB,Middle-blocker
+52,2026-27,233,ŽOK Igman,Mešanović Sara,mesanovic sara,S,Setter
+52,2026-27,233,ŽOK Igman,Bajramović Sarah,bajramovic sarah,OH,Wing-spiker
+52,2026-27,233,ŽOK Igman,Lučić Lana,lana lucic,OPP,Opposite
+52,2026-27,233,ŽOK Igman,Lučić Sara,lucic sara,MB,Middle-blocker
+52,2026-27,233,ŽOK Igman,Soknić Anđela,anela soknic,MB,Middle-blocker
+52,2026-27,244,ŽOK Leotar,Đačić Anđela,acic anela,OPP,Opposite
+52,2026-27,244,ŽOK Leotar,Simun Ksenija,ksenija simun,OH,Wing-spiker
+52,2026-27,244,ŽOK Leotar,Radović Marija,marija radovic,S,Setter
+52,2026-27,244,ŽOK Leotar,Danilović Jovana,danilovic jovana,S,Setter
+52,2026-27,244,ŽOK Leotar,Mavrak Marija,marija mavrak,S,Setter
+52,2026-27,244,ŽOK Leotar,Milojević Sara,milojevic sara,OH,Wing-spiker
+52,2026-27,244,ŽOK Leotar,Dursun Jana,dursun jana,OH,Wing-spiker
+52,2026-27,244,ŽOK Leotar,Kurdulija Isidora,isidora kurdulija,L,Libero
+52,2026-27,244,ŽOK Leotar,Drapić Nadja,drapic nadja,OH,Wing-spiker
+52,2026-27,244,ŽOK Leotar,Đajić Jovana,ajic jovana,L,Libero
+52,2026-27,244,ŽOK Leotar,Albijanić Nikolina,albijanic nikolina,OH,Wing-spiker
+52,2026-27,244,ŽOK Leotar,Ambulija Teodora,ambulija teodora,L,Libero
+52,2026-27,244,ŽOK Leotar,Đurica Anja,anja urica,MB,Middle-blocker
+52,2026-27,244,ŽOK Leotar,Radović Anastasija,anastasija radovic,OH,Wing-spiker
+52,2026-27,244,ŽOK Leotar,Pejović Anđela,anela pejovic,OH,Wing-spiker
+52,2026-27,244,ŽOK Leotar,Krivokapić Marija,krivokapic marija,MB,Middle-blocker
+52,2026-27,244,ŽOK Leotar,Kovač Marija,kovac marija,MB,Middle-blocker
+52,2026-27,244,ŽOK Leotar,Milićević Sunčica,milicevic suncica,OPP,Opposite
