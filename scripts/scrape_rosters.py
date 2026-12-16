@@ -41,20 +41,28 @@ def nkey(s):
     toks = re.findall(r"[a-z]+", s.lower())
     return " ".join(sorted(toks))
 
-# DataProject role strings (multi-language) -> our codes
+# DataProject role strings (many languages) -> our codes. Also used to cut the name off the
+# roster row (name sits before the position word). Keep multi-word keys for longest-match.
 ROLE = {
-    "libero": "L", "l": "L",
-    "setter": "S", "palleggiatore": "S", "palleggiatrice": "S", "sett": "S",
-    "opposite": "OPP", "opposto": "OPP", "opposta": "OPP", "diagonale": "OPP",
-    "wing-spiker": "OH", "wing spiker": "OH", "outside": "OH", "outside hitter": "OH",
-    "schiacciatore": "OH", "schiacciatrice": "OH", "spiker": "OH", "band": "OH",
-    "middle-blocker": "MB", "middle blocker": "MB", "middle": "MB", "centrale": "MB",
+    "libero": "L", "líbero": "L", "liberó": "L",
+    "setter": "S", "palleggiatore": "S", "palleggiatrice": "S", "nahrávač": "S", "nahrávačka": "S",
+    "colocador": "S", "colocadora": "S", "legger": "S", "zuspieler": "S", "feladó": "S", "rozehrávač": "S",
+    "opposite": "OPP", "opposto": "OPP", "opposta": "OPP", "diagonale": "OPP", "diagonal": "OPP",
+    "univerzální": "OPP", "univerzal": "OPP", "opuesto": "OPP", "opuesta": "OPP", "átló": "OPP",
+    "wing-spiker": "OH", "wing spiker": "OH", "outside hitter": "OH", "outside": "OH",
+    "schiacciatore": "OH", "schiacciatrice": "OH", "spiker": "OH", "smečař": "OH", "smečařka": "OH",
+    "receptor": "OH", "receptora": "OH", "punta": "OH", "kant": "OH", "außen": "OH", "aussen": "OH",
+    "ütő": "OH", "band": "OH",
+    "middle-blocker": "MB", "middle blocker": "MB", "middle": "MB", "centrale": "MB", "central": "MB",
+    "blokař": "MB", "blokařka": "MB", "midtblokker": "MB", "mitte": "MB", "blocker": "MB", "center": "MB",
 }
+# longest keys first so "middle blocker" matches before "middle", etc.
+ROLE_KEYS = sorted(ROLE, key=len, reverse=True)
+ROLE_PATTERN = "|".join(re.escape(k) for k in ROLE_KEYS)
 def map_role(txt):
     t = (txt or "").strip().lower()
-    if t in ROLE: return ROLE[t]
-    for k, v in ROLE.items():
-        if k in t: return v
+    for k in ROLE_KEYS:
+        if k in t: return ROLE[k]
     return None
 
 # JS: from a CompetitionHome page, collect {teamId, name}. The name sits in the anchor's
@@ -79,10 +87,12 @@ TEAMS_JS = """() => {
   return {out, dbg};
 }"""
 
-# JS: players are rendered as cards with an image named TeamPlayer_<teamid>_<playerid>.jpg,
-# and the card text holds "<number> <NAME> <ROLE> <height> cm <year>". No <a> links.
-ROSTER_JS = """() => {
-  const roleRe = /(Libero|Setter|Opposite|Opposto|Diagonale|Wing[- ]?spiker|Outside(?: hitter)?|Spiker|Schiacciatore|Schiacciatrice|Middle[- ]?blocker|Middle|Centrale|Palleggiator[ei]|Band)/i;
+# Players carry an image named TeamPlayer_<teamid>_<playerid>.jpg inside their card or table row.
+# The row text reads "<#> <NAME> <ROLE> <height> <year> ...". We climb to the row, strip the jersey
+# number, and cut the name off at the first role word (any language) OR the first digit — so the name
+# is language-independent and never includes the position or height.
+ROSTER_JS = ("""() => {
+  const roleRe = new RegExp('(' + __ROLE__ + ')', 'i');
   const rows = [], seen = new Set();
   let dbg = '';
   document.querySelectorAll('img[src*="TeamPlayer_"]').forEach(img => {
@@ -90,26 +100,29 @@ ROSTER_JS = """() => {
     if (!m) return;
     const pid = m[1];
     if (seen.has(pid)) return; seen.add(pid);
-    // climb to the smallest ancestor that looks like a single player card
+    // climb to the row/card: a <tr>, or the smallest ancestor with short self-contained text
     let el = img, cont = null;
     for (let i=0;i<8 && el;i++){ el = el.parentElement; if(!el) break;
-      const t = (el.innerText||'');
-      if (roleRe.test(t) && t.length < 240) { cont = el; break; }
+      const t = (el.innerText||'').trim();
+      if (!/[A-Za-z\\u00C0-\\u024F]{3,}/.test(t)) continue;   // need real name letters, not a number cell
+      if (el.tagName === 'TR') { cont = el; break; }
+      if (t.length < 160) { cont = el; break; }
     }
-    let name='', role='';
-    if (cont){
-      const txt = (cont.innerText||'').replace(/\\s+/g,' ').trim();
-      if (!dbg) dbg = txt.slice(0,200);
-      const rm = txt.match(roleRe); role = rm ? rm[1] : '';
-      let before = role ? txt.slice(0, txt.search(roleRe)) : txt;
-      before = before.replace(/Ends at.*$/i,'').replace(/Starts at.*$/i,'');  // drop transfer dates
-      before = before.replace(/^[-\\s]*\\d*\\s*/,'');           // drop leading "- " and jersey number
-      name = before.replace(/[^A-Za-z\\u00C0-\\u024F'’\\-\\. ]/g,' ').replace(/\\s+/g,' ').trim();
-    }
-    rows.push({pid, name, role});
+    if (!cont) cont = img.parentElement;
+    let txt = (cont.innerText||'').replace(/\\s+/g,' ').trim();
+    if (!dbg) dbg = txt.slice(0,200);
+    txt = txt.replace(/Ends at.*$/i,'').replace(/Starts at.*$/i,'');       // drop transfer notes
+    txt = txt.replace(/^[\\s#]*[-–]?\\s*\\d{0,3}\\s*/,'').replace(/^[\\s#\\-–]+/,''); // drop jersey #
+    const rm = txt.match(roleRe); const role = rm ? rm[0] : '';
+    let cut = txt.length;
+    if (rm) cut = Math.min(cut, txt.search(roleRe));
+    const dm = txt.match(/\\d/); if (dm) cut = Math.min(cut, txt.indexOf(dm[0]));
+    let name = txt.slice(0, cut).replace(/[^A-Za-z\\u00C0-\\u024F'’\\-\\. ]/g,' ').replace(/\\s+/g,' ').trim();
+    name = name.split(' ').slice(0,4).join(' ');                           // cap at 4 tokens
+    if (name.length >= 2) rows.push({pid, name, role});
   });
   return {rows, dbg};
-}"""
+}""").replace("__ROLE__", ROLE_PATTERN)
 
 # Team name from the team page itself (CompetitionHome anchors carry no text).
 TEAMNAME_JS = """() => {
