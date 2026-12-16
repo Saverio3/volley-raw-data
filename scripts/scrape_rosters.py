@@ -222,10 +222,15 @@ with sync_playwright() as p:
                     tid = list(teams.keys())[0]
                     pg.goto(f"https://{fed}-web.dataproject.com/CompetitionTeamDetails.aspx?TeamID={tid}&ID={cid}", wait_until="networkidle", timeout=90000)
                     pg.wait_for_timeout(2500)
+                    pg.wait_for_timeout(5000)
                     td = pg.evaluate(TEAM_DIAG)
                     print(f"=== {fed} TEAM {tid}: imgs_TeamPlayer={td['teamPlayerImgs']} allImgs={td['allImgs']} playerDetail={td['playerDetail']}")
-                    print(f"    sampleImgSrc={td['sampleImgSrc']}")
-                    print(f"    text='{td['textSample']}'")
+                    trt = pg.evaluate("""() => {
+                      const rr=[...document.querySelectorAll('tr.rgRow, tr.rgAltRow, [class*=rgRow]')];
+                      return {n:rr.length, texts:rr.slice(0,5).map(r=>(r.innerText||'').replace(/\\s+/g,' ').trim().slice(0,120))};
+                    }""")
+                    print(f"    TEAM rgRow n={trt['n']}")
+                    for t in trt['texts']: print(f"    trow='{t}'")
                 else:
                     print(f"=== {fed} TEAM: no teams found on home page")
                 # probe all-players page (source when team pages have no roster)
@@ -244,7 +249,11 @@ with sync_playwright() as p:
                     }""")
                     print(f"=== {fed} ALLPLAYERS: counts={ap['counts']} dataRows={ap['dataRows']} playerLinks={ap['playerLinks']}")
                     print(f"    head={ap['head']}")
-                    for s in ap['sample']: print(f"    row={s}")
+                    aprr = pg.evaluate("""() => {
+                      const rr=[...document.querySelectorAll('tr.rgRow, tr.rgAltRow, [class*=rgRow]')];
+                      return rr.slice(0,5).map(r=>(r.innerText||'').replace(/\\s+/g,' ').trim().slice(0,140));
+                    }""")
+                    for t in aprr: print(f"    aprow='{t}'")
                 except Exception as e:
                     print(f"=== {fed} ALLPLAYERS fail: {str(e)[:120]}")
             except Exception as e:
