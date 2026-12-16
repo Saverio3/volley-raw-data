@@ -19,7 +19,12 @@ CANON = ["surname","name","team","matches","sets","points","bp","wp",
  "a_err","a_ex","a_blocked","a_neg","a_pos","a_kill","a_exc_pct",
  "b_err","b_ex","b_half","b_neg","b_pos","b_point"]
 NUM = [c for c in CANON if c not in ("surname","name","team","r_pos_pct","r_exc_pct","a_exc_pct")]
-CC = {"greece": "gr", "italy": "it", "france": "fr", "poland": "pl", "turkey": "tr"}
+CC = {"greece": "gr", "italy": "it", "france": "fr", "poland": "pl", "turkey": "tr",
+      "serbia": "rs", "bulgaria": "bg", "spain": "es", "czechia": "cz", "croatia": "hr",
+      "portugal": "pt", "finland": "fi", "hungary": "hu", "slovakia": "sk", "romania": "ro",
+      "sweden": "se", "switzerland": "ch", "brazil": "br", "norway": "no", "latvia": "lv",
+      "lithuania": "lt", "iceland": "is", "israel": "il", "bosnia": "ba", "ukraine": "ua",
+      "germany": "de", "belgium": "be", "slovenia": "si", "estonia": "ee", "argentina": "ar"}
 MIN_ATT = 25
 def slug(s): return (re.sub(r"[^a-z0-9]+", "-", str(s).lower().strip()).strip("-")) or "x"
 def norm(s): return re.sub(r"\s+", " ", str(s).strip().lower())
@@ -63,7 +68,7 @@ jobs = []
 for key, entry in cfg.items():
     country, gender = key.rsplit("-", 1)
     lslug = f"{CC.get(country, country[:2])}-a1-{gender}"
-    lname = f"Volley League {'Women' if gender == 'women' else 'Men'}"
+    lname = f"{country.title()} — {'Women' if gender == 'women' else 'Men'}"
     for comp, seasons in entry["competitions"].items():
         if comp != "league": continue  # load league into the app; cups archived only for now
         for season, cid in seasons.items():
@@ -73,7 +78,7 @@ for key, entry in cfg.items():
 lslugs = list({j["lslug"] for j in jobs})
 for j in jobs[:]:
     rest("POST", "leagues", params={"on_conflict": "slug"},
-         body=[dict(slug=j["lslug"], name=j["lname"], country=j["country"][:2].upper(), gender=j["gender"], tier=1, strength_coefficient=1.0)],
+         body=[dict(slug=j["lslug"], name=j["lname"], country=CC.get(j["country"], j["country"][:2]).upper(), gender=j["gender"], tier=1, strength_coefficient=1.0)],
          prefer="resolution=merge-duplicates,return=minimal")
 lids = list({rest("GET", "leagues", params={"select": "id", "slug": f"eq.{s}"}).json()[0]["id"] for s in lslugs})
 old = list({x["player_id"] for x in rest("GET", "player_seasons", params={"select": "player_id", "league_id": f"in.({','.join(lids)})"}).json()})
@@ -97,7 +102,7 @@ for j in jobs:
     teams = sorted({team_of(r) for _, r in df.iterrows() if team_of(r)})
     club_id = {}
     if teams:
-        cb = {slug(t): dict(slug=f"{lslug}-{slug(t)}", name=t, country=j["country"][:2].upper(), league_id=lg) for t in teams}
+        cb = {slug(t): dict(slug=f"{lslug}-{slug(t)}", name=t, country=CC.get(j["country"], j["country"][:2]).upper(), league_id=lg) for t in teams}
         rest("POST", "clubs", params={"on_conflict": "slug"}, body=list(cb.values()), prefer="resolution=merge-duplicates,return=minimal")
         for c in rest("GET", "clubs", params={"select": "id,slug", "slug": f"in.{inlist(v['slug'] for v in cb.values())}"}).json():
             club_id[c["slug"]] = c["id"]
