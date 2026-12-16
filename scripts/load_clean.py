@@ -81,9 +81,14 @@ def load_roster(fed, cid, season):
     p = f"data/rosters/{fed}__{cid}__{season}.csv"
     if not os.path.exists(p): return {}
     out = {}
-    for _, r in pd.read_csv(p).iterrows():
+    df = pd.read_csv(p, dtype=str, keep_default_na=False)  # keep blanks as "", never NaN/"nan"
+    for _, r in df.iterrows():
         k = str(r.get("nkey") or "").strip()
-        if k: out[k] = (str(r["team"]).strip(), (str(r.get("pos") or "").strip() or None))
+        if not k: continue
+        team = str(r.get("team") or "").strip()
+        pos = str(r.get("pos") or "").strip()
+        pos = pos if pos in ("L", "OH", "MB", "OPP", "S") else None  # only valid codes
+        if team: out[k] = (team, pos)
     return out
 
 def infer_pos(att, blocks, rec, sets):
