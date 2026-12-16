@@ -18,6 +18,7 @@ ap.add_argument("--latest", action="store_true", help="only most recent season p
 args = ap.parse_args()
 
 cfg = {k: v for k, v in json.load(open("config.json")).items() if not k.startswith("_")}
+BADNAME = re.compile(r"league|championship|volley\s|women|men\b|serie|liga|division|\d{4}", re.I)
 
 def nkey(s):
     # accent-stripped, lowercased, sorted tokens -> order/case/accents don't matter when matching
@@ -41,18 +42,26 @@ def map_role(txt):
         if k in t: return v
     return None
 
-# JS: from a CompetitionHome page, collect {teamId, name} for each team.
+# JS: from a CompetitionHome page, collect {teamId, name}. The name sits in the anchor's
+# title, a child img alt/title, or the surrounding row — try all, longest wins.
 TEAMS_JS = """() => {
-  const out = {};
+  const out = {}, dbg = [];
   document.querySelectorAll('a[href*="CompetitionTeamDetails.aspx"]').forEach(a => {
     const m = a.href.match(/TeamID=(\\d+)/i); if (!m) return;
     const id = m[1];
-    let name = (a.getAttribute('title') || a.innerText || '').trim();
-    const img = a.querySelector('img'); if ((!name || name.length < 2) && img) name = (img.getAttribute('alt')||'').trim();
+    const img = a.querySelector('img');
+    const cands = [
+      (a.getAttribute('title')||'').trim(),
+      (a.innerText||'').trim(),
+      img ? (img.getAttribute('alt')||'').trim() : '',
+      img ? (img.getAttribute('title')||'').trim() : '',
+    ].filter(x => x && x.length>1 && x.length<60);
+    if (dbg.length<3) dbg.push({id, cands});
+    const name = cands.sort((x,y)=>y.length-x.length)[0] || '';
     if (name && (!out[id] || out[id].length < name.length)) out[id] = name;
-    else if (!out[id]) out[id] = name || '';
+    else if (!(id in out)) out[id] = name;
   });
-  return out;
+  return {out, dbg};
 }"""
 
 # JS: players are rendered as cards with an image named TeamPlayer_<teamid>_<playerid>.jpg,
@@ -127,8 +136,10 @@ with sync_playwright() as p:
         try:
             pg.goto(f"https://{fed}-web.dataproject.com/CompetitionHome.aspx?ID={cid}",
                     wait_until="networkidle", timeout=90000)
-            pg.wait_for_timeout(1500)
-            teams = pg.evaluate(TEAMS_JS)  # {teamid: name}
+            pg.wait_for_timeout(3000)
+            tj = pg.evaluate(TEAMS_JS)
+            teams = tj.get("out", {})
+            print(f"  TEAMDBG {fed}/{cid}: {tj.get('dbg')}")
             rows = []; first = True
             for tid, tname in teams.items():
                 try:
@@ -137,10 +148,12 @@ with sync_playwright() as p:
                     pg.wait_for_timeout(1800)
                     res = pg.evaluate(ROSTER_JS)
                     players = res.get("rows", [])
-                    nm = pg.evaluate(TEAMNAME_JS)
-                    tn = (nm.get("pick") or tname or f"Team {tid}").strip()
+                    tn = (tname or "").strip()
+                    if not tn or BADNAME.search(tn):   # home-page name missing/looks like league -> ask the team page
+                        tn = (pg.evaluate(TEAMNAME_JS).get("pick") or "").strip()
+                    if not tn or BADNAME.search(tn): tn = f"Team {tid}"
                     if first:
-                        print(f"  DEBUG team='{tn}' cands={nm.get('cands')} title='{nm.get('title','')[:40]}' n={len(players)} card='{res.get('dbg','')[:110]}'"); first = False
+                        print(f"  DEBUG team='{tn}' n={len(players)} card='{res.get('dbg','')[:110]}'"); first = False
                     for pl in players:
                         if not pl["name"]: continue
                         rows.append(dict(cid=cid, season=season, teamid=tid, team=tn,
