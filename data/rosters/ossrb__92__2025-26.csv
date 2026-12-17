@@ -1,0 +1,207 @@
+cid,season,teamid,team,player,nkey,pos,role_raw
+92,2025-26,933,BEOGRAD,STOJANOVIC DUNJA,dunja stojanovic,,Ends
+92,2025-26,933,BEOGRAD,SAVIC SOFIJA,savic sofija,,Ends
+92,2025-26,933,BEOGRAD,KRSTIC KATARINA,katarina krstic,,Ends
+92,2025-26,933,BEOGRAD,DOBRAS MARIJA,dobras marija,,Ends
+92,2025-26,933,BEOGRAD,NIKOLIC TEODORA,nikolic teodora,,Ends
+92,2025-26,933,BEOGRAD,PEROVIC SANJA,perovic sanja,,Ends
+92,2025-26,933,BEOGRAD,STOJANOVIC MINA,mina stojanovic,,Ends
+92,2025-26,933,BEOGRAD,SILOBAD LENKA,lenka silobad,,Ends
+92,2025-26,933,BEOGRAD,JERINIC IVANA,ivana jerinic,,Ends
+92,2025-26,933,BEOGRAD,MARTIC ELENA,elena martic,,Ends
+92,2025-26,933,BEOGRAD,JANICIJEVIC LJILJANA,janicijevic ljiljana,,Ends
+92,2025-26,933,BEOGRAD,LUKIC PETRA,lukic petra,,Ends
+92,2025-26,933,BEOGRAD,LAZIC ALEKSANDRA,aleksandra lazic,,Ends
+92,2025-26,933,BEOGRAD,ALAVANJA TEODORA,alavanja teodora,,Ends
+92,2025-26,933,BEOGRAD,KRSTIC ELENA,elena krstic,,Ends
+92,2025-26,933,BEOGRAD,BLAGOJEVIC NADJA,blagojevic nadja,,Ends
+92,2025-26,933,BEOGRAD,STEFANOVIC ELENA,elena stefanovic,,Ends
+92,2025-26,933,BEOGRAD,JANICIJEVIC KRISTINA,janicijevic kristina,,Ends
+92,2025-26,933,BEOGRAD,POPOVIC MARINA,marina popovic,,Ends
+92,2025-26,933,BEOGRAD,PURTIC SARA,purtic sara,,Ends
+92,2025-26,936,CRVENA ZVEZDA (W) - Beograd,SIMIC TEA,simic tea,,Ends
+92,2025-26,936,CRVENA ZVEZDA (W) - Beograd,DOBRICANIN UNA,dobricanin una,,Ends
+92,2025-26,936,CRVENA ZVEZDA (W) - Beograd,JAKOVLJEVIC ISIDORA,isidora jakovljevic,,Ends
+92,2025-26,936,CRVENA ZVEZDA (W) - Beograd,STOJANOVIC TEA,stojanovic tea,,Ends
+92,2025-26,936,CRVENA ZVEZDA (W) - Beograd,MARKOVIC BOZICA,bozica markovic,,Ends
+92,2025-26,936,CRVENA ZVEZDA (W) - Beograd,DJORDJEVIC SOFIJA,djordjevic sofija,,Ends
+92,2025-26,936,CRVENA ZVEZDA (W) - Beograd,LUKIC NIKOLINA,lukic nikolina,,Ends
+92,2025-26,936,CRVENA ZVEZDA (W) - Beograd,STANKOVIC KATARINA,katarina stankovic,,Ends
+92,2025-26,936,CRVENA ZVEZDA (W) - Beograd,OBUCINA MAGDALENA,magdalena obucina,,Ends
+92,2025-26,936,CRVENA ZVEZDA (W) - Beograd,ANTONOVIC NADJA,antonovic nadja,,Ends
+92,2025-26,936,CRVENA ZVEZDA (W) - Beograd,MANESLOVIC ANDREA,andrea maneslovic,,Ends
+92,2025-26,936,CRVENA ZVEZDA (W) - Beograd,STANKOVIC MILANA,milana stankovic,,Ends
+92,2025-26,936,CRVENA ZVEZDA (W) - Beograd,POPADIC ANICA,anica popadic,,Ends
+92,2025-26,936,CRVENA ZVEZDA (W) - Beograd,SAVIC ANA,ana savic,,Ends
+92,2025-26,936,CRVENA ZVEZDA (W) - Beograd,JOVANOVIC MILICA,jovanovic milica,,Ends
+92,2025-26,936,CRVENA ZVEZDA (W) - Beograd,ZIGIC VISNJA,visnja zigic,,Ends
+92,2025-26,938,JEDINSTVO - Uzice,STUPAR TAMARA,stupar tamara,,Ends
+92,2025-26,938,JEDINSTVO - Uzice,MUSICKI SOFIJA,musicki sofija,,Ends
+92,2025-26,938,JEDINSTVO - Uzice,TOSIC ANDJELA,andjela tosic,,Ends
+92,2025-26,938,JEDINSTVO - Uzice,ISAILOVIC TEODORA,isailovic teodora,,Ends
+92,2025-26,938,JEDINSTVO - Uzice,MILIVOJEVIC EVGENIJA,evgenija milivojevic,,Ends
+92,2025-26,938,JEDINSTVO - Uzice,KOVACEVIC MILICA,kovacevic milica,,Ends
+92,2025-26,938,JEDINSTVO - Uzice,POPOVIC BOJANA,bojana popovic,,Ends
+92,2025-26,938,JEDINSTVO - Uzice,PRASCEVIC ANICA,anica prascevic,,Ends
+92,2025-26,938,JEDINSTVO - Uzice,VUKOVIC HELENA,helena vukovic,,Ends
+92,2025-26,938,JEDINSTVO - Uzice,NIKOLIC VIKTORIJA,nikolic viktorija,,Ends
+92,2025-26,938,JEDINSTVO - Uzice,BRKOVIC NEDA,brkovic neda,,Ends
+92,2025-26,938,JEDINSTVO - Uzice,LAZAREVIC VALENTINA,lazarevic valentina,,Ends
+92,2025-26,938,JEDINSTVO - Uzice,STANKOVIC ANDJELA,andjela stankovic,,Ends
+92,2025-26,938,JEDINSTVO - Uzice,NENADIC IVA,iva nenadic,,Ends
+92,2025-26,938,JEDINSTVO - Uzice,KURCUBIC MAGDALENA,kurcubic magdalena,,Ends
+92,2025-26,939,JEDINSTVO (W) - Stara Pazova,MIOVCIC ANJA,anja miovcic,,Ends
+92,2025-26,939,JEDINSTVO (W) - Stara Pazova,NANEVA DARINA,darina naneva,,Ends
+92,2025-26,939,JEDINSTVO (W) - Stara Pazova,LAKICEVIC MASA,lakicevic masa,,Ends
+92,2025-26,939,JEDINSTVO (W) - Stara Pazova,TASIC MIONA,miona tasic,,Ends
+92,2025-26,939,JEDINSTVO (W) - Stara Pazova,PUNISIC JOVANA,jovana punisic,,Ends
+92,2025-26,939,JEDINSTVO (W) - Stara Pazova,GAGIC KATARINA,gagic katarina,,Ends
+92,2025-26,939,JEDINSTVO (W) - Stara Pazova,PAVLOVIC JANA,jana pavlovic,,Ends
+92,2025-26,939,JEDINSTVO (W) - Stara Pazova,ZUBIC ANJA,anja zubic,,Ends
+92,2025-26,939,JEDINSTVO (W) - Stara Pazova,CVETKOVIC TIJANA,cvetkovic tijana,,Ends
+92,2025-26,939,JEDINSTVO (W) - Stara Pazova,KLOPIC EMA,ema klopic,,Ends
+92,2025-26,939,JEDINSTVO (W) - Stara Pazova,STJEPOVIC KAJA,kaja stjepovic,,Ends
+92,2025-26,939,JEDINSTVO (W) - Stara Pazova,KUKILO ANDJELA,andjela kukilo,,Ends
+92,2025-26,939,JEDINSTVO (W) - Stara Pazova,KNEZEVIC ALEKSANDRA,aleksandra knezevic,,Ends
+92,2025-26,939,JEDINSTVO (W) - Stara Pazova,TURKOVIC INA,ina turkovic,,Ends
+92,2025-26,941,LESKOVAC 98 - Leskovac,KOJADINOVIC JELISAVETA,jelisaveta kojadinovic,,Ends
+92,2025-26,941,LESKOVAC 98 - Leskovac,DJORDJEVIC SOFIJA,djordjevic sofija,,Ends
+92,2025-26,941,LESKOVAC 98 - Leskovac,GROZDANOVIC NINA,grozdanovic nina,,Ends
+92,2025-26,941,LESKOVAC 98 - Leskovac,JOVANOVIC TIJANA,jovanovic tijana,,Ends
+92,2025-26,941,LESKOVAC 98 - Leskovac,STANOJEVIC ANDREA,andrea stanojevic,,Ends
+92,2025-26,941,LESKOVAC 98 - Leskovac,DJUKIC MILICA,djukic milica,,Ends
+92,2025-26,941,LESKOVAC 98 - Leskovac,TOUMI EYA,eya toumi,,Ends
+92,2025-26,941,LESKOVAC 98 - Leskovac,STANKOVIC NINA,nina stankovic,,Ends
+92,2025-26,941,LESKOVAC 98 - Leskovac,TOSIC MILA,mila tosic,,Ends
+92,2025-26,941,LESKOVAC 98 - Leskovac,BOZOVIC ANDJELIJA,andjelija bozovic,,Ends
+92,2025-26,941,LESKOVAC 98 - Leskovac,KOJADINOVIC LARA,kojadinovic lara,,Ends
+92,2025-26,941,LESKOVAC 98 - Leskovac,CVETKOVIC ISIDORA,cvetkovic isidora,,Ends
+92,2025-26,941,LESKOVAC 98 - Leskovac,STOJANOVIC JANA,jana stojanovic,,Ends
+92,2025-26,942,OMLADINAC - Novi Banovci,MICIC NIKOLINA,micic nikolina,,Ends
+92,2025-26,942,OMLADINAC - Novi Banovci,TADIC ANDJELIJA,andjelija tadic,,Ends
+92,2025-26,942,OMLADINAC - Novi Banovci,VUKCEVIC KRISTINA,kristina vukcevic,,Ends
+92,2025-26,942,OMLADINAC - Novi Banovci,SOLESA MIA,mia solesa,,Ends
+92,2025-26,942,OMLADINAC - Novi Banovci,RANITOVIC MAGDALENA,magdalena ranitovic,,Ends
+92,2025-26,942,OMLADINAC - Novi Banovci,BATEZ LANA,batez lana,,Ends
+92,2025-26,942,OMLADINAC - Novi Banovci,ZIVOJINOVIC ANJA,anja zivojinovic,,Ends
+92,2025-26,942,OMLADINAC - Novi Banovci,VUJICIC DJRUDJA,djrudja vujicic,,Ends
+92,2025-26,942,OMLADINAC - Novi Banovci,STANKOVIC MIA,mia stankovic,,Ends
+92,2025-26,942,OMLADINAC - Novi Banovci,KOKEZA NADJA,kokeza nadja,,Ends
+92,2025-26,942,OMLADINAC - Novi Banovci,DJORIC TEODORA,djoric teodora,,Ends
+92,2025-26,942,OMLADINAC - Novi Banovci,STOJANOVIC SONJA,sonja stojanovic,,Ends
+92,2025-26,942,OMLADINAC - Novi Banovci,MITROVIC STASA,mitrovic stasa,,Ends
+92,2025-26,942,OMLADINAC - Novi Banovci,BARJAKTAROVIC DUSANKA,barjaktarovic dusanka,,Ends
+92,2025-26,942,OMLADINAC - Novi Banovci,MACKOVIC PETRA,mackovic petra,,Ends
+92,2025-26,942,OMLADINAC - Novi Banovci,NADJFEJI NADJA,nadja nadjfeji,,Ends
+92,2025-26,943,PARTIZAN CBS,IVANOVIC TARA,ivanovic tara,,Ends
+92,2025-26,943,PARTIZAN CBS,BOZAR EMILIJA,bozar emilija,,Ends
+92,2025-26,943,PARTIZAN CBS,KOKOLJ JELENA,jelena kokolj,,Ends
+92,2025-26,943,PARTIZAN CBS,PEJOVIC ANNA,anna pejovic,,Ends
+92,2025-26,943,PARTIZAN CBS,DACIC TAMARA,dacic tamara,,Ends
+92,2025-26,943,PARTIZAN CBS,VRCELJ MASA,masa vrcelj,,Ends
+92,2025-26,943,PARTIZAN CBS,RELJIC MASA,masa reljic,,Ends
+92,2025-26,943,PARTIZAN CBS,BABIC MAGDALENA,babic magdalena,,Ends
+92,2025-26,943,PARTIZAN CBS,MIHAJLOVIC ANJA,anja mihajlovic,,Ends
+92,2025-26,943,PARTIZAN CBS,MALINIC LOLA,lola malinic,,Ends
+92,2025-26,943,PARTIZAN CBS,VUKIC MIA,mia vukic,,Ends
+92,2025-26,943,PARTIZAN CBS,PERIC KSENIJA,ksenija peric,,Ends
+92,2025-26,943,PARTIZAN CBS,VRCELJ TIJANA,tijana vrcelj,,Ends
+92,2025-26,943,PARTIZAN CBS,VUCUROVIC LARA,lara vucurovic,,Ends
+92,2025-26,943,PARTIZAN CBS,JOVANOVIC DUSICA,dusica jovanovic,,Ends
+92,2025-26,943,PARTIZAN CBS,PRELO ZOJA,prelo zoja,,Ends
+92,2025-26,944,RADNICKI BLASTERS - Beograd,ILIC MARIJA,ilic marija,,Ends
+92,2025-26,944,RADNICKI BLASTERS - Beograd,DJAN ANDJELA,andjela djan,,Ends
+92,2025-26,944,RADNICKI BLASTERS - Beograd,MARKOVIC LENKA,lenka markovic,,Ends
+92,2025-26,944,RADNICKI BLASTERS - Beograd,MANYANG AFEDO,afedo manyang,,Ends
+92,2025-26,944,RADNICKI BLASTERS - Beograd,MANASIJEVIC MILA,manasijevic mila,,Ends
+92,2025-26,944,RADNICKI BLASTERS - Beograd,VLAHOVIC MILA,mila vlahovic,,Ends
+92,2025-26,944,RADNICKI BLASTERS - Beograd,KURCUBIC MAGDALENA,kurcubic magdalena,,Ends
+92,2025-26,944,RADNICKI BLASTERS - Beograd,GASIC NINA,gasic nina,,Ends
+92,2025-26,944,RADNICKI BLASTERS - Beograd,DIMIC ANA,ana dimic,,Ends
+92,2025-26,944,RADNICKI BLASTERS - Beograd,ZVEZDIC KSENIJA,ksenija zvezdic,,Ends
+92,2025-26,944,RADNICKI BLASTERS - Beograd,MLADENOVIC LENA,lena mladenovic,,Ends
+92,2025-26,944,RADNICKI BLASTERS - Beograd,ZEKOVIC PETRA,petra zekovic,,Ends
+92,2025-26,944,RADNICKI BLASTERS - Beograd,STOJIC JELENA,jelena stojic,,Ends
+92,2025-26,944,RADNICKI BLASTERS - Beograd,MILOJEVIC TIJANA,milojevic tijana,,Ends
+92,2025-26,944,RADNICKI BLASTERS - Beograd,TOMOVIC ANDREA,andrea tomovic,,Ends
+92,2025-26,944,RADNICKI BLASTERS - Beograd,SIMIC JOVANA,jovana simic,,Ends
+92,2025-26,944,RADNICKI BLASTERS - Beograd,RISTIC NADJA,nadja ristic,,Ends
+92,2025-26,944,RADNICKI BLASTERS - Beograd,ZIGIC MILICA,milica zigic,,Ends
+92,2025-26,944,RADNICKI BLASTERS - Beograd,MILENTIJEVIC ANA,ana milentijevic,,Ends
+92,2025-26,945,SPARTAK - Subotica (W),BERAR UNA,berar una,,Ends
+92,2025-26,945,SPARTAK - Subotica (W),BUGARCIC LENA,bugarcic lena,,Ends
+92,2025-26,945,SPARTAK - Subotica (W),VELJKOVIC MILICA,milica veljkovic,,Ends
+92,2025-26,945,SPARTAK - Subotica (W),VUJOVIC NINA,nina vujovic,,Ends
+92,2025-26,945,SPARTAK - Subotica (W),MARINKOVIC ANDJELA,andjela marinkovic,,Ends
+92,2025-26,945,SPARTAK - Subotica (W),MILOSAVLJEVIC HANA,hana milosavljevic,,Ends
+92,2025-26,945,SPARTAK - Subotica (W),JANJATOVIC MILICA,janjatovic milica,,Ends
+92,2025-26,945,SPARTAK - Subotica (W),ZDJELAR DUSKA,duska zdjelar,,Ends
+92,2025-26,945,SPARTAK - Subotica (W),POPOVIC ANA,ana popovic,,Ends
+92,2025-26,945,SPARTAK - Subotica (W),PAVLOVIC ANDJELA,andjela pavlovic,,Ends
+92,2025-26,945,SPARTAK - Subotica (W),POPOVIC SANJA,popovic sanja,,Ends
+92,2025-26,945,SPARTAK - Subotica (W),STANKOVIC MASA,masa stankovic,,Ends
+92,2025-26,945,SPARTAK - Subotica (W),DJUKANOVIC ELENA,djukanovic elena,,Ends
+92,2025-26,945,SPARTAK - Subotica (W),JELACA NIKOL,jelaca nikol,,Ends
+92,2025-26,946,SREM -Sremska Mitrovica,CONCEICAO LINDAMARA,conceicao lindamara,,Ends
+92,2025-26,946,SREM -Sremska Mitrovica,MIHAJLOVIC MINA,mihajlovic mina,,Ends
+92,2025-26,946,SREM -Sremska Mitrovica,GRABIC DUNJA,dunja grabic,,Ends
+92,2025-26,946,SREM -Sremska Mitrovica,KAPRIC IVA,iva kapric,,Ends
+92,2025-26,946,SREM -Sremska Mitrovica,BABALJ MARIJA,babalj marija,,Ends
+92,2025-26,946,SREM -Sremska Mitrovica,RNJAK LANA,lana rnjak,,Ends
+92,2025-26,946,SREM -Sremska Mitrovica,MILOSEVIC JANA,jana milosevic,,Ends
+92,2025-26,946,SREM -Sremska Mitrovica,SUSIC MARIJA,marija susic,,Ends
+92,2025-26,946,SREM -Sremska Mitrovica,STANKOVIC DUNJA,dunja stankovic,,Ends
+92,2025-26,946,SREM -Sremska Mitrovica,KRSMANOVIC SARA,krsmanovic sara,,Ends
+92,2025-26,946,SREM -Sremska Mitrovica,PETROVIC MATEA,matea petrovic,,Ends
+92,2025-26,946,SREM -Sremska Mitrovica,DRAGOVIC NADA,dragovic nada,,Ends
+92,2025-26,946,SREM -Sremska Mitrovica,BOJIC ANGELINA,angelina bojic,,Ends
+92,2025-26,946,SREM -Sremska Mitrovica,SKOCAJIC TEODORA,skocajic teodora,,Ends
+92,2025-26,948,TENT - Obrenovac,CIRIC MIA,ciric mia,,Ends
+92,2025-26,948,TENT - Obrenovac,CARIC SOFIJA,caric sofija,,Ends
+92,2025-26,948,TENT - Obrenovac,PEJAKOVIC MASA,masa pejakovic,,Ends
+92,2025-26,948,TENT - Obrenovac,DROBNJAK ANA,ana drobnjak,,Ends
+92,2025-26,948,TENT - Obrenovac,LUKOVIC JELENA,jelena lukovic,,Ends
+92,2025-26,948,TENT - Obrenovac,ANDRIC DANIJELA,andric danijela,,Ends
+92,2025-26,948,TENT - Obrenovac,MILJEVIC TAMARA,miljevic tamara,,Ends
+92,2025-26,948,TENT - Obrenovac,CVETKOVIC JOVANA,cvetkovic jovana,,Ends
+92,2025-26,948,TENT - Obrenovac,SAJIC NEVENA,nevena sajic,,Ends
+92,2025-26,948,TENT - Obrenovac,BOGOJEVIC ANASTASIJA,anastasija bogojevic,,Ends
+92,2025-26,948,TENT - Obrenovac,DRASKOVIC MINJA,draskovic minja,,Ends
+92,2025-26,948,TENT - Obrenovac,CIKUC-DEANS NATASA,cikuc deans natasa,,Ends
+92,2025-26,948,TENT - Obrenovac,STANIMIROVIC JELENA,jelena stanimirovic,,Ends
+92,2025-26,948,TENT - Obrenovac,CIKUC-DEANS NADJA,cikuc deans nadja,,Ends
+92,2025-26,948,TENT - Obrenovac,ZAKIC EMILIJA,emilija zakic,,Ends
+92,2025-26,948,TENT - Obrenovac,GOCANIN BOJANA,bojana gocanin,,Ends
+92,2025-26,949,UB - Ub,MIHAJLOVIC ANA,ana mihajlovic,,Ends
+92,2025-26,949,UB - Ub,RODIC ISIDORA,isidora rodic,,Ends
+92,2025-26,949,UB - Ub,RISTANOVIC BOJANA,bojana ristanovic,,Ends
+92,2025-26,949,UB - Ub,KNEZEVIC MASA,knezevic masa,,Ends
+92,2025-26,949,UB - Ub,DJORDJEVIC ALEKSANDRA,aleksandra djordjevic,,Ends
+92,2025-26,949,UB - Ub,MARJANOVIC NEVENA,marjanovic nevena,,Ends
+92,2025-26,949,UB - Ub,SALIHOVIC ANJA,anja salihovic,,Ends
+92,2025-26,949,UB - Ub,VESELINOVIC ANDJELA,andjela veselinovic,,Ends
+92,2025-26,949,UB - Ub,BAJUNOVIC ALEKSANDRA,aleksandra bajunovic,,Ends
+92,2025-26,949,UB - Ub,MITROVIC MARIJA,marija mitrovic,,Ends
+92,2025-26,949,UB - Ub,BRENDA FERRER,brenda ferrer,,Ends
+92,2025-26,949,UB - Ub,CELIC BOJANA,bojana celic,,Ends
+92,2025-26,949,UB - Ub,MITROVIC ANA,ana mitrovic,,Ends
+92,2025-26,949,UB - Ub,RODIC KATARINA,katarina rodic,,Ends
+92,2025-26,949,UB - Ub,MARTIC DUNJA,dunja martic,,Ends
+92,2025-26,949,UB - Ub,MARTINIUC ALIONA,aliona martiniuc,,Ends
+92,2025-26,949,UB - Ub,SRECKOVIC NADJA,nadja sreckovic,,Ends
+92,2025-26,950,ZELEZNICAR - Lajkovac,RACHEVA EMILETA,emileta racheva,,Ends
+92,2025-26,950,ZELEZNICAR - Lajkovac,STANOJEVIC MINA,mina stanojevic,,Ends
+92,2025-26,950,ZELEZNICAR - Lajkovac,KOROLIJA JANA,jana korolija,,Ends
+92,2025-26,950,ZELEZNICAR - Lajkovac,BURKA MILICA,burka milica,,Ends
+92,2025-26,950,ZELEZNICAR - Lajkovac,ZORIC MARIJA,marija zoric,,Ends
+92,2025-26,950,ZELEZNICAR - Lajkovac,KITIPOVA LORA,kitipova lora,,Ends
+92,2025-26,950,ZELEZNICAR - Lajkovac,PAKIC STEFANA,pakic stefana,,Ends
+92,2025-26,950,ZELEZNICAR - Lajkovac,SAKRADZIJA SARA,sakradzija sara,,Ends
+92,2025-26,950,ZELEZNICAR - Lajkovac,LUKIC KATARINA,katarina lukic,,Ends
+92,2025-26,950,ZELEZNICAR - Lajkovac,KOSTADINOVIC ADRIANA,adriana kostadinovic,,Ends
+92,2025-26,950,ZELEZNICAR - Lajkovac,KOPRIVICA MILENA,koprivica milena,,Ends
+92,2025-26,950,ZELEZNICAR - Lajkovac,KOROLIJA DRAGANA,dragana korolija,,Ends
+92,2025-26,950,ZELEZNICAR - Lajkovac,FILIPOVIC VASJA,filipovic vasja,,Ends
+92,2025-26,950,ZELEZNICAR - Lajkovac,ZIVANOVIC MILICA,milica zivanovic,,Ends
+92,2025-26,950,ZELEZNICAR - Lajkovac,JONJEV ANA-MARIJA,ana jonjev marija,,Ends
+92,2025-26,950,ZELEZNICAR - Lajkovac,SAVIC VANJA,savic vanja,,Ends
