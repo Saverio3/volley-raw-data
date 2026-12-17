@@ -6,6 +6,10 @@ on:
         description: "Probe mode"
         type: boolean
         default: false
+      api:
+        description: "API explore mode"
+        type: boolean
+        default: false
 permissions:
   contents: read
 jobs:
@@ -21,4 +25,4 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install -q playwright && python -m playwright install --with-deps chromium
-      - run: python scripts/scrape_korea.py ${{ inputs.probe && '--probe' || '' }}
+      - run: python scripts/scrape_korea.py ${{ inputs.api && '--api' || (inputs.probe && '--probe' || '') }}

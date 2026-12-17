@@ -1,7 +1,31 @@
 """KOVO (Korea V-League) recon — www.kovo.co.kr. --probe tests access + finds stats/record URLs."""
 import re, argparse, urllib.request, gzip
-ap = argparse.ArgumentParser(); ap.add_argument("--probe", action="store_true"); args = ap.parse_args()
+ap = argparse.ArgumentParser(); ap.add_argument("--probe", action="store_true"); ap.add_argument("--api", action="store_true"); args = ap.parse_args()
 BASE = "https://www.kovo.co.kr"
+API = "https://user-api.kovo.co.kr"
+
+def api_get(path):
+    req = urllib.request.Request(API + path, headers={
+        "User-Agent": UA, "Accept": "application/json", "Origin": "https://www.kovo.co.kr",
+        "Referer": "https://www.kovo.co.kr/", "Accept-Language": "ko,en"})
+    r = urllib.request.urlopen(req, timeout=30); raw = r.read()
+    if r.headers.get("Content-Encoding") == "gzip": raw = gzip.decompress(raw)
+    return r.status, raw.decode("utf-8", "ignore")
+
+def api_probe():
+    import json as _j
+    for path in ["/menus", "/sites", "/sites?type=CLUB"]:
+        try:
+            st, body = api_get(path)
+            try:
+                d = _j.loads(body); s = _j.dumps(d, ensure_ascii=False)
+                print(f"\n=== {path} [{st}] len={len(body)} ===")
+                print(s[:1400])
+            except Exception:
+                print(f"{path} [{st}] non-json: {body[:200]}")
+        except Exception as e:
+            print(f"{path}: ERR {str(e)[:100]}")
+    print("API PROBE DONE")
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36"
 
 def get(url):
@@ -45,4 +69,5 @@ def probe():
                 seen.add(k); print(f"    [{st}] {ct} {u[:120]}")
         b.close(); print("PROBE DONE")
 
-if args.probe: probe()
+if args.api: api_probe()
+elif args.probe: probe()
