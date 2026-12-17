@@ -46,7 +46,21 @@ def pw_probe():
     with sync_playwright() as p:
         b = p.chromium.launch(headless=True)
         pg = b.new_page(extra_http_headers={"Accept-Language": "en"})
-        for p_ in ["/en/sv_women/player/detail/4076", "/en/sv_men/team/detail/268", "/en/sv_women/"]:
+        # First: render the live /en/ root and dump its actual nav + link patterns
+        try:
+            pg.goto(BASE + "/en/", wait_until="networkidle", timeout=60000); pg.wait_for_timeout(3500)
+            root = pg.evaluate("""() => {
+              const hrefs=[...document.querySelectorAll('a')].map(a=>a.getAttribute('href')||'').filter(Boolean);
+              const pat=[...new Set(hrefs.map(h=>h.replace(/\\d+/g,'N')))].filter(h=>/player|team|club|stat|rank|standing|schedule|sv_|v_/i.test(h));
+              const nav=[...document.querySelectorAll('nav a, header a')].map(a=>(a.innerText||'').trim()+'='+(a.getAttribute('href')||'')).filter(x=>x.length>1).slice(0,25);
+              return {totalLinks:hrefs.length, patterns:pat.slice(0,30), nav};
+            }""")
+            print(f"/en/ ROOT: links={root['totalLinks']}")
+            for p2 in root["patterns"]: print(f"    pat {p2}")
+            for n in root["nav"]: print(f"    nav {n}")
+        except Exception as e:
+            print(f"/en/ root ERR {str(e)[:100]}")
+        for p_ in []:
             try:
                 resp = pg.goto(BASE + p_, wait_until="networkidle", timeout=60000)
                 pg.wait_for_timeout(2500)
