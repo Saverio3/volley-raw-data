@@ -55,6 +55,8 @@ JP_ALIAS = {
     "QUEENSEIS KARIYA": "ALEEZA AICHI",
     "Aranmare YAMAGATA": "Aranmare AKITA SHONAI",
     "KUROBE AQUA FAIRIES": "KUROBE AQUAFAIRIES TOYAMA",
+    "SUNTORY Sunbirds": "SUNTORY SUNBIRDS OSAKA",
+    "VC NAGANO TRIDENTS": "SHINSHU MATSUMOTO TRIDENTS",
 }
 rows = [json.loads(l) for l in open("data/japan/rows.jsonl") if l.strip()]
 for r in rows:
