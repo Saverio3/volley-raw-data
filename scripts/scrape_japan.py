@@ -83,6 +83,7 @@ def scrape():
                 def pick_name(cands):
                     for c in cands:
                         c = re.split(r"[｜|]", c)[0].strip()
+                        c = re.sub(r"\s*\(.*$", "", c).strip()
                         if c and not re.search(r"SV.?リーグ|SV.?LEAGUE|MENU|Player Records|Team|News|^#?\d+$", c, re.I) and len(c) <= 40:
                             return c
                     return cands[0] if cands else ""
