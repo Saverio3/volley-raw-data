@@ -31,13 +31,26 @@ def probe():
     print(f"player page: {st2} len={len(ph)} reception={'reception' in ph.lower() or 'dig' in ph.lower()}")
     m = re.search(r'__NEXT_DATA__[^>]*>(.*?)</script>', ph, re.S)
     if m: print(f"  NEXT_DATA sample: {m.group(1)[:600]}")
-    print("=== PLAYWRIGHT ===")
+    print("=== PLAYWRIGHT network capture ===")
     from playwright.sync_api import sync_playwright
     with sync_playwright() as p:
         b = p.chromium.launch(headless=True)
         pg = b.new_page(extra_http_headers={"Accept-Language": "en"})
-        # player list
-        pg.goto(BASE + "/volleyball/competitions/superlega/players/", wait_until="domcontentloaded", timeout=60000); pg.wait_for_timeout(5000)
+        hits = []
+        def on_resp(r):
+            try:
+                ct = r.headers.get("content-type", ""); u = r.url
+                if "json" in ct or re.search(r"/api/|graphql|/players|/competition|stats|feed", u, re.I):
+                    hits.append((r.status, ct.split(";")[0], u))
+            except Exception: pass
+        pg.on("response", on_resp)
+        pg.goto(BASE + "/volleyball/competitions/superlega/players/", wait_until="domcontentloaded", timeout=60000); pg.wait_for_timeout(6000)
+        print("--- API/data requests ---")
+        seen = set()
+        for st, ct, u in hits:
+            k = re.sub(r"\d+", "N", u)
+            if k in seen: continue
+            seen.add(k); print(f"  [{st}] {ct} {u[:150]}")
         pl = pg.evaluate("""() => {
           const links=[...new Set([...document.querySelectorAll('a[href*="/players/"]')].map(a=>a.getAttribute('href')).filter(h=>/\\/players\\/\\d+/.test(h||'')))];
           return {count:links.length, sample:links.slice(0,4)};
