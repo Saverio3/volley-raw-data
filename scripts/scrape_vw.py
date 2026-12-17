@@ -19,9 +19,13 @@ def probe():
     for marker in ["__NEXT_DATA__", "application/json", "window.__", "self.__next_f"]:
         print(f"  has {marker}: {marker in html}")
     # player id patterns in raw html
-    for pat in [r'/players/(\d+)', r'playerId["\s:=]+(\d+)', r'"id":(\d+)']:
+    for pat in [r'/players/(\d+)', r'players\\+/(\d+)', r'playerId\\?["\s:=]+(\d+)', r'"id":(\d+)', r'/(\d{6})\\"']:
         ids = re.findall(pat, html)
-        print(f"  pattern {pat}: {len(set(ids))} ids e.g. {list(set(ids))[:4]}")
+        print(f"  pattern {pat[:26]}: {len(set(ids))} ids e.g. {list(set(ids))[:4]}")
+    i = html.lower().find('"player')
+    if i < 0: i = html.lower().find('playerid')
+    if i < 0: i = html.find('/players/')
+    print(f"  snippet: {html[max(0,i-40):i+320] if i>=0 else 'NOT FOUND'}")
     # a player page: look for stat JSON + reception
     st2, ph = get(BASE + "/volleyball/competitions/superlega/players/152408")
     print(f"player page: {st2} len={len(ph)} reception={'reception' in ph.lower() or 'dig' in ph.lower()}")
