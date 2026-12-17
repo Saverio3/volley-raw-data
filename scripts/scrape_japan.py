@@ -64,7 +64,10 @@ def scrape():
             try:
                 pg.goto(f"{BASE}/en/player/detail/?id={pid}", wait_until="domcontentloaded", timeout=60000); pg.wait_for_timeout(1500)
                 data = pg.evaluate("""() => {
-                  const name=(document.querySelector('h1,h2')||{}).innerText||'';
+                  const cand=[];
+                  if(document.title) cand.push(document.title);
+                  [...document.querySelectorAll('h1,h2,h3,h4,[class*=name i],[class*=Name]')].forEach(e=>cand.push((e.innerText||'').trim()));
+                  const name_candidates=[...new Set(cand)].filter(Boolean).slice(0,10);
                   const trs=[...document.querySelectorAll('table tr')];
                   const out=[];
                   for(const tr of trs){
@@ -75,9 +78,15 @@ def scrape():
                     if(/Grand Total/i.test(season)) continue;
                     out.push(cells);
                   }
-                  return {name, rows:out};
+                  return {name_candidates, rows:out};
                 }""")
-                nm = re.sub(r"\s+", " ", data["name"]).strip()
+                def pick_name(cands):
+                    for c in cands:
+                        c = re.split(r"[｜|]", c)[0].strip()
+                        if c and not re.search(r"SV.?リーグ|SV.?LEAGUE|MENU|Player Records|Team|News|^#?\d+$", c, re.I) and len(c) <= 40:
+                            return c
+                    return cands[0] if cands else ""
+                nm = re.sub(r"\s+", " ", pick_name(data["name_candidates"])).strip()
                 for cells in data["rows"]:
                     season = cells[0]; team = cells[1]
                     gender = "women" if re.search(r"WOMEN", season, re.I) else "men" if re.search(r"\bMEN\b", season, re.I) else None
