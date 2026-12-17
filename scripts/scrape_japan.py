@@ -9,9 +9,34 @@ from playwright.sync_api import sync_playwright
 
 ap = argparse.ArgumentParser()
 ap.add_argument("--probe", action="store_true")
+ap.add_argument("--discover-men", action="store_true")
 ap.add_argument("--limit", type=int, default=0)
 args = ap.parse_args()
 BASE = "https://www.svleague.jp"
+
+def discover_men():
+    from playwright.sync_api import sync_playwright
+    with sync_playwright() as p:
+        b = p.chromium.launch(headless=True)
+        pg = b.new_page(extra_http_headers={"Accept-Language": "en"})
+        pg.goto(BASE + "/en/team/", wait_until="networkidle", timeout=60000); pg.wait_for_timeout(3500)
+        info = pg.evaluate("""() => {
+          const teams=[...new Set([...document.querySelectorAll('a')].map(a=>a.getAttribute('href')||'').filter(h=>/^\\/en\\/team\\/[a-z0-9-]+\\/?$/i.test(h)))];
+          const ctrls=[...document.querySelectorAll('button,[role=tab],a,li,span')].map(e=>(e.innerText||'').trim()).filter(t=>/\\bmen\\b|women|男子|女子|SV1|V1|division/i.test(t)).slice(0,20);
+          return {teams, ctrls:[...new Set(ctrls)]};
+        }""")
+        print(f"WOMEN teams({len(info['teams'])}): {[t.split('/')[3] for t in info['teams']]}")
+        print(f"switchers: {info['ctrls']}")
+        for sel_txt in ["MEN", "Men", "男子"]:
+            try:
+                el = pg.get_by_text(sel_txt, exact=True).first
+                el.click(timeout=4000); pg.wait_for_timeout(3000)
+                t2 = pg.evaluate("""() => [...new Set([...document.querySelectorAll('a')].map(a=>a.getAttribute('href')||'').filter(h=>/^\\/en\\/team\\/[a-z0-9-]+\\/?$/i.test(h)))].map(h=>h.split('/')[3])""")
+                print(f"after click '{sel_txt}': teams({len(t2)}) {t2}")
+                break
+            except Exception as e:
+                print(f"click '{sel_txt}': {str(e)[:60]}")
+        b.close(); print("MEN DISCOVERY DONE")
 
 POSMAP = {"outside hitter": "OH", "opposite": "OPP", "middle blocker": "MB",
           "setter": "S", "libero": "L"}
@@ -108,6 +133,8 @@ def scrape():
         for r in rows: f.write(json.dumps(r, ensure_ascii=False) + "\n")
     print(f"WROTE {len(rows)} player-season rows to {out_path}")
 
+if args.discover_men:
+    discover_men(); raise SystemExit
 if args.probe:
     print("probe mode removed; use git history"); raise SystemExit
 scrape()

@@ -6,6 +6,10 @@ on:
         description: "Limit number of teams (0 = all; use 1-2 to test)"
         required: false
         default: "0"
+      discover_men:
+        description: "Discover men's division structure only"
+        type: boolean
+        default: false
 permissions:
   contents: write
 jobs:
@@ -21,7 +25,7 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install -q playwright && python -m playwright install --with-deps chromium
-      - run: python scripts/scrape_japan.py --limit ${{ inputs.limit }}
+      - run: python scripts/scrape_japan.py ${{ inputs.discover_men && '--discover-men' || format('--limit {0}', inputs.limit) }}
       - name: commit
         run: |
           git config user.email "actions@github.com"; git config user.name "jp-scraper"

@@ -51,7 +51,14 @@ def club_key(name):
     return "-".join(re.findall(r"[a-z0-9]+", s))
 def g(v, i): return float(v[i]) if i < len(v) and v[i] is not None else 0.0
 
+JP_ALIAS = {
+    "QUEENSEIS KARIYA": "ALEEZA AICHI",
+    "Aranmare YAMAGATA": "Aranmare AKITA SHONAI",
+    "KUROBE AQUA FAIRIES": "KUROBE AQUAFAIRIES TOYAMA",
+}
 rows = [json.loads(l) for l in open("data/japan/rows.jsonl") if l.strip()]
+for r in rows:
+    if r.get("team"): r["team"] = JP_ALIAS.get(r["team"].strip(), r["team"].strip())
 LG = {"women": ("jp-sv-women", "Japan — SV.League (Women)"), "men": ("jp-sv-men", "Japan — SV.League (Men)")}
 
 for gender in ("women", "men"):
