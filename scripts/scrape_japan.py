@@ -51,19 +51,20 @@ def pw_probe():
             pg.goto(BASE + "/en/team/", wait_until="networkidle", timeout=60000); pg.wait_for_timeout(3500)
             t = pg.evaluate("""() => {
               const hrefs=[...document.querySelectorAll('a')].map(a=>a.getAttribute('href')||'').filter(Boolean);
-              const teamish=[...new Set(hrefs.filter(h=>/team/i.test(h) && /\\d/.test(h)))];
+              const teamish=[...new Set(hrefs.filter(h=>/^\\/en\\/team\\/[a-z0-9-]+\\/?$/i.test(h)))];
               const pat=[...new Set(hrefs.map(h=>h.replace(/\\d+/g,'N')))].filter(h=>/team|player|detail/i.test(h));
-              return {count:teamish.length, teams:teamish.slice(0,10), patterns:pat.slice(0,15)};
+              return {count:teamish.length, teams:teamish, patterns:pat.slice(0,15)};
             }""")
             print(f"/en/team/ : teamLinks={t['count']}")
             for p2 in t["patterns"]: print(f"    pat {p2}")
             for tl in t["teams"][:6]: print(f"    team {tl}")
+            print(f"  totalTeams={t['count']}")
             if t["teams"]:
-                turl = t["teams"][0]; turl = turl if turl.startswith("http") else BASE + turl
+                turl = t["teams"][0].rstrip("/") + "/player/"; turl = BASE + turl
                 pg.goto(turl, wait_until="networkidle", timeout=60000); pg.wait_for_timeout(3000)
                 tp = pg.evaluate("""() => {
                   const hrefs=[...document.querySelectorAll('a')].map(a=>a.getAttribute('href')||'').filter(Boolean);
-                  const players=[...new Set(hrefs.filter(h=>/player/i.test(h)&&/\\d/.test(h)))];
+                  const players=[...new Set(hrefs.filter(h=>/\\/player\\//i.test(h) && h.split('/').filter(Boolean).length>=4))];
                   const txt=(document.body.innerText||'').replace(/\\s+/g,' ');
                   return {teamName:(document.querySelector('h1,h2')||{}).innerText||'', playerLinks:players.length, players:players.slice(0,6), posWords:/outside|opposite|middle|setter|libero/i.test(txt)};
                 }""")
