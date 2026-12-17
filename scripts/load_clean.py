@@ -178,7 +178,7 @@ for j in jobs[:]:
          prefer="resolution=merge-duplicates,return=minimal")
 lids = list({rest("GET", "leagues", params={"select": "id", "slug": f"eq.{s}"}).json()[0]["id"] for s in lslugs})
 # Purge stale leagues from past experiments/old slug schemes (not in current config), keep NCAA.
-KEEP = set(lslugs) | {"ncaa-d1-women", "us-lovb-women", "us-mlv-women"}
+KEEP = set(lslugs) | {"ncaa-d1-women", "us-lovb-women", "us-mlv-women", "jp-sv-women", "jp-sv-men"}
 stale_purged = 0
 for L in rest("GET", "leagues", params={"select": "id,slug"}).json():
     if L["slug"] in KEEP: continue
