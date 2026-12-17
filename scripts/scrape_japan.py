@@ -53,12 +53,20 @@ def scrape():
     with sync_playwright() as p:
         b = p.chromium.launch(headless=True)
         pg = b.new_page(extra_http_headers={"Accept-Language": "en"})
+        TEAMS_JS = """() => [...new Set([...document.querySelectorAll('a')]
+            .map(a=>a.getAttribute('href')||'').filter(h=>/^\\/en\\/team\\/[a-z0-9-]+\\/?$/i.test(h)))]"""
         pg.goto(BASE + "/en/team/", wait_until="networkidle", timeout=60000); pg.wait_for_timeout(3500)
-        teams = pg.evaluate("""() => [...new Set([...document.querySelectorAll('a')]
-            .map(a=>a.getAttribute('href')||'').filter(h=>/^\\/en\\/team\\/[a-z0-9-]+\\/?$/i.test(h)))]""")
-        teams = [t.rstrip("/").split("/")[-1] for t in teams]
+        women = [t.rstrip("/").split("/")[-1] for t in pg.evaluate(TEAMS_JS)]
+        men = []
+        try:
+            pg.get_by_text("MEN", exact=True).first.click(timeout=5000); pg.wait_for_timeout(3000)
+            men = [t.rstrip("/").split("/")[-1] for t in pg.evaluate(TEAMS_JS)]
+            men = [m for m in men if m not in women]
+        except Exception as e:
+            print(f"men toggle ERR {str(e)[:60]}")
+        teams = list(dict.fromkeys(women + men))
         if args.limit: teams = teams[:args.limit]
-        print(f"teams found: {len(teams)} -> {teams}")
+        print(f"teams: women={len(women)} men={len(men)} total={len(teams)} -> {teams}")
 
         # roster: player id -> position, per team
         pid_pos = {}
