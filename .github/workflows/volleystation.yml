@@ -1,0 +1,38 @@
+name: volleystation
+on:
+  workflow_dispatch:
+    inputs:
+      base:
+        description: "Portal base, e.g. https://sultanlar.volleystation.com"
+        required: false
+        default: "https://sultanlar.volleystation.com"
+      probe:
+        description: "Probe mode: dump API/DOM structure, no scrape"
+        type: boolean
+        default: false
+      limit:
+        description: "Limit player pages (testing)"
+        required: false
+        default: "0"
+permissions:
+  contents: write
+jobs:
+  volleystation:
+    runs-on: ubuntu-latest
+    steps:
+      - name: checkout (sha256)
+        run: |
+          git init --object-format=sha256 .
+          git remote add origin https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}
+          git -c protocol.version=2 fetch --depth=1 origin main
+          git checkout -b main FETCH_HEAD
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q playwright && python -m playwright install --with-deps chromium
+      - run: python scripts/scrape_volleystation.py --base "${{ inputs.base }}" ${{ inputs.probe && '--probe' || '' }} --limit ${{ inputs.limit }}
+      - name: commit
+        run: |
+          git config user.email "actions@github.com"; git config user.name "vs-scraper"
+          git add data/volleystation 2>/dev/null || true
+          git commit -m "VolleyStation scrape [skip ci]" || echo "no changes"
+          git push origin main || echo "push skipped"
