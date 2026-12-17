@@ -46,20 +46,40 @@ def pw_probe():
     with sync_playwright() as p:
         b = p.chromium.launch(headless=True)
         pg = b.new_page(extra_http_headers={"Accept-Language": "en"})
-        # First: render the live /en/ root and dump its actual nav + link patterns
+        # Chain: /en/team/ -> a team -> a player -> stat table
         try:
-            pg.goto(BASE + "/en/", wait_until="networkidle", timeout=60000); pg.wait_for_timeout(3500)
-            root = pg.evaluate("""() => {
+            pg.goto(BASE + "/en/team/", wait_until="networkidle", timeout=60000); pg.wait_for_timeout(3500)
+            t = pg.evaluate("""() => {
               const hrefs=[...document.querySelectorAll('a')].map(a=>a.getAttribute('href')||'').filter(Boolean);
-              const pat=[...new Set(hrefs.map(h=>h.replace(/\\d+/g,'N')))].filter(h=>/player|team|club|stat|rank|standing|schedule|sv_|v_/i.test(h));
-              const nav=[...document.querySelectorAll('nav a, header a')].map(a=>(a.innerText||'').trim()+'='+(a.getAttribute('href')||'')).filter(x=>x.length>1).slice(0,25);
-              return {totalLinks:hrefs.length, patterns:pat.slice(0,30), nav};
+              const teamish=[...new Set(hrefs.filter(h=>/team/i.test(h) && /\\d/.test(h)))];
+              const pat=[...new Set(hrefs.map(h=>h.replace(/\\d+/g,'N')))].filter(h=>/team|player|detail/i.test(h));
+              return {count:teamish.length, teams:teamish.slice(0,10), patterns:pat.slice(0,15)};
             }""")
-            print(f"/en/ ROOT: links={root['totalLinks']}")
-            for p2 in root["patterns"]: print(f"    pat {p2}")
-            for n in root["nav"]: print(f"    nav {n}")
+            print(f"/en/team/ : teamLinks={t['count']}")
+            for p2 in t["patterns"]: print(f"    pat {p2}")
+            for tl in t["teams"][:6]: print(f"    team {tl}")
+            if t["teams"]:
+                turl = t["teams"][0]; turl = turl if turl.startswith("http") else BASE + turl
+                pg.goto(turl, wait_until="networkidle", timeout=60000); pg.wait_for_timeout(3000)
+                tp = pg.evaluate("""() => {
+                  const hrefs=[...document.querySelectorAll('a')].map(a=>a.getAttribute('href')||'').filter(Boolean);
+                  const players=[...new Set(hrefs.filter(h=>/player/i.test(h)&&/\\d/.test(h)))];
+                  const txt=(document.body.innerText||'').replace(/\\s+/g,' ');
+                  return {teamName:(document.querySelector('h1,h2')||{}).innerText||'', playerLinks:players.length, players:players.slice(0,6), posWords:/outside|opposite|middle|setter|libero/i.test(txt)};
+                }""")
+                print(f"  TEAM '{tp['teamName'][:40]}': playerLinks={tp['playerLinks']} posWords={tp['posWords']}")
+                for pl in tp["players"][:6]: print(f"    player {pl}")
+                if tp["players"]:
+                    purl = tp["players"][0]; purl = purl if purl.startswith("http") else BASE + purl
+                    pg.goto(purl, wait_until="networkidle", timeout=60000); pg.wait_for_timeout(3000)
+                    pp = pg.evaluate("""() => {
+                      const tables=[...document.querySelectorAll('table')].map(tb=>{const r=[...tb.querySelectorAll('tr')];return {rows:r.length, head:(r[0]?[...r[0].querySelectorAll('th,td')].map(c=>c.innerText.trim()):[]).slice(0,30)};});
+                      return {h1:(document.querySelector('h1,h2')||{}).innerText||'', tables:tables.slice(0,4), meta:(document.body.innerText||'').replace(/\\s+/g,' ').slice(0,250)};
+                    }""")
+                    print(f"  PLAYER '{pp['h1'][:40]}' meta='{pp['meta']}'")
+                    for i,tb in enumerate(pp["tables"]): print(f"    table{i} rows={tb['rows']} head={tb['head']}")
         except Exception as e:
-            print(f"/en/ root ERR {str(e)[:100]}")
+            print(f"chain ERR {str(e)[:120]}")
         for p_ in []:
             try:
                 resp = pg.goto(BASE + p_, wait_until="networkidle", timeout=60000)
