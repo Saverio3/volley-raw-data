@@ -19,19 +19,30 @@ def probe():
             print(f"{p}: {st} len={len(html)} cf={cf}")
         except Exception as e:
             print(f"{p}: ERR {str(e)[:80]}")
-    print("=== PLAYWRIGHT (render homepage, find stats nav) ===")
+    print("=== PLAYWRIGHT network capture ===")
     from playwright.sync_api import sync_playwright
     with sync_playwright() as p:
         b = p.chromium.launch(headless=True)
         pg = b.new_page(extra_http_headers={"Accept-Language": "ko,en"})
-        pg.goto(BASE + "/", wait_until="networkidle", timeout=60000); pg.wait_for_timeout(3500)
-        info = pg.evaluate("""() => {
-          const links=[...document.querySelectorAll('a')].map(a=>({t:(a.innerText||'').trim(), h:a.getAttribute('href')||''}));
-          const stat=links.filter(l=>/stat|record|rank|기록|순위|선수|player/i.test(l.t+l.h)).slice(0,25);
-          return {total:links.length, stat:[...new Map(stat.map(s=>[s.h,s])).values()]};
-        }""")
-        print(f"total links={info['total']}")
-        for s in info["stat"]: print(f"    '{s['t'][:24]}' -> {s['h'][:80]}")
+        hits = []
+        def on_resp(r):
+            try:
+                ct = r.headers.get("content-type", ""); u = r.url
+                if "json" in ct or re.search(r"/api/|\.asp|/stats|record|player|rank|data", u, re.I):
+                    hits.append((r.status, ct.split(";")[0], u))
+            except Exception: pass
+        pg.on("response", on_resp)
+        for route in ["/", "/record/", "/stats/record", "/player/record"]:
+            hits.clear()
+            try:
+                pg.goto(BASE + route, wait_until="networkidle", timeout=45000); pg.wait_for_timeout(3000)
+            except Exception as e:
+                print(f"{route}: nav ERR {str(e)[:50]}")
+            seen = set(); print(f"--- {route} ({len(hits)} data reqs) ---")
+            for st, ct, u in hits:
+                k = re.sub(r"\d+", "N", u)
+                if k in seen: continue
+                seen.add(k); print(f"    [{st}] {ct} {u[:120]}")
         b.close(); print("PROBE DONE")
 
 if args.probe: probe()
