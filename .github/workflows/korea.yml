@@ -1,0 +1,24 @@
+name: korea
+on:
+  workflow_dispatch:
+    inputs:
+      probe:
+        description: "Probe mode"
+        type: boolean
+        default: false
+permissions:
+  contents: read
+jobs:
+  korea:
+    runs-on: ubuntu-latest
+    steps:
+      - name: checkout (sha256)
+        run: |
+          git init --object-format=sha256 .
+          git remote add origin https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}
+          git -c protocol.version=2 fetch --depth=1 origin main
+          git checkout -b main FETCH_HEAD
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q playwright && python -m playwright install --with-deps chromium
+      - run: python scripts/scrape_korea.py ${{ inputs.probe && '--probe' || '' }}
