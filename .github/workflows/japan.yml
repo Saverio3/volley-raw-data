@@ -2,12 +2,12 @@ name: japan
 on:
   workflow_dispatch:
     inputs:
-      probe:
-        description: "Probe mode: test access + structure"
-        type: boolean
-        default: false
+      limit:
+        description: "Limit number of teams (0 = all; use 1-2 to test)"
+        required: false
+        default: "0"
 permissions:
-  contents: read
+  contents: write
 jobs:
   japan:
     runs-on: ubuntu-latest
@@ -21,4 +21,10 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install -q playwright && python -m playwright install --with-deps chromium
-      - run: python scripts/scrape_japan.py ${{ inputs.probe && '--probe' || '' }}
+      - run: python scripts/scrape_japan.py --limit ${{ inputs.limit }}
+      - name: commit
+        run: |
+          git config user.email "actions@github.com"; git config user.name "jp-scraper"
+          git add data/japan
+          git commit -m "SV.League scrape [skip ci]" || echo "no changes"
+          git push origin main || echo "push skipped"

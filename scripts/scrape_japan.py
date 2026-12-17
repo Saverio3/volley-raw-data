@@ -1,106 +1,100 @@
-"""SV.League (Japan) scraper — svleague.jp. Player detail pages carry full season
-stats (attack/block/serve/reception). --probe tests access + structure."""
-import re, argparse, urllib.request, gzip
+"""SV.League (Japan) scraper — svleague.jp.
+Teams hub: /en/team/  ->  team roster: /en/team/<slug>/player/  (player links + position)
+Player stats: /en/player/detail/?id=N  (per-season records table).
+Writes data/japan/rows.jsonl : one row per player-season (top-division SV.LEAGUE only).
+--probe keeps the structure dump; --limit N caps teams for testing.
+"""
+import re, json, os, argparse, time
+from playwright.sync_api import sync_playwright
 
 ap = argparse.ArgumentParser()
 ap.add_argument("--probe", action="store_true")
+ap.add_argument("--limit", type=int, default=0)
 args = ap.parse_args()
-
 BASE = "https://www.svleague.jp"
-UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36"
-HEADERS = {"User-Agent": UA,
-           "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,*/*;q=0.8",
-           "Accept-Language": "en-US,en;q=0.9,ja;q=0.8", "Accept-Encoding": "gzip, deflate",
-           "Referer": "https://www.svleague.jp/en/"}
 
-def get(url):
-    req = urllib.request.Request(url, headers=HEADERS)
-    r = urllib.request.urlopen(req, timeout=40)
-    raw = r.read()
-    if r.headers.get("Content-Encoding") == "gzip": raw = gzip.decompress(raw)
-    return r.status, raw.decode("utf-8", "ignore")
+POSMAP = {"outside hitter": "OH", "opposite": "OPP", "middle blocker": "MB",
+          "setter": "S", "libero": "L"}
 
-CANDIDATES = [
-    "/en/", "/en/sv_men/team/detail/268", "/en/sv_women/player/detail/4076",
-    "/en/sv_men/", "/en/sv_women/team", "/sv_women/player/detail/4076",
-]
+def num(x):
+    x = re.sub(r"[^0-9.\-]", "", str(x))
+    try: return float(x)
+    except Exception: return None
 
-def http_probe():
-    print("=== PLAIN HTTP ===")
-    for p in CANDIDATES:
-        try:
-            st, html = get(BASE + p)
-            tl = len(set(re.findall(r'/team/detail/\d+', html)))
-            pl = len(set(re.findall(r'/player/detail/\d+', html)))
-            stats = bool(re.search(r"Reception|Attack|Block|Serve|Total Points", html, re.I))
-            cf = bool(re.search(r"challenge-platform|Just a moment", html, re.I))
-            print(f"{p}: {st} len={len(html)} team={tl} player={pl} stats={stats} cf={cf}")
-            smp = re.findall(r'/(?:team|player)/detail/\d+', html)[:6]
-            if smp: print(f"    {smp}")
-        except Exception as e:
-            print(f"{p}: ERR {str(e)[:90]}")
-
-def pw_probe():
-    print("=== PLAYWRIGHT ===")
-    from playwright.sync_api import sync_playwright
+def scrape():
+    out_path = "data/japan/rows.jsonl"
+    os.makedirs("data/japan", exist_ok=True)
+    rows = []
     with sync_playwright() as p:
         b = p.chromium.launch(headless=True)
         pg = b.new_page(extra_http_headers={"Accept-Language": "en"})
-        # Chain: /en/team/ -> a team -> a player -> stat table
-        try:
-            pg.goto(BASE + "/en/team/", wait_until="networkidle", timeout=60000); pg.wait_for_timeout(3500)
-            t = pg.evaluate("""() => {
-              const hrefs=[...document.querySelectorAll('a')].map(a=>a.getAttribute('href')||'').filter(Boolean);
-              const teamish=[...new Set(hrefs.filter(h=>/^\\/en\\/team\\/[a-z0-9-]+\\/?$/i.test(h)))];
-              const pat=[...new Set(hrefs.map(h=>h.replace(/\\d+/g,'N')))].filter(h=>/team|player|detail/i.test(h));
-              return {count:teamish.length, teams:teamish, patterns:pat.slice(0,15)};
-            }""")
-            print(f"/en/team/ : teamLinks={t['count']}")
-            for p2 in t["patterns"]: print(f"    pat {p2}")
-            for tl in t["teams"][:6]: print(f"    team {tl}")
-            print(f"  totalTeams={t['count']}")
-            if t["teams"]:
-                turl = t["teams"][0].rstrip("/") + "/player/"; turl = BASE + turl
-                pg.goto(turl, wait_until="networkidle", timeout=60000); pg.wait_for_timeout(3000)
-                tp = pg.evaluate("""() => {
-                  const hrefs=[...document.querySelectorAll('a')].map(a=>a.getAttribute('href')||'').filter(Boolean);
-                  const players=[...new Set(hrefs.filter(h=>/\\/player\\//i.test(h) && h.split('/').filter(Boolean).length>=4))];
-                  const txt=(document.body.innerText||'').replace(/\\s+/g,' ');
-                  return {teamName:(document.querySelector('h1,h2')||{}).innerText||'', playerLinks:players.length, players:players.slice(0,6), posWords:/outside|opposite|middle|setter|libero/i.test(txt)};
-                }""")
-                print(f"  TEAM '{tp['teamName'][:40]}': playerLinks={tp['playerLinks']} posWords={tp['posWords']}")
-                for pl in tp["players"][:6]: print(f"    player {pl}")
-                if tp["players"]:
-                    purl = tp["players"][0]; purl = purl if purl.startswith("http") else BASE + purl
-                    pg.goto(purl, wait_until="networkidle", timeout=60000); pg.wait_for_timeout(3000)
-                    pp = pg.evaluate("""() => {
-                      const tables=[...document.querySelectorAll('table')].map(tb=>{const r=[...tb.querySelectorAll('tr')];return {rows:r.length, head:(r[0]?[...r[0].querySelectorAll('th,td')].map(c=>c.innerText.trim()):[]).slice(0,30)};});
-                      return {h1:(document.querySelector('h1,h2')||{}).innerText||'', tables:tables.slice(0,4), meta:(document.body.innerText||'').replace(/\\s+/g,' ').slice(0,250)};
-                    }""")
-                    print(f"  PLAYER '{pp['h1'][:40]}' meta='{pp['meta']}'")
-                    for i,tb in enumerate(pp["tables"]): print(f"    table{i} rows={tb['rows']} head={tb['head']}")
-        except Exception as e:
-            print(f"chain ERR {str(e)[:120]}")
-        for p_ in []:
+        pg.goto(BASE + "/en/team/", wait_until="networkidle", timeout=60000); pg.wait_for_timeout(3500)
+        teams = pg.evaluate("""() => [...new Set([...document.querySelectorAll('a')]
+            .map(a=>a.getAttribute('href')||'').filter(h=>/^\\/en\\/team\\/[a-z0-9-]+\\/?$/i.test(h)))]""")
+        teams = [t.rstrip("/").split("/")[-1] for t in teams]
+        if args.limit: teams = teams[:args.limit]
+        print(f"teams found: {len(teams)} -> {teams}")
+
+        # roster: player id -> position, per team
+        pid_pos = {}
+        for slug in teams:
             try:
-                resp = pg.goto(BASE + p_, wait_until="networkidle", timeout=60000)
-                pg.wait_for_timeout(2500)
-                info = pg.evaluate("""() => ({
-                  teamLinks: new Set([...document.querySelectorAll('a[href*="/team/detail/"]')].map(a=>a.getAttribute('href'))).size,
-                  playerLinks: new Set([...document.querySelectorAll('a[href*="/player/detail/"]')].map(a=>a.getAttribute('href'))).size,
-                  tables: document.querySelectorAll('table').length,
-                  h1: (document.querySelector('h1,h2')||{}).innerText||'',
-                  hasStats: /Reception|Attack|Block|Total Points/i.test(document.body.innerText||''),
-                  sample: [...document.querySelectorAll('a[href*="/detail/"]')].slice(0,6).map(a=>a.getAttribute('href'))
-                })""")
-                print(f"{p_}: http={resp.status if resp else '?'} teamLinks={info['teamLinks']} playerLinks={info['playerLinks']} tables={info['tables']} stats={info['hasStats']} h1='{info['h1'][:40]}'")
-                print(f"    sample={info['sample']}")
+                pg.goto(f"{BASE}/en/team/{slug}/player/", wait_until="networkidle", timeout=60000); pg.wait_for_timeout(2500)
+                entries = pg.evaluate("""() => {
+                  const cards=[...document.querySelectorAll('a[href*="/player/detail/"]')];
+                  return cards.map(a=>{
+                    const href=a.getAttribute('href')||'';
+                    const m=href.match(/id=(\\d+)/);
+                    // climb to a container and read position words
+                    let box=a; for(let i=0;i<4&&box.parentElement;i++) box=box.parentElement;
+                    const txt=(box.innerText||'').replace(/\\s+/g,' ');
+                    const pm=txt.match(/outside hitter|opposite|middle blocker|setter|libero/i);
+                    return {id:m?m[1]:null, pos:pm?pm[0].toLowerCase():null};
+                  }).filter(x=>x.id);
+                }""")
+                for e in entries:
+                    if e["id"] not in pid_pos: pid_pos[e["id"]] = e["pos"]
+                print(f"  {slug}: {len(entries)} players")
             except Exception as e:
-                print(f"{p_}: ERR {str(e)[:100]}")
+                print(f"  {slug}: ERR {str(e)[:80]}")
+
+        print(f"unique players: {len(pid_pos)}")
+        # player detail -> season rows
+        for i, (pid, pos) in enumerate(pid_pos.items()):
+            try:
+                pg.goto(f"{BASE}/en/player/detail/?id={pid}", wait_until="domcontentloaded", timeout=60000); pg.wait_for_timeout(1500)
+                data = pg.evaluate("""() => {
+                  const name=(document.querySelector('h1,h2')||{}).innerText||'';
+                  const trs=[...document.querySelectorAll('table tr')];
+                  const out=[];
+                  for(const tr of trs){
+                    const cells=[...tr.querySelectorAll('td,th')].map(c=>(c.innerText||'').trim());
+                    if(cells.length<10) continue;
+                    const season=cells[0]||'';
+                    if(!/LEAGUE/i.test(season)) continue;       // only league season rows
+                    if(/Grand Total/i.test(season)) continue;
+                    out.push(cells);
+                  }
+                  return {name, rows:out};
+                }""")
+                nm = re.sub(r"\s+", " ", data["name"]).strip()
+                for cells in data["rows"]:
+                    season = cells[0]; team = cells[1]
+                    gender = "women" if re.search(r"WOMEN", season, re.I) else "men" if re.search(r"\bMEN\b", season, re.I) else None
+                    tier = "SV" if re.search(r"SV\.?LEAGUE", season, re.I) else "V"
+                    if tier != "SV" or gender is None: continue   # top division only
+                    yr = re.search(r"(20\d{2}-\d{2})", season)
+                    vals = [num(c) for c in cells[2:]]
+                    rows.append(dict(pid=pid, name=nm, pos=pos, gender=gender,
+                        season=yr.group(1) if yr else season, team=team.strip(), v=vals))
+                if (i+1) % 40 == 0: print(f"  ...{i+1} players scraped")
+            except Exception as e:
+                print(f"  player {pid}: ERR {str(e)[:70]}")
         b.close()
+    with open(out_path, "w") as f:
+        for r in rows: f.write(json.dumps(r, ensure_ascii=False) + "\n")
+    print(f"WROTE {len(rows)} player-season rows to {out_path}")
 
 if args.probe:
-    http_probe()
-    try: pw_probe()
-    except Exception as e: print("pw ERR", str(e)[:120])
-    print("PROBE DONE")
+    print("probe mode removed; use git history"); raise SystemExit
+scrape()
