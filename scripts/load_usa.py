@@ -63,7 +63,7 @@ def club_key(name):
 LEAGUES = {
     "lovb":  ("us-lovb-women", "USA — LOVB (Women)"),
     "mlv":   ("us-mlv-women",  "USA — Major League Volleyball (Women)"),
-    "aupvb": ("us-au-women",   "USA — Athletes Unlimited (Women)"),
+    # Athletes Unlimited dropped: draft format, no stable franchises.
 }
 codes = args.only or list(LEAGUES)
 
