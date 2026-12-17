@@ -5,7 +5,7 @@ Modes:
   (default) scrape all players (id, name, club, position) + per-player season aggregates -> CSV
 """
 import json, re, csv, os, argparse, sys
-from playwright.sync_api import sync_playwright
+import urllib.request, gzip
 
 ap = argparse.ArgumentParser()
 ap.add_argument("--base", default="https://sultanlar.volleystation.com")
@@ -17,9 +17,37 @@ args = ap.parse_args()
 
 BASE = args.base.rstrip("/")
 L = args.lang
+UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36"
+
+
+def http_get(url):
+    req = urllib.request.Request(url, headers={
+        "User-Agent": UA, "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-US,en;q=0.9", "Accept-Encoding": "gzip, deflate"})
+    r = urllib.request.urlopen(req, timeout=40)
+    raw = r.read()
+    if r.headers.get("Content-Encoding") == "gzip":
+        raw = gzip.decompress(raw)
+    return r.status, raw.decode("utf-8", "ignore")
+
+
+def http_probe():
+    for path in [f"/{L}/players/", f"/{L}/teams/"]:
+        try:
+            st, html = http_get(BASE + path)
+            plinks = len(re.findall(r'/players/\d+', html))
+            tlinks = len(re.findall(r'/teams/[\w-]+', html))
+            cf = bool(re.search(r"challenge-platform|cf-browser-verification|Just a moment", html, re.I))
+            print(f"HTTP {path}: status={st} len={len(html)} playerLinks={plinks} teamLinks={tlinks} cloudflare={cf}")
+        except Exception as e:
+            print(f"HTTP {path}: ERROR {str(e)[:140]}")
 
 
 def run():
+    if args.probe:
+        print("=== PLAIN HTTP PROBE ===")
+        http_probe()
+    from playwright.sync_api import sync_playwright
     with sync_playwright() as p:
         b = p.chromium.launch(headless=True)
         pg = b.new_page()
