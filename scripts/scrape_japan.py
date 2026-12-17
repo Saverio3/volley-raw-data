@@ -78,8 +78,11 @@ def scrape():
                     if(/Grand Total/i.test(season)) continue;
                     out.push(cells);
                   }
-                  return {name_candidates, rows:out};
+                  const pm=(document.body.innerText||'').match(/\\b(outside hitter|opposite spiker|opposite|middle blocker|setter|libero)\\b/i);
+                  return {name_candidates, rows:out, pos:pm?pm[1].toLowerCase():null};
                 }""")
+                detail_pos = data.get("pos")
+                if detail_pos == "opposite spiker": detail_pos = "opposite"
                 def pick_name(cands):
                     for c in cands:
                         c = re.split(r"[｜|]", c)[0].strip()
@@ -95,7 +98,7 @@ def scrape():
                     if tier != "SV" or gender is None: continue   # top division only
                     yr = re.search(r"(20\d{2}-\d{2})", season)
                     vals = [num(c) for c in cells[2:]]
-                    rows.append(dict(pid=pid, name=nm, pos=pos, gender=gender,
+                    rows.append(dict(pid=pid, name=nm, pos=detail_pos or pos, gender=gender,
                         season=yr.group(1) if yr else season, team=team.strip(), v=vals))
                 if (i+1) % 40 == 0: print(f"  ...{i+1} players scraped")
             except Exception as e:
