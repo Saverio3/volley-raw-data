@@ -38,7 +38,10 @@ for c in cl:
     elif g=="women": WOM|=tok(c["name"])
 rows=[]
 for cid,seas in sorted(IDSEAS.items()):
-    df=ranking(cid,"BestScorer")
+    df=None
+    for rk in ("BestBlocker","BestServer","BestSpiker"):
+        df=ranking(cid,rk)
+        if df is not None and df.shape[0]>=3: break
     if df is None or df.shape[0]<3: 
         print(f"  {cid} {seas}: NO RANKING",flush=True); continue
     teams=[t for t in df["Team"].dropna().astype(str).tolist()]
