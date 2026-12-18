@@ -1,0 +1,35 @@
+name: pls
+on:
+  workflow_dispatch:
+    inputs:
+      base: { type: string, default: "www.plusliga.pl" }
+      seed_tid: { type: string, default: "53" }
+      lslug: { type: string, default: "pl-plusliga-men" }
+      lname: { type: string, default: "PlusLiga" }
+      gender: { type: choice, options: [men, women], default: men }
+      maxseasons: { type: string, default: "5" }
+      mode: { type: choice, options: [dry, load], default: dry }
+jobs:
+  pls:
+    runs-on: ubuntu-latest
+    steps:
+      - name: checkout (sha256)
+        run: |
+          git init --object-format=sha256 .
+          git remote add origin https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}
+          git -c protocol.version=2 fetch --depth=1 origin main
+          git checkout -b main FETCH_HEAD
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q requests pandas lxml html5lib
+      - run: python scripts/pls_scrape.py
+        env:
+          BASE: ${{ inputs.base }}
+          SEED_TID: ${{ inputs.seed_tid }}
+          LSLUG: ${{ inputs.lslug }}
+          LNAME: ${{ inputs.lname }}
+          GENDER: ${{ inputs.gender }}
+          MAXSEASONS: ${{ inputs.maxseasons }}
+          MODE: ${{ inputs.mode }}
+          SUPABASE_URL: "https://vrosepjopwqgfnpefkki.supabase.co"
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
