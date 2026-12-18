@@ -73,10 +73,12 @@ CUPS=["champions-league","cev-cup","challenge-cup"]
 mapping={}
 for (seas,g),lst in sorted(by.items()):
     lst.sort(key=lambda r:r["id"])
+    parts=[]
     for i,r in enumerate(lst):
-        cup=CUPS[i] if i<3 else f"extra{i}"
+        cup=CUPS[i] if i<3 else "extra%d"%i
         mapping[r["id"]]=dict(cup=cup,gender=g,season=seas)
-    print(f"{seas:9} {g:5} -> "+" | ".join(f'{r["id"]}:{CUPS[i] if i<3 else \"?\"}({r[\"nteams\"]}t,{r[\"nmatches\"]}m)' for i,r in enumerate(lst)))
+        parts.append("%s:%s(%dt,%dm)"%(r["id"],cup,r["nteams"],r["nmatches"]))
+    print("%-9s %-5s -> %s"%(seas,g," | ".join(parts)))
 print("\nSUMMER/skipped:",[r["id"] for r in rows if r["season"]=="SUMMER"])
 print("no-season:",[r["id"] for r in rows if r["season"] is None][:20])
 open("cev_map.json","w").write(json.dumps(mapping,indent=0))
