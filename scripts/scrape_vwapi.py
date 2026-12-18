@@ -67,8 +67,11 @@ def sniff():
         pg.on("response", lambda r: seen.append((r.status, r.headers.get("content-type",""), r.url)))
         for path in ["/player-statistics", "/teams"]:
             print(f"\n##### load {path}")
-            pg.goto(ROOT + path, wait_until="networkidle", timeout=90000)
-            pg.wait_for_timeout(3000)
+            try:
+                pg.goto(ROOT + path, wait_until="domcontentloaded", timeout=60000)
+            except Exception as e:
+                print("  goto warn:", str(e)[:80])
+            pg.wait_for_timeout(8000)
         b.close()
     # print data-ish responses (json / api / stats), skip assets+analytics
     print("\n=== captured data responses ===")
