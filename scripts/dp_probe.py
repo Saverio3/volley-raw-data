@@ -10,16 +10,15 @@ for cid in ids:
         home = s.get(f"{base}/CompetitionHome.aspx?ID={cid}", timeout=60).text
     except Exception as e:
         print(f"ID={cid} ERR {str(e)[:50]}"); continue
-    title = re.search(r"<title>\s*(.*?)\s*</title>", home, re.S|re.I)
-    title = re.sub(r"\s+", " ", title.group(1)) if title else ""
-    # header/competition name shown on page
-    hdr = re.findall(r'(?:CompName|CompetitionName|lbl[A-Za-z]*Name)[^>]*>\s*([^<]{3,60})', home)
-    seasons = sorted(set(re.findall(r"(20\d{2}\s*/\s*20\d{2})", home)))
-    # match count
+    # name keywords near volleyball competition names
+    kw = re.findall(r"([^<>\n]{0,40}(?:Ligue|Masculin\w*|F[ée]minin\w*|Alterna|Saforelle|VOLSTAR|Marmara|SpikeLigue|Nationale)[^<>\n]{0,40})", home, re.I)
+    kw = list(dict.fromkeys(re.sub(r"\s+"," ",k).strip() for k in kw))[:4]
+    # season selector: any CompetitionHome links with an adjacent year label
+    seasonsel = re.findall(r'CompetitionHome\.aspx\?ID=(\d+)[^>]*>\s*([^<]{2,30})', home)
+    seasonsel = [(i,re.sub(r'\s+',' ',l).strip()) for i,l in dict.fromkeys(seasonsel).items()] if isinstance(seasonsel,dict) else list(dict.fromkeys(seasonsel))
     try:
         mids = set(re.findall(r"mID=(\d+)", s.get(f"{base}/CompetitionMatches.aspx?ID={cid}", timeout=60).text))
     except Exception:
         mids = set()
-    low = home.lower()
-    g = "F" if ("fémin" in low or "femin" in low or "women" in low or "dames" in low) else ("M" if ("mascul" in low or "men" in low or "messieurs" in low) else "?")
-    print(f"ID={cid} gender={g} matches={len(mids)} title={title[:70]!r} hdr={hdr[:2]} seasons={seasons[:4]}")
+    print(f"ID={cid} matches={len(mids)} kw={kw}")
+    if seasonsel: print(f"    seasonsel={seasonsel[:10]}")
