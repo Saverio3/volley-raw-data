@@ -15,12 +15,8 @@ def rest(method, path, params=None, body=None, prefer=None):
     return r
 
 REGISTRY = [
-  {"country": "GR", "gender": "women", "season": "2026-27", "fed": "eope", "comp_id": 19, "league_slug": "gr-a1-women", "league_name": "Volley League Women"},
-  {"country": "GR", "gender": "women", "season": "2025-26", "fed": "eope", "comp_id": 15, "league_slug": "gr-a1-women", "league_name": "Volley League Women"},
-  {"country": "GR", "gender": "women", "season": "2024-25", "fed": "eope", "comp_id": 11, "league_slug": "gr-a1-women", "league_name": "Volley League Women"},
-  {"country": "GR", "gender": "women", "season": "2023-24", "fed": "eope", "comp_id": 8,  "league_slug": "gr-a1-women", "league_name": "Volley League Women"},
-  {"country": "GR", "gender": "women", "season": "2022-23", "fed": "eope", "comp_id": 5,  "league_slug": "gr-a1-women", "league_name": "Volley League Women"},
-  {"country": "GR", "gender": "men",   "season": "2026-27", "fed": "hvl",  "comp_id": 55, "league_slug": "gr-a1-men",   "league_name": "Volley League Men"},
+  {"country": "FR", "gender": "men",   "season": "2026-27", "fed": "lnv", "comp_id": 137, "league_slug": "fr-a1-men",   "league_name": "Ligue A Masculine"},
+  {"country": "FR", "gender": "women", "season": "2026-27", "fed": "lnv", "comp_id": 135, "league_slug": "fr-a1-women", "league_name": "Ligue A Féminine"},
 ]
 MIN_ATT = 25
 def slug(s): return (re.sub(r"[^a-z0-9]+", "-", str(s).lower().strip()).strip("-")) or "x"
