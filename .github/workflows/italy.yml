@@ -2,9 +2,10 @@ name: italy
 on:
   workflow_dispatch:
     inputs:
-      diag:
-        type: boolean
-        default: true
+      mode:
+        type: choice
+        options: [diag, dry, load]
+        default: dry
 permissions:
   contents: read
 jobs:
