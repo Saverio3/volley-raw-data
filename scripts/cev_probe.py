@@ -1,22 +1,23 @@
-import re, requests
+import re, requests, json
 S=requests.Session(); S.headers["User-Agent"]="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/124 Safari/537.36"
-OLD="https://www-old.cev.eu/Competition-Area"
 def get(u):
-    r=S.get(u,timeout=60); r.encoding="utf-8"; return r.text
-for cid in [1259,1262,1261,977]:
-    h=get(f"{OLD}/CompetitionMatches.aspx?ID={cid}")
-    # comp logo/name image (cup type often in image filename or alt)
-    imgs=re.findall(r'(?:Competition|Logo|Comp)[^"]*?\.(?:png|jpg|gif)',h,re.I)
-    alts=re.findall(r'alt="([^"]{4,50})"',h)
-    # breadcrumb-ish: text just inside anchors/spans near 'Champions'/'Challenge'/'CEV Cup'
-    ctx=[]
-    for m in re.finditer(r'(Champions\s*League|Challenge\s*Cup|CEV\s*Cup)',h,re.I):
-        seg=re.sub(r'<[^>]+>',' ',h[m.start()-40:m.start()+60]); ctx.append(re.sub(r'\s+',' ',seg).strip())
-    ctx=list(dict.fromkeys(ctx))[:4]
-    # any 'Season' label
-    seas=re.findall(r'Season[^<>0-9]{0,8}(20\d\d\s*[/-]\s*20?\d\d|20\d\d)',h,re.I)
-    print(f"\n=== ID={cid} ===")
-    print(" imgs:",list(dict.fromkeys(imgs))[:4])
-    print(" alts:",[a for a in dict.fromkeys(alts) if re.search(r'champ|cup|challenge|men|women',a,re.I)][:4])
-    print(" ctx:",ctx)
-    print(" seasonlbl:",list(dict.fromkeys(seas))[:3])
+    try:
+        r=S.get(u,timeout=60); r.encoding="utf-8"; return r.status_code,r.text
+    except Exception as e: return "ERR",str(e)[:80]
+# candidate modern statistics pages
+cands=[
+ "https://www.cev.eu/match-centres/2024-european-cups/cev-champions-league-volley-2024-men/statistics/",
+ "https://www.cev.eu/competitions/cev-champions-league-volley/2024-men/statistics/",
+ "https://championsleague.cev.eu/en/statistics/",
+ "https://www.cev.eu/en/competitions/",
+]
+for u in cands:
+    sc,h=get(u)
+    apis=sorted(set(re.findall(r'(https?://[^"\'\s]*?(?:/api/|\.json|/graphql|statistic)[^"\'\s]*)',h,re.I)))
+    hasstat=bool(re.search(r'Winning Spikes|Kill Blocks|Positive Reception|Set Average',h,re.I))
+    nd="__NEXT_DATA__" in h
+    print(f"[{sc}] {u}\n   stats_in_html={hasstat} next_data={nd} apis={apis[:5]}")
+# championsleague.cev.eu subdomain — DataProject?
+sc,h=get("https://championsleague.cev.eu/")
+print("\nchampionsleague.cev.eu root:",sc, "dataproject" if re.search(r'dataproject|DP_',h,re.I) else "", 
+      re.findall(r'\.aspx',h)[:3], "nextjs" if "__NEXT_DATA__" in h else "")
