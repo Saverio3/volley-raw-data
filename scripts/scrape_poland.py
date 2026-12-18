@@ -26,6 +26,22 @@ def player_url(base, pid):
     return f"{base}/statsPlayers/id/{pid}.html"
 
 def diag():
+    import html as _h
+    # classify tournament ids by reading each list-page's title
+    for base, label in [("https://www.plusliga.pl","PLUS"),("https://www.tauronliga.pl","TAURON")]:
+        print(f"\n##### {label} {base}")
+        for tid in range(44, 58):
+            try:
+                t = get(list_url(base, tid))
+            except Exception as e:
+                print(tid, "ERR", str(e)[:40]); continue
+            mt = re.search(r"<title>(.*?)</title>", t, re.S)
+            title = re.sub(r"\s+"," ", _h.unescape(mt.group(1))).strip() if mt else "?"
+            nids = len(set(re.findall(r"/statsPlayers/id/(\d+)\.html", t)))
+            print(tid, "| players", nids, "|", title[:70])
+    return
+
+def _old():
     base = SITES["women"]["base"]
     url = list_url(base, 52) + "?lang=en"  # women 2025/26, English labels
     html = get(url)
