@@ -88,7 +88,7 @@ def scrape():
                     sets=sets_, matches=int(matches), attempts=int(a_att), kills=int(kills),
                     aerr=int(aerr), blocks=int(blkpts), aces=int(aces), serr=int(serr),
                     recs=int(recs_), rcp=(round(rcv,1) if rcv is not None else 0.0),
-                    rce=rce_val, hit=(round(eff*100,1) if eff is not None else None),
+                    rce=rce_val, hit=(round(eff,3) if eff is not None else None),
                     points=int(points),
                     atk=kills/sets_, blk=blkpts/sets_, srv=aces/sets_, rvol=recs_/sets_,
                     eff=eff, rcv=rcv))
