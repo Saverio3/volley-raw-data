@@ -1,0 +1,23 @@
+name: plsprobe
+on:
+  workflow_dispatch:
+    inputs:
+      base: { type: string, default: "www.tauron1liga.pl" }
+      tid:  { type: string, default: "55" }
+jobs:
+  plsprobe:
+    runs-on: ubuntu-latest
+    steps:
+      - name: checkout (sha256)
+        run: |
+          git init --object-format=sha256 .
+          git remote add origin https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}
+          git -c protocol.version=2 fetch --depth=1 origin main
+          git checkout -b main FETCH_HEAD
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q requests pandas lxml html5lib
+      - run: python -I scripts/pls_probe.py
+        env:
+          BASE: ${{ inputs.base }}
+          TID: ${{ inputs.tid }}
