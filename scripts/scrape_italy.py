@@ -147,10 +147,11 @@ def diag():
     # any JS that references the stats page or param-building
     for m in re.finditer(r'(Statistiche_i\.asp[^"\'\s<)]{0,120})', html):
         print("URLREF:", m.group(1))
-    for kw in ["dal=", "al=", "Anno", "Stagione", "ComboBOX", "onchange", "location.href", "window.location"]:
-        idx = html.find(kw)
-        if idx >= 0:
-            print(f"CTX[{kw}]:", re.sub(r'\s+',' ',html[max(0,idx-80):idx+120]))
+    for fn in ["TipoStat_onchange","AnnoInizio_onchange","Ruolo_onchange"]:
+        m=re.search(re.escape(fn)+r"\(\)\s*\{(.*?)\}", html, re.S)
+        if m: print(f"JS {fn}:", re.sub(r"\s+"," ",m.group(1))[:400])
+    for m in re.finditer(r"Statistiche_i\.asp\?[^\"'<>]{0,160}", html):
+        print("URL2:", m.group(0))
 
 if __name__ == "__main__":
     if "--diag" in sys.argv:
