@@ -10,15 +10,14 @@ for cid in ids:
         home = s.get(f"{base}/CompetitionHome.aspx?ID={cid}", timeout=60).text
     except Exception as e:
         print(f"ID={cid} ERR {str(e)[:50]}"); continue
-    # name keywords near volleyball competition names
-    kw = re.findall(r"([^<>\n]{0,40}(?:Ligue|Masculin\w*|F[ée]minin\w*|Alterna|Saforelle|VOLSTAR|Marmara|SpikeLigue|Nationale)[^<>\n]{0,40})", home, re.I)
-    kw = list(dict.fromkeys(re.sub(r"\s+"," ",k).strip() for k in kw))[:4]
-    # season selector: any CompetitionHome links with an adjacent year label
-    seasonsel = re.findall(r'CompetitionHome\.aspx\?ID=(\d+)[^>]*>\s*([^<]{2,30})', home)
-    seasonsel = [(i,re.sub(r'\s+',' ',l).strip()) for i,l in dict.fromkeys(seasonsel).items()] if isinstance(seasonsel,dict) else list(dict.fromkeys(seasonsel))
+    names = re.findall(r"(Alterna VOLSTAR|Saforelle VOLSTAR|Saforelle Power\s*6|Ligue [AB] [MF][a-zéè]*|SuperCoupe [A-Za-zéè]+|Coupe de France[^<\"]{0,20})", home, re.I)
+    name = (list(dict.fromkeys(n.strip() for n in names)) or ["?"])[0]
     try:
-        mids = set(re.findall(r"mID=(\d+)", s.get(f"{base}/CompetitionMatches.aspx?ID={cid}", timeout=60).text))
+        mhtml = s.get(f"{base}/CompetitionMatches.aspx?ID={cid}", timeout=60).text
+        mids = set(re.findall(r"mID=(\d+)", mhtml))
+        dates = re.findall(r"(\d{2}/\d{2}/20\d{2})", mhtml)
+        yrs = sorted(set(d[-4:] for d in dates))
+        span = f"{min(dates,key=lambda d:d[-4:]+d[3:5])}..{max(dates,key=lambda d:d[-4:]+d[3:5])}" if dates else "nodates"
     except Exception:
-        mids = set()
-    print(f"ID={cid} matches={len(mids)} kw={kw}")
-    if seasonsel: print(f"    seasonsel={seasonsel[:10]}")
+        mids, yrs, span = set(), [], "err"
+    print(f"ID={cid} name={name!r} matches={len(mids)} yrs={yrs} span={span}")
