@@ -46,7 +46,6 @@ def season_from(dates):
     # latest match within that year
     months=[int(mm) for dd,mm,y in dates if int(y)==ymax]
     mlast=max(months) if months else 0
-    allm=[int(mm) for *_,y in [()] ] 
     med=sorted(int(mm) for _,mm,_ in dates)[len(dates)//2]
     if med in (7,8): return "SUMMER",ymax   # national-team event -> skip
     # club cup Oct(Y-1)-May(Y): if latest match Jan-Jun -> season (ymax-1)-(ymax)
