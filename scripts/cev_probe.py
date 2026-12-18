@@ -53,11 +53,22 @@ if mids:
     names=re.findall(r'PlayerDetail\.aspx\?[^>]*>\s*([^<]{3,30})',hb)
     print("player names sample:", names[:6])
 
-print("\n### 6) competition index — map comp IDs to cup/gender/season")
-for u in ["https://www-old.cev.eu/Competition-Area/Competitions.aspx",
-          "https://www-old.cev.eu/Competition-Area/CompetitionHome.aspx?ID=1259",
-          "https://www-old.cev.eu/competition-area/"]:
-    hx=get(u)
-    comps=re.findall(r'(?:competition|Statistics|CompetitionHome)\.aspx\?ID=(\d+)[^>]*>\s*([^<]{3,50}?)\s*<',hx)
-    comps=[(i,re.sub(r'\s+',' ',l).strip()) for i,l in dict.fromkeys(comps)]
-    if comps: print(f"  {u} -> {len(comps)} comps:", comps[:25])
+print("\n### 6) ASP.NET postback: switch ranking to Spiker / Receiver")
+def hidden(h,n):
+    m=re.search(r'id="%s"[^>]*value="([^"]*)"'%n,h) or re.search(r'name="%s"[^>]*value="([^"]*)"'%n,h)
+    return m.group(1) if m else ""
+selname=re.search(r'<select[^>]*name="([^"]*DDL_PlayerRanking[^"]*)"',h)
+selname=selname.group(1) if selname else "ctl00$Content_Left$DDL_PlayerRanking"
+print("select POST name:", selname)
+for rk in ["BestSpiker","BestReceiver","BestServer"]:
+    data={"__EVENTTARGET":selname,"__EVENTARGUMENT":"",
+          "__VIEWSTATE":hidden(h,"__VIEWSTATE"),"__VIEWSTATEGENERATOR":hidden(h,"__VIEWSTATEGENERATOR"),
+          "__EVENTVALIDATION":hidden(h,"__EVENTVALIDATION"), selname:rk}
+    try:
+        r=S.post(f"{OLD}/Statistics.aspx?ID=1259",data=data,timeout=60); r.encoding="utf-8"
+        tabs=[t for t in pd.read_html(io.StringIO(r.text)) if t.shape[0]>=3]
+        big=max(tabs,key=lambda t:t.shape[0]*t.shape[1]) if tabs else None
+        print(f"  [{rk}] status {r.status_code}, cols:",[str(c) for c in big.columns] if big is not None else None)
+        if big is not None: print("    row0:", big.iloc[0].tolist())
+    except Exception as e:
+        print(f"  [{rk}] ERR",str(e)[:90])
