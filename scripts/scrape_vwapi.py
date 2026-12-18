@@ -57,5 +57,28 @@ def diag():
     psp = links(ps, r'/players/(\d+)')
     print("player ids on player-statistics:", len(set(psp)), sorted(set(psp))[:10])
 
+def sniff():
+    """Use a headless browser to capture the data API calls the page makes."""
+    from playwright.sync_api import sync_playwright
+    seen = []
+    with sync_playwright() as p:
+        b = p.chromium.launch()
+        pg = b.new_page()
+        pg.on("response", lambda r: seen.append((r.status, r.headers.get("content-type",""), r.url)))
+        for path in ["/player-statistics", "/teams"]:
+            print(f"\n##### load {path}")
+            pg.goto(ROOT + path, wait_until="networkidle", timeout=90000)
+            pg.wait_for_timeout(3000)
+        b.close()
+    # print data-ish responses (json / api / stats), skip assets+analytics
+    print("\n=== captured data responses ===")
+    for st, ct, url in seen:
+        if re.search(r'png|jpg|svg|css|woff|gif|\.js($|\?)|googletag|cookielaw|facebook|gstatic|analytics', url, re.I):
+            continue
+        if "json" in ct.lower() or re.search(r'api|stat|player|competition|team|graphql|\.json', url, re.I):
+            print(st, ct[:30], url[:200])
+
 if __name__ == "__main__":
-    diag() if "--diag" in sys.argv else print("full not implemented")
+    if "--sniff" in sys.argv: sniff()
+    elif "--diag" in sys.argv: diag()
+    else: print("full not implemented")
