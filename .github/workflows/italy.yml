@@ -4,7 +4,7 @@ on:
     inputs:
       mode:
         type: choice
-        options: [diag, dry, load]
+        options: [diag, dry, load, clubsdiag, clubs]
         default: dry
       league:
         type: choice
@@ -34,4 +34,6 @@ jobs:
           [ "$M" = "diag" ] && python scripts/scrape_italy.py $G --diag
           [ "$M" = "dry" ]  && python scripts/scrape_italy.py $G --dry
           [ "$M" = "load" ] && python scripts/scrape_italy.py $G
+          [ "$M" = "clubsdiag" ] && python scripts/scrape_italy.py $G --clubsdiag
+          [ "$M" = "clubs" ] && python scripts/scrape_italy.py $G --clubs
           true

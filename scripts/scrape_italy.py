@@ -175,8 +175,19 @@ def diag():
         i = html.lower().find("ricezione")
         print("ricezione ctx:", html[max(0,i-100):i+300] if i>=0 else "NONE; first 400:", html[:400])
 
+def clubs_diag():
+    sep = "&" if "?" in BASE else "?"
+    html = get(f"{BASE}{sep}TipoStat=1.1&Serie=1&AnnoInizio=2026&AnnoFine=2026")
+    print("LEN", len(html))
+    for m in re.finditer(r'(<select[^>]*>)(.*?)</select>', html, re.S|re.I):
+        tag = re.sub(r'\s+',' ',m.group(1))[:110]
+        opts = re.findall(r'<option[^>]*value="?([^">]*)"?[^>]*>\s*([^<]{0,28})', m.group(2), re.I)
+        print("SELECT", tag, "n=", len(opts), "opts[:6]", opts[:6])
+
 if __name__ == "__main__":
-    if "--diag" in sys.argv:
+    if "--clubsdiag" in sys.argv:
+        clubs_diag()
+    elif "--diag" in sys.argv:
         diag()
     else:
         recs = scrape(); summary(recs)
