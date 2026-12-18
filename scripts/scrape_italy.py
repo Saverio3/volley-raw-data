@@ -43,7 +43,7 @@ def scrape():
     recs = []
     for yr, slabel in SEASONS.items():
         for rid, pos in ROLES.items():
-            url = f"{BASE_W}?TipoStat=2.4&Serie=1&Ruolo={rid}&dal={yr}&al={yr}"
+            url = f"{BASE_W}?TipoStat=2.4&Serie=1&Ruolo={rid}&AnnoInizio={yr}&AnnoFine={yr}"
             try:
                 tabs = pd.read_html(io.StringIO(get(url)), decimal=",", thousands=".")
             except Exception:
