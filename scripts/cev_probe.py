@@ -2,21 +2,21 @@ import re, requests
 S=requests.Session(); S.headers["User-Agent"]="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/124 Safari/537.36"
 OLD="https://www-old.cev.eu/Competition-Area"
 def get(u):
-    try:
-        r=S.get(u,timeout=60); r.encoding="utf-8"; return r.text
-    except Exception as e: return ""
-def clean(s): return re.sub(r'\s+',' ',s).strip()
-
-for cid in [1259,1262,1261,1295,1208,977]:
+    r=S.get(u,timeout=60); r.encoding="utf-8"; return r.text
+for cid in [1259,1262,1261,977]:
     h=get(f"{OLD}/CompetitionMatches.aspx?ID={cid}")
-    # competition name candidates
-    nm=re.findall(r'(CEV[^<>\n]{0,40}?(?:Champions\s*League|Cup|Challenge\s*Cup)[^<>\n]{0,25})',h,re.I)
-    nm=[clean(x) for x in nm]; nm=[x for x in dict.fromkeys(nm) if len(x)<60]
-    # gender
-    gen=re.findall(r'\b(Men|Women|Male|Female)\b',h)
-    # dates -> season
-    dates=re.findall(r'\b(\d{1,2}[./-]\d{1,2}[./-](?:20)?\d\d)\b',h)
-    yrs=sorted(set(re.findall(r'\b(20\d\d)\b',h)))
-    # header element text (breadcrumb/title div)
-    hdr=re.findall(r'id="[^"]*(?:Title|Breadcrumb|CompName|Header)[^"]*"[^>]*>\s*([^<]{4,70})',h,re.I)
-    print(f"ID={cid}: name={nm[:2]} gender={list(dict.fromkeys(gen))[:3]} yrs={yrs[:6]} dates={dates[:3]} hdr={[clean(x) for x in hdr[:3]]}")
+    # comp logo/name image (cup type often in image filename or alt)
+    imgs=re.findall(r'(?:Competition|Logo|Comp)[^"]*?\.(?:png|jpg|gif)',h,re.I)
+    alts=re.findall(r'alt="([^"]{4,50})"',h)
+    # breadcrumb-ish: text just inside anchors/spans near 'Champions'/'Challenge'/'CEV Cup'
+    ctx=[]
+    for m in re.finditer(r'(Champions\s*League|Challenge\s*Cup|CEV\s*Cup)',h,re.I):
+        seg=re.sub(r'<[^>]+>',' ',h[m.start()-40:m.start()+60]); ctx.append(re.sub(r'\s+',' ',seg).strip())
+    ctx=list(dict.fromkeys(ctx))[:4]
+    # any 'Season' label
+    seas=re.findall(r'Season[^<>0-9]{0,8}(20\d\d\s*[/-]\s*20?\d\d|20\d\d)',h,re.I)
+    print(f"\n=== ID={cid} ===")
+    print(" imgs:",list(dict.fromkeys(imgs))[:4])
+    print(" alts:",[a for a in dict.fromkeys(alts) if re.search(r'champ|cup|challenge|men|women',a,re.I)][:4])
+    print(" ctx:",ctx)
+    print(" seasonlbl:",list(dict.fromkeys(seas))[:3])
