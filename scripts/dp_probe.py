@@ -20,4 +20,11 @@ for cid in ids:
         span = f"{min(dates,key=lambda d:d[-4:]+d[3:5])}..{max(dates,key=lambda d:d[-4:]+d[3:5])}" if dates else "nodates"
     except Exception:
         mids, yrs, span = set(), [], "err"
-    print(f"ID={cid} name={name!r} matches={len(mids)} yrs={yrs} span={span}")
+    teams = []
+    try:
+        rk = s.get(f"{base}/CompetitionRanking.aspx?ID={cid}", timeout=60).text
+        teams = re.findall(r'TeamName[^>]*>\s*([^<]{2,30}?)\s*<', rk)
+        teams = [t for t in dict.fromkeys(teams) if t and t != "&nbsp;"][:5]
+    except Exception:
+        pass
+    print(f"ID={cid} name={name!r} matches={len(mids)} span={span} teams={teams}")
