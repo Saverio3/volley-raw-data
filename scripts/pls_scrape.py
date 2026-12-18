@@ -61,8 +61,12 @@ def colmap(cols):
 
 def grab(tid, pid):
     html = get(f"https://{BASE}/statsPlayers/tournament_1/{tid}/id/{pid}.html")
+    i = html.find("Poz%")                 # uniquely marks the per-match seasonal table (T2)
+    if i < 0: return None
+    start = html.rfind("<table", 0, i); end = html.find("</table>", i)
+    if start < 0 or end < 0: return None
     try:
-        tabs = pd.read_html(io.StringIO(html), decimal=",", thousands=" ")
+        tabs = pd.read_html(io.StringIO(html[start:end+8]), decimal=",", thousands=" ")
     except Exception:
         return None
     cand = [t for t in tabs if t.shape[1] >= 20 and t.shape[0] >= 2]
@@ -154,8 +158,10 @@ def load(recs):
     clubs={x["club"] for x in recs if x["club"]}
     cslug={c:f"{LSLUG}-{keyify(c)}" for c in clubs}
     if clubs:
+        cbody={}  # dedupe by slug (two name variants can share a slug)
+        for c in clubs: cbody[cslug[c]]=dict(slug=cslug[c],name=c,country=COUNTRY,league_id=lid)
         rest("POST","clubs",params={"on_conflict":"slug"},prefer="resolution=merge-duplicates,return=minimal",
-             body=[dict(slug=cslug[c],name=c,country=COUNTRY,league_id=lid) for c in clubs])
+             body=list(cbody.values()))
     cid={r["slug"]:r["id"] for r in rest("GET","clubs",params={"select":"id,slug","slug":f"in.({','.join(cslug.values())})"}).json()} if clubs else {}
     # players (current club from latest season)
     latest={}
