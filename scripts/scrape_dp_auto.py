@@ -35,10 +35,14 @@ def discover():
     seen={}
     for cid,lbl in pairs:
         lbl=re.sub(r"\s+"," ",lbl).strip(); seen.setdefault(cid,lbl)
+    # NAME_RE / EXCLUDE_RE are pipe-separated case-insensitive LITERAL substrings
+    inc=[t for t in NAME_RE.lower().split("|") if t]
+    exc=[t for t in EXCL.lower().split("|") if t]
     cand={}
     for cid,lbl in seen.items():
-        if not re.search(NAME_RE,lbl,re.I): continue
-        if EXCL and re.search(EXCL,lbl,re.I): continue
+        low=lbl.lower()
+        if not any(t in low for t in inc): continue
+        if exc and any(t in low for t in exc): continue
         cand[cid]=lbl
     # map season -> comp id
     out={}
