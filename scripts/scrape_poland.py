@@ -31,14 +31,19 @@ def diag():
     html = get(url)
     print("LIST PAGE:", url, "len", len(html))
     ids = re.findall(r"/statsPlayers/id/(\d+)\.html", html)
-    print("unique id links:", len(set(ids)))
-    # hunt for data endpoints
-    eps = set(re.findall(r'["\'](/[^"\']*(?:ajax|api|json|stats)[^"\']*)["\']', html, re.I))
-    print("candidate endpoints:", sorted(eps)[:25])
-    # dump HTML window around the first player-row link to see stat markup
-    i = html.find("/statsPlayers/id/")
-    print("\n--- HTML around first player row ---")
-    print(html[max(0,i-400):i+1400])
+    pid = ids[0]
+    purl = player_url(base, pid)
+    ptxt = get(purl)
+    print("PLAYER PAGE", purl, "len", len(ptxt))
+    # season selector?
+    sel = set(re.findall(r'(tournament_1/\w+)', ptxt))
+    print("tournament refs on player page:", sorted(sel)[:12])
+    # dump windows around each Polish stat keyword
+    for kw in ["Przyj", "Atak", "Blok", "Zagryw", "Punkt", "Sety", "Mecze", "sezon", "Sezon"]:
+        j = ptxt.find(kw)
+        if j >= 0:
+            w = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", ptxt[max(0,j-80):j+300]))
+            print(f"\n[{kw}] {w}")
 
 if __name__ == "__main__":
     if "--diag" in sys.argv:
