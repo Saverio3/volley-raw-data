@@ -10,10 +10,8 @@ UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/1
       "Accept-Language": "en"}
 
 COMP = "legavolley-femminile-a1"   # Italy women on VW
-URLS = {
-    "statsland": f"https://en.volleyballworld.com/volleyball/competitions/{COMP}/player-statistics",
-    "player":    f"https://en.volleyballworld.com/volleyball/competitions/{COMP}/players/148481",
-}
+BASE = "https://en.volleyballworld.com"
+ROOT = f"{BASE}/volleyball/competitions/{COMP}"
 
 def get(url):
     r = requests.get(url, headers=UA, timeout=60)
@@ -36,21 +34,31 @@ def walk_keys(o, prefix="", depth=0, out=None):
             walk_keys(v, prefix+"."+k, depth+1, out)
     return out
 
+def links(html, pat):
+    return sorted(set(re.findall(pat, html)))
+
 def diag():
-    for name, url in URLS.items():
-        print(f"\n##### {name}")
-        html = get(url)
-        hosts = sorted(set(re.findall(r'https?://([a-z0-9.\-]+)', html, re.I)))
-        print("ALL hosts:", [h for h in hosts if not h.endswith(".png")][:30])
-        jsons = sorted(set(re.findall(r'https?://[^"\'\\\s]+\.json[^"\'\\\s]*', html, re.I)))
-        print(".json refs:", jsons[:20])
-        print("has __next_f:", html.count("__next_f"), " has __NEXT_DATA__:", "__NEXT_DATA__" in html)
-        # windows around data keywords
-        for kw in ["reception", "receptionsTotal", "bestReceiv", "competitionId", "player-statistics", "apiBase", "graphql", "playerId"]:
-            i = html.lower().find(kw.lower())
-            if i >= 0:
-                w = html[max(0,i-60):i+120].replace("\n"," ")
-                print(f"  [{kw}] ...{w}...")
+    root = get(ROOT)
+    # internal section links
+    secs = links(root, rf'(/volleyball/competitions/{COMP}/[a-z\-]+)"')
+    print("sections:", secs[:20])
+    teamlinks = links(root, rf'(/volleyball/competitions/{COMP}/teams/[^"]+)"')
+    print("team links on root:", teamlinks[:20])
+    # try the teams page
+    tp = get(f"{ROOT}/teams")
+    teamlinks = links(tp, rf'(/volleyball/competitions/{COMP}/teams/[^"]+)"')
+    print("team links on /teams:", teamlinks[:20])
+    if teamlinks:
+        turl = BASE + teamlinks[0]
+        tm = get(turl)
+        pids = links(tm, r'/players/(\d+)"')
+        print("player ids on first team:", pids[:30], "count", len(set(pids)))
+        if pids:
+            pu = f"{ROOT}/players/{pids[0]}"
+            p = get(pu)
+            i = p.find("Reception")
+            print("\n--- player stat HTML around 'Reception' ---")
+            print(re.sub(r"\s+"," ", p[max(0,i-1500):i+400]))
 
 if __name__ == "__main__":
     diag() if "--diag" in sys.argv else print("full not implemented")
