@@ -22,9 +22,10 @@ for cid in ids:
         mids, yrs, span = set(), [], "err"
     teams = []
     try:
-        rk = s.get(f"{base}/CompetitionRanking.aspx?ID={cid}", timeout=60).text
-        teams = re.findall(r'TeamName[^>]*>\s*([^<]{2,30}?)\s*<', rk)
-        teams = [t for t in dict.fromkeys(teams) if t and t != "&nbsp;"][:5]
+        one = sorted(mids, key=int)[len(mids)//2] if mids else None
+        if one:
+            mh = s.get(f"{base}/MatchStatistics.aspx?mID={one}&ID={cid}", timeout=60).text
+            teams = [t for t in dict.fromkeys(t.strip() for t in re.findall(r'(?:TeamName|Team_Name)[^>]*>\s*([^<]+?)\s*<', mh)) if t and t != "&nbsp;"][:4]
     except Exception:
         pass
     print(f"ID={cid} name={name!r} matches={len(mids)} span={span} teams={teams}")
