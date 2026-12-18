@@ -175,6 +175,97 @@ def diag():
         i = html.lower().find("ricezione")
         print("ricezione ctx:", html[max(0,i-100):i+300] if i>=0 else "NONE; first 400:", html[:400])
 
+def parse_squadra(html):
+    m = re.search(r'<select[^>]*id="Squadra"[^>]*>(.*?)</select>', html, re.S|re.I)
+    if not m: return []
+    out = []
+    for code, name in re.findall(r'<option[^>]*value="?([^">]*)"?[^>]*>\s*([^<]{0,40})', m.group(1), re.I):
+        code = code.strip(); name = re.sub(r'\s+',' ',name).strip()
+        if code and code != "0" and name: out.append((code, name))
+    return out
+
+def club_players(html):
+    try:
+        tabs = pd.read_html(io.StringIO(html), decimal=",", thousands=".")
+    except Exception:
+        return []
+    if not tabs: return []
+    big = max(tabs, key=lambda t: t.shape[0]*t.shape[1])
+    names = []
+    for row in big.itertuples(index=False):
+        nm = re.sub(r'\s+\d+$','',str(row[0])).strip()
+        if nm and not nm.lower().startswith(("atleta","total","nan")) and " " in nm:
+            names.append(nm)
+    return names
+
+def clubs():
+    URL = os.environ["SUPABASE_URL"].rstrip("/"); KEY = os.environ["SUPABASE_SERVICE_ROLE_KEY"]
+    H = {"apikey": KEY, "Authorization": f"Bearer {KEY}", "Content-Type": "application/json"}
+    def rest(method, path, params=None, body=None, prefer=None):
+        h = dict(H)
+        if prefer: h["Prefer"] = prefer
+        r = requests.request(method, f"{URL}/rest/v1/{path}", headers=h, params=params,
+                             data=json.dumps(body) if body is not None else None, timeout=120)
+        if r.status_code >= 300: raise SystemExit(f"{method} {path} {r.status_code}: {r.text[:300]}")
+        return r
+    sep = "&" if "?" in BASE else "?"
+    lid = rest("GET","leagues",params={"select":"id","slug":f"eq.{LSLUG}"}).json()[0]["id"]
+    # (season -> {pslug: code}) and code -> name (latest season label wins)
+    seasonmap = {}; code_name = {}
+    for yr, slabel in SEASONS.items():
+        base = get(f"{BASE}{sep}TipoStat=1.1&Serie=1&AnnoInizio={yr}&AnnoFine={yr}")
+        opts = parse_squadra(base)
+        pm = {}
+        for code, name in opts:
+            code_name[code] = name  # later seasons overwrite -> but we iterate newest first in dict? ensure newest wins below
+            html = get(f"{BASE}{sep}TipoStat=1.1&Serie=1&Squadra={code}&AnnoInizio={yr}&AnnoFine={yr}")
+            for nm in club_players(html):
+                pm[f"{keyify(nm)}-{GENDER}"] = code
+        seasonmap[slabel] = pm
+        print(f"{slabel}: {len(opts)} clubs, {len(pm)} player-club links")
+    # prefer the most recent season's label as the club display name
+    for yr in sorted(SEASONS):  # ascending so newest applied last
+        base = get(f"{BASE}{sep}TipoStat=1.1&Serie=1&AnnoInizio={yr}&AnnoFine={yr}")
+        for code, name in parse_squadra(base): code_name[code] = name
+    # upsert clubs (slug from stable code)
+    cslug = {code: f"{LSLUG}-{keyify(code)}" for code in code_name}
+    rest("POST","clubs",params={"on_conflict":"slug"},prefer="resolution=merge-duplicates,return=minimal",
+         body=[dict(slug=cslug[c],name=code_name[c],league_id=lid,country=COUNTRY) for c in code_name])
+    cid = {r["slug"]: r["id"] for r in rest("GET","clubs",
+           params={"select":"id,slug","slug":f"in.({','.join(cslug.values())})"}).json()}
+    # player_id by slug (chunked)
+    allslugs = sorted({ps for pm in seasonmap.values() for ps in pm})
+    pid = {}
+    for i in range(0,len(allslugs),150):
+        chunk = allslugs[i:i+150]
+        for r in rest("GET","players",params={"select":"id,slug","slug":f"in.({','.join(chunk)})"}).json():
+            pid[r["slug"]] = r["id"]
+    # PATCH player_seasons.club_id per (season, code)
+    npatched = 0
+    for slabel, pm in seasonmap.items():
+        bycode = collections.defaultdict(list)
+        for ps, code in pm.items():
+            if ps in pid and code in cslug and cslug[code] in cid:
+                bycode[code].append(pid[ps])
+        for code, ids in bycode.items():
+            for i in range(0,len(ids),100):
+                rest("PATCH","player_seasons",
+                     params={"league_id":f"eq.{lid}","season":f"eq.{slabel}","player_id":f"in.({','.join(ids[i:i+100])})"},
+                     prefer="return=minimal", body={"club_id":cid[cslug[code]]})
+                npatched += len(ids[i:i+100])
+    # current_club_id from latest season each player appears in
+    latest_code = {}
+    for slabel in sorted(seasonmap):  # ascending -> newest last wins
+        for ps, code in seasonmap[slabel].items(): latest_code[ps] = code
+    bycur = collections.defaultdict(list)
+    for ps, code in latest_code.items():
+        if ps in pid and code in cslug and cslug[code] in cid: bycur[code].append(pid[ps])
+    for code, ids in bycur.items():
+        for i in range(0,len(ids),100):
+            rest("PATCH","players",params={"id":f"in.({','.join(ids[i:i+100])})"},
+                 prefer="return=minimal", body={"current_club_id":cid[cslug[code]]})
+    print(f"clubs upserted {len(cid)}, player_seasons club links {npatched}, current_club set for {len(latest_code)} players")
+
 def clubs_diag():
     sep = "&" if "?" in BASE else "?"
     html = get(f"{BASE}{sep}TipoStat=1.1&Serie=1&AnnoInizio=2026&AnnoFine=2026")
@@ -185,7 +276,9 @@ def clubs_diag():
         print("SELECT", tag, "n=", len(opts), "opts[:6]", opts[:6])
 
 if __name__ == "__main__":
-    if "--clubsdiag" in sys.argv:
+    if "--clubs" in sys.argv:
+        clubs()
+    elif "--clubsdiag" in sys.argv:
         clubs_diag()
     elif "--diag" in sys.argv:
         diag()
