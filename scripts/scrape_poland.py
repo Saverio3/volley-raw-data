@@ -38,15 +38,20 @@ def diag():
     # season selector?
     sel = set(re.findall(r'(tournament_1/\w+)', ptxt))
     print("tournament refs on player page:", sorted(sel)[:12])
-    # raw HTML of the stats table region (to see div/cell structure + a data row)
-    j = ptxt.find("Rozegrane mecze")
-    print("\n=== RAW stats-table HTML (around 'Rozegrane mecze') ===")
-    print(ptxt[max(0,j-600):j+2600])
-    # map tournament ids -> labels (text near each ref)
-    print("\n=== season dropdown labels ===")
-    for m in re.finditer(r'tournament_1/(\w+)', ptxt):
-        seg = re.sub(r"\s+"," ", re.sub(r"<[^>]+>"," ", ptxt[m.end():m.end()+60])).strip()
-        print(m.group(1), "->", seg[:50])
+    # all tables on the player page
+    try:
+        tabs = pd.read_html(io.StringIO(ptxt), flavor="lxml", decimal=",", thousands=".")
+        print("num tables:", len(tabs))
+        for i, t in enumerate(tabs):
+            print(f"-- table {i}: shape {t.shape}")
+            print("   cols:", [str(c) for c in t.columns][:25])
+            print(t.head(3).to_string()[:1500])
+    except Exception as e:
+        print("read_html failed:", str(e)[:200])
+    # raw HTML around seasonal section to see season labels
+    j = ptxt.find("Statystyki sezonowe")
+    print("\n=== RAW around 'Statystyki sezonowe' ===")
+    print(ptxt[j:j+3000])
 
 if __name__ == "__main__":
     if "--diag" in sys.argv:
