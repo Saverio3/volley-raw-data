@@ -6,6 +6,10 @@ on:
         type: choice
         options: [diag, dry, load]
         default: dry
+      league:
+        type: choice
+        options: [women, men]
+        default: women
 permissions:
   contents: read
 jobs:
@@ -25,8 +29,9 @@ jobs:
           SUPABASE_URL: "https://vrosepjopwqgfnpefkki.supabase.co"
           SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
         run: |
-          M="${{ inputs.mode }}"
-          [ "$M" = "diag" ] && python scripts/scrape_italy.py --diag
-          [ "$M" = "dry" ]  && python scripts/scrape_italy.py --dry
-          [ "$M" = "load" ] && python scripts/scrape_italy.py
+          M="${{ inputs.mode }}"; G=""
+          [ "${{ inputs.league }}" = "men" ] && G="--men"
+          [ "$M" = "diag" ] && python scripts/scrape_italy.py $G --diag
+          [ "$M" = "dry" ]  && python scripts/scrape_italy.py $G --dry
+          [ "$M" = "load" ] && python scripts/scrape_italy.py $G
           true
