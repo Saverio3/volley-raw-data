@@ -40,24 +40,17 @@ def diag():
     for name, url in URLS.items():
         print(f"\n##### {name}")
         html = get(url)
-        # API hosts / endpoints in raw HTML
-        hosts = set(re.findall(r'https?://([a-z0-9.\-]+\.(?:geniussports|volleyballworld|aws|cloudfront|amazonaws)[a-z.]*)', html, re.I))
-        print("hosts seen:", sorted(hosts)[:15])
-        eps = set(re.findall(r'["\'](https?://[^"\']*(?:api|stat|widget|genius|competition)[^"\']*)["\']', html, re.I))
-        print("endpoint-ish urls:", sorted(eps)[:15])
-        nd = nextdata(html)
-        if nd:
-            print("NEXT_DATA buildId:", nd.get("buildId"))
-            keys = walk_keys(nd.get("props", {}), "props")
-            # keys mentioning stats/reception/competition/api
-            hot = [k for k in keys if re.search(r'(stat|recept|compet|season|player|api|runtime|config)', k, re.I)]
-            print("hot keys:", hot[:40])
-            # find reception anywhere in the JSON text
-            blob = json.dumps(nd)
-            for kw in ["reception", "receptionsTotal", "competitionId", "seasonId", "apiUrl", "baseUrl", "/api/"]:
-                i = blob.lower().find(kw.lower())
-                if i >= 0:
-                    print(f"  [{kw}] ...{blob[max(0,i-40):i+80]}...")
+        hosts = sorted(set(re.findall(r'https?://([a-z0-9.\-]+)', html, re.I)))
+        print("ALL hosts:", [h for h in hosts if not h.endswith(".png")][:30])
+        jsons = sorted(set(re.findall(r'https?://[^"\'\\\s]+\.json[^"\'\\\s]*', html, re.I)))
+        print(".json refs:", jsons[:20])
+        print("has __next_f:", html.count("__next_f"), " has __NEXT_DATA__:", "__NEXT_DATA__" in html)
+        # windows around data keywords
+        for kw in ["reception", "receptionsTotal", "bestReceiv", "competitionId", "player-statistics", "apiBase", "graphql", "playerId"]:
+            i = html.lower().find(kw.lower())
+            if i >= 0:
+                w = html[max(0,i-60):i+120].replace("\n"," ")
+                print(f"  [{kw}] ...{w}...")
 
 if __name__ == "__main__":
     diag() if "--diag" in sys.argv else print("full not implemented")
