@@ -27,35 +27,23 @@ def player_url(base, pid):
 
 def diag():
     base = SITES["women"]["base"]
-    url = list_url(base, 52)  # women 2025/26
+    url = list_url(base, 52) + "?lang=en"  # women 2025/26, English labels
     html = get(url)
     print("LIST PAGE:", url, "len", len(html))
-    # player count
-    m = re.search(r"Liczba zawodnik\w+:\s*(\d+)", html)
-    print("count:", m.group(1) if m else "?")
-    # parse tables
-    try:
-        tabs = pd.read_html(io.StringIO(html))
-        print("num tables:", len(tabs))
-        for i, t in enumerate(tabs):
-            if t.shape[0] >= 5 and t.shape[1] >= 5:
-                print(f"--- table {i}: shape {t.shape}")
-                print("cols:", list(t.columns))
-                print(t.head(2).to_string())
-                break
-    except Exception as e:
-        print("read_html failed:", str(e)[:200])
-    # player ids
     ids = re.findall(r"/statsPlayers/id/(\d+)\.html", html)
-    print("sample ids:", ids[:5], "total id links:", len(set(ids)))
-    if ids:
-        purl = player_url(base, ids[0])
-        ptxt = get(purl)
-        print("\nPLAYER PAGE:", purl, "len", len(ptxt))
-        # strip tags, collapse ws, print a window likely holding stat labels
-        txt = re.sub(r"<[^>]+>", " ", ptxt)
-        txt = re.sub(r"\s+", " ", txt)
-        print(txt[:2200])
+    print("unique id links:", len(set(ids)))
+    for parser in ("lxml", "bs4", "html5lib"):
+        try:
+            tabs = pd.read_html(io.StringIO(html), flavor=parser)
+        except Exception as e:
+            print(f"[{parser}] failed: {str(e)[:120]}"); continue
+        print(f"[{parser}] num tables: {len(tabs)}")
+        big = max(tabs, key=lambda t: t.shape[0]*t.shape[1]) if tabs else None
+        if big is not None:
+            print("biggest table shape:", big.shape)
+            print("COLS:", [str(c) for c in big.columns])
+            print(big.head(3).to_string())
+        break
 
 if __name__ == "__main__":
     if "--diag" in sys.argv:
