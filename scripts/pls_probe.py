@@ -25,10 +25,22 @@ try:
 except Exception as e:
     print("list read:", str(e)[:120])
 
-# raw card HTML around first player link (club/position/name)
+# full player card <article> (club/position/name)
 if pids:
     i = pl.find(f'/statsPlayers/id/{pids[0]}')
-    print("RAW CARD:", pl[max(0,i-900):i+200])
+    a = pl.rfind('<article', 0, i); b = pl.find('</article>', i)
+    print("ARTICLE:", re.sub(r'\s+',' ', pl[a:b+10])[:1100])
+# team page: does it list players? (club source)
+tt = get(f"https://{BASE}/statsTeams/type/teamsTable/tournament_1/{TID}.html")
+tids = re.findall(r'/statsTeams/\S*?/id/(\d+)\S*?tournament_1/'+re.escape(TID), tt) + re.findall(r'/statsTeams/type/teams/id/(\d+)', tt)
+tids = list(dict.fromkeys(tids))
+print("TEAM IDS:", tids[:6])
+if tids:
+    tp = get(f"https://{BASE}/statsTeams/type/teams/id/{tids[0]}/tournament_1/{TID}.html")
+    tname = re.search(r'<h1[^>]*>\s*([^<]{2,40})', tp)
+    print("TEAM NAME:", tname.group(1).strip() if tname else "?")
+    tp_players = list(dict.fromkeys(re.findall(r'/statsPlayers/id/(\d+)', tp)))
+    print("players on team page:", len(tp_players), tp_players[:5])
 # B) player page — team link (club), position, T2 totals
 if pids:
     pid=pids[0]; pg=get(f"https://{BASE}/statsPlayers/tournament_1/{TID}/id/{pid}.html")
