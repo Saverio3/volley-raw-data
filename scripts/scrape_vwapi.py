@@ -44,21 +44,18 @@ def diag():
     print("sections:", secs[:20])
     teamlinks = links(root, rf'(/volleyball/competitions/{COMP}/teams/[^"]+)"')
     print("team links on root:", teamlinks[:20])
-    # try the teams page
+    # teams page: dump all internal link patterns
     tp = get(f"{ROOT}/teams")
-    teamlinks = links(tp, rf'(/volleyball/competitions/{COMP}/teams/[^"]+)"')
-    print("team links on /teams:", teamlinks[:20])
-    if teamlinks:
-        turl = BASE + teamlinks[0]
-        tm = get(turl)
-        pids = links(tm, r'/players/(\d+)"')
-        print("player ids on first team:", pids[:30], "count", len(set(pids)))
-        if pids:
-            pu = f"{ROOT}/players/{pids[0]}"
-            p = get(pu)
-            i = p.find("Reception")
-            print("\n--- player stat HTML around 'Reception' ---")
-            print(re.sub(r"\s+"," ", p[max(0,i-1500):i+400]))
+    alllinks = links(tp, r'href="(/volleyball/competitions/[^"]+)"')
+    import collections
+    pats = collections.Counter(re.sub(r'/[^/]*\d[^/]*', '/<X>', l) for l in alllinks)
+    print("link patterns on /teams:", dict(list(pats.items())[:20]))
+    print("sample team-ish links:", [l for l in alllinks if 'team' in l][:10])
+    print("sample player links:", [l for l in alllinks if 'player' in l][:10])
+    # also check player-statistics page for how many players it lists
+    ps = get(f"{ROOT}/player-statistics")
+    psp = links(ps, r'/players/(\d+)')
+    print("player ids on player-statistics:", len(set(psp)), sorted(set(psp))[:10])
 
 if __name__ == "__main__":
     diag() if "--diag" in sys.argv else print("full not implemented")
