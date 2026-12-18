@@ -20,7 +20,7 @@ else:
     LSLUG, GENDER, LNAME = "it-a1-women", "women", "Italy — Women (Serie A1)"
 COUNTRY = "IT"
 ROLES = {5: "OPP", 1: "MB", 2: "L", 3: "S", 4: "OH", 6: "OPP"}  # confirmed women; men checked via --diag
-SEASONS = {2026: "2026-27", 2025: "2025-26", 2024: "2024-25"}
+SEASONS = {2026: "2026-27", 2025: "2025-26", 2024: "2024-25", 2023: "2023-24", 2022: "2022-23"}
 
 POS_W = {
  "OH":dict(atk=.32,eff=.18,blk=.12,srv=.10,rcv=.18,rvol=.10),
