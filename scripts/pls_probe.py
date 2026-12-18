@@ -25,19 +25,22 @@ try:
 except Exception as e:
     print("list read:", str(e)[:120])
 
-# B) player page — season selector, header position/club, T2 full
+# raw card HTML around first player link (club/position/name)
+if pids:
+    i = pl.find(f'/statsPlayers/id/{pids[0]}')
+    print("RAW CARD:", pl[max(0,i-900):i+200])
+# B) player page — team link (club), position, T2 totals
 if pids:
     pid=pids[0]; pg=get(f"https://{BASE}/statsPlayers/tournament_1/{TID}/id/{pid}.html")
-    sel = re.findall(r'tournament_1/(\d+)/id/\d+\.html["\'][^>]*>\s*([^<]{3,20})', pg)
-    print("PLAYER SEASON SEL:", list(dict.fromkeys(sel))[:12])
-    # header block (position/club) — look near the player name / top
-    head = re.sub(r'<[^>]+>',' | ', pg[:6000])
-    head = re.sub(r'(\s*\|\s*)+',' | ', head)
-    print("HEADER:", head[:700])
+    teamlinks = re.findall(r'/statsTeams/\S*?/id/(\d+)\S*?["\'][^>]*>\s*([^<]{2,30})', pg)
+    print("TEAM LINKS:", list(dict.fromkeys(teamlinks))[:5])
+    for kw in ["pozycja","Pozycja","Atakuj","Przyjmuj","Środkow","Srodkow","Rozgrywaj","Libero","klub","Klub","Drużyna","Druzyna","wzrost","Wzrost"]:
+        i=pg.find(kw)
+        if i>=0: print(f"KW[{kw}]:", re.sub(r'<[^>]+>',' ',pg[max(0,i-60):i+80]))
+    # name + top header raw
+    nm=re.search(r'name_[A-Z]', pg)
+    if nm: print("NAMEAREA:", re.sub(r'\s+',' ', pg[nm.start()-200:nm.start()+600])[:600])
     ts=pd.read_html(io.StringIO(pg), decimal=",", thousands=" ")
-    for j,t in enumerate(ts):
-        print(f" T{j} {t.shape}")
-    # T2 is the per-match seasonal table
     cand=[t for t in ts if t.shape[1]>=20 and t.shape[0]>=2]
     if cand:
-        T=cand[0]; print("SEASON TABLE cols:", [str(c) for c in T.columns]); print(T.head(2).to_string()[:1400]); print("LAST ROW:", T.tail(1).to_string()[:400])
+        T=cand[0]; print("T2 rows", T.shape[0]); print("FIRST:",T.iloc[0].tolist()); print("LAST:",T.iloc[-1].tolist())
