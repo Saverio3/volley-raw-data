@@ -1,5 +1,9 @@
 name: cevprobe
-on: { workflow_dispatch: {} }
+on:
+  workflow_dispatch:
+    inputs:
+      lo: { default: '980' }
+      hi: { default: '1320' }
 jobs:
   p:
     runs-on: ubuntu-latest
@@ -17,4 +21,6 @@ jobs:
         env:
           SUPABASE_URL: https://vrosepjopwqgfnpefkki.supabase.co
           SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+          LO: ${{ github.event.inputs.lo }}
+          HI: ${{ github.event.inputs.hi }}
         run: python -I scripts/cev_discover.py
