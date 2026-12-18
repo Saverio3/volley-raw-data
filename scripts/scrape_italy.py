@@ -119,9 +119,9 @@ def load(recs):
     pid = {p["slug"]:p["id"] for p in rest("GET","players",params={"select":"id,slug","slug":f"in.({','.join(latest)})"}).json()}
     # player_seasons + ratings in batches
     ps = [dict(player_id=pid[x["pslug"]],league_id=lid,season=x["season"],competition="league",
-               matches=x["matches"],sets_played=x["sets"],attempts=x["attempts"],kills=x["kills"],
+               matches=x["matches"],sets_played=int(round(x["sets"])),attempts=x["attempts"],kills=x["kills"],
                attack_errors=x["aerr"],blocks=x["blocks"],aces=x["aces"],serve_errors=x["serr"],
-               receptions=x["recs"],reception_pos=x["rcp"],reception_exc=x["rce"],hit_pct=x["hit"],
+               receptions=x["recs"],reception_pos=int(round(x["rcp"])),reception_exc=x["rce"],hit_pct=x["hit"],
                points=x["points"]) for x in recs]
     for i in range(0,len(ps),200):
         rest("POST","player_seasons",params={"on_conflict":"player_id,league_id,season"},
@@ -140,9 +140,16 @@ def summary(recs):
     print("rows", len(recs), "by season", dict(sc), "| 2026-27 positions", dict(pc))
     print("top 2026-27:", [(x["name"],x["pos"],x["rating"]) for x in top])
 
+def diag():
+    html = get(f"{BASE_W}?TipoStat=2.4&Serie=1&Ruolo=5")
+    for m in re.finditer(r'<select[^>]*\bname="?([A-Za-z0-9_]+)"?[^>]*>(.*?)</select>', html, re.S|re.I):
+        nm, body = m.group(1), m.group(2)
+        opts = re.findall(r'<option[^>]*\bvalue="?([^">]*)"?[^>]*>\s*([^<]{0,25})', body, re.I)
+        print(f"SELECT name={nm}  opts[:4]={opts[:4]}")
+
 if __name__ == "__main__":
     if "--diag" in sys.argv:
-        pass
+        diag()
     else:
         recs = scrape(); summary(recs)
         if "--dry" not in sys.argv: load(recs)

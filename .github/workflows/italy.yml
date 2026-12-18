@@ -24,4 +24,9 @@ jobs:
       - env:
           SUPABASE_URL: "https://vrosepjopwqgfnpefkki.supabase.co"
           SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
-        run: python scripts/scrape_italy.py ${{ inputs.diag && '--diag' || '' }}
+        run: |
+          M="${{ inputs.mode }}"
+          [ "$M" = "diag" ] && python scripts/scrape_italy.py --diag
+          [ "$M" = "dry" ]  && python scripts/scrape_italy.py --dry
+          [ "$M" = "load" ] && python scripts/scrape_italy.py
+          true
