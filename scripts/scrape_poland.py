@@ -27,18 +27,23 @@ def player_url(base, pid):
 
 def diag():
     import html as _h
-    # classify tournament ids by reading each list-page's title
-    for base, label in [("https://www.plusliga.pl","PLUS"),("https://www.tauronliga.pl","TAURON")]:
-        print(f"\n##### {label} {base}")
-        for tid in range(44, 58):
-            try:
-                t = get(list_url(base, tid))
-            except Exception as e:
-                print(tid, "ERR", str(e)[:40]); continue
-            mt = re.search(r"<title>(.*?)</title>", t, re.S)
-            title = re.sub(r"\s+"," ", _h.unescape(mt.group(1))).strip() if mt else "?"
-            nids = len(set(re.findall(r"/statsPlayers/id/(\d+)\.html", t)))
-            print(tid, "| players", nids, "|", title[:70])
+    base = "https://www.tauronliga.pl"
+    t = get(f"{base}/statsPlayers/nocookies/1.html")
+    mt = re.search(r"<title>(.*?)</title>", t, re.S)
+    print("DEFAULT title:", _h.unescape(mt.group(1)).strip() if mt else "?")
+    # competition/season dropdown entries
+    print("tournament links w/ labels:")
+    for m in re.finditer(r'tournament_1/(\d+)[^>]*>([^<]+)</a>', t):
+        print("  ", m.group(1), "->", _h.unescape(m.group(2)).strip()[:40])
+    ids = re.findall(r"/statsPlayers/id/(\d+)\.html", t)
+    print("first player id:", ids[0] if ids else None, "count", len(set(ids)))
+    if ids:
+        p = get(player_url(base, ids[0]))
+        mp = re.search(r"<title>(.*?)</title>", p, re.S)
+        print("player title:", _h.unescape(mp.group(1)).strip() if mp else "?")
+        print("player season dropdown:")
+        for m in re.finditer(r'tournament_1/(\d+)/id/\d+\.html[^>]*>([^<]+)</a>', p):
+            print("  ", m.group(1), "->", _h.unescape(m.group(2)).strip()[:40])
     return
 
 def _old():
