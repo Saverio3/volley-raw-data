@@ -1,0 +1,21 @@
+name: plsfind
+on:
+  workflow_dispatch:
+    inputs:
+      tids: { type: string, default: "40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60" }
+jobs:
+  plsfind:
+    runs-on: ubuntu-latest
+    steps:
+      - name: checkout (sha256)
+        run: |
+          git init --object-format=sha256 .
+          git remote add origin https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}
+          git -c protocol.version=2 fetch --depth=1 origin main
+          git checkout -b main FETCH_HEAD
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q requests pandas lxml html5lib
+      - run: python -I scripts/pls_find.py
+        env:
+          TIDS: ${{ inputs.tids }}
