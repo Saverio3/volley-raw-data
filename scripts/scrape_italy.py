@@ -44,6 +44,14 @@ def get(url):
     r = requests.get(url, headers=UA, timeout=60); r.encoding = r.apparent_encoding or "utf-8"
     return r.text
 
+def colidx(cols, grp, sub):
+    """Positional index of the column whose top-group contains grp and subheader == sub."""
+    for i, c in enumerate(cols):
+        g = str(c[0]) if isinstance(c, tuple) else str(c)
+        s = str(c[1]) if isinstance(c, tuple) else str(c)
+        if grp in g and s.strip() == sub: return i
+    return None
+
 def scrape():
     recs = []
     for yr, slabel in SEASONS.items():
@@ -53,17 +61,26 @@ def scrape():
             except Exception:
                 continue
             big = max(tabs, key=lambda t: t.shape[0]*t.shape[1]) if tabs else None
-            if big is None or big.shape[1] < 26: continue
+            if big is None or big.shape[1] < 20: continue
+            C = big.columns
+            ix = dict(mat=colidx(C,"Part. Gioc.","Part. Gioc."), set=colidx(C,"Set Gioc.","Set Gioc."),
+                      pts=colidx(C,"PUNTI","Tot"), ace=colidx(C,"BATTUTA","Ace"), serr=colidx(C,"BATTUTA","Err."),
+                      rtot=colidx(C,"RICEZIONE","Tot"), rerr=colidx(C,"RICEZIONE","Err."),
+                      rneg=colidx(C,"RICEZIONE","Neg."), rpct=colidx(C,"RICEZIONE","Prf. %"),
+                      atot=colidx(C,"ATTACCO","Tot"), aerr=colidx(C,"ATTACCO","Err."),
+                      akil=colidx(C,"ATTACCO","Prf."), blk=colidx(C,"MURO","Prf."))
+            if ix["mat"] is None or ix["atot"] is None: continue   # unexpected layout
+            def g(v, key): return num(v[ix[key]]) if ix[key] is not None else 0.0
             for row in big.itertuples(index=False):
                 v = list(row)
                 name = str(v[0]).strip()
                 if not name or name.lower().startswith("atleta"): continue
-                matches, sets_, points = num(v[1]), num(v[2]), num(v[3])
+                matches, sets_, points = g(v,"mat"), g(v,"set"), g(v,"pts")
                 if sets_ < 1: continue
-                aces, serr = num(v[7]), num(v[8])
-                recs_, rerr, neg = num(v[11]), num(v[12]), num(v[13])
-                a_att, aerr, kills = num(v[17]), num(v[18]), num(v[20])
-                blkpts = num(v[24])
+                aces, serr = g(v,"ace"), g(v,"serr")
+                recs_, rerr, neg = g(v,"rtot"), g(v,"rerr"), g(v,"rneg")
+                a_att, aerr, kills = g(v,"atot"), g(v,"aerr"), g(v,"akil")
+                blkpts = g(v,"blk"); rce_val = g(v,"rpct")
                 rcv = ((recs_-rerr-neg)/recs_*100) if recs_ > 0 else None
                 eff = ((kills-aerr)/a_att) if a_att > 0 else None
                 recs.append(dict(
@@ -71,7 +88,7 @@ def scrape():
                     sets=sets_, matches=int(matches), attempts=int(a_att), kills=int(kills),
                     aerr=int(aerr), blocks=int(blkpts), aces=int(aces), serr=int(serr),
                     recs=int(recs_), rcp=(round(rcv,1) if rcv is not None else 0.0),
-                    rce=num(v[15]), hit=(round(eff*100,1) if eff is not None else None),
+                    rce=rce_val, hit=(round(eff*100,1) if eff is not None else None),
                     points=int(points),
                     atk=kills/sets_, blk=blkpts/sets_, srv=aces/sets_, rvol=recs_/sets_,
                     eff=eff, rcv=rcv))
