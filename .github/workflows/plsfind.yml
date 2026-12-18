@@ -3,6 +3,8 @@ on:
   workflow_dispatch:
     inputs:
       tids: { type: string, default: "40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60" }
+      base: { type: string, default: "https://www.plusliga.pl" }
+      mode: { type: string, default: "" }
 jobs:
   plsfind:
     runs-on: ubuntu-latest
@@ -19,3 +21,5 @@ jobs:
       - run: python -I scripts/pls_find.py
         env:
           TIDS: ${{ inputs.tids }}
+          BASE: ${{ inputs.base }}
+          MODE: ${{ inputs.mode }}
