@@ -142,10 +142,15 @@ def summary(recs):
 
 def diag():
     html = get(f"{BASE_W}?TipoStat=2.4&Serie=1&Ruolo=5")
-    for m in re.finditer(r'<select[^>]*\bname="?([A-Za-z0-9_]+)"?[^>]*>(.*?)</select>', html, re.S|re.I):
-        nm, body = m.group(1), m.group(2)
-        opts = re.findall(r'<option[^>]*\bvalue="?([^">]*)"?[^>]*>\s*([^<]{0,25})', body, re.I)
-        print(f"SELECT name={nm}  opts[:4]={opts[:4]}")
+    for m in re.finditer(r'(<select[^>]*>)', html, re.I):
+        print("SELECT TAG:", re.sub(r'\s+',' ',m.group(1))[:300])
+    # any JS that references the stats page or param-building
+    for m in re.finditer(r'(Statistiche_i\.asp[^"\'\s<)]{0,120})', html):
+        print("URLREF:", m.group(1))
+    for kw in ["dal=", "al=", "Anno", "Stagione", "ComboBOX", "onchange", "location.href", "window.location"]:
+        idx = html.find(kw)
+        if idx >= 0:
+            print(f"CTX[{kw}]:", re.sub(r'\s+',' ',html[max(0,idx-80):idx+120]))
 
 if __name__ == "__main__":
     if "--diag" in sys.argv:
