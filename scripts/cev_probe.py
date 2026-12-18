@@ -1,36 +1,22 @@
-import re, io, requests, pandas as pd
+import re, requests
 S=requests.Session(); S.headers["User-Agent"]="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/124 Safari/537.36"
 OLD="https://www-old.cev.eu/Competition-Area"
 def get(u):
     try:
-        r=S.get(u,timeout=60); r.encoding="utf-8"; return r.status_code,r.text
-    except Exception as e: return "ERR",str(e)
+        r=S.get(u,timeout=60); r.encoding="utf-8"; return r.text
+    except Exception as e: return ""
+def clean(s): return re.sub(r'\s+',' ',s).strip()
 
-print("### A) title/header of known comps")
-for cid in [1259,1260,1261,1262,1263,1264]:
-    sc,h=get(f"{OLD}/Statistics.aspx?ID={cid}")
-    t=re.search(r"<title>(.*?)</title>",h,re.S)
-    h1=re.findall(r'(?:Competition_Title|PageTitle|lbl_?Title|Content_Left_Label)[^>]*>([^<]{4,80})',h)
-    seas=re.findall(r'(20\d\d\s*[/-]?\s*20?\d\d|20\d\d)',(t.group(1) if t else ""))
-    print(f"  ID={cid} [{sc}] title={ (t.group(1).strip()[:70] if t else None) } | hdr={h1[:3]}")
-
-print("\n### B) competition list / season nav on old site")
-for u in ["https://www-old.cev.eu/en/","https://www-old.cev.eu/Competition-Area/Home.aspx",
-          f"{OLD}/competition.aspx?ID=1259","https://www-old.cev.eu/","https://www-old.cev.eu/competitions/"]:
-    sc,h=get(u)
-    links=re.findall(r'(?:competition|Statistics|CompetitionHome|CompetitionMatches)\.aspx\?ID=(\d+)',h)
-    labels=re.findall(r'(?:competition|Statistics)\.aspx\?ID=(\d+)"[^>]*>\s*([^<]{4,60}?)\s*<',h)
-    print(f"  {u} [{sc}] {len(set(links))} comp-ids; labels:", [(i,re.sub(r'\s+',' ',l).strip()) for i,l in labels[:12]])
-
-print("\n### C) scan ID range for CL/Cup/Challenge titles (cheap head)")
-S.headers["Range"]="bytes=0-4000"
-hits=[]
-for cid in list(range(1255,1475,1)):
-    sc,h=get(f"{OLD}/Statistics.aspx?ID={cid}")
-    t=re.search(r"<title>(.*?)</title>",h,re.S)
-    tt=re.sub(r'\s+',' ',t.group(1)).strip() if t else ""
-    if re.search(r'champions|cev cup|challenge',tt,re.I):
-        hits.append((cid,tt[:60]))
-del S.headers["Range"]
-for c,t in hits: print(f"  {c}: {t}")
-print("total hits:",len(hits))
+for cid in [1259,1262,1261,1295,1208,977]:
+    h=get(f"{OLD}/CompetitionMatches.aspx?ID={cid}")
+    # competition name candidates
+    nm=re.findall(r'(CEV[^<>\n]{0,40}?(?:Champions\s*League|Cup|Challenge\s*Cup)[^<>\n]{0,25})',h,re.I)
+    nm=[clean(x) for x in nm]; nm=[x for x in dict.fromkeys(nm) if len(x)<60]
+    # gender
+    gen=re.findall(r'\b(Men|Women|Male|Female)\b',h)
+    # dates -> season
+    dates=re.findall(r'\b(\d{1,2}[./-]\d{1,2}[./-](?:20)?\d\d)\b',h)
+    yrs=sorted(set(re.findall(r'\b(20\d\d)\b',h)))
+    # header element text (breadcrumb/title div)
+    hdr=re.findall(r'id="[^"]*(?:Title|Breadcrumb|CompName|Header)[^"]*"[^>]*>\s*([^<]{4,70})',h,re.I)
+    print(f"ID={cid}: name={nm[:2]} gender={list(dict.fromkeys(gen))[:3]} yrs={yrs[:6]} dates={dates[:3]} hdr={[clean(x) for x in hdr[:3]]}")
