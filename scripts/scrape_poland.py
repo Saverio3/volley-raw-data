@@ -32,18 +32,13 @@ def diag():
     print("LIST PAGE:", url, "len", len(html))
     ids = re.findall(r"/statsPlayers/id/(\d+)\.html", html)
     print("unique id links:", len(set(ids)))
-    for parser in ("lxml", "bs4", "html5lib"):
-        try:
-            tabs = pd.read_html(io.StringIO(html), flavor=parser)
-        except Exception as e:
-            print(f"[{parser}] failed: {str(e)[:120]}"); continue
-        print(f"[{parser}] num tables: {len(tabs)}")
-        big = max(tabs, key=lambda t: t.shape[0]*t.shape[1]) if tabs else None
-        if big is not None:
-            print("biggest table shape:", big.shape)
-            print("COLS:", [str(c) for c in big.columns])
-            print(big.head(3).to_string())
-        break
+    # hunt for data endpoints
+    eps = set(re.findall(r'["\'](/[^"\']*(?:ajax|api|json|stats)[^"\']*)["\']', html, re.I))
+    print("candidate endpoints:", sorted(eps)[:25])
+    # dump HTML window around the first player-row link to see stat markup
+    i = html.find("/statsPlayers/id/")
+    print("\n--- HTML around first player row ---")
+    print(html[max(0,i-400):i+1400])
 
 if __name__ == "__main__":
     if "--diag" in sys.argv:
