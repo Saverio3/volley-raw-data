@@ -38,12 +38,15 @@ def diag():
     # season selector?
     sel = set(re.findall(r'(tournament_1/\w+)', ptxt))
     print("tournament refs on player page:", sorted(sel)[:12])
-    # dump windows around each Polish stat keyword
-    for kw in ["Przyj", "Atak", "Blok", "Zagryw", "Punkt", "Sety", "Mecze", "sezon", "Sezon"]:
-        j = ptxt.find(kw)
-        if j >= 0:
-            w = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", ptxt[max(0,j-80):j+300]))
-            print(f"\n[{kw}] {w}")
+    # raw HTML of the stats table region (to see div/cell structure + a data row)
+    j = ptxt.find("Rozegrane mecze")
+    print("\n=== RAW stats-table HTML (around 'Rozegrane mecze') ===")
+    print(ptxt[max(0,j-600):j+2600])
+    # map tournament ids -> labels (text near each ref)
+    print("\n=== season dropdown labels ===")
+    for m in re.finditer(r'tournament_1/(\w+)', ptxt):
+        seg = re.sub(r"\s+"," ", re.sub(r"<[^>]+>"," ", ptxt[m.end():m.end()+60])).strip()
+        print(m.group(1), "->", seg[:50])
 
 if __name__ == "__main__":
     if "--diag" in sys.argv:
