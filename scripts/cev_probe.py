@@ -41,8 +41,23 @@ hc=get(f"{OLD}/competition.aspx?ID=1259") or get(f"https://www-old.cev.eu/compet
 yrs=sorted(set(re.findall(r'(ID=\d+)[^>]*>\s*([^<]*20\d\d[^<]*)',hc)))
 print("season-ish links:", yrs[:20])
 
-print("\n### 5) modern www.cev.eu competition statistics — API?")
-mc=get("https://www.cev.eu/match-centres/2024-european-cups/cev-champions-league-volley-2024-men/")
-apis=sorted(set(re.findall(r'(https?://[^"\']*?(?:api|json|graphql|statistics)[^"\']*)',mc,re.I)))
-print("api-ish urls:", apis[:12])
-print("has __NEXT_DATA__:", "__NEXT_DATA__" in mc, "| has buildId:", "buildId" in mc)
+print("\n### 5) BOX.aspx player box score structure")
+if mids:
+    hb=get(f"{OLD}/BOX.aspx?ID=1259&mID={mids[0]}")
+    try:
+        tabs=pd.read_html(io.StringIO(hb)); print("box tables:",[t.shape for t in tabs])
+        big=max(tabs,key=lambda t:t.shape[0]*t.shape[1]) if tabs else None
+        if big is not None:
+            print("BIG cols:",[str(c) for c in big.columns]); print(big.head(4).to_string()[:1200])
+    except Exception as e: print("box read:",str(e)[:100])
+    names=re.findall(r'PlayerDetail\.aspx\?[^>]*>\s*([^<]{3,30})',hb)
+    print("player names sample:", names[:6])
+
+print("\n### 6) competition index — map comp IDs to cup/gender/season")
+for u in ["https://www-old.cev.eu/Competition-Area/Competitions.aspx",
+          "https://www-old.cev.eu/Competition-Area/CompetitionHome.aspx?ID=1259",
+          "https://www-old.cev.eu/competition-area/"]:
+    hx=get(u)
+    comps=re.findall(r'(?:competition|Statistics|CompetitionHome)\.aspx\?ID=(\d+)[^>]*>\s*([^<]{3,50}?)\s*<',hx)
+    comps=[(i,re.sub(r'\s+',' ',l).strip()) for i,l in dict.fromkeys(comps)]
+    if comps: print(f"  {u} -> {len(comps)} comps:", comps[:25])
