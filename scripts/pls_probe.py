@@ -1,44 +1,43 @@
-"""Probe the PLS platform (plusliga.pl / tauronliga.pl / tauron1liga.pl) from Actions.
-Server-rendered, no Cloudflare. Env: BASE (e.g. www.tauron1liga.pl), TID (tournament/season id).
-Goal: confirm per-season PLAYER stats (with reception + position + club) are extractable."""
+"""Probe the PLS platform (plusliga/tauronliga/tauron1liga) from Actions.
+Env: BASE (e.g. www.tauron1liga.pl), TID."""
 import os, io, re, requests, pandas as pd
 BASE = os.environ["BASE"].rstrip("/"); TID = os.environ.get("TID","55")
 s = requests.Session(); s.headers["User-Agent"]="Mozilla/5.0 (X11; Linux x86_64)"
 def get(u):
     r=s.get(u,timeout=60); r.encoding=r.apparent_encoding or "utf-8"; print("GET",u,"->",r.status_code,"len",len(r.text)); return r.text
 
-# 1) season/tournament selector -> map seasons to tournament ids
-home = get(f"https://{BASE}/statsPlayers/type/playersTable/tournament_1/{TID}.html")
-sel = re.findall(r'tournament_1/(\d+)\.html"[^>]*>\s*([^<]{4,20})', home)
-print("TOURNAMENTS:", list(dict.fromkeys(sel))[:12])
-
-# 2) player classification table (all players, one season) — the ideal source
-try:
-    tabs = pd.read_html(io.StringIO(home), decimal=",", thousands=" ")
-    print("playersTable ntables", len(tabs))
-    if tabs:
-        big = max(tabs, key=lambda t:t.shape[0]*t.shape[1])
-        print("BIG", big.shape, "cols", [str(c) for c in big.columns])
-        print(big.head(3).to_string()[:1200])
-except Exception as e:
-    print("playersTable read fail", str(e)[:150])
-
-# 3) player links + one player page tables
+# A) player list page — season dropdown + does it carry a full stats table?
 pl = get(f"https://{BASE}/statsPlayers/tournament_1/{TID}/nocookies/1.html")
-pids = re.findall(r'/statsPlayers/id/(\d+)', pl) + re.findall(r'/statsPlayers/.*?/id/(\d+)', pl)
-pids = list(dict.fromkeys(pids))
-print("player links on list:", len(pids), "sample", pids[:5])
+seasondd = re.findall(r'tournament_1/(\d+)[/.]\S*?["\'][^>]*>\s*([^<]*20\d{2}[^<]*)', pl)
+print("SEASON DROPDOWN:", list(dict.fromkeys((t,re.sub(r'\s+',' ',l).strip()) for t,l in seasondd))[:12])
+pids = list(dict.fromkeys(re.findall(r'/statsPlayers/id/(\d+)', pl)))
+print("player links:", len(pids), "sample", pids[:4])
+# card fields (name/club/position) around a player link
+m = re.search(r'/statsPlayers/id/'+re.escape(pids[0]) if pids else 'NONE', pl)
+if m:
+    seg = pl[max(0,m.start()-400):m.start()+400]
+    print("CARD CTX:", re.sub(r'<[^>]+>',' | ',seg)[:500])
+try:
+    lt = pd.read_html(io.StringIO(pl), decimal=",", thousands=" ")
+    print("LIST PAGE tables:", len(lt), [t.shape for t in lt][:6])
+    if lt:
+        big=max(lt,key=lambda t:t.shape[0]*t.shape[1]); print(" LIST BIG", big.shape, "cols", [str(c) for c in big.columns][:16])
+except Exception as e:
+    print("list read:", str(e)[:120])
+
+# B) player page — season selector, header position/club, T2 full
 if pids:
-    pid = pids[0]
-    pg = get(f"https://{BASE}/statsPlayers/tournament_1/{TID}/id/{pid}.html")
-    # position/club hints
-    for kw in ["pozycja","position","klub","club","Rozgrywaj","Atakuj","Środkow","Przyjmuj","Libero"]:
-        i=pg.lower().find(kw.lower())
-        if i>=0: print(f"KW[{kw}]:", re.sub(r'\s+',' ',pg[max(0,i-40):i+60]))
-    try:
-        ts=pd.read_html(io.StringIO(pg), decimal=",", thousands=" ")
-        print("player page ntables", len(ts))
-        for j,t in enumerate(ts):
-            print(f" T{j} {t.shape} cols={[str(c) for c in t.columns][:14]}")
-    except Exception as e:
-        print("player read fail", str(e)[:150])
+    pid=pids[0]; pg=get(f"https://{BASE}/statsPlayers/tournament_1/{TID}/id/{pid}.html")
+    sel = re.findall(r'tournament_1/(\d+)/id/\d+\.html["\'][^>]*>\s*([^<]{3,20})', pg)
+    print("PLAYER SEASON SEL:", list(dict.fromkeys(sel))[:12])
+    # header block (position/club) — look near the player name / top
+    head = re.sub(r'<[^>]+>',' | ', pg[:6000])
+    head = re.sub(r'(\s*\|\s*)+',' | ', head)
+    print("HEADER:", head[:700])
+    ts=pd.read_html(io.StringIO(pg), decimal=",", thousands=" ")
+    for j,t in enumerate(ts):
+        print(f" T{j} {t.shape}")
+    # T2 is the per-match seasonal table
+    cand=[t for t in ts if t.shape[1]>=20 and t.shape[0]>=2]
+    if cand:
+        T=cand[0]; print("SEASON TABLE cols:", [str(c) for c in T.columns]); print(T.head(2).to_string()[:1400]); print("LAST ROW:", T.tail(1).to_string()[:400])
