@@ -15,8 +15,14 @@ def rest(method, path, params=None, body=None, prefer=None):
     return r
 
 REGISTRY = [
-  {"country": "FR", "gender": "men",   "season": "2026-27", "fed": "lnv", "comp_id": 137, "league_slug": "fr-a1-men",   "league_name": "Ligue A Masculine"},
-  {"country": "FR", "gender": "women", "season": "2026-27", "fed": "lnv", "comp_id": 135, "league_slug": "fr-a1-women", "league_name": "Ligue A Féminine"},
+  {"country": "TR", "gender": "women", "season": "2016-17", "fed": "tvf", "comp_id": 19, "league_slug": "tr-a1-women", "league_name": "Sultanlar Ligi"},
+  {"country": "TR", "gender": "women", "season": "2017-18", "fed": "tvf", "comp_id": 25, "league_slug": "tr-a1-women", "league_name": "Sultanlar Ligi"},
+  {"country": "TR", "gender": "women", "season": "2018-19", "fed": "tvf", "comp_id": 31, "league_slug": "tr-a1-women", "league_name": "Sultanlar Ligi"},
+  {"country": "TR", "gender": "women", "season": "2019-20", "fed": "tvf", "comp_id": 42, "league_slug": "tr-a1-women", "league_name": "Sultanlar Ligi"},
+  {"country": "TR", "gender": "women", "season": "2020-21", "fed": "tvf", "comp_id": 50, "league_slug": "tr-a1-women", "league_name": "Sultanlar Ligi"},
+  {"country": "TR", "gender": "women", "season": "2021-22", "fed": "tvf", "comp_id": 62, "league_slug": "tr-a1-women", "league_name": "Sultanlar Ligi"},
+  {"country": "TR", "gender": "women", "season": "2022-23", "fed": "tvf", "comp_id": 74, "league_slug": "tr-a1-women", "league_name": "Sultanlar Ligi"},
+  {"country": "TR", "gender": "women", "season": "2023-24", "fed": "tvf", "comp_id": 87, "league_slug": "tr-a1-women", "league_name": "Sultanlar Ligi"},
 ]
 MIN_ATT = 25
 def slug(s): return (re.sub(r"[^a-z0-9]+", "-", str(s).lower().strip()).strip("-")) or "x"
