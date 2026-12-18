@@ -1,0 +1,23 @@
+name: dpprobe
+on:
+  workflow_dispatch:
+    inputs:
+      fed: { type: string, default: "lnv" }
+      ids: { type: string, default: "113,115,116,117,118,120,121,122" }
+jobs:
+  dpprobe:
+    runs-on: ubuntu-latest
+    steps:
+      - name: checkout (sha256)
+        run: |
+          git init --object-format=sha256 .
+          git remote add origin https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}
+          git -c protocol.version=2 fetch --depth=1 origin main
+          git checkout -b main FETCH_HEAD
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q requests
+      - run: python -I scripts/dp_probe.py
+        env:
+          FED: ${{ inputs.fed }}
+          IDS: ${{ inputs.ids }}
