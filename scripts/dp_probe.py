@@ -20,12 +20,21 @@ for cid in ids:
         span = f"{min(dates,key=lambda d:d[-4:]+d[3:5])}..{max(dates,key=lambda d:d[-4:]+d[3:5])}" if dates else "nodates"
     except Exception:
         mids, yrs, span = set(), [], "err"
-    teams = []
-    for one in sorted(mids, key=int)[:6]:
+    teams, players = [], []
+    for one in sorted(mids, key=int)[:8]:
         try:
             mh = s.get(f"{base}/MatchStatistics.aspx?mID={one}&ID={cid}", timeout=60).text
             tt = [t for t in dict.fromkeys(t.strip() for t in re.findall(r'(?:TeamName|Team_Name)[^>]*>\s*([^<]+?)\s*<', mh)) if t and t != "&nbsp;"][:4]
-            if tt: teams = tt; break
+            try:
+                tabs = [t for t in pd.read_html(io.StringIO(mh)) if t.shape[1] == 28]
+                for tb in tabs[:2]:
+                    for _, rr in tb.iterrows():
+                        nm = str(rr.tolist()[1]).strip()
+                        if nm and nm.lower() != "nan" and not nm.upper().startswith(("TOTAL","OPPONENT")):
+                            players.append(nm)
+            except Exception: pass
+            if tt: teams = tt
+            if tt or players: break
         except Exception:
             pass
-    print(f"ID={cid} name={name!r} matches={len(mids)} span={span} teams={teams}")
+    print(f"ID={cid} name={name!r} matches={len(mids)} span={span} teams={teams} players={players[:5]}")
