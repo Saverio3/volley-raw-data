@@ -21,11 +21,11 @@ for cid in ids:
     except Exception:
         mids, yrs, span = set(), [], "err"
     teams = []
-    try:
-        one = sorted(mids, key=int)[len(mids)//2] if mids else None
-        if one:
+    for one in sorted(mids, key=int)[:6]:
+        try:
             mh = s.get(f"{base}/MatchStatistics.aspx?mID={one}&ID={cid}", timeout=60).text
-            teams = [t for t in dict.fromkeys(t.strip() for t in re.findall(r'(?:TeamName|Team_Name)[^>]*>\s*([^<]+?)\s*<', mh)) if t and t != "&nbsp;"][:4]
-    except Exception:
-        pass
+            tt = [t for t in dict.fromkeys(t.strip() for t in re.findall(r'(?:TeamName|Team_Name)[^>]*>\s*([^<]+?)\s*<', mh)) if t and t != "&nbsp;"][:4]
+            if tt: teams = tt; break
+        except Exception:
+            pass
     print(f"ID={cid} name={name!r} matches={len(mids)} span={span} teams={teams}")
