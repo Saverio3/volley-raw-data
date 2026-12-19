@@ -26,37 +26,43 @@ STOP={"itas","volley","club","women","womens","ladies","team","sport","pallavolo
 def toks(s):
     return {w for w in re.findall(r'[a-z]{4,}',deacc(s).lower()) if w not in STOP}
 def comp_teams(cid):
-    h=get(f"{OLD}/Statistics.aspx?ID={cid}")
-    if not h: return set(),[]
-    # BestBlocker postback (reliable) for Team column
-    def hid(n):
-        m=re.search(r'id="%s"[^>]*value="([^"]*)"'%n,h.text); return m.group(1) if m else ""
-    sel="ctl00$Content_Left$DDL_PlayerRanking"
-    d={"__EVENTTARGET":sel,"__EVENTARGUMENT":"","__VIEWSTATE":hid("__VIEWSTATE"),
-       "__VIEWSTATEGENERATOR":hid("__VIEWSTATEGENERATOR"),"__EVENTVALIDATION":hid("__EVENTVALIDATION"),sel:"BestBlocker"}
     for _ in range(3):
+        h=get(f"{OLD}/Statistics.aspx?ID={cid}")
+        if not h: time.sleep(2); continue
         try:
-            r=S.post(f"{OLD}/Statistics.aspx?ID={cid}",data=d,timeout=60); r.encoding="utf-8"
-            tabs=[t for t in pd.read_html(io.StringIO(r.text)) if "Team" in [str(c) for c in t.columns]]
+            tabs=[t for t in pd.read_html(io.StringIO(h.text)) if "Team" in [str(c) for c in t.columns]]
             if tabs:
                 names=[str(x).strip() for x in tabs[0]["Team"].dropna().unique()]
                 tk=set()
                 for n in names: tk|=toks(n)
-                return tk,names
+                if names: return tk,names
         except Exception: pass
         time.sleep(2)
     return set(),[]
+WS=requests.Session(); WS.headers["User-Agent"]="VolleyRatingsBot/1.0 (volleyball research; contact volleyratings@example.com)"
+def wiki_parse(title):
+    try:
+        r=WS.get(WIKI,params={"action":"parse","page":title,"prop":"wikitext","format":"json","redirects":1},timeout=60)
+        j=r.json()
+        if "error" in j: return None
+        return j["parse"]["wikitext"]["*"]
+    except Exception: return None
+def wiki_search(q):
+    try:
+        r=WS.get(WIKI,params={"action":"query","list":"search","srsearch":q,"format":"json","srlimit":1},timeout=60)
+        hits=r.json()["query"]["search"]
+        return hits[0]["title"] if hits else None
+    except Exception: return None
 def wiki_clubs(title):
-    r=get(WIKI,params={"action":"parse","page":title,"prop":"wikitext","format":"json","redirects":1})
-    if not r: return set(),False
-    try: j=r.json()
-    except: return set(),False
-    if "error" in j: return set(),False
-    wt=j["parse"]["wikitext"]["*"]
+    wt=wiki_parse(title)
+    if wt is None:
+        t2=wiki_search(title)
+        if t2: wt=wiki_parse(t2); title=t2
+    if wt is None: return set(),False,title
     links=re.findall(r'\[\[([^\]|#]+)',wt)
     tk=set()
     for l in links: tk|=toks(l)
-    return tk,True
+    return tk,True,title
 def wiki_for(season,gender,cup):
     s=season.replace("-","\u2013")  # en-dash, Wikipedia uses 2019–20
     y2=s[:2]+season.split("-")[1] if False else s
@@ -64,8 +70,8 @@ def wiki_for(season,gender,cup):
               "cev-cup":[f"{s} Women's CEV Cup",f"{s} CEV Women's Cup"] if gender=="women" else [f"{s} CEV Cup"],
               "challenge-cup":[f"{s} Women's CEV Challenge Cup",f"{s} CEV Women's Challenge Cup",f"{s} CEV Challenge Cup"] if gender=="women" else [f"{s} CEV Challenge Cup"]}[cup]
     for v in variants:
-        tk,ok=wiki_clubs(v)
-        if ok and len(tk)>=5: return tk,v
+        tk,ok,used=wiki_clubs(v)
+        if ok and len(tk)>=5: return tk,used
     return set(),variants[0]
 CUPS=["champions-league","cev-cup","challenge-cup"]
 for (season,gender),ids in CAND.items():
