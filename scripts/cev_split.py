@@ -71,21 +71,51 @@ def wiki_for(season,gender,cup):
               "challenge-cup":[f"{s} Women's CEV Challenge Cup",f"{s} CEV Women's Challenge Cup",f"{s} CEV Challenge Cup"] if gender=="women" else [f"{s} CEV Challenge Cup"]}[cup]
     for v in variants:
         tk,ok,used=wiki_clubs(v)
-        if ok and len(tk)>=5: return tk,used
+        if ok and 5<=len(tk)<=130: return tk,used   # >130 = generic all-time page, reject
     return set(),variants[0]
+def comp_teams_x(cid):
+    tk,names=comp_teams(cid)
+    if names: return tk,names
+    # fallback: BestBlocker postback
+    h=get(f"{OLD}/Statistics.aspx?ID={cid}")
+    if not h: return set(),[]
+    def hid(n):
+        m=re.search(r'id="%s"[^>]*value="([^"]*)"'%n,h.text); return m.group(1) if m else ""
+    sel="ctl00$Content_Left$DDL_PlayerRanking"
+    d={"__EVENTTARGET":sel,"__EVENTARGUMENT":"","__VIEWSTATE":hid("__VIEWSTATE"),
+       "__VIEWSTATEGENERATOR":hid("__VIEWSTATEGENERATOR"),"__EVENTVALIDATION":hid("__EVENTVALIDATION"),sel:"BestBlocker"}
+    for _ in range(3):
+        try:
+            r=S.post(f"{OLD}/Statistics.aspx?ID={cid}",data=d,timeout=60); r.encoding="utf-8"
+            tabs=[t for t in pd.read_html(io.StringIO(r.text)) if "Team" in [str(c) for c in t.columns]]
+            if tabs:
+                names=[str(x).strip() for x in tabs[0]["Team"].dropna().unique()]
+                tkk=set()
+                for n in names: tkk|=toks(n)
+                if names: return tkk,names
+        except Exception: pass
+        time.sleep(2)
+    return set(),[]
 CUPS=["champions-league","cev-cup","challenge-cup"]
+LABELS={}
 for (season,gender),ids in CAND.items():
-    # wiki rosters
     wik={}
     for cup in CUPS:
         tk,title=wiki_for(season,gender,cup); wik[cup]=tk
-        print(f"  wiki {season} {gender} {cup}: {len(tk)} club-tokens ({title})",flush=True)
-    print(f"-- {season} {gender} --")
+        print(f"  wiki {season} {gender} {cup}: {len(tk)} tok ({title})",flush=True)
+    # discriminative tokens: keep tokens appearing in exactly ONE cup
+    allc=collections.Counter()
+    for cup in CUPS: allc.update(wik[cup])
+    disc={cup:{t for t in wik[cup] if allc[t]==1} for cup in CUPS}
+    print(f"-- {season} {gender} -- disc sizes "+str({c:len(disc[c]) for c in CUPS}))
     for cid in ids:
-        ct,names=comp_teams(cid)
-        scores={cup:len(ct & wik[cup]) for cup in CUPS}
-        best=max(scores,key=scores.get) if ct else "?"
+        ct,names=comp_teams_x(cid)
+        scores={cup:len(ct & disc[cup]) for cup in CUPS}
+        prop={cup:round(scores[cup]/max(len(names),1),2) for cup in CUPS}
+        best=max(scores,key=scores.get) if ct and max(scores.values())>0 else "?"
         nav=NAV_2021.get(cid)
         final=nav or best
-        flag="(nav)" if nav else ""
-        print(f"   {cid}: teams={len(names)} scores={scores} -> {final} {flag}  sample={names[:3]}",flush=True)
+        LABELS[cid]={"cup":final,"season":season,"gender":gender}
+        print(f"   {cid}: teams={len(names)} disc_scores={scores} prop={prop} -> {final} {'(nav)' if nav else ''} sample={names[:3]}",flush=True)
+import json
+print("\nLABELMAP="+json.dumps(LABELS))
