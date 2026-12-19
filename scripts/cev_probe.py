@@ -1,29 +1,15 @@
-import re, requests, json
+import re, io, requests, pandas as pd
 S=requests.Session(); S.headers["User-Agent"]="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/124 Safari/537.36"
-def get(u):
-    try:
-        r=S.get(u,timeout=40); return r.status_code,r.text,r.url
-    except Exception as e: return "ERR",str(e)[:90],u
-# 1) modern cev.eu competition page -> find embedded stats source / iframe / api
-print("### modern cev.eu match-centre")
-for u in ["https://www.cev.eu/match-centres/","https://www.cev.eu/"]:
-    sc,h,fu=get(u)
-    ifr=re.findall(r'<iframe[^>]+src="([^"]+)"',h)
-    dp=sorted(set(re.findall(r'https?://[a-z0-9.-]*dataproject[^"\'\s<>]*',h,re.I)))
-    api=sorted(set(re.findall(r'https?://[a-z0-9.-]*(?:api|stats|data)[a-z0-9.-]*\.(?:cev\.eu|com)[^"\'\s<>]*',h,re.I)))
-    scr=sorted(set(re.findall(r'<script[^>]+src="([^"]+)"',h)))[:6]
-    print(f"[{sc}] {u} iframes={ifr[:3]} dp={dp[:3]} api={api[:3]}")
-# 2) candidate DataProject hosts for CEV recent seasons
-print("\n### candidate DataProject hosts")
-for host in ["cev-web.dataproject.com","championsleague-web.dataproject.com","cevchampionsleague-web.dataproject.com",
-             "cev.dataproject.com","ecup-web.dataproject.com","eurovolley-web.dataproject.com"]:
-    sc,h,fu=get(f"https://{host}/MainHome.aspx")
-    ok = isinstance(sc,int) and sc==200 and ("CompetitionHome" in h or "DataProject" in h or "Competition" in h)
-    print(f"  {host}: {sc} {'DP-OK' if ok else ''} {('comps:'+str(len(re.findall(r'CompetitionHome.aspx',h)))) if isinstance(sc,int) and sc==200 else ''}")
-# 3) old site recent-season comp ids? try high IDs for 2022-23+ on www-old
-print("\n### www-old high comp IDs (2022-23+?)")
-for cid in [1380,1420,1470,1520,1580,1640]:
-    sc,h,fu=get(f"https://www-old.cev.eu/Competition-Area/CompetitionMatches.aspx?ID={cid}")
-    dates=re.findall(r'\b\d{1,2}/\d{1,2}/(20\d\d)\b',h) if isinstance(sc,int) else []
-    mids=len(re.findall(r'mID=(\d+)',h)) if isinstance(sc,int) else 0
-    print(f"  ID={cid}: {sc} mids={mids} yrs={sorted(set(dates))[:4]}")
+OLD="https://www-old.cev.eu/Competition-Area"
+def hid(h,n):
+    m=re.search(r'id="%s"[^>]*value="([^"]*)"'%n,h); return m.group(1) if m else ""
+for cid in [1441,1580,1553,1648,1652]:
+    h=S.get(f"{OLD}/Statistics.aspx?ID={cid}",timeout=60).text
+    base=[t.shape for t in pd.read_html(io.StringIO(h)) if "Player" in [str(c) for c in t.columns]]
+    pb=[]
+    if "DDL_PlayerRanking" in h:
+        sel="ctl00$Content_Left$DDL_PlayerRanking"
+        d={"__EVENTTARGET":sel,"__EVENTARGUMENT":"","__VIEWSTATE":hid(h,"__VIEWSTATE"),"__VIEWSTATEGENERATOR":hid(h,"__VIEWSTATEGENERATOR"),"__EVENTVALIDATION":hid(h,"__EVENTVALIDATION"),sel:"BestBlocker"}
+        r=S.post(f"{OLD}/Statistics.aspx?ID={cid}",data=d,timeout=60); r.encoding="utf-8"
+        pb=[t.shape for t in pd.read_html(io.StringIO(r.text)) if "Player" in [str(c) for c in t.columns]]
+    print(f"ID={cid}: base_tables={base} has_DDL={'DDL_PlayerRanking' in h} postback={pb}",flush=True)
