@@ -23,4 +23,4 @@ jobs:
           SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
           LO: ${{ github.event.inputs.lo }}
           HI: ${{ github.event.inputs.hi }}
-        run: python -I scripts/cev_split.py
+        run: python -I scripts/cev_probe.py
