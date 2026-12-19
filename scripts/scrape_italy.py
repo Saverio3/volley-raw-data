@@ -137,7 +137,7 @@ def load(recs):
     ps = [dict(player_id=pid[x["pslug"]],league_id=lid,season=x["season"],competition="league",
                matches=x["matches"],sets_played=int(round(x["sets"])),attempts=x["attempts"],kills=x["kills"],
                attack_errors=x["aerr"],blocks=x["blocks"],aces=x["aces"],serve_errors=x["serr"],
-               receptions=x["recs"],reception_pos=int(round(x["rcp"])),reception_exc=x["rce"],hit_pct=x["hit"],
+               receptions=x["recs"],reception_pos=(round(x["rcp"]/100.0,4) if x["rcp"] is not None else None),reception_exc=(round(x["rce"]/100.0,4) if x["rce"] is not None else None),hit_pct=x["hit"],
                points=x["points"]) for x in recs]
     for i in range(0,len(ps),200):
         rest("POST","player_seasons",params={"on_conflict":"player_id,league_id,season"},

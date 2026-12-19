@@ -174,8 +174,8 @@ def load(recs):
         for r in rest("GET","players",params={"select":"id,slug","slug":f"in.({','.join(allslugs[i:i+150])})"}).json(): pid[r["slug"]]=r["id"]
     ps=[dict(player_id=pid[x["pslug"]],league_id=lid,club_id=cid.get(cslug.get(x["club"])),season=x["season"],competition="league",
              matches=x["matches"],sets_played=x["sets"],attempts=x["attempts"],kills=x["kills"],attack_errors=x["aerr"],
-             blocks=x["blocks"],aces=x["aces"],serve_errors=x["serr"],receptions=x["recs"],reception_pos=int(round(x["rpoz"])),
-             reception_exc=x["rprf"],hit_pct=x["hit"],points=x["points"]) for x in recs]
+             blocks=x["blocks"],aces=x["aces"],serve_errors=x["serr"],receptions=x["recs"],reception_pos=(round(x["rpoz"]/100.0,4) if x["rpoz"] is not None else None),
+             reception_exc=(round(x["rprf"]/100.0,4) if x["rprf"] is not None else None),hit_pct=x["hit"],points=x["points"]) for x in recs]
     rest("DELETE","player_seasons",params={"league_id":f"eq.{lid}"},prefer="return=minimal")
     for i in range(0,len(ps),300):
         rest("POST","player_seasons",params={"on_conflict":"player_id,league_id,season"},prefer="resolution=merge-duplicates,return=minimal",body=ps[i:i+300])

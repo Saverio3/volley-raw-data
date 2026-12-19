@@ -131,7 +131,7 @@ for code in codes:
             pslist.append(dict(pslug=pslug, club_slug=csl, season=str(season), competition="league",
                 matches=int(row["matches"]), sets_played=sets, attempts=int(att), kills=int(kills),
                 attack_errors=int(aerr), blocks=int(blk), digs=None, aces=int(aces), serve_errors=int(serr),
-                receptions=int(rec), reception_pos=int(round((rec - rerr))) if rec else 0,
+                receptions=int(rec), reception_pos=rcv,
                 reception_exc=None, hit_pct=hit, points=float(row["points"]),
                 raw=dict(block_touches=int(row["block_touches"]), serve_total=int(row["serves"]))))
             rin[pslug] = dict(pid=pslug, pos=pos, sets=sets,

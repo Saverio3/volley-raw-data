@@ -106,7 +106,7 @@ for gender in ("women", "men"):
             players[pslug] = dict(slug=pslug, full_name=r["name"], current_club_id=cid.get(csl), position=pos)
             pslist.append(dict(pslug=pslug, csl=csl, matches=int(g(v, 0)), sets=sets, att=int(att), kills=int(kills),
                 aerr=int(aerr), blk=int(blk), aces=int(aces), serr=int(g(v, 15)), rec=int(rec),
-                recpos=int(exc + good), hit=hit, points=g(v, 25)))
+                recpos=(round((exc+good)/rec,4) if rec>0 else None), hit=hit, points=g(v, 25)))
             rin[pslug] = dict(pid=pslug, pos=pos, sets=sets, atk=kills/s1, eff=hit, blk=blk/s1, srv=aces/s1, rcv=rcv, rvol=rec/s1)
         rt = ratings_for(list(rin.values()))
 

@@ -147,7 +147,7 @@ for r in rows:
 ps=[{"player_id":pid[r["pslug"]],"league_id":r["lid"],"club_id":cid.get(r["cslug"]),"season":r["season"],
      "competition":CUPFULL[r["cup"]],"matches":r.get("matches"),"sets_played":r.get("sets"),
      "kills":r.get("kills"),"blocks":r.get("blocks"),"aces":r.get("aces"),"points":r.get("points"),
-     "receptions":r.get("rcv_tot"),"reception_pos":r.get("rcv_pos")} for r in best.values()]
+     "receptions":r.get("rcv_tot"),"reception_pos":(round(r["rcv_pos"]/r["rcv_tot"],4) if r.get("rcv_pos") is not None and r.get("rcv_tot") else None)} for r in best.values()]
 for i in range(0,len(ps),200):
     rest("POST","player_seasons",params={"on_conflict":"player_id,league_id,season"},
          headers={"Prefer":"resolution=merge-duplicates,return=minimal"},data=json.dumps(ps[i:i+200]))

@@ -93,7 +93,7 @@ for i in range(0,len(sl),150):
     for r in rest("GET","players",params={"select":"id,slug","slug":f"in.({','.join(sl[i:i+150])})"}).json(): pid[r["slug"]]=r["id"]
 ps=[dict(player_id=pid[x["pslug"]],league_id=lid,club_id=cid.get(x["cslug"]),season=x["season"],competition="league",
          matches=x["matches"],attempts=x["attempts"],kills=x["kills"],attack_errors=x["aerr"],blocks=x["blocks"],aces=x["aces"],
-         serve_errors=x["serr"],receptions=x["recs"],reception_pos=int(round(x["rcp"])),reception_exc=x["rce"],hit_pct=x["hit"],
+         serve_errors=x["serr"],receptions=x["recs"],reception_pos=(round(x["rcp"]/100.0,4) if x["rcp"] is not None else None),reception_exc=(round(x["rce"]/100.0,4) if x["rce"] is not None else None),hit_pct=x["hit"],
          points=x["points"]) for x in recs if x["pslug"] in pid]
 for i in range(0,len(ps),300):
     rest("POST","player_seasons",params={"on_conflict":"player_id,league_id,season"},prefer="resolution=merge-duplicates,return=minimal",body=ps[i:i+300])

@@ -245,7 +245,7 @@ for j in jobs:
         ps[p] = dict(player_id=p, league_id=lg, club_id=cid, season=season, competition="league",
             matches=int(num(r["matches"])), sets_played=int(sets), attempts=int(att), kills=kills,
             attack_errors=int(num(r["a_err"])), blocks=blocks, digs=None, aces=aces, serve_errors=int(num(r["s_err"])),
-            receptions=int(rec), reception_pos=int(num(r["r_pos"])), reception_exc=pct(r["r_exc_pct"]),
+            receptions=int(rec), reception_pos=(round((num(r["r_pos"])+num(r["r_perf"]))/rec,4) if rec>0 else None), reception_exc=pct(r["r_exc_pct"]),
             hit_pct=hit, points=num(r["points"]), raw=dict(atk_blocked=int(num(r["a_blocked"])), serve_total=int(sum(num(r[c]) for c in ["s_err","s_ex","s_half","s_neg","s_pos","s_ace"]))))
         s1 = sets or 1
         recq = (num(r["r_pos"]) + num(r["r_perf"])) / rec if rec > 0 else None  # reception positivity

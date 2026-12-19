@@ -128,7 +128,7 @@ for meta, df, _ in [x for x in parsed if x[0]["comp"] == "league"]:
         ps_rows.append(dict(player_id=pid, league_id=lg, club_id=cid, season=season, competition="league",
             matches=int(num(r["matches"])), sets_played=int(sets), attempts=int(att), kills=kills,
             attack_errors=int(num(r["a_err"])), blocks=blocks, digs=None, aces=aces,
-            serve_errors=int(num(r["s_err"])), receptions=int(rec), reception_pos=int(num(r["r_pos"])),
+            serve_errors=int(num(r["s_err"])), receptions=int(rec), reception_pos=(round((num(r["r_pos"])+num(r["r_perf"]))/rec,4) if rec>0 else None),
             reception_exc=pct(r["r_exc_pct"]), hit_pct=hit, points=num(r["points"]), raw=rawdict(r)))
         rin.append(dict(pid=pid, att=att, hit=hit, pset=(num(r["points"])/sets if sets else 0),
             bset=(blocks/sets if sets else 0), aset=(aces/sets if sets else 0)))
