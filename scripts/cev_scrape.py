@@ -12,17 +12,30 @@ H={"apikey":KEY,"Authorization":f"Bearer {KEY}","Content-Type":"application/json
 MODE=os.environ.get("MODE","dry")
 # club-cup main draws (club-name tops, >=12 teams) from cev_discover.py
 COMPS=[
- {"id":1035,"gender":"men","season":"2017-18"},
- {"id":1036,"gender":"women","season":"2017-18"},{"id":1037,"gender":"women","season":"2017-18"},
- {"id":1114,"gender":"men","season":"2018-19"},{"id":1115,"gender":"men","season":"2018-19"},
- {"id":1120,"gender":"women","season":"2018-19"},
- {"id":1193,"gender":"men","season":"2019-20"},{"id":1195,"gender":"men","season":"2019-20"},
- {"id":1196,"gender":"women","season":"2019-20"},{"id":1197,"gender":"women","season":"2019-20"},
- {"id":1259,"gender":"men","season":"2020-21"},{"id":1260,"gender":"men","season":"2020-21"},{"id":1261,"gender":"men","season":"2020-21"},
- {"id":1262,"gender":"women","season":"2020-21"},{"id":1263,"gender":"women","season":"2020-21"},{"id":1264,"gender":"women","season":"2020-21"},
- {"id":1316,"gender":"men","season":"2021-22"},{"id":1318,"gender":"men","season":"2021-22"},{"id":1319,"gender":"men","season":"2021-22"},
- {"id":1317,"gender":"women","season":"2021-22"},{"id":1320,"gender":"women","season":"2021-22"},
+ {"id":1035,"gender":"men","season":"2017-18","cup":"challenge-cup"},
+ {"id":1036,"gender":"women","season":"2017-18","cup":"cev-cup"},
+ {"id":1037,"gender":"women","season":"2017-18","cup":"champions-league"},
+ {"id":1114,"gender":"men","season":"2018-19","cup":"champions-league"},
+ {"id":1115,"gender":"men","season":"2018-19","cup":"cev-cup"},
+ {"id":1120,"gender":"women","season":"2018-19","cup":"cev-cup"},
+ {"id":1193,"gender":"men","season":"2019-20","cup":"champions-league"},
+ {"id":1195,"gender":"men","season":"2019-20","cup":"challenge-cup"},
+ {"id":1196,"gender":"women","season":"2019-20","cup":"cev-cup"},
+ {"id":1197,"gender":"women","season":"2019-20","cup":"cev-cup"},
+ {"id":1259,"gender":"men","season":"2020-21","cup":"champions-league"},
+ {"id":1260,"gender":"men","season":"2020-21","cup":"cev-cup"},
+ {"id":1261,"gender":"men","season":"2020-21","cup":"challenge-cup"},
+ {"id":1262,"gender":"women","season":"2020-21","cup":"champions-league"},
+ {"id":1263,"gender":"women","season":"2020-21","cup":"cev-cup"},
+ {"id":1264,"gender":"women","season":"2020-21","cup":"challenge-cup"},
+ {"id":1316,"gender":"men","season":"2021-22","cup":"champions-league"},
+ {"id":1318,"gender":"men","season":"2021-22","cup":"cev-cup"},
+ {"id":1319,"gender":"men","season":"2021-22","cup":"challenge-cup"},
+ {"id":1317,"gender":"women","season":"2021-22","cup":"cev-cup"},
+ {"id":1320,"gender":"women","season":"2021-22","cup":"cev-cup"},
 ]
+CUPSHORT={"champions-league":"cl","cev-cup":"cup","challenge-cup":"challenge"}
+CUPFULL={"champions-league":"CEV Champions League","cev-cup":"CEV Cup","challenge-cup":"CEV Challenge Cup"}
 def rest(method,path,**kw):
     r=requests.request(method,f"{SU}/rest/v1/{path}",headers={**H,**kw.pop("headers",{})},**kw)
     if r.status_code>=300: print("REST",method,path,r.status_code,r.text[:160])
@@ -94,21 +107,23 @@ rows=[]
 for c in COMPS:
     pl=scrape(c["id"])
     print(f"  comp {c['id']} {c['season']} {c['gender']}: {len(pl)} players",flush=True)
-    for (nm,tm),d in pl.items(): rows.append({**d,"gender":c["gender"],"season":c["season"]})
+    for (nm,tm),d in pl.items(): rows.append({**d,"gender":c["gender"],"season":c["season"],"cup":c["cup"]})
 print(f"\nTOTAL {len(rows)} player-comp rows")
 for r in rows[:6]: print("  ",r["name"],"|",r["team"],"| m",r.get("matches"),"pts",r.get("points"),"k",r.get("kills"),"blk",r.get("blocks"),"ace",r.get("aces"),"rcvpos",r.get("rcv_pos"),"/",r.get("rcv_tot"))
 if MODE!="load": print("\nDRY — no writes"); raise SystemExit
-# leagues
+# 6 leagues keyed (cup,gender)
 lids={}
-for g in ("men","women"):
-    sl=f"cev-cups-{g}"
-    rest("POST","leagues",params={"on_conflict":"slug"},headers={"Prefer":"resolution=merge-duplicates,return=minimal"},
-         data=json.dumps([{"slug":sl,"name":f"CEV European Cups — {'Men' if g=='men' else 'Women'}",
-                           "country":"Europe","gender":g,"tier":0,"strength_coefficient":1.0}]))
-    lids[g]=rest("GET","leagues",params={"slug":f"eq.{sl}","select":"id"}).json()[0]["id"]
 for r in rows:
-    r["pslug"]=f"{slug(r['name'])}-{r['gender']}"; r["lid"]=lids[r["gender"]]
-    r["cslug"]=f"cev-{r['gender']}-{slug(r['team'])[:40]}"
+    key=(r["cup"],r["gender"])
+    if key in lids: continue
+    short=CUPSHORT[r["cup"]]; sl=f"cev-{short}-{r['gender']}"
+    rest("POST","leagues",params={"on_conflict":"slug"},headers={"Prefer":"resolution=merge-duplicates,return=minimal"},
+         data=json.dumps([{"slug":sl,"name":f"{CUPFULL[r['cup']]} — {'Men' if r['gender']=='men' else 'Women'}",
+                           "country":"Europe","gender":r["gender"],"tier":0,"strength_coefficient":1.0}]))
+    lids[key]=rest("GET","leagues",params={"slug":f"eq.{sl}","select":"id"}).json()[0]["id"]
+for r in rows:
+    r["pslug"]=f"{slug(r['name'])}-{r['gender']}"; r["lid"]=lids[(r["cup"],r["gender"])]
+    r["cslug"]=f"cev-{CUPSHORT[r['cup']]}-{r['gender']}-{slug(r['team'])[:36]}"
 clubs={r["cslug"]:{"slug":r["cslug"],"name":r["team"],"league_id":r["lid"],"country":"Europe"} for r in rows}
 for i in range(0,len(clubs),200):
     rest("POST","clubs",params={"on_conflict":"slug"},headers={"Prefer":"resolution=merge-duplicates,return=minimal"},
@@ -130,7 +145,7 @@ for r in rows:
     k=(r["pslug"],r["lid"],r["season"])
     if k not in best or (r.get("matches") or 0)>(best[k].get("matches") or 0): best[k]=r
 ps=[{"player_id":pid[r["pslug"]],"league_id":r["lid"],"club_id":cid.get(r["cslug"]),"season":r["season"],
-     "competition":"CEV European Cups","matches":r.get("matches"),"sets_played":r.get("sets"),
+     "competition":CUPFULL[r["cup"]],"matches":r.get("matches"),"sets_played":r.get("sets"),
      "kills":r.get("kills"),"blocks":r.get("blocks"),"aces":r.get("aces"),"points":r.get("points"),
      "receptions":r.get("rcv_tot"),"reception_pos":r.get("rcv_pos")} for r in best.values()]
 for i in range(0,len(ps),200):
