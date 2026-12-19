@@ -24,8 +24,15 @@ for c in cl:
     g=gmap.get(c["league_id"])
     if g=="men": MEN|=tok(c["name"])
     elif g=="women": WOM|=tok(c["name"])
+def tbl(html):
+    try:
+        tabs=[t for t in pd.read_html(io.StringIO(html)) if "Team" in [str(c) for c in t.columns]]
+        return tabs[0] if tabs else None
+    except Exception: return None
 def ranking(cid):
-    h=get(f"{OLD}/Statistics.aspx?ID={cid}")
+    h=get(f"{OLD}/Statistics.aspx?ID={cid}")           # base page default ranking (reliable)
+    t=tbl(h)
+    if t is not None and t.shape[0]>=3: return t
     if "DDL_PlayerRanking" not in h: return None
     sel="ctl00$Content_Left$DDL_PlayerRanking"
     for rk in ("BestBlocker","BestServer","BestSpiker"):
@@ -33,9 +40,10 @@ def ranking(cid):
            "__VIEWSTATEGENERATOR":hid(h,"__VIEWSTATEGENERATOR"),"__EVENTVALIDATION":hid(h,"__EVENTVALIDATION"),sel:rk}
         try:
             r=S.post(f"{OLD}/Statistics.aspx?ID={cid}",data=d,timeout=50); r.encoding="utf-8"
-            tabs=[t for t in pd.read_html(io.StringIO(r.text)) if "Team" in [str(c) for c in t.columns]]
-            if tabs: return tabs[0]
+            t=tbl(r.text)
+            if t is not None and t.shape[0]>=3: return t
         except Exception: pass
+        h=get(f"{OLD}/Statistics.aspx?ID={cid}")
     return None
 def season_from(dates):
     if not dates: return None
@@ -60,13 +68,14 @@ for cid in range(LO,HI+1):
         m=sum(1 for t in set(teams) if tok(t)&MEN); w=sum(1 for t in set(teams) if tok(t)&WOM)
         g="men" if m>w else ("women" if w>m else "?")
         top=teams[0] if teams else ""
-    rows.append(dict(id=cid,season=seas,gender=g,nm=len(mids),top=top))
-    print(f"  {cid} {seas} {g} nm{len(mids)} top={top[:24]}",flush=True)
+        nteams=len(set(teams))
+    rows.append(dict(id=cid,season=seas,gender=g,nm=len(mids),top=top,nt=(nteams if df is not None and df.shape[0]>=3 else 0)))
+    print(f"  {cid} {seas} {g} nm{len(mids)} nt{(nteams if df is not None and df.shape[0]>=3 else 0)} top={top[:24]}",flush=True)
 by=collections.defaultdict(list)
 for r in rows:
     if r["gender"] in ("men","women"): by[(r["season"],r["gender"])].append(r)
 print("\n===== CLUB-CUP CANDIDATES (filter country tops manually) =====")
 for (s,g),lst in sorted(by.items()):
     lst.sort(key=lambda r:r["id"])
-    print(f"{s} {g}: "+" | ".join(f"{r['id']}(nm{r['nm']},{r['top'][:16]})" for r in lst))
-print("\nunknown-gender:",[(r["id"],r["season"],r["top"][:16]) for r in rows if r["gender"]=="?"])
+    print(f"{s} {g}: "+" | ".join(f"{r['id']}(nm{r['nm']},nt{r['nt']},{r['top'][:14]})" for r in lst))
+print("\nunknown-gender (id,season,nm):",[(r["id"],r["season"],r["nm"]) for r in rows if r["gender"]=="?"])
