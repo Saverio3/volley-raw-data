@@ -7,7 +7,9 @@ H={"apikey":KEY,"Authorization":f"Bearer {KEY}","Content-Type":"application/json
 MODE=os.environ.get("MODE","dry")
 def deacc(s): return "".join(c for c in unicodedata.normalize("NFKD",str(s)) if not unicodedata.combining(c))
 def norm(s): return re.sub(r'\s+',' ',deacc(s).lower()).strip()
-def rest(m,p,**k): return requests.request(m,f"{SU}/rest/v1/{p}",headers=H,timeout=60,**k)
+def rest(m,p,**k):
+    hd={**H,**k.pop("headers",{})}
+    return requests.request(m,f"{SU}/rest/v1/{p}",headers=hd,timeout=60,**k)
 bios=json.load(open("data_tr_bios.json",encoding="utf-8"))
 lids=[r["id"] for r in rest("GET","leagues",params={"slug":"in.(tr-efeler-men,tr-sultanlar-women)","select":"id"}).json()]
 pl={}
