@@ -74,22 +74,43 @@ def _old_enumerate_comps():
     print("\nINTERNATIONAL (digs present):",[o['slug'] for o in out if o['digs_nonzero']])
 
 
+def _m(cats,cat,key):
+    m=cats.get(cat) or {}; v=m.get(key)
+    return v if v not in ("",None) else None
+
 def scrape():
-    tnos=[int(x) for x in os.environ.get("TNOS","").split(",") if x.strip()]
-    out=[]
+    import os as _os
+    URL=_os.environ["SUPABASE_URL"].rstrip("/"); KEY=_os.environ["SUPABASE_SERVICE_ROLE_KEY"]
+    H={"apikey":KEY,"Authorization":f"Bearer {KEY}","Content-Type":"application/json","Prefer":"resolution=merge-duplicates,return=minimal"}
+    tnos=[int(x) for x in _os.environ.get("TNOS","").split(",") if x.strip()]
+    body=[]; total=0
     for tno in tnos:
         players={}
         for cat in CATS:
             for r in all_rows(tno,cat):
                 no=r["player"]["no"]
-                p=players.setdefault(no,{"tno":tno,"no":no,"firstName":r["player"].get("firstName"),
-                    "lastName":r["player"].get("lastName"),"country":r.get("countryName"),
-                    "team":r["team"].get("name"),"teamCode":r["team"].get("code"),"matches":r.get("matchesPlayed"),"cats":{}})
+                p=players.setdefault(no,{"player":r["player"],"team":r["team"],"country":r.get("countryName"),"matches":r.get("matchesPlayed"),"cats":{}})
                 p["cats"][cat]=r["metrics"]
-        out+=list(players.values())
-        print(f"tno {tno}: {len(players)} players")
-    os.makedirs("data",exist_ok=True); json.dump(out,open("data/vw_intl.json","w"))
-    print("TOTAL player-comp rows:",len(out))
+        for no,p in players.items():
+            c=p["cats"]
+            body.append(dict(tno=tno,player_no=no,first_name=p["player"].get("firstName"),last_name=p["player"].get("lastName"),
+                country=p.get("country"),team=p["team"].get("name"),team_code=p["team"].get("code"),matches=p.get("matches"),
+                digs=_m(c,"best-diggers","digs"),dig_errors=_m(c,"best-diggers","errors"),dig_recs=_m(c,"best-diggers","receptions"),
+                dig_total=_m(c,"best-diggers","total"),dig_success=_m(c,"best-diggers","successPercentage"),dig_avg=_m(c,"best-diggers","averagePerMatch"),
+                rec_successful=_m(c,"best-receivers","successful"),rec_errors=_m(c,"best-receivers","errors"),rec_attempts=_m(c,"best-receivers","attempts"),
+                rec_success=_m(c,"best-receivers","successPercentage"),rec_total=_m(c,"best-receivers","total"),rec_avg=_m(c,"best-receivers","averagePerMatch"),
+                set_successful=_m(c,"best-setters","successful"),set_errors=_m(c,"best-setters","errors"),set_attempts=_m(c,"best-setters","attempts"),
+                set_success=_m(c,"best-setters","successPercentage"),set_avg=_m(c,"best-setters","averagePerMatch"),
+                atk_points=_m(c,"best-attackers","points"),atk_errors=_m(c,"best-attackers","errors"),atk_attempts=_m(c,"best-attackers","attempts"),atk_success=_m(c,"best-attackers","successPercentage"),
+                blk_blocks=_m(c,"best-blockers","blocks"),blk_errors=_m(c,"best-blockers","errors"),blk_eff=_m(c,"best-blockers","efficiencyPercentage"),
+                sc_points=_m(c,"best-scorers","points"),sc_attack_points=_m(c,"best-scorers","attackPoints"),sc_block_points=_m(c,"best-scorers","blockPoints"),sc_serve_points=_m(c,"best-scorers","servePoints")))
+        total+=len(players); print(f"tno {tno}: {len(players)} players (buffered {len(body)})")
+        if len(body)>=400:
+            requests.post(f"{URL}/rest/v1/vw_intl_stats",headers=H,params={"on_conflict":"tno,player_no"},data=json.dumps(body),timeout=120); body=[]
+    if body:
+        requests.post(f"{URL}/rest/v1/vw_intl_stats",headers=H,params={"on_conflict":"tno,player_no"},data=json.dumps(body),timeout=120)
+    print("TOTAL loaded:",total)
+
 
 if __name__=="__main__":
     mode=os.environ.get("MODE","enumerate")
