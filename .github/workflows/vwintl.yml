@@ -12,5 +12,11 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install -q requests
-      - env: { MODE: "${{ github.event.inputs.mode }}", TNOS: "${{ github.event.inputs.tnos }}", SUPABASE_URL: "https://vrosepjopwqgfnpefkki.supabase.co", SUPABASE_SERVICE_ROLE_KEY: "${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}" }
+      - env: { MODE: "${{ github.event.inputs.mode }}", TNOS: "${{ github.event.inputs.tnos }}" }
         run: python -I scripts/vw_intl.py
+      - if: ${{ github.event.inputs.mode == 'scrape' }}
+        run: |
+          git config user.email bot@local; git config user.name claude
+          git add data/vw_intl.json
+          git commit -q -m "vw intl scrape data" || echo "nothing to commit"
+          git push origin HEAD:main

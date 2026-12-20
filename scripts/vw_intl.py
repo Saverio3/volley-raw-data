@@ -73,6 +73,25 @@ def _old_enumerate_comps():
     os.makedirs("data",exist_ok=True); json.dump(out,open("data/vw_comps.json","w"))
     print("\nINTERNATIONAL (digs present):",[o['slug'] for o in out if o['digs_nonzero']])
 
+
+def scrape():
+    tnos=[int(x) for x in os.environ.get("TNOS","").split(",") if x.strip()]
+    out=[]
+    for tno in tnos:
+        players={}
+        for cat in CATS:
+            for r in all_rows(tno,cat):
+                no=r["player"]["no"]
+                p=players.setdefault(no,{"tno":tno,"no":no,"firstName":r["player"].get("firstName"),
+                    "lastName":r["player"].get("lastName"),"country":r.get("countryName"),
+                    "team":r["team"].get("name"),"teamCode":r["team"].get("code"),"matches":r.get("matchesPlayed"),"cats":{}})
+                p["cats"][cat]=r["metrics"]
+        out+=list(players.values())
+        print(f"tno {tno}: {len(players)} players")
+    os.makedirs("data",exist_ok=True); json.dump(out,open("data/vw_intl.json","w"))
+    print("TOTAL player-comp rows:",len(out))
+
 if __name__=="__main__":
     mode=os.environ.get("MODE","enumerate")
     if mode=="enumerate": enumerate_comps()
+    elif mode=="scrape": scrape()
