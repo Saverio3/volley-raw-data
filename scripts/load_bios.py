@@ -6,7 +6,7 @@ def post(table,rows,upsert=False):
     if upsert: H["Prefer"]="resolution=merge-duplicates,return=minimal"
     req=urllib.request.Request(f"{URL}/rest/v1/{table}",data=json.dumps(rows).encode(),headers=H,method="POST")
     urllib.request.urlopen(req,timeout=120).read()
-D=json.load(open("data/bio_load_men.json"))
+D=json.load(open(os.environ.get("FILE","data/bio_load_men.json")))
 print(f"MODE={MODE} bio={len(D['bio'])} awards={len(D['awards'])} career={len(D['career'])}")
 if MODE!="live": print("dry"); raise SystemExit
 for i in range(0,len(D["bio"]),500): post("player_bio_stage",D["bio"][i:i+500],upsert=True)

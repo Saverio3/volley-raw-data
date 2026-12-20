@@ -1,5 +1,5 @@
 name: biosload
-on: { workflow_dispatch: { inputs: { mode: { default: 'dry' } } } }
+on: { workflow_dispatch: { inputs: { mode: { default: 'dry' }, file: { default: 'data/bio_load_men.json' } } } }
 jobs:
   l:
     runs-on: ubuntu-latest
@@ -15,4 +15,5 @@ jobs:
           SUPABASE_URL: https://vrosepjopwqgfnpefkki.supabase.co
           SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
           MODE: ${{ github.event.inputs.mode }}
+          FILE: ${{ github.event.inputs.file }}
         run: python -I scripts/load_bios.py
