@@ -30,6 +30,25 @@ def all_rows(tno,cat):
     return rows
 
 def enumerate_comps():
+    # strategy 1: scan a tournamentNo range, flag comps with real digs (international)
+    found=[]
+    for tno in range(1700, 1800):
+        d=lead(tno,"best-diggers")
+        rows=d.get("rows",[])
+        if not rows: continue
+        nz=sum(1 for r in rows if r["metrics"].get("digs"))
+        countries=set(r.get("countryName") or "" for r in rows[:10])
+        is_natl = all(c for c in countries) and len(countries)>1
+        teams=sorted(set(r["team"]["name"] for r in rows[:6]))
+        tag="DIGS" if nz else "    "
+        kind="NATL" if is_natl else "club"
+        if nz: found.append({"tournamentNo":tno,"digs_nonzero":nz,"rows":len(rows),"kind":kind,"teams":teams[:4]})
+        if rows: print(f"{tag} tno={tno} digs={nz:>2}/{len(rows):<3} {kind} teams={teams[:3]}")
+    os.makedirs("data",exist_ok=True); json.dump(found,open("data/vw_comps.json","w"))
+    print("\nINTERNATIONAL (digs) tnos:",[f['tournamentNo'] for f in found])
+    return
+
+def _old_enumerate_comps():
     slugs=set()
     for path in ["/volleyball/competitions","/volleyball","/en/volleyball/competitions"]:
         try:
