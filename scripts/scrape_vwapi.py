@@ -82,11 +82,23 @@ def sniff():
             print(st, ct[:30], url[:200])
 
 def crack():
-    """Find buildId, pull _next/data JSON props for player-statistics, look for digs."""
-    import collections
+    """Search the static HTML (RSC payload) for embedded stats + the data API endpoint."""
     html = get(f"{ROOT}/player-statistics")
-    nd = nextdata(html)
-    if not nd: print("no __NEXT_DATA__"); return
+    low = html.lower()
+    for kw in ("dig","reception","excellent","perfect","libero","successful"):
+        print(f"  count '{kw}': {low.count(kw)}")
+    # all api/genius/widget/data URLs anywhere in the page
+    urls = sorted(set(re.findall(r'https://[a-z0-9.\-]+\.[a-z]{2,}(?:/[^"\\\s]{0,90})?', html, re.I)))
+    inter = [u for u in urls if re.search(r'api|genius|widget|wh\.|feed|stat|data|gsm|sdapi', u, re.I)][:25]
+    print("  data-ish URLs:", inter)
+    # samples around first dig / reception
+    for kw in ("dig","reception"):
+        i = low.find(kw)
+        if i>=0: print(f"  ~{kw}~:", html[max(0,i-120):i+160].replace("\n"," "))
+    # competition / season UUIDs
+    print("  uuids:", sorted(set(re.findall(r'[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}', html)))[:6])
+    print("  numeric compIds near 'competition':", re.findall(r'competition[^0-9]{0,20}(\d{4,9})', low)[:6])
+    return
     build = nd.get("buildId"); print("buildId:", build)
     # api hints in html
     apis = sorted(set(re.findall(r'https://[a-z0-9.\-]*(?:api|genius|widget|stats)[a-z0-9.\-]*[^"\'\\ ]*', html, re.I)))[:15]
