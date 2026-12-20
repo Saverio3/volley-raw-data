@@ -85,6 +85,7 @@ def scrape():
     URL=_os.environ["SUPABASE_URL"].rstrip("/"); KEY=_os.environ["SUPABASE_SERVICE_ROLE_KEY"]
     H={"apikey":KEY,"Authorization":f"Bearer {KEY}","Content-Type":"application/json","Prefer":"resolution=merge-duplicates,return=minimal"}
     tnos=[int(x) for x in _os.environ.get("TNOS","").split(",") if x.strip()]
+    cats=[c for c in _os.environ.get("CATSONLY","").split(",") if c] or CATS
     body=[]; total=0
     for tno in tnos:
         players={}
