@@ -32,7 +32,9 @@ def all_rows(tno,cat):
 def enumerate_comps():
     # strategy 1: scan a tournamentNo range, flag comps with real digs (international)
     found=[]
-    for tno in range(1700, 1800):
+    import os as _o
+    _s=int(_o.environ.get("START","1700")); _e=int(_o.environ.get("END","1800"))
+    for tno in range(_s, _e):
         d=lead(tno,"best-diggers")
         rows=d.get("rows",[])
         if not rows: continue
