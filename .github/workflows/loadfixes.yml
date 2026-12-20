@@ -1,5 +1,5 @@
 name: loadfixes
-on: { push: { branches: [main], paths: ["data/libero_v3.json","data/rating_components.json",".github/workflows/loadfixes.yml"] }, workflow_dispatch: {} }
+on: { push: { branches: [main], paths: ["data/libero_v3.json","data/rating_components.json","data/null_rated.json","data/players_position.json",".github/workflows/loadfixes.yml"] }, workflow_dispatch: {} }
 jobs:
   l:
     runs-on: ubuntu-latest
