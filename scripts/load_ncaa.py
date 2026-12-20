@@ -110,6 +110,35 @@ for pkey, p in players.items():
     votes = pos_votes.get(pkey)
     p["position"] = max(votes, key=votes.get) if votes else None
 
+# aggregate to ONE row per (player, season): mid-season transfers / rare same-name
+# collisions produce >1 CSV row per player-season, which would violate the
+# (player_id, league_id, season) unique key. Sum counting stats; recompute hit%.
+SUMF = ["attempts", "kills", "attack_errors", "aces", "serve_errors", "digs",
+        "receptions", "reception_pos", "blocks", "sets_played", "matches", "points"]
+agg = {}
+for r in rows:
+    k = (r["pkey"], r["season"])
+    a = agg.get(k)
+    if a is None:
+        a = {kk: (r[kk] if kk != "raw" else dict(r["raw"])) for kk in r}
+        a["_topsets"] = r["sets_played"] or 0
+        agg[k] = a; continue
+    for f in SUMF:
+        if r[f] is not None:
+            a[f] = (a[f] or 0) + r[f]
+    if (r["raw"].get("assists")) is not None:
+        a["raw"]["assists"] = (a["raw"].get("assists") or 0) + r["raw"]["assists"]
+    if (r["sets_played"] or 0) > a["_topsets"]:   # keep the bigger stint's team/meta
+        a["_topsets"] = r["sets_played"] or 0
+        a["team"] = r["team"]
+        for mk in ("class_year", "conference", "hometown", "high_school", "number", "pos_raw"):
+            a["raw"][mk] = r["raw"][mk]
+for a in agg.values():
+    a["hit_pct"] = round((a["kills"] - a["attack_errors"]) / a["attempts"], 3) \
+        if (a.get("attempts") and a.get("kills") is not None and a.get("attack_errors") is not None) else None
+    a.pop("_topsets", None)
+rows = list(agg.values())
+
 print(f"\nPARSED: {len(rows)} season-rows, {len(players)} unique players, {len(teams)} teams")
 from collections import Counter
 pc = Counter(p["position"] for p in players.values())
