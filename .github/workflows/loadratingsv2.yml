@@ -1,0 +1,16 @@
+name: loadratingsv2
+on: { push: { branches: [main], paths: ["data/player_ratings.json",".github/workflows/loadratingsv2.yml"] }, workflow_dispatch: {} }
+jobs:
+  l:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          git init --object-format=sha256 .
+          git remote add origin https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}
+          git -c protocol.version=2 fetch --depth=1 origin main
+          git checkout -b main FETCH_HEAD
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q requests
+      - env: { SUPABASE_URL: "https://vrosepjopwqgfnpefkki.supabase.co", SUPABASE_SERVICE_ROLE_KEY: "${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}" }
+        run: python -I scripts/load_player_ratings.py
