@@ -98,6 +98,20 @@ def crack():
     # competition / season UUIDs
     print("  uuids:", sorted(set(re.findall(r'[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}', html)))[:6])
     print("  numeric compIds near 'competition':", re.findall(r'competition[^0-9]{0,20}(\d{4,9})', low)[:6])
+    # how many player entries (ProfileModal triggers) + their names
+    trig = html.count("profile-trigger")
+    print(f"  profile-trigger buttons: {trig}")
+    names = re.findall(r'profile-trigger"[^>]*>([^<]{2,40})<', html)
+    print("  sample player names in page:", names[:12])
+    # table structure: category headers + a sample full row
+    cats = re.findall(r'top-stats__category">([^<]+)<', html)
+    print("  stat categories shown:", cats[:30])
+    # is there a big sortable table? look for <table> and header cells
+    ths = re.findall(r'<th[^>]*>\s*([A-Za-z][A-Za-z /%.\-]{1,30})\s*</th>', html)
+    print("  table headers:", list(dict.fromkeys(ths))[:40])
+    # pagination / api config hints
+    print("  'statistics' tab links:", sorted(set(re.findall(r'(/volleyball/competitions/[a-z0-9\-]+/[a-z\-]*stat[a-z\-]*)"', html)))[:8])
+    print("  any ?type=/?stat= params:", sorted(set(re.findall(r'[?&](?:type|stat|category|skill)=[a-z0-9\-]+', html, re.I)))[:12])
     return
     build = nd.get("buildId"); print("buildId:", build)
     # api hints in html
