@@ -103,8 +103,23 @@ def rest(method,path,params=None,body=None,prefer=None):
     if r.status_code>=300: raise SystemExit(f"{method} {path} {r.status_code}: {r.text[:300]}")
     return r
 
+def infer_season(cid):
+    try:
+        mh=S.get(f"{BASE}/CompetitionMatches.aspx?ID={cid}",timeout=60).text
+        import collections as _c
+        pairs=re.findall(r"\d{2}/(\d{2})/(20\d\d)",mh)
+        starts=[int(y) if int(mo)>=8 else int(y)-1 for mo,y in pairs]
+        if starts:
+            y=_c.Counter(starts).most_common(1)[0][0]; return f"{y}-{str(y+1)[2:]}"
+    except Exception: pass
+    return "unknown"
+
 def main():
-    seasons=discover()
+    cids=os.environ.get("COMP_IDS","").strip()
+    if cids:
+        seasons=[(infer_season(c.strip()),c.strip(),f"explicit {c.strip()}") for c in cids.split(",") if c.strip()]
+    else:
+        seasons=discover()
     print(f"{LSLUG}: discovered {len(seasons)} seasons:")
     for se,cid,lbl in seasons: print(f"   {se}  id={cid}  {lbl!r}")
     if MODE=="dry":

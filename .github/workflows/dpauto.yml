@@ -11,6 +11,7 @@ on:
       country: { type: string }
       maxseasons: { type: string, default: "8" }
       mode: { type: choice, options: [dry, load, backfill], default: dry }
+      comp_ids: { type: string, default: "" }
 jobs:
   dpauto:
     runs-on: ubuntu-latest
@@ -35,5 +36,6 @@ jobs:
           COUNTRY: ${{ inputs.country }}
           MAXSEASONS: ${{ inputs.maxseasons }}
           MODE: ${{ inputs.mode }}
+          COMP_IDS: ${{ inputs.comp_ids }}
           SUPABASE_URL: "https://vrosepjopwqgfnpefkki.supabase.co"
           SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
