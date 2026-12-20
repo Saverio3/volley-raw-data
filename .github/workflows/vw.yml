@@ -1,5 +1,5 @@
 name: vw
-on: { workflow_dispatch: { inputs: { mode: { default: 'diag' } } } }
+on: { workflow_dispatch: { inputs: { mode: { default: 'crack' } } } }
 jobs:
   v:
     runs-on: ubuntu-latest
@@ -11,5 +11,5 @@ jobs:
           git checkout -b main FETCH_HEAD
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - run: pip install -q requests playwright && python -m playwright install --with-deps chromium
+      - run: pip install -q requests
       - run: python -I scripts/scrape_vwapi.py --${{ github.event.inputs.mode }}
