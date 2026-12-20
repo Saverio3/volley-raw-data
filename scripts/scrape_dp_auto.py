@@ -79,7 +79,8 @@ def scrape(comp_id):
                     sets=sum(1 for cx in row[2:7] if str(cx) not in ("nan","-",".",""))
                     rows.append(dict(mid=mid,tid=tid,tname=tname,name=name,sets=sets,pts=val(row[10]),aces=val(row[13]),
                         kills=val(row[23]),blocks=val(row[26]),atk_tot=val(row[20]),atk_err=val(row[21]),atk_blk=val(row[22]),
-                        serve_tot=val(row[11]),serve_err=val(row[12]),rec_tot=val(row[14])))
+                        serve_tot=val(row[11]),serve_err=val(row[12]),rec_tot=val(row[14]),
+                        rec_pos=round(val(row[16])/100.0*val(row[14])),rec_prf=round(val(row[17])/100.0*val(row[14]))))
         except Exception: pass
     return len(mids),rows
 
@@ -115,6 +116,32 @@ def main():
             for f in ("atk_tot","kills","atk_err","atk_blk","pts","sets"): agg[k][f]+=r[f]
         samp=sorted(agg.items(),key=lambda kv:-kv[1]["kills"])[:6]
         print(f"  [{se}] {n} matches, {len(agg)} players. sample:",[(nm[k].most_common(1)[0][0],int(v['kills'])) for k,v in samp])
+        # also show reception for a few liberos to sanity-check the new capture
+        rs=sorted(((nm[k].most_common(1)[0][0],agg[k]["rec_tot"],agg[k].get("rec_pos",0),agg[k].get("rec_prf",0)) for k in agg if agg[k].get("rec_tot",0)>=30),key=lambda x:-x[1])[:5]
+        print("   reception sample:",[(n2,int(rt),f"{rp/rt*100:.0f}%pos",f"{rx/rt*100:.0f}%prf") for n2,rt,rp,rx in rs])
+        return
+    if MODE=="backfill":
+        # NON-DESTRUCTIVE: update reception_pos/exc/receptions on EXISTING player_seasons only.
+        # Does NOT create or delete players/ratings — preserves bios/awards/career links.
+        lid=rest("GET","leagues",params={"select":"id","slug":f"eq.{LSLUG}"}).json()[0]["id"]
+        body=[]
+        for se,cid,lbl in seasons:
+            n,rows=scrape(cid)
+            agg=defaultdict(lambda: defaultdict(float))
+            for r in rows:
+                k=slug(r["name"]); a=agg[k]
+                for f in ("rec_tot","rec_pos","rec_prf"): a[f]+=r[f]
+            slugs=[k+"-"+GENDER for k in agg]; pid={}
+            for i in range(0,len(slugs),100):
+                for p in rest("GET","players",params={"select":"id,slug","slug":f"in.{inlist(slugs[i:i+100])}"}).json(): pid[p["slug"]]=p["id"]
+            for k,a in agg.items():
+                rtot=a["rec_tot"]; sl=k+"-"+GENDER
+                if not rtot or sl not in pid: continue
+                body.append(dict(player_id=pid[sl],league_id=lid,season=se,receptions=int(rtot),
+                    reception_pos=round(a["rec_pos"]/rtot,3),reception_exc=round(a["rec_prf"]/rtot,3)))
+            print(f"  scraped {se}: {n} matches, {len(agg)} players")
+        for i in range(0,len(body),500): rest("POST","player_seasons",params={"on_conflict":"player_id,league_id,season"},prefer="resolution=merge-duplicates,return=minimal",body=body[i:i+500])
+        print(f"DONE backfill {LSLUG}: {len(body)} player-seasons updated")
         return
     # LOAD
     rest("POST","leagues",params={"on_conflict":"slug"},prefer="resolution=merge-duplicates,return=minimal",
@@ -130,7 +157,7 @@ def main():
         agg=defaultdict(lambda: defaultdict(float)); ptid=defaultdict(Counter); pname=defaultdict(Counter); idname=defaultdict(Counter)
         for r in rows:
             k=slug(r["name"]); a=agg[k]
-            for f in ("pts","aces","kills","blocks","atk_tot","atk_err","atk_blk","serve_tot","serve_err","rec_tot","sets"): a[f]+=r[f]
+            for f in ("pts","aces","kills","blocks","atk_tot","atk_err","atk_blk","serve_tot","serve_err","rec_tot","rec_pos","rec_prf","sets"): a[f]+=r[f]
             a["m"]+=1; pname[k][r["name"]]+=1
             if r["tid"]: ptid[k][r["tid"]]+=1
             if r["tid"] and r["tname"]: idname[r["tid"]][r["tname"]]+=1
@@ -150,9 +177,10 @@ def main():
         for k,a in agg.items():
             t=ptid[k].most_common(1)[0][0] if ptid[k] else None; p=pid[k+"-"+GENDER]; cid2=club_id.get(t); att=a["atk_tot"]; sets=a["sets"] or 1
             hit=round((a["kills"]-a["atk_err"]-a["atk_blk"])/att,3) if att else None
+            rtot=a["rec_tot"]; rpos=round(a["rec_pos"]/rtot,3) if rtot else None; rexc=round(a["rec_prf"]/rtot,3) if rtot else None
             ps.append(dict(player_id=p,league_id=lid,club_id=cid2,season=se,competition="league",matches=int(a["m"]),sets_played=int(a["sets"]),
                 attempts=int(att),kills=int(a["kills"]),attack_errors=int(a["atk_err"]),blocks=int(a["blocks"]),aces=int(a["aces"]),
-                serve_errors=int(a["serve_err"]),receptions=int(a["rec_tot"]),reception_pos=None,reception_exc=None,hit_pct=hit,points=a["pts"]))
+                serve_errors=int(a["serve_err"]),receptions=int(a["rec_tot"]),reception_pos=rpos,reception_exc=rexc,hit_pct=hit,points=a["pts"]))
             rin.append(dict(pid=p,att=att,hit=hit,pset=a["pts"]/sets,bset=a["blocks"]/sets,aset=a["aces"]/sets))
         for i in range(0,len(ps),500): rest("POST","player_seasons",params={"on_conflict":"player_id,league_id,season"},prefer="resolution=merge-duplicates,return=minimal",body=ps[i:i+500])
         rt=ratings_for(rin); rr=[dict(player_id=p,season=se,rating=v,rating_low=max(1,v-5),rating_high=min(99,v+5),method_version="dp-match-v1") for p,v in rt.items()]

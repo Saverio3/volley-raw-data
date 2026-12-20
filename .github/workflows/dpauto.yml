@@ -10,7 +10,7 @@ on:
       lname: { type: string }
       country: { type: string }
       maxseasons: { type: string, default: "8" }
-      mode: { type: choice, options: [dry, load], default: dry }
+      mode: { type: choice, options: [dry, load, backfill], default: dry }
 jobs:
   dpauto:
     runs-on: ubuntu-latest
