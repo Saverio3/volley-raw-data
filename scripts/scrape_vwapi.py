@@ -172,14 +172,6 @@ def crackjs():
                 procs.add(m)
     print("  candidate tRPC procedures:", sorted(procs)[:40])
 
-if __name__ == "__main__":
-    if "--sniff" in sys.argv: sniff()
-    elif "--diag" in sys.argv: diag()
-    elif "--crack" in sys.argv: crack()
-    elif "--crackjs" in sys.argv: crackjs()
-    elif "--cat" in sys.argv: cat()
-    else: print("full not implemented")
-
 def cat():
     """Fetch each category page for the Italy-women comp; count players + sample the metric values."""
     import json as J
@@ -200,3 +192,11 @@ def cat():
     blob="".join(re.findall(r'self\.__next_f\.push\(\[1,"(.*?)"\]\)', h, re.S)).encode().decode("unicode_escape","ignore")
     i=blob.find('"best-diggers"'); j=blob.find('lastName',i)
     print("\nDIGGER ROW SCHEMA ~:", blob[max(0,j-260):j+120])
+
+if __name__ == "__main__":
+    if "--sniff" in sys.argv: sniff()
+    elif "--diag" in sys.argv: diag()
+    elif "--crack" in sys.argv: crack()
+    elif "--crackjs" in sys.argv: crackjs()
+    elif "--cat" in sys.argv: cat()
+    else: print("full not implemented")
