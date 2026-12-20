@@ -107,7 +107,7 @@ def main():
     seasons=discover()
     print(f"{LSLUG}: discovered {len(seasons)} seasons:")
     for se,cid,lbl in seasons: print(f"   {se}  id={cid}  {lbl!r}")
-    if MODE!="load":
+    if MODE=="dry":
         se,cid,lbl=seasons[0]
         n,rows=scrape(cid)
         agg=defaultdict(lambda: defaultdict(float)); nm=defaultdict(Counter)
