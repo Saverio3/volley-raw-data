@@ -178,3 +178,24 @@ if __name__ == "__main__":
     elif "--crack" in sys.argv: crack()
     elif "--crackjs" in sys.argv: crackjs()
     else: print("full not implemented")
+
+def cat():
+    """Fetch each category page for the Italy-women comp; count players + sample the metric values."""
+    import json as J
+    cats=["best-scorers","best-attackers","best-blockers","best-servers","best-receivers","best-diggers","best-setters"]
+    for c in cats:
+        u=f"{ROOT}/player-statistics?category={c}"
+        try: h=requests.get(u,headers=UA,timeout=60).text
+        except Exception as e: print(c,"ERR",str(e)[:60]); continue
+        chunks=re.findall(r'self\.__next_f\.push\(\[1,"(.*?)"\]\)', h, re.S)
+        blob="".join(chunks).encode().decode("unicode_escape","ignore")
+        names=re.findall(r'"(?:lastName|familyName)":"([^"]{1,30})"', blob)
+        # rows often like {"rank":n,...,"value"/"total"/"averagePerMatch":x,"lastName":..}
+        vals=re.findall(r'"averagePerMatch":([0-9.]+)', blob)
+        tot=re.findall(r'"total":([0-9]+)', blob)
+        print(f"{c:16} bytes={len(h):>7} names={len(names):>3} avgPerMatch_vals={len(vals):>3} totals={len(tot):>3} | sample:", list(zip(names[:4], vals[:4])))
+    # dump one full digger blob to inspect row schema
+    h=requests.get(f"{ROOT}/player-statistics?category=best-diggers",headers=UA,timeout=60).text
+    blob="".join(re.findall(r'self\.__next_f\.push\(\[1,"(.*?)"\]\)', h, re.S)).encode().decode("unicode_escape","ignore")
+    i=blob.find('"best-diggers"'); j=blob.find('lastName',i)
+    print("\nDIGGER ROW SCHEMA ~:", blob[max(0,j-260):j+120])
