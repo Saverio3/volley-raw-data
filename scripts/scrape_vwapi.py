@@ -144,8 +144,31 @@ def crack():
             except Exception as e: print("  json parse:", str(e)[:80])
         except Exception as e: print("_next/data err:", str(e)[:100])
 
+def crackjs():
+    """Fetch JS bundles + RSC data chunks, grep for the stats API base/endpoint."""
+    html = get(f"{ROOT}/player-statistics")
+    scripts = sorted(set(re.findall(r'<script[^>]+src="([^"]+)"', html)))
+    scripts = [s if s.startswith("http") else BASE+s for s in scripts]
+    print(f"{len(scripts)} script bundles")
+    apifound=set()
+    for s in scripts[:40]:
+        try:
+            js = requests.get(s, headers=UA, timeout=60).text
+        except Exception: continue
+        for m in re.findall(r'https://[a-z0-9.\-]+\.[a-z]{2,}(?:/[A-Za-z0-9/_.\-]{0,60})?', js):
+            if re.search(r'api|genius|gsm|feed|widget|stat|\bvb\b|sportradar|wh\.', m, re.I) and not re.search(r'sentry|google|cookie|facebook|gstatic|cloudflare|jsdelivr|vercel|\.css|\.js$|font', m, re.I):
+                apifound.add(m)
+        # base-url-ish assignments
+        for m in re.findall(r'(?:baseURL|apiBase|API_BASE|apiUrl|endpoint|FEED|STATS_API)["\'`]?\s*[:=]\s*["\'`]([^"\'`]{6,90})', js):
+            apifound.add("CFG:"+m)
+    for a in sorted(apifound)[:40]: print("  ", a)
+    # also grep RSC data chunks in the HTML for a fetch url with the compId
+    for m in sorted(set(re.findall(r'https://[^"\\\s]{0,40}(?:1634|competition|player)[^"\\\s]{0,60}', html)))[:10]:
+        print("  RSC-url:", m)
+
 if __name__ == "__main__":
     if "--sniff" in sys.argv: sniff()
     elif "--diag" in sys.argv: diag()
     elif "--crack" in sys.argv: crack()
+    elif "--crackjs" in sys.argv: crackjs()
     else: print("full not implemented")
