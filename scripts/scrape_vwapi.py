@@ -177,6 +177,7 @@ if __name__ == "__main__":
     elif "--diag" in sys.argv: diag()
     elif "--crack" in sys.argv: crack()
     elif "--crackjs" in sys.argv: crackjs()
+    elif "--cat" in sys.argv: cat()
     else: print("full not implemented")
 
 def cat():
