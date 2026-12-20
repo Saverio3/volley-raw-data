@@ -1,5 +1,5 @@
 name: vwintl
-on: { workflow_dispatch: { inputs: { mode: { default: 'enumerate' }, tnos: { default: '' }, start: { default: '1700' }, end: { default: '1800' } } } }
+on: { workflow_dispatch: { inputs: { mode: { default: 'enumerate' }, tnos: { default: '' }, start: { default: '1700' }, end: { default: '1800' }, catsonly: { default: '' } } } }
 permissions: { contents: read }
 jobs:
   v:
@@ -13,5 +13,5 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install -q requests
-      - env: { MODE: "${{ github.event.inputs.mode }}", TNOS: "${{ github.event.inputs.tnos }}", START: "${{ github.event.inputs.start }}", END: "${{ github.event.inputs.end }}", SUPABASE_URL: "https://vrosepjopwqgfnpefkki.supabase.co", SUPABASE_SERVICE_ROLE_KEY: "${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}" }
+      - env: { MODE: "${{ github.event.inputs.mode }}", TNOS: "${{ github.event.inputs.tnos }}", START: "${{ github.event.inputs.start }}", END: "${{ github.event.inputs.end }}", CATSONLY: "${{ github.event.inputs.catsonly }}", SUPABASE_URL: "https://vrosepjopwqgfnpefkki.supabase.co", SUPABASE_SERVICE_ROLE_KEY: "${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}" }
         run: python -I scripts/vw_intl.py

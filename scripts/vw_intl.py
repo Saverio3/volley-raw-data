@@ -88,7 +88,7 @@ def scrape():
     body=[]; total=0
     for tno in tnos:
         players={}
-        for cat in CATS:
+        for cat in cats:
             for r in all_rows(tno,cat):
                 no=r["player"]["no"]
                 p=players.setdefault(no,{"player":r["player"],"team":r["team"],"country":r.get("countryName"),"matches":r.get("matchesPlayed"),"cats":{}})
