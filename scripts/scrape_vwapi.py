@@ -194,6 +194,28 @@ def cat():
     print("\nDIGGER ROW SCHEMA ~:", blob[max(0,j-260):j+120])
 
 
+def test3():
+    import json as J
+    api="https://www.volleyballworld.com/backend-api/api/trpc/competitionPlayerStatLeaderboard"
+    def lead(tno,cat):
+        r=requests.get(api,params={"input":J.dumps({"discipline":"volleyball","tournamentNo":tno,"category":cat,"direction":"forward"},separators=(",",":"))},headers=UA,timeout=60)
+        return r.status_code,r.text
+    slugs=["volleyball-nations-league","men-world-cup","women-world-cup","club-world-championship-men","club-world-championship-women","paris-2024"]
+    for slug in slugs:
+        try:
+            h=requests.get(f"https://www.volleyballworld.com/volleyball/competitions/{slug}/player-statistics",headers=UA,timeout=50).text
+        except Exception as e: print(slug,"ERR",str(e)[:40]); continue
+        nos=sorted(set(int(x) for x in re.findall(r'tournamentNo..?:(\d+)',h)),reverse=True)
+        print(slug,"tournamentNo:",nos[:4])
+        for tno in nos[:1]:
+            for cat in ["best-diggers","best-receivers"]:
+                st,txt=lead(tno,cat)
+                try:
+                    d=J.loads(txt)["result"]["data"]; mv=[r["metrics"] for r in d["rows"][:3]]
+                    nz=sum(1 for r in d["rows"] if (r["metrics"].get("digs") or r["metrics"].get("total") or 0))
+                    print(f"   {tno} {cat}: rows={len(d['rows'])} nonzero={nz} sample={mv[:2]}")
+                except Exception as e: print("   ",tno,cat,"err",str(e)[:50])
+
 def test2():
     import json as J
     api="https://www.volleyballworld.com/backend-api/api/trpc/competitionPlayerStatLeaderboard"
@@ -251,4 +273,5 @@ if __name__ == "__main__":
     elif "--cat" in sys.argv: cat()
     elif "--test" in sys.argv: test()
     elif "--test2" in sys.argv: test2()
+    elif "--test3" in sys.argv: test3()
     else: print("full not implemented")
