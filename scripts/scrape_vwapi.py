@@ -162,9 +162,15 @@ def crackjs():
         for m in re.findall(r'(?:baseURL|apiBase|API_BASE|apiUrl|endpoint|FEED|STATS_API)["\'`]?\s*[:=]\s*["\'`]([^"\'`]{6,90})', js):
             apifound.add("CFG:"+m)
     for a in sorted(apifound)[:40]: print("  ", a)
-    # also grep RSC data chunks in the HTML for a fetch url with the compId
-    for m in sorted(set(re.findall(r'https://[^"\\\s]{0,40}(?:1634|competition|player)[^"\\\s]{0,60}', html)))[:10]:
-        print("  RSC-url:", m)
+    # hunt tRPC procedure names in bundles
+    procs=set()
+    for s in scripts[:40]:
+        try: js=requests.get(s,headers=UA,timeout=60).text
+        except Exception: continue
+        for m in re.findall(r'["\']([a-zA-Z]+\.[a-zA-Z]+(?:\.[a-zA-Z]+)?)["\']', js):
+            if re.search(r'stat|player|ranking|rank|leader|competition|standing',m,re.I) and '.' in m and not re.search(r'\.(js|css|png|svg|com|io|net|org)$',m):
+                procs.add(m)
+    print("  candidate tRPC procedures:", sorted(procs)[:40])
 
 if __name__ == "__main__":
     if "--sniff" in sys.argv: sniff()
