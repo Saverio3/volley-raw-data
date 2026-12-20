@@ -193,10 +193,40 @@ def cat():
     i=blob.find('"best-diggers"'); j=blob.find('lastName',i)
     print("\nDIGGER ROW SCHEMA ~:", blob[max(0,j-260):j+120])
 
+
+def test():
+    import json as J
+    api="https://www.volleyballworld.com/backend-api/api/trpc/competitionPlayerStatLeaderboard"
+    def lead(tno,cat,cur=None):
+        inp={"discipline":"volleyball","tournamentNo":tno,"category":cat,"direction":"forward"}
+        if cur is not None: inp["cursor"]=cur
+        r=requests.get(api,params={"input":J.dumps(inp,separators=(",",":"))},headers=UA,timeout=60)
+        return r.status_code,r.text
+    st,txt=lead(1634,"best-diggers")
+    print("ACTIONS call 1634 diggers ->",st,"len",len(txt))
+    try:
+        d=J.loads(txt)["result"]["data"]
+        print("  rows",len(d["rows"]),"nextCursor",d.get("nextCursor"),"sample digs",[r["metrics"].get("digs") for r in d["rows"][:5]])
+    except Exception as e: print("  parse err",str(e)[:80],txt[:150])
+    for slug in ["volleyball-nations-league","women-world-championship","men-world-championship","women-world-cup"]:
+        try:
+            h=requests.get(f"https://www.volleyballworld.com/volleyball/competitions/{slug}/player-statistics",headers=UA,timeout=60).text
+        except Exception as e: print(slug,"fetch err",str(e)[:50]); continue
+        ids=sorted(set(int(x) for x in re.findall(r"competitions/indoor/(\d+)/",h)),reverse=True)
+        print(slug,"tournamentNos:",ids[:6])
+        for tno in ids[:2]:
+            st,txt=lead(tno,"best-diggers")
+            try:
+                d=J.loads(txt)["result"]["data"]
+                print(f"   {tno} diggers rows={len(d['rows'])} digs sample:",[r["metrics"].get("digs") for r in d["rows"][:6]])
+            except Exception as e: print("   ",tno,"err",str(e)[:60])
+
+
 if __name__ == "__main__":
     if "--sniff" in sys.argv: sniff()
     elif "--diag" in sys.argv: diag()
     elif "--crack" in sys.argv: crack()
     elif "--crackjs" in sys.argv: crackjs()
     elif "--cat" in sys.argv: cat()
+    elif "--test" in sys.argv: test()
     else: print("full not implemented")
