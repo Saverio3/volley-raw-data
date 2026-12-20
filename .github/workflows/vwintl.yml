@@ -1,5 +1,6 @@
 name: vwintl
 on: { workflow_dispatch: { inputs: { mode: { default: 'enumerate' }, tnos: { default: '' } } } }
+permissions: { contents: read }
 jobs:
   v:
     runs-on: ubuntu-latest
@@ -15,8 +16,5 @@ jobs:
       - env: { MODE: "${{ github.event.inputs.mode }}", TNOS: "${{ github.event.inputs.tnos }}" }
         run: python -I scripts/vw_intl.py
       - if: ${{ github.event.inputs.mode == 'scrape' }}
-        run: |
-          git config user.email bot@local; git config user.name claude
-          git add data/vw_intl.json
-          git commit -q -m "vw intl scrape data" || echo "nothing to commit"
-          git push origin HEAD:main
+        uses: actions/upload-artifact@v4
+        with: { name: vw_intl, path: data/vw_intl.json }
