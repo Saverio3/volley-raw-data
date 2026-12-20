@@ -113,7 +113,7 @@ def main():
         agg=defaultdict(lambda: defaultdict(float)); nm=defaultdict(Counter)
         for r in rows:
             k=slug(r["name"]); nm[k][r["name"]]+=1
-            for f in ("atk_tot","kills","atk_err","atk_blk","pts","sets"): agg[k][f]+=r[f]
+            for f in ("atk_tot","kills","atk_err","atk_blk","pts","sets","rec_tot","rec_pos","rec_prf"): agg[k][f]+=r[f]
         samp=sorted(agg.items(),key=lambda kv:-kv[1]["kills"])[:6]
         print(f"  [{se}] {n} matches, {len(agg)} players. sample:",[(nm[k].most_common(1)[0][0],int(v['kills'])) for k,v in samp])
         # also show reception for a few liberos to sanity-check the new capture
