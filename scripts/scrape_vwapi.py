@@ -81,7 +81,45 @@ def sniff():
         if "json" in ct.lower() or re.search(r'api|stat|player|competition|team|graphql|\.json', url, re.I):
             print(st, ct[:30], url[:200])
 
+def crack():
+    """Find buildId, pull _next/data JSON props for player-statistics, look for digs."""
+    import collections
+    html = get(f"{ROOT}/player-statistics")
+    nd = nextdata(html)
+    if not nd: print("no __NEXT_DATA__"); return
+    build = nd.get("buildId"); print("buildId:", build)
+    # api hints in html
+    apis = sorted(set(re.findall(r'https://[a-z0-9.\-]*(?:api|genius|widget|stats)[a-z0-9.\-]*[^"\'\\ ]*', html, re.I)))[:15]
+    print("api-ish hosts:", apis[:15])
+    for kw in ("dig", "reception", "excellent", "apiKey", "apiUrl", "competitionId", "seasonId", "feedUrl"):
+        hits = re.findall(r'.{0}["\']?[A-Za-z]*'+kw+r'[A-Za-z]*["\']?\s*[:=]\s*["\']?([^",}\\]{1,60})', html, re.I)[:3]
+        if hits: print(f"  html[{kw}] e.g:", hits)
+    # try _next/data json
+    if build:
+        u = f"{BASE}/_next/data/{build}/en/volleyball/competitions/{COMP}/player-statistics.json"
+        try:
+            j = requests.get(u, headers=UA, timeout=60); print("_next/data:", j.status_code, "len", len(j.text))
+            txt = j.text
+            print("  has 'dig':", "dig" in txt.lower(), "| has 'reception':", "reception" in txt.lower(), "| has 'excellent':", "excellent" in txt.lower())
+            # find api urls inside props
+            print("  api urls in props:", sorted(set(re.findall(r'https://[a-z0-9.\-]*(?:api|genius|widget)[^"\\ ]{3,80}', txt, re.I)))[:8])
+            # dump a compact key tree
+            try:
+                pj = json.loads(txt);
+                def keys(o,p="",d=0,acc=None):
+                    acc=[] if acc is None else acc
+                    if d>5: return acc
+                    if isinstance(o,dict):
+                        for k,v in o.items(): acc.append(p+"."+k); keys(v,p+"."+k,d+1,acc)
+                    elif isinstance(o,list) and o: keys(o[0],p+"[0]",d+1,acc)
+                    return acc
+                ks=keys(pj)
+                print("  prop keys w/ stat/dig/recept:", [k for k in ks if re.search(r'stat|dig|recept|player|skill',k,re.I)][:40])
+            except Exception as e: print("  json parse:", str(e)[:80])
+        except Exception as e: print("_next/data err:", str(e)[:100])
+
 if __name__ == "__main__":
     if "--sniff" in sys.argv: sniff()
     elif "--diag" in sys.argv: diag()
+    elif "--crack" in sys.argv: crack()
     else: print("full not implemented")
