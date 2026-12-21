@@ -86,9 +86,10 @@ for code in codes:
              body=[dict(slug=lslug, name=lname, country="US", gender="women", tier=1)],  # strength_coefficient omitted: preserve any calibrated value (set by the ratings pipeline, not here)
              prefer="resolution=merge-duplicates,return=minimal")
         lid = rest("GET", "leagues", params={"select": "id", "slug": f"eq.{lslug}"}).json()[0]["id"]
-        # wipe this league's data for a clean reload (rating now lives in player_seasons, no separate ratings table)
+        # wipe this league's player_seasons for a clean reload (rating lives in player_seasons now).
+        # Clubs are NOT deleted — re-upserted below (on_conflict=slug). Deleting them is blocked/slow by
+        # players.current_club_id FKs, and leftover clubs are harmless.
         rest("DELETE", "player_seasons", params={"league_id": f"eq.{lid}"}, prefer="return=minimal")
-        rest("DELETE", "clubs", params={"league_id": f"eq.{lid}"}, prefer="return=minimal")
 
     seasons = sorted(bx["season"].dropna().unique().tolist())
     for season in seasons:
