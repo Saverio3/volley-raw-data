@@ -86,9 +86,7 @@ for code in codes:
              body=[dict(slug=lslug, name=lname, country="US", gender="women", tier=1)],  # strength_coefficient omitted: preserve any calibrated value (set by the ratings pipeline, not here)
              prefer="resolution=merge-duplicates,return=minimal")
         lid = rest("GET", "leagues", params={"select": "id", "slug": f"eq.{lslug}"}).json()[0]["id"]
-        # wipe this league's data for a clean reload
-        old = list({x["player_id"] for x in rest("GET", "player_seasons", params={"select": "player_id", "league_id": f"eq.{lid}"}).json()})
-        for i in range(0, len(old), 100): rest("DELETE", "ratings", params={"player_id": f"in.({','.join(old[i:i+100])})"}, prefer="return=minimal")
+        # wipe this league's data for a clean reload (rating now lives in player_seasons, no separate ratings table)
         rest("DELETE", "player_seasons", params={"league_id": f"eq.{lid}"}, prefer="return=minimal")
         rest("DELETE", "clubs", params={"league_id": f"eq.{lid}"}, prefer="return=minimal")
 
@@ -156,18 +154,17 @@ for code in codes:
         # player_seasons
         psrows = []
         for r in pslist:
+            rv = rt.get(r["pslug"])
             psrows.append(dict(player_id=pid[r["pslug"]], league_id=lid, club_id=cid.get(r["club_slug"]),
                 season=r["season"], competition="league", matches=r["matches"], sets_played=r["sets_played"],
                 attempts=r["attempts"], kills=r["kills"], attack_errors=r["attack_errors"], blocks=r["blocks"],
                 digs=r["digs"], aces=r["aces"], serve_errors=r["serve_errors"], receptions=r["receptions"],
                 reception_pos=r["reception_pos"], reception_exc=r["reception_exc"], hit_pct=r["hit_pct"],
-                points=r["points"], raw=r["raw"]))
+                points=r["points"], raw=r["raw"],
+                rating=rv, rating_low=(max(1, rv - 5) if rv is not None else None),
+                rating_high=(min(99, rv + 5) if rv is not None else None),
+                rating_method=("pos-v1" if rv is not None else None)))
         for i in range(0, len(psrows), 500): rest("POST", "player_seasons", body=psrows[i:i+500], prefer="return=minimal")
-        # ratings
-        rr = [dict(player_id=pid[k], season=str(season), rating=rv, rating_low=max(1, rv - 5),
-                   rating_high=min(99, rv + 5), method_version="pos-v1") for k, rv in rt.items()]
-        for i in range(0, len(rr), 500):
-            if rr[i:i+500]: rest("POST", "ratings", body=rr[i:i+500], prefer="return=minimal")
-        print(f"{lslug} {season}: players={len(players)} clubs={len(teams)} rated={len(rr)}")
+        print(f"{lslug} {season}: players={len(players)} clubs={len(teams)} rated={sum(1 for r in psrows if r['rating'] is not None)}")
 
 print("USA LOAD DONE" if not args.dry else "DRY DONE")
