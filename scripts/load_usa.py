@@ -63,14 +63,14 @@ def club_key(name):
 LEAGUES = {
     "lovb":  ("us-lovb-women", "USA — LOVB (Women)"),
     "mlv":   ("us-mlv-women",  "USA — Major League Volleyball (Women)"),
-    # Athletes Unlimited dropped: draft format, no stable franchises.
+    "aupvb": ("us-au-women",   "USA — Athletes Unlimited (Women)"),  # draft format, no stable franchises — flagged per-row in raw.draft_format
 }
 codes = args.only or list(LEAGUES)
 
 AGG = dict(serves="sum", serve_errors="sum", serve_aces="sum",
            attack_attempts="sum", attack_errors="sum", attack_kills="sum",
            receptions="sum", reception_errors="sum", block_points="sum",
-           block_touches="sum", points="sum")
+           block_touches="sum", points="sum", successful_digs="sum", assists="sum")
 
 for code in codes:
     lslug, lname = LEAGUES[code]
@@ -83,7 +83,7 @@ for code in codes:
 
     if not args.dry:
         rest("POST", "leagues", params={"on_conflict": "slug"},
-             body=[dict(slug=lslug, name=lname, country="US", gender="women", tier=1, strength_coefficient=1.0)],
+             body=[dict(slug=lslug, name=lname, country="US", gender="women", tier=1)],  # strength_coefficient omitted: preserve any calibrated value (set by the ratings pipeline, not here)
              prefer="resolution=merge-duplicates,return=minimal")
         lid = rest("GET", "leagues", params={"select": "id", "slug": f"eq.{lslug}"}).json()[0]["id"]
         # wipe this league's data for a clean reload
@@ -130,10 +130,11 @@ for code in codes:
             players[pslug] = dict(slug=pslug, full_name=name, current_club_id=cid.get(csl), position=pos)
             pslist.append(dict(pslug=pslug, club_slug=csl, season=str(season), competition="league",
                 matches=int(row["matches"]), sets_played=sets, attempts=int(att), kills=int(kills),
-                attack_errors=int(aerr), blocks=int(blk), digs=None, aces=int(aces), serve_errors=int(serr),
+                attack_errors=int(aerr), blocks=int(blk), digs=int(row["successful_digs"]), aces=int(aces), serve_errors=int(serr),
                 receptions=int(rec), reception_pos=rcv,
                 reception_exc=None, hit_pct=hit, points=float(row["points"]),
-                raw=dict(block_touches=int(row["block_touches"]), serve_total=int(row["serves"]))))
+                raw=dict(block_touches=int(row["block_touches"]), serve_total=int(row["serves"]),
+                         assists=int(row["assists"]), **({"draft_format": True} if code == "aupvb" else {}))))
             rin[pslug] = dict(pid=pslug, pos=pos, sets=sets,
                 atk=kills / s1, eff=hit, blk=blk / s1, srv=aces / s1, rcv=rcv, rvol=rec / s1)
 
