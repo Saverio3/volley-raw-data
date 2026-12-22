@@ -19,6 +19,10 @@ def sslug(s):
 def height_cm(h):
     m = re.match(r"\s*(\d)\s*[-'\u2019]\s*(\d{1,2})", str(h or ""))
     return round((int(m.group(1))*12+int(m.group(2)))*2.54) if m else None
+POSMAP = {"OH":"OH","MB":"MB","MH":"MB","S":"S","L":"L","DS":"L","OPP":"OPP","RS":"OPP"}
+def mappos(p):
+    if not p: return None
+    return POSMAP.get(str(p).upper().split("/")[0].strip())   # primary role only; column allows OH/MB/S/L/OPP
 
 def rest(method, path, params=None, body=None, prefer=None):
     URL=os.environ["SUPABASE_URL"].rstrip("/"); KEY=os.environ["SUPABASE_SERVICE_ROLE_KEY"]
@@ -37,7 +41,7 @@ for r in rows:
     if cslug: clubs.setdefault(cslug,(r.get("team"),lslug))
     pid=r.get("player_id"); pslug=f"naia-{pid}" if pid else f"naia-{g[0]}-{sslug(r.get('name'))}"
     bio=r.get("bio") or {}
-    players.setdefault(pslug,(r.get("name"),height_cm(bio.get("height")),bio.get("position")))
+    players.setdefault(pslug,(r.get("name"),height_cm(bio.get("height")),mappos(bio.get("position"))))
     hp=r.get("hit_pct")
     if hp is not None and (hp>1 or hp<-1): hp=None
     ps.append(dict(pslug=pslug,lslug=lslug,cslug=cslug,season=r["season"],
