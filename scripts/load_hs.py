@@ -22,6 +22,8 @@ def pretty(slug):
     return " ".join(w.capitalize() for w in str(slug or "").split("-")) or None
 def num(v):
     return v if isinstance(v,(int,float)) else None
+def I(v):
+    return int(v) if isinstance(v,(int,float)) else None   # integer columns: MaxPreps gives floats
 
 def rest(method, path, params=None, body=None, prefer=None):
     URL=os.environ["SUPABASE_URL"].rstrip("/"); KEY=os.environ["SUPABASE_SERVICE_ROLE_KEY"]
@@ -125,9 +127,9 @@ for r in ps_rows:
     if r["k"] is not None or r["aces"] is not None or r["bsolo"] is not None:
         pts=(r["k"] or 0)+(r["aces"] or 0)+(r["bsolo"] or 0)+0.5*(r["bast"] or 0)
     body.append(dict(player_id=pid[r["pslug"]],league_id=lid,club_id=cid.get(r["cslug"]),
-        season=r["season"],competition="high-school",sets_played=r["sp"],attempts=r["att"],
-        kills=r["k"],attack_errors=r["ae"],blocks=r["blk"],digs=r["digs"],aces=r["aces"],
-        serve_errors=r["se"],receptions=r["rec"],hit_pct=r["hp"],points=pts,
+        season=r["season"],competition="high-school",sets_played=I(r["sp"]),attempts=I(r["att"]),
+        kills=I(r["k"]),attack_errors=I(r["ae"]),blocks=I(r["blk"]),digs=I(r["digs"]),aces=I(r["aces"]),
+        serve_errors=I(r["se"]),receptions=I(r["rec"]),hit_pct=r["hp"],points=pts,
         raw=dict(assists=r["ast"],reception_errors=r["recerr"],dig_errors=r["digerr"],
                  block_solo=r["bsolo"],block_assists=r["bast"],serve_points=r["svpts"],
                  total_serves=r["tsv"],ball_handling_errors=r["bhe"],jersey=r["jersey"],
